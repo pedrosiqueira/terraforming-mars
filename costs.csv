@@ -1,6 +1,6 @@
 z9	z0	z1	v2	z8	z7	z6	z5	z2	z3	z4
 1	Campo de Treinamento de Colonizadores	8	standard	2	Building	Jovian		Ox ≤ 5		
-2	Consórcio de Mineração de Asteroides	13	corporate	1	Jovian			Tt Pd		
+2	Consórcio de Mineração de Asteroides	13	corporate	1	Jovian			TtPd		
 3	Aquecimento de Poço Profundo	13	standard		Building	Power				
 4	Semeação de Nuvens	11	standard					3 Oc		
 5	Busca por Vida	3	standard	3/scrc	Science			Ox ≤ 6		
@@ -59,7 +59,7 @@ z9	z0	z1	v2	z8	z7	z6	z5	z2	z3	z4
 58	Feixe de um Asteroide de Tório	32	standard	1	Space	Power	Jovian	Jv		
 59	Mangue	12	standard	1	Plant			+4 Tp		
 60	Árvores	13	standard	1	Plant			-4 Tp		
-61	Consórcio do Grande Escarpamento	6	corporate					St Pd		
+61	Consórcio do Grande Escarpamento	6	corporate					StPd		
 62	Depósito de Minério	5	corporate		Event					
 63	Expedição de Mineração	12	standard		Event					
 64	Área de Mineração	4	corporate		Building					
