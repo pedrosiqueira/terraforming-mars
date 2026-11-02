@@ -1,262 +1,388 @@
-z9	z0	z1	v2	z8	z7	z6	z5
-1	Campo de Treinamento de Colonizadores	8	standard	2	Building	Jovian	
-2	Consórcio de Mineração de Asteroides	13	corporate	1	Jovian		
-3	Aquecimento de Poço Profundo	13	standard		Building	Power	
-4	Semeação de Nuvens	11	standard				
-5	Busca por Vida	3	standard	3/scrc	Science		
-6	Guilda dos Inventores	9	corporate		Science		
-7	Ferrovia Marciana	13	standard		Building		
-8	Capital	26	standard	1/oc*	Building	City	
-9	Asteroide	14	standard		Event	Space	
-10	Cometa	21	standard		Event	Space	
-11	Asteroide Grande	27	standard		Event	Space	
-12	Importação de Água de Europa	25	standard	1/jvtg	Space	Jovian	
-13	Elevador Espacial	27	corporate	2	Building	Space	
-14	Centro de Desenvolvimento	11	corporate		Building	Science	
-15	Magnetizador Equatorial	11	standard		Building		
-16	Cratera Domada	24	standard	1	Building	City	
-17	Cidade de Noctis	18	standard		Building	City	
-18	Metano de Titã	28	standard	2	Space	Jovian	
-19	Hidrogênio Importado	16	standard		Event	Space	Earth
-20	Posto Avançado de Pesquisa	18	standard		Building	City	Science
-21	Porto Espacial de Fobos	25	standard	3	City	Space	
-22	Pó Polar Negro	15	standard				
-23	Algas Árticas	12	standard		Plant		
-24	Predadores	14	standard	1/anrc	Animal		
-25	Estação Espacial	10	corporate	1	Space		
-26	Parque Nacional Eos Chasma	16	standard	1	Building	Plant	
-27	Nave Colônia Interestelar	24	corporate	4	Event	Space	Earth
-28	Frota de Segurança	12	corporate	1/ftrc	Space		
-29	Cidade em Cúpula	16	standard		Building	City	
-30	Feixe Lunar	13	standard		Power	Earth	
-31	Freio Aerodinâmico Ótimo	7	standard		Space		
-32	Cidade Subterrânea	18	standard		Building	City	
-33	Comedores de Regolito	13	standard		Microbe	Science	
-34	Bactérias Produtoras de GEE	8	standard		Microbe	Science	
-35	Formigas	9	standard	1/2 mcrc	Microbe		
-36	Liberação de Gases Inertes	14	standard		Event		
-37	Asteroide Rico em Nitrogênio	31	standard		Event	Space	
-38	Construção de Rovers	8	standard	1	Building		
-39	Colisão de Deimos	31	standard		Event	Space	
-40	Mineração de Asteroides	30	standard	2	Space	Jovian	
-41	Fábrica de Alimentos	12	standard	1	Building		
-42	Arqueabactérias	6	standard		Microbe		
-43	Processamento de Carbonatos	6	standard		Building		
-44	Reserva Natural	9	standard	1	Building	Science	
-45	Energia Nuclear	10	standard		Building	Power	
-46	Colheita de Raios	8	corporate	1	Power		
-47	Algas	10	standard		Plant		
-48	Líquen Adaptado	9	standard		Plant		
-49	Tardígrados	4	corporate	1/4 mcrc	Microbe		
-50	Vírus	1	corporate		Event	Microbe	
-51	Resort Miranda	12	corporate	1	Space	Jovian	
-52	Peixes	9	standard	1/anrc	Animal		
-53	Lago Marineris	18	standard	2			
-54	Animais Pequenos	6	standard	1/2 anrc	Animal		
-55	Agricultura de Algas Marinhas	17	standard	1	Plant		
-56	Mina	4	corporate		Building		
-57	Estaleiro de Vesta	15	corporate	1	Space	Jovian	
-58	Feixe de um Asteroide de Tório	32	standard	1	Space	Power	Jovian
-59	Mangue	12	standard	1	Plant		
-60	Árvores	13	standard	1	Plant		
-61	Consórcio do Grande Escarpamento	6	corporate				
-62	Depósito de Minério	5	corporate		Event		
-63	Expedição de Mineração	12	standard		Event		
-64	Área de Mineração	4	corporate		Building		
-65	Indústria de Construção	6	corporate		Building		
-66	Reivindicação de Área	1	corporate		Event		
-67	Direitos de Mineração	9	standard		Building		
-68	Patrocinadores	6	corporate		Earth		
-69	Catapulta Elétrica	17	corporate	1	Building		
-70	Catapulta Terrestre	23	corporate	2	Earth		
-71	Ligas Avançadas	9	corporate		Science		
-72	Aves	10	standard	1/anrc	Animal		
-73	Universidade de Marte	8	corporate	1	Building	Science	
-74	Realçadores Virais	9	corporate		Microbe	Science	
-75	Reboque de Cometa	23	standard		Event	Space	
-76	Espelhos Espaciais	3	standard		Space	Power	
-77	Energia do Vento Solar	11	standard		Space	Power	Science
-78	Asteroide de Gelo	23	standard		Event	Space	
-79	Extrator Quântico	13	corporate		Power	Science	
-80	Asteroide de Gelo Gigante	36	standard		Event	Space	
-81	Colônia de Ganímedes	20	standard	1/jvtg	City	Space	Jovian
-82	Minas Penais de Calisto	24	corporate	2	Space	Jovian	
-83	Espelho Espacial Gigante	17	standard		Space	Power	
-84	Sonda Trans-Netuno	6	corporate	1	Space	Science	
-85	Distrito Comercial	16	corporate	1/ct	Building		
-86	Força de Trabalho Robótica	9	corporate		Science		
-87	Gramíneas	11	standard		Plant		
-88	Urze	6	standard		Plant		
-89	Energia de Peróxido	7	standard		Building	Power	
-90	Pesquisa	11	corporate	1	Science		
-91	Reparo Genético	12	corporate	2	Science		
-92	Indústrias de Mineração de Io	41	corporate	1/jvtg	Space	Jovian	
-93	Arbustos	10	standard		Plant		
-94	Conversor de Massa	8	corporate		Power	Science	
-95	Complexo de Física	12	corporate	2/scrc	Building	Science	
-96	Estufas	6	standard		Building	Plant	
-97	Zona Nuclear	10	standard	-2	Earth		
-98	Resort Tropical	13	corporate	2	Building		
-99	Estação de Pedágio	12	corporate		Space		
-100	Geradores a Combustível	1	standard		Building	Power	
-101	Siderúrgica de Ferro	11	standard		Building		
-102	Rede Elétrica	18	standard		Power		
-103	Siderúrgica de Aço	15	standard		Building		
-104	Processadora de Minério	13	standard		Building		
-105	Escritório da Terra	1	corporate		Earth		
-106	Empresa adquirida	10	corporate		Earth		
-107	Arquivos de Mídia	8	corporate		Earth		
-108	Cidade Aberta	23	standard	1	Building	City	
-109	Grupo de Mídia	6	corporate		Earth		
-110	Rede de Negócios	4	corporate		Earth		
-111	Contatos de Negócios	7	corporate		Event	Earth	
-112	Comitê Subornado	7	corporate	-2	Event	Earth	
-113	Energia Solar	11	standard	1	Building	Power	
-114	Filtros de Respiração	11	standard	2	Science		
-115	Fotossíntese Artificial	12	standard		Science		
-116	Lago Artificial	15	standard	1	Building		
-117	Energia Geotérmica	11	standard		Building	Power	
-118	Agricultura	16	standard	2	Plant		
-119	Selos Antipoeira	2	standard	1			
-120	Área Urbanizada	10	standard		Building	City	
-121	Sabotagem	1	corporate		Event		
-122	Musgo	4	standard		Plant		
-123	Centro Industrial	4	corporate		Building		
-124	Assaltantes Contratados	1	corporate		Event		
-125	Hackers	3	corporate	-1			
-126	Fábricas de GEE	11	standard		Building		
-127	Reservatório Subterrâneo	11	standard		Event		
-128	Zona Ecológica	12	standard	1/2 anrc	Plant	Animal	
-129	Zepelins	13	standard	1			
-130	Vermes	8	standard		Microbe		
-131	Decompositores	5	standard	1/3 mcrc	Microbe		
-132	Energia de Fusão	14	standard		Building	Power	Science
-133	Fungo Simbiótico	4	standard		Microbe		
-134	Fungo de Frio Extremo	13	standard		Microbe		
-135	Ecossistemas Avançados	11	standard	3	Plant	Microbe	Animal
-136	Grande Represa	12	standard	1	Building	Power	
-137	Cartel	8	corporate		Earth		
-138	Mina a Céu Aberto	25	standard		Building		
-139	Energia das Ondas	8	standard	1	Power		
-140	Fluxos de Lava	18	standard		Event		
-141	Usina Elétrica	4	standard		Building	Power	
-142	Área de Mohole	20	standard		Building		
-143	Grande Comboio	36	standard	2	Event	Space	Earth
-144	Mina de Titânio	7	corporate		Building		
-145	Energia de Estresse Tectônico	18	standard	1	Building	Power	
-146	Musgo Nitrofílico	8	standard		Plant		
-147	Herbívoros	12	standard	1/2 anrc	Animal		
-148	Insetos	9	standard		Microbe		
-149	Projeto Favorito do CEO	1	corporate		Event		
-150	Tecnologia Antigravidade	14	corporate	3	Science		
-151	Empréstimo para Investimento	3	corporate		Event	Earth	
-152	Isolamento Térmico	2	standard				
-153	Tecnologia de Adaptação	12	standard	1	Science		
-154	Contrato de Conservação	3	corporate				
-155	Microrganismos Criados	16	standard		Microbe	Science	
-156	Tecnologia Padrão	6	corporate		Science		
-157	Bactérias Redutoras de Nitrito	11	standard		Microbe		
-158	Micróbios Industriais	12	standard		Building	Microbe	
-159	Líquen	7	standard		Plant		
-160	Consórcio de Distribuição de Energia	5	corporate		Power		
-161	Comboio de Europa	15	standard		Event	Space	
-162	GEE Importados	7	standard		Event	Space	Earth
-163	Nitrogênio Importado	23	standard		Event	Space	Earth
-164	Micro-Moinhos	3	standard				
-165	Geradores de Campo Magnético	20	standard		Building		
-166	Ônibus Espaciais	10	standard	1	Space		
-167	Importação de GEE Avançados	9	standard		Event	Space	Earth
-168	Moinhos de Vento	6	standard	1	Building	Power	
-169	Agricultura de Tundra	16	standard	2	Plant		
-170	Asteroide de Amônia com Freio Aerodinâmico	26	standard		Event	Space	
-171	Domo de Campo Magnético	5	standard		Building		
-172	Animais de Estimação	10	standard	1/2 anrc	Earth	Animal	
-173	Habitats Protegidos	5	corporate				
-174	Vale Protegido	23	standard		Building	Plant	
-175	Satélites	10	corporate		Space		
-176	Agricultura de Noctis	10	standard	1	Building	Plant	
-177	Usina de Eletrólise de Água	12	standard		Building		
-178	Captadores de Calor	6	standard	-1	Building	Power	
-179	Fábrica de Solo	9	standard	1	Building		
-180	Fábrica de Combustível	6	corporate		Building		
-181	Derretimento da Calota de Gelo	5	standard		Event		
-182	Baluartes Corporativos	11	corporate	-2	Building	City	
-183	Queima de Biomassa	4	standard	-1	Building	Power	
-184	Gado	13	standard	1/anrc	Animal		
-185	Conferência do Olimpo	10	corporate	1	Building	Earth	Science
-186	Trajes Antirradiação	6	corporate	1			
-187	Bombeio de aquífero	18	standard		Building		
-188	Inundação	7	standard	-1	Event		
-189	Economia de Energia	15	standard		Power		
-190	Captura de Calor Local	1	standard		Event		
-191	Extração de Permafrost	8	standard		Event		
-192	Concurso de Invenções	2	corporate		Event	Science	
-193	Plantação	15	standard		Plant		
-194	Infraestrutura de Energia	4	corporate		Building	Power	
-195	Trabalhadores Contratados	0	corporate	-1	Event		
-196	Observatório Lagrange	9	corporate	1	Space	Science	
-197	Terraformação de Ganímedes	33	corporate	2	Space	Jovian	
-198	Ônibus de Imigrantes	31	standard	1/3 ct	Space	Earth	
-199	Área Restrita	11	corporate		Science		
-200	Cidade dos Imigrantes	13	standard		Building	City	
-201	Extração de Energia	3	corporate	-1	Power		
-202	Detonações Subterrâneas	6	standard		Building		
-203	Soletta	35	standard		Space		
-204	Demonstração de Tecnologia	5	corporate		Event	Space	Science
-205	Fábrica Química	8	standard		Building		
-206	Design Especial	4	standard		Event	Science	
-207	Laboratório de Ciência	13	corporate	1	Building	Science	
-208	Central de IA	21	corporate	1	Building	Science	
-209	Asteroide Pequeno	10	promo		Event	Space	
-210	Robôs Autorreplicantes	7	promo				
-211	Algas da Neve	12	promo		Plant		
-212	Pinguins	7	promo	1/anrc	Animal		
-213	Cartógrafos Aéreos	11	vn	1	Venus		
-214	Torneio Aeroesportivo	7	vn	1	Event		
-215	Expedição de Raspagem de Ar	13	vn		Event	Venus	
-216	Laboratório de Planitia Atlanta	10	vn	2	Science	Venus	
-217	Atmoscoop	22	vn	1	Space	Jovian	
-218	Cometa para Vênus	11	vn		Event	Space	
-219	Trajes Anticorrosivos	8	vn		Venus		
-220	Cidade Aurora	15	vn	3	City	Space	
-221	Exportação de Deutério	11	vn		Space	Power	Venus
-222	Dirigíveis	11	vn		Venus		
-223	Balões Extratores	21	vn		Venus		
-224	Extremófilos	3	vn	1/3 mcrc	Microbe	Venus	
-225	Módulos Habitacionais Flutuantes	5	vn	1/2 ftrc	Venus		
-226	Precipitação Forçada	8	vn		Venus		
-227	Biodomos de Freya	14	vn	2	Plant	Venus	
-228	Importação de GEE de Vênus	23	vn		Event	Space	Venus
-229	Protetor Solar Gigante	27	vn		Space	Venus	
-230	Girópolis	20	vn		Building	City	
-231	Hidrogênio para Vênus	11	vn		Event	Space	
-232	Pesquisa de Enxofre de Io	17	vn	2	Jovian	Science	
-233	Mineração de Ishtar	5	vn		Venus		
-234	Micro-Raspadores de Correntes de Jato	12	vn		Venus		
-235	Sombreamento Local	4	vn		Venus		
-236	Metrópole Lunar	21	vn	2	City	Space	Earth
-237	Alimentos de Luxo	8	vn	2			
-238	Base Maxwell	18	vn	3	City	Venus	
-239	Cota de Mineração	5	vn		Building		
-240	Fábrica Neutralizadora	7	vn		Venus		
-241	Omnicourt	11	vn		Building		
-242	Reflatores Orbitais	26	vn		Space	Venus	
-243	Impactos de Rotacionadores	6	vn		Space		
-244	Apoio ao Planeta Irmão	7	vn		Earth	Venus	
-245	Rede Solar	7	vn	1			
-246	Asteroide Gerador de Rotação	16	vn		Event	Space	
-247	Academias Patrocinadas	9	vn	1	Earth	Science	
-248	Estrápolis	22	vn	1/3 ftrc	City	Venus	
-249	Aves Estratosféricas	12	vn	1/anrc	Animal	Venus	
-250	Exportação de Enxofre	21	vn		Space	Venus	
-251	Bactérias Comedoras de Enxofre	6	vn		Microbe	Venus	
-252	Contrato de Terraformação	8	vn		Earth		
-253	Termófilos	9	vn		Microbe	Venus	
-254	Água para Vênus	9	vn		Event	Space	
-255	Governador de Vênus	4	vn		Venus		
-256	Magnetizador de Vênus	7	vn		Venus		
-257	Solos Venesianos	20	vn		Plant	Venus	
-258	Estação de Passagem Venesiana	9	vn	1	Space	Venus	
-259	Animais Venesianos	15	vn	1/anrc	Animal	Science	Venus
-260	Insetos Venesianos	5	vn	1/2 mcrc	Microbe	Venus	
-261	Plantas Venesianas	13	vn	1	Plant	Venus	
+z9	z0	z1	v2	z8	z7	z6	z5	z2	z3	z4
+1	Campo de Treinamento de Colonizadores	8	standard	2	Building	Jovian		Ox ≤ 5		
+2	Consórcio de Mineração de Asteroides	13	corporate	1	Jovian			Tt Pd		
+3	Aquecimento de Poço Profundo	13	standard		Building	Power				
+4	Semeação de Nuvens	11	standard					3 Oc		
+5	Busca por Vida	3	standard	3/scrc	Science			Ox ≤ 6		
+6	Guilda dos Inventores	9	corporate		Science					
+7	Ferrovia Marciana	13	standard		Building					
+8	Capital	26	standard	1/oc*	Building	City		4 Oc		
+9	Asteroide	14	standard		Event	Space				
+10	Cometa	21	standard		Event	Space				
+11	Asteroide Grande	27	standard		Event	Space				
+12	Importação de Água de Europa	25	standard	1/jvtg	Space	Jovian				
+13	Elevador Espacial	27	corporate	2	Building	Space				
+14	Centro de Desenvolvimento	11	corporate		Building	Science				
+15	Magnetizador Equatorial	11	standard		Building					
+16	Cratera Domada	24	standard	1	Building	City		Ox ≤ 7		
+17	Cidade de Noctis	18	standard		Building	City				
+18	Metano de Titã	28	standard	2	Space	Jovian		2 Ox		
+19	Hidrogênio Importado	16	standard		Event	Space	Earth			
+20	Posto Avançado de Pesquisa	18	standard		Building	City	Science			
+21	Porto Espacial de Fobos	25	standard	3	City	Space				
+22	Pó Polar Negro	15	standard							
+23	Algas Árticas	12	standard		Plant			Tp ≤ -12		
+24	Predadores	14	standard	1/anrc	Animal			11 Ox		
+25	Estação Espacial	10	corporate	1	Space					
+26	Parque Nacional Eos Chasma	16	standard	1	Building	Plant		-12 Tp		
+27	Nave Colônia Interestelar	24	corporate	4	Event	Space	Earth	5 Sc		
+28	Frota de Segurança	12	corporate	1/ftrc	Space					
+29	Cidade em Cúpula	16	standard		Building	City		Ox ≤ 9		
+30	Feixe Lunar	13	standard		Power	Earth				
+31	Freio Aerodinâmico Ótimo	7	standard		Space					
+32	Cidade Subterrânea	18	standard		Building	City				
+33	Comedores de Regolito	13	standard		Microbe	Science				
+34	Bactérias Produtoras de GEE	8	standard		Microbe	Science		4 Ox		
+35	Formigas	9	standard	1/2 mcrc	Microbe			4 Ox		
+36	Liberação de Gases Inertes	14	standard		Event					
+37	Asteroide Rico em Nitrogênio	31	standard		Event	Space				
+38	Construção de Rovers	8	standard	1	Building					
+39	Colisão de Deimos	31	standard		Event	Space				
+40	Mineração de Asteroides	30	standard	2	Space	Jovian				
+41	Fábrica de Alimentos	12	standard	1	Building					
+42	Arqueabactérias	6	standard		Microbe			Tp ≤ -18		
+43	Processamento de Carbonatos	6	standard		Building					
+44	Reserva Natural	9	standard	1	Building	Science		Ox ≤ 4		
+45	Energia Nuclear	10	standard		Building	Power				
+46	Colheita de Raios	8	corporate	1	Power			3 Sc		
+47	Algas	10	standard		Plant			5 Oc		
+48	Líquen Adaptado	9	standard		Plant					
+49	Tardígrados	4	corporate	1/4 mcrc	Microbe					
+50	Vírus	1	corporate		Event	Microbe				
+51	Resort Miranda	12	corporate	1	Space	Jovian				
+52	Peixes	9	standard	1/anrc	Animal			+2 Tp		
+53	Lago Marineris	18	standard	2				0 Tp		
+54	Animais Pequenos	6	standard	1/2 anrc	Animal			6 Ox		
+55	Agricultura de Algas Marinhas	17	standard	1	Plant			6 Oc		
+56	Mina	4	corporate		Building					
+57	Estaleiro de Vesta	15	corporate	1	Space	Jovian				
+58	Feixe de um Asteroide de Tório	32	standard	1	Space	Power	Jovian	Jv		
+59	Mangue	12	standard	1	Plant			+4 Tp		
+60	Árvores	13	standard	1	Plant			-4 Tp		
+61	Consórcio do Grande Escarpamento	6	corporate					St Pd		
+62	Depósito de Minério	5	corporate		Event					
+63	Expedição de Mineração	12	standard		Event					
+64	Área de Mineração	4	corporate		Building					
+65	Indústria de Construção	6	corporate		Building					
+66	Reivindicação de Área	1	corporate		Event					
+67	Direitos de Mineração	9	standard		Building					
+68	Patrocinadores	6	corporate		Earth					
+69	Catapulta Elétrica	17	corporate	1	Building			Ox ≤ 8		
+70	Catapulta Terrestre	23	corporate	2	Earth					
+71	Ligas Avançadas	9	corporate		Science					
+72	Aves	10	standard	1/anrc	Animal			13 Ox		
+73	Universidade de Marte	8	corporate	1	Building	Science				
+74	Realçadores Virais	9	corporate		Microbe	Science				
+75	Reboque de Cometa	23	standard		Event	Space				
+76	Espelhos Espaciais	3	standard		Space	Power				
+77	Energia do Vento Solar	11	standard		Space	Power	Science			
+78	Asteroide de Gelo	23	standard		Event	Space				
+79	Extrator Quântico	13	corporate		Power	Science		4 Sc		
+80	Asteroide de Gelo Gigante	36	standard		Event	Space				
+81	Colônia de Ganímedes	20	standard	1/jvtg	City	Space	Jovian			
+82	Minas Penais de Calisto	24	corporate	2	Space	Jovian				
+83	Espelho Espacial Gigante	17	standard		Space	Power				
+84	Sonda Trans-Netuno	6	corporate	1	Space	Science				
+85	Distrito Comercial	16	corporate	1/ct	Building					
+86	Força de Trabalho Robótica	9	corporate		Science					
+87	Gramíneas	11	standard		Plant			-16 Tp		
+88	Urze	6	standard		Plant			-14 Tp		
+89	Energia de Peróxido	7	standard		Building	Power				
+90	Pesquisa	11	corporate	1	Science					
+91	Reparo Genético	12	corporate	2	Science			3 Sc		
+92	Indústrias de Mineração de Io	41	corporate	1/jvtg	Space	Jovian				
+93	Arbustos	10	standard		Plant			-10 Tp		
+94	Conversor de Massa	8	corporate		Power	Science		5 Sc		
+95	Complexo de Física	12	corporate	2/scrc	Building	Science				
+96	Estufas	6	standard		Building	Plant				
+97	Zona Nuclear	10	standard	-2	Earth					
+98	Resort Tropical	13	corporate	2	Building					
+99	Estação de Pedágio	12	corporate		Space					
+100	Geradores a Combustível	1	standard		Building	Power				
+101	Siderúrgica de Ferro	11	standard		Building					
+102	Rede Elétrica	18	standard		Power					
+103	Siderúrgica de Aço	15	standard		Building					
+104	Processadora de Minério	13	standard		Building					
+105	Escritório da Terra	1	corporate		Earth					
+106	Empresa adquirida	10	corporate		Earth					
+107	Arquivos de Mídia	8	corporate		Earth					
+108	Cidade Aberta	23	standard	1	Building	City		12 Ox		
+109	Grupo de Mídia	6	corporate		Earth					
+110	Rede de Negócios	4	corporate		Earth					
+111	Contatos de Negócios	7	corporate		Event	Earth				
+112	Comitê Subornado	7	corporate	-2	Event	Earth				
+113	Energia Solar	11	standard	1	Building	Power				
+114	Filtros de Respiração	11	standard	2	Science			7 Ox		
+115	Fotossíntese Artificial	12	standard		Science					
+116	Lago Artificial	15	standard	1	Building			-6 Tp		
+117	Energia Geotérmica	11	standard		Building	Power				
+118	Agricultura	16	standard	2	Plant			+4 Tp		
+119	Selos Antipoeira	2	standard	1				Oc ≤ 3		
+120	Área Urbanizada	10	standard		Building	City				
+121	Sabotagem	1	corporate		Event					
+122	Musgo	4	standard		Plant			3 Oc		
+123	Centro Industrial	4	corporate		Building					
+124	Assaltantes Contratados	1	corporate		Event					
+125	Hackers	3	corporate	-1						
+126	Fábricas de GEE	11	standard		Building					
+127	Reservatório Subterrâneo	11	standard		Event					
+128	Zona Ecológica	12	standard	1/2 anrc	Plant	Animal		Gn		
+129	Zepelins	13	standard	1				5 Ox		
+130	Vermes	8	standard		Microbe			4 Ox		
+131	Decompositores	5	standard	1/3 mcrc	Microbe			3 Ox		
+132	Energia de Fusão	14	standard		Building	Power	Science	2 Pw		
+133	Fungo Simbiótico	4	standard		Microbe			-14 Tp		
+134	Fungo de Frio Extremo	13	standard		Microbe			Tp ≤ -10		
+135	Ecossistemas Avançados	11	standard	3	Plant	Microbe	Animal	An	Mc	Pl
+136	Grande Represa	12	standard	1	Building	Power		4 Oc		
+137	Cartel	8	corporate		Earth					
+138	Mina a Céu Aberto	25	standard		Building					
+139	Energia das Ondas	8	standard	1	Power			3 Oc		
+140	Fluxos de Lava	18	standard		Event					
+141	Usina Elétrica	4	standard		Building	Power				
+142	Área de Mohole	20	standard		Building					
+143	Grande Comboio	36	standard	2	Event	Space	Earth			
+144	Mina de Titânio	7	corporate		Building					
+145	Energia de Estresse Tectônico	18	standard	1	Building	Power		2 Sc		
+146	Musgo Nitrofílico	8	standard		Plant			3 Oc		
+147	Herbívoros	12	standard	1/2 anrc	Animal			8 Ox		
+148	Insetos	9	standard		Microbe			6 Ox		
+149	Projeto Favorito do CEO	1	corporate		Event					
+150	Tecnologia Antigravidade	14	corporate	3	Science			7 Sc		
+151	Empréstimo para Investimento	3	corporate		Event	Earth				
+152	Isolamento Térmico	2	standard							
+153	Tecnologia de Adaptação	12	standard	1	Science					
+154	Contrato de Conservação	3	corporate					0 Tp		
+155	Microrganismos Criados	16	standard		Microbe	Science		Tp ≤ -14		
+156	Tecnologia Padrão	6	corporate		Science					
+157	Bactérias Redutoras de Nitrito	11	standard		Microbe					
+158	Micróbios Industriais	12	standard		Building	Microbe				
+159	Líquen	7	standard		Plant			-24 Tp		
+160	Consórcio de Distribuição de Energia	5	corporate		Power			2 Pw		
+161	Comboio de Europa	15	standard		Event	Space				
+162	GEE Importados	7	standard		Event	Space	Earth			
+163	Nitrogênio Importado	23	standard		Event	Space	Earth			
+164	Micro-Moinhos	3	standard							
+165	Geradores de Campo Magnético	20	standard		Building					
+166	Ônibus Espaciais	10	standard	1	Space			5 Ox		
+167	Importação de GEE Avançados	9	standard		Event	Space	Earth			
+168	Moinhos de Vento	6	standard	1	Building	Power		7 Ox		
+169	Agricultura de Tundra	16	standard	2	Plant			-6 Tp		
+170	Asteroide de Amônia com Freio Aerodinâmico	26	standard		Event	Space				
+171	Domo de Campo Magnético	5	standard		Building					
+172	Animais de Estimação	10	standard	1/2 anrc	Earth	Animal				
+173	Habitats Protegidos	5	corporate							
+174	Vale Protegido	23	standard		Building	Plant				
+175	Satélites	10	corporate		Space					
+176	Agricultura de Noctis	10	standard	1	Building	Plant		-20 Tp		
+177	Usina de Eletrólise de Água	12	standard		Building			2 Oc		
+178	Captadores de Calor	6	standard	-1	Building	Power				
+179	Fábrica de Solo	9	standard	1	Building					
+180	Fábrica de Combustível	6	corporate		Building					
+181	Derretimento da Calota de Gelo	5	standard		Event			+2 Tp		
+182	Baluartes Corporativos	11	corporate	-2	Building	City				
+183	Queima de Biomassa	4	standard	-1	Building	Power		6 Ox		
+184	Gado	13	standard	1/anrc	Animal			9 Ox		
+185	Conferência do Olimpo	10	corporate	1	Building	Earth	Science			
+186	Trajes Antirradiação	6	corporate	1				2 Ct		
+187	Bombeio de aquífero	18	standard		Building					
+188	Inundação	7	standard	-1	Event					
+189	Economia de Energia	15	standard		Power					
+190	Captura de Calor Local	1	standard		Event					
+191	Extração de Permafrost	8	standard		Event			-8 Tp		
+192	Concurso de Invenções	2	corporate		Event	Science				
+193	Plantação	15	standard		Plant			2 Sc		
+194	Infraestrutura de Energia	4	corporate		Building	Power				
+195	Trabalhadores Contratados	0	corporate	-1	Event					
+196	Observatório Lagrange	9	corporate	1	Space	Science				
+197	Terraformação de Ganímedes	33	corporate	2	Space	Jovian				
+198	Ônibus de Imigrantes	31	standard	1/3 ct	Space	Earth				
+199	Área Restrita	11	corporate		Science					
+200	Cidade dos Imigrantes	13	standard		Building	City				
+201	Extração de Energia	3	corporate	-1	Power					
+202	Detonações Subterrâneas	6	standard		Building					
+203	Soletta	35	standard		Space					
+204	Demonstração de Tecnologia	5	corporate		Event	Space	Science			
+205	Fábrica Química	8	standard		Building					
+206	Design Especial	4	standard		Event	Science				
+207	Laboratório de Ciência	13	corporate	1	Building	Science				
+208	Central de IA	21	corporate	1	Building	Science		3 Sc		
+209	Asteroide Pequeno	10	promo		Event	Space				
+210	Robôs Autorreplicantes	7	promo					2 Sc		
+211	Algas da Neve	12	promo		Plant			2 Oc		
+212	Pinguins	7	promo	1/anrc	Animal			8 Oc		
+213	Cartógrafos Aéreos	11	vn	1	Venus					
+214	Torneio Aeroesportivo	7	vn	1	Event			5 Fl		
+215	Expedição de Raspagem de Ar	13	vn		Event	Venus				
+216	Laboratório de Planitia Atlanta	10	vn	2	Science	Venus		3 Sc		
+217	Atmoscoop	22	vn	1	Space	Jovian		3 Sc		
+218	Cometa para Vênus	11	vn		Event	Space				
+219	Trajes Anticorrosivos	8	vn		Venus					
+220	Cidade Aurora	15	vn	3	City	Space		4 Sc		
+221	Exportação de Deutério	11	vn		Space	Power	Venus			
+222	Dirigíveis	11	vn		Venus					
+223	Balões Extratores	21	vn		Venus					
+224	Extremófilos	3	vn	1/3 mcrc	Microbe	Venus		2 Sc		
+225	Módulos Habitacionais Flutuantes	5	vn	1/2 ftrc	Venus			2 Sc		
+226	Precipitação Forçada	8	vn		Venus					
+227	Biodomos de Freya	14	vn	2	Plant	Venus		10 Ve		
+228	Importação de GEE de Vênus	23	vn		Event	Space	Venus			
+229	Protetor Solar Gigante	27	vn		Space	Venus				
+230	Girópolis	20	vn		Building	City				
+231	Hidrogênio para Vênus	11	vn		Event	Space				
+232	Pesquisa de Enxofre de Io	17	vn	2	Jovian	Science				
+233	Mineração de Ishtar	5	vn		Venus			8 Ve		
+234	Micro-Raspadores de Correntes de Jato	12	vn		Venus					
+235	Sombreamento Local	4	vn		Venus					
+236	Metrópole Lunar	21	vn	2	City	Space	Earth			
+237	Alimentos de Luxo	8	vn	2				Vn	Jv	Et
+238	Base Maxwell	18	vn	3	City	Venus		12 Ve		
+239	Cota de Mineração	5	vn		Building			Vn	Jv	Et
+240	Fábrica Neutralizadora	7	vn		Venus			10 Ve		
+241	Omnicourt	11	vn		Building			Vn	Jv	Et
+242	Reflatores Orbitais	26	vn		Space	Venus				
+243	Impactos de Rotacionadores	6	vn		Space			Ve ≤ 14		
+244	Apoio ao Planeta Irmão	7	vn		Earth	Venus		Vn	Et	
+245	Rede Solar	7	vn	1				Vn	Jv	Et
+246	Asteroide Gerador de Rotação	16	vn		Event	Space		Ve ≤ 10		
+247	Academias Patrocinadas	9	vn	1	Earth	Science				
+248	Estrápolis	22	vn	1/3 ftrc	City	Venus		2 Sc		
+249	Aves Estratosféricas	12	vn	1/anrc	Animal	Venus		12 Ve		
+250	Exportação de Enxofre	21	vn		Space	Venus				
+251	Bactérias Comedoras de Enxofre	6	vn		Microbe	Venus		6 Ve		
+252	Contrato de Terraformação	8	vn		Earth			25 TR		
+253	Termófilos	9	vn		Microbe	Venus		6 Ve		
+254	Água para Vênus	9	vn		Event	Space				
+255	Governador de Vênus	4	vn		Venus			Vn	Vn	
+256	Magnetizador de Vênus	7	vn		Venus			10 Ve		
+257	Solos Venesianos	20	vn		Plant	Venus				
+258	Estação de Passagem Venesiana	9	vn	1	Space	Venus				
+259	Animais Venesianos	15	vn	1/anrc	Animal	Science	Venus	18 Ve		
+260	Insetos Venesianos	5	vn	1/2 mcrc	Microbe	Venus		12 Ve		
+261	Plantas Venesianas	13	vn	1	Plant	Venus		16 Ve		
+										
+										
+								Ox ≤ 4		
+								Tp ≤ -20		
+										
+										
+								Et	Et	
+								3 Fl		
+										
+										
+										
+								Et	Et	
+								4 Sc		
+										
+										
+										
+										
+										
+										
+										
+								Et	Et	
+										
+								Jv	Jv	
+										
+								Jv		
+								3 Sc		
+								Et	Et	Et
+										
+										
+										
+								2 Ct		
+										
+										
+										
+										
+								Cl ≤ 1		
+										
+								4 Sc		
+								3 Sc		
+										
+										
+										
+								Et	Et	
+										
+										
+								Cl		
+								Cl		
+										
+								-6 Tp		
+										
+										
+										
+										
+										
+								Cl	Ct	
+								5 Sc		
+								Kelvinists party		
+								Chairman		
+								Unity party		
+								Reds party		
+								Scientists party		
+								Greens party		
+								Mars First party		
+								Mars First party		
+								Unity party		
+								Chairman		
+										
+								Reds party		
+								Kelvinists party		
+								Scientists party		
+								Greens party		
+								leader		
+								Sc	Sc	
+										
+										
+										
+										
+										
+								2 Sc		
+										
+								leader leader		
+										
+										
+										
+										
+										
+										
+										
+								- Plants (any)		
+										
+										
+								9		
+										
+										
+										
+								3 Pw		
+										
+										
+										
+										
+								Sc	Sc	
+										
+										
+								4 Oc		
+										
+										
+										
+										
+								3 Gn		
+								Ct (any) / Oc		
+										
+								4 Ox		
+										
+										
+										
+								Ct / Oc		
+										
+										
+										
+								Ox ≤ 4		
+										
+										
+										
+								2 Gn		
+										
+								4 Ox		
