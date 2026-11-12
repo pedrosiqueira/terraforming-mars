@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <!-- Losango Laranja -->
+  <polygon points="250,90 410,250 250,410 90,250" fill="#FF8000" />
+
+  <!-- Seta Preta para Baixo -->
+  <path d="M 225 175 L 275 175 L 275 275 L 305 275 L 250 335 L 195 275 L 225 275 Z" fill="#111111" />
+</svg>

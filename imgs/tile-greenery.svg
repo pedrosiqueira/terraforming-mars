@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <!-- Gradientes de verde -->
+    <linearGradient id="green-bg" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#529442" />
+      <stop offset="100%" stop-color="#1E5216" />
+    </linearGradient>
+
+    <linearGradient id="green-inner" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#6DB854" />
+      <stop offset="100%" stop-color="#28691E" />
+    </linearGradient>
+
+    <linearGradient id="tree-grad" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#2C5C23" />
+      <stop offset="100%" stop-color="#0F2D0B" />
+    </linearGradient>
+
+    <!-- Brilho no topo -->
+    <linearGradient id="gloss-green" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.0" />
+    </linearGradient>
+
+    <clipPath id="hex-clip">
+      <polygon points="250,20 449.19,135 449.19,365 250,480 50.81,365 50.81,135" />
+    </clipPath>
+  </defs>
+
+  <!-- Hexágono Externo -->
+  <polygon points="250,20 449.19,135 449.19,365 250,480 50.81,365 50.81,135" fill="url(#green-bg)" stroke="#0D2409" stroke-width="12" stroke-linejoin="round" />
+
+  <!-- Hexágono Interno -->
+  <polygon points="250,38 433.6,144 433.6,356 250,462 66.4,356 66.4,144" fill="url(#green-inner)" stroke="#224A18" stroke-width="3" />
+  
+  <polygon points="250,48 425,149 425,351 250,452 75,351 75,149" fill="url(#green-bg)" />
+
+  <!-- Brilho do vidro -->
+  <g clip-path="url(#hex-clip)">
+    <path d="M 0 0 L 500 0 L 500 230 Q 250 280 0 230 Z" fill="url(#gloss-green)" />
+  </g>
+
+  <!-- Ícone da Árvore (Estilo Terraforming Mars) -->
+  <g stroke="#0E2908" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Tronco da árvore -->
+    <path d="M 235 365 L 225 400 L 275 400 L 265 365 Z" fill="#1B4213" />
+
+    <!-- Copa da árvore com múltiplas ondulações clássicas do tile -->
+    <path d="M 250 365 
+             C 215 365, 185 350, 175 320 
+             C 145 320, 130 290, 140 260 
+             C 125 235, 145 205, 175 200 
+             C 185 175, 215 160, 250 165 
+             C 285 155, 315 175, 325 205 
+             C 355 210, 375 240, 360 270 
+             C 375 300, 355 330, 325 335 
+             C 310 355, 285 365, 250 365 Z" fill="url(#tree-grad)" />
+  </g>
+</svg>

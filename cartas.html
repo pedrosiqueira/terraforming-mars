@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Terraforming Mars — Cartas personalizado</title>
+<style>
+  /* =====================================================================
+     Cartas de Terraforming Mars (personalizado)
+     Tamanho: 56 mm x 87 mm — todas as medidas estão diretamente em mm.
+     Tabela de divisões (x, y, largura, altura):
+
+       outer border   0,00   0,00  56,0  87,0  (só bordas, transparente)
+       inner border   2,45   2,45  51,1  82,1  (só bordas, transparente)
+       tag11 (custo)  2,45   2,45   7,3   7,3  (imagem + custo por cima)
+       requisites     9,75   2,45  21,9   7,3  (gradiente amarelo; z abaixo das tags)
+       tag12..tag17   9,75..46,25 y 2,45  7,3x7,3 (imagem)
+       title          2,45   9,75  51,1   7,3  (gradiente: verde/azul/vermelho)
+       image          2,45  17,05  51,1  38,3  (imagem)
+       tag21..tag27   2,45..46,25 y 55,35  7,3x7,3 (imagem)
+       tag31..tag36   2,45..38,95 y 62,65  7,3x7,3 (imagem)
+       expansion2    49,90  66,30   3,65  3,65 (imagem; z acima do vp)
+       tag41..tag45   2,45..31,65 y 69,95  7,3x7,3 (imagem)
+       vp            38,95  69,95  14,6  14,6  (imagem)
+       expansion1    49,90  69,95   3,65  3,65 (imagem; z acima do vp)
+       context        2,45  77,25  36,5   7,3  (texto pequeno)
+       id           (canto inf. direito em 53,55/84,55) (texto mono, fundo cinza)
+
+     Os dados vêm de terraforming-mars-cards.csv. Para atualizar depois de
+     editar a planilha, rode:  python gerar_cartas.py
+     Para testar só algumas cartas: cartas.html?only=008,035,T01
+     ===================================================================== */
+
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+  body {
+    margin: 0;
+    background: #565c63;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  }
+
+  @media screen {
+    body { zoom: 1.5; }
+  }
+
+  .board {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6mm;
+    justify-content: center;
+    padding: 10mm;
+  }
+
+  /* ------------------------------------------------------------------ */
+  /* Carta                                                               */
+  /* ------------------------------------------------------------------ */
+  .card {
+    position: relative;
+    width: 56mm;
+    height: 87mm;
+    box-sizing: border-box;
+    flex: 0 0 auto;
+  }
+
+  .borda-externa {
+    position: absolute;
+    left: 0; top: 0;
+    width: 56mm; height: 87mm;
+    box-sizing: border-box;
+    border: 0.4mm solid #14161a;
+    border-radius: 2.4mm;
+    z-index: 1;
+  }
+
+  .borda-interna {
+    position: absolute;
+    left: 2.45mm; top: 2.45mm;
+    width: 51.1mm; height: 82.1mm;
+    box-sizing: border-box;
+    border: 0.22mm solid #3a3d42;
+    border-radius: 1.6mm;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  @media print {
+    body { background: #fff; }
+    .board { gap: 4mm; padding: 6mm; }
+  }
+
+  @page {
+    size: A4 portrait;
+    margin: 5mm;
+  }
+
+  /* ------------------------------------------------------------------ */
+  /* Faixa superior: custo + requisites + tags                           */
+  /* ------------------------------------------------------------------ */
+  .requisites {
+    position: absolute;
+    left: 9.75mm; top: 2.45mm;
+    width: 21.9mm; height: 7.3mm;
+    box-sizing: border-box;
+    border-radius: 1.1mm;
+    border: 0.18mm solid #8a6d12;
+    background: linear-gradient(180deg, #ffe894 0%, #eec04c 45%, #c9962a 100%);
+    z-index: 6;            /* abaixo das tags (z 8) */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5mm;
+    overflow: hidden;
+    color: #4c3704;
+    font-size: calc(3.2mm * var(--esc, 1));   /* escala ajustada em JS */
+  }
+
+  .requisites .rq-txt {
+    font-size: inherit;
+    line-height: 1;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  .requisites img {
+    height: calc(6.4mm * var(--esc, 1));
+    width: calc(6.4mm * var(--esc, 1));
+    object-fit: contain;
+    display: block;
+    flex: 0 0 auto;
+  }
+
+  .slot-custo {
+    position: absolute;
+    left: 2.45mm; top: 2.45mm;
+    width: 7.3mm; height: 7.3mm;
+    z-index: 8;
+  }
+  .slot-custo img {
+    width: 100%; height: 100%;
+    object-fit: contain;
+    display: block;
+    filter: drop-shadow(0 0.15mm 0.15mm rgba(0,0,0,.55));
+  }
+  .slot-custo .custo-num {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.4mm;
+    font-weight: 800;
+    color: #4c2e00;
+    text-shadow: 0 0.1mm 0.1mm rgba(255,255,255,.55);
+  }
+
+  .slot-img {
+    position: absolute;
+    width: 7.3mm; height: 7.3mm;
+    z-index: 8;
+  }
+  .slot-img img {
+    width: 100%; height: 100%;
+    object-fit: contain;
+    display: block;
+    filter: drop-shadow(0 0.15mm 0.15mm rgba(0,0,0,.5));
+  }
+
+  /* ------------------------------------------------------------------ */
+  /* Título                                                              */
+  /* ------------------------------------------------------------------ */
+  .title {
+    position: absolute;
+    left: 2.45mm; top: 9.75mm;
+    width: 51.1mm; height: 7.3mm;
+    box-sizing: border-box;
+    border: 0.18mm solid rgba(0,0,0,.5);
+    border-radius: 1.1mm;
+    z-index: 4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    color: #fff;
+    font-weight: 700;
+    font-size: 3.2mm;
+    line-height: 1.05;
+    text-align: center;
+    text-shadow: 0 0.2mm 0.25mm rgba(0,0,0,.65);
+    padding: 0 0.6mm;
+  }
+  .grad-green {
+    background: linear-gradient(180deg, #a8d27a 0%, #5d962f 48%, #39701f 100%);
+  }
+  .grad-blue {
+    background: linear-gradient(180deg, #8ec5e6 0%, #3d85b3 48%, #23618c 100%);
+  }
+  .grad-red {
+    background: linear-gradient(180deg, #e69a9a 0%, #b03c3c 48%, #7e1f1f 100%);
+  }
+
+  /* ------------------------------------------------------------------ */
+  /* Imagem principal                                                    */
+  /* ------------------------------------------------------------------ */
+  .image {
+    position: absolute;
+    left: 2.45mm; top: 17.05mm;
+    width: 51.1mm; height: 38.3mm;
+    z-index: 2;
+    overflow: hidden;
+    border-radius: 0.8mm;
+  }
+  .image img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+  }
+  .image-sem-img {
+    width: 100%; height: 100%;
+    background:
+      repeating-linear-gradient(135deg, rgba(255,255,255,.05) 0 2mm, transparent 2mm 4mm),
+      linear-gradient(180deg, #3c4652 0%, #232a32 100%);
+  }
+
+  /* ------------------------------------------------------------------ */
+  /* VP + expansões                                                      */
+  /* ------------------------------------------------------------------ */
+  .vp {
+    position: absolute;
+    left: 38.95mm; top: 69.95mm;
+    width: 14.6mm; height: 14.6mm;
+    z-index: 4;
+  }
+  .vp img.vp-marcador {
+    position: absolute;
+    inset: 0;
+    width: 100%; height: 100%;
+    object-fit: contain;
+    display: block;
+    filter: drop-shadow(0 0.2mm 0.3mm rgba(0,0,0,.55));
+  }
+  .vp .vp-num {
+    position: absolute;
+    inset: 0 0 1.6mm 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 5.2mm;
+    font-weight: 800;
+    color: #fff;
+    text-shadow: 0 0 0.6mm #000, 0 0.15mm 0.15mm #000;
+  }
+  .vp .vp-composto {
+    position: absolute;
+    left: 0; right: 0; bottom: 0.6mm;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3mm;
+  }
+  .vp .vp-composto .sep,
+  .vp .vp-composto .txt {
+    font-size: 2.8mm;
+    font-weight: 800;
+    color: #2c2f33;
+    text-shadow: 0 0 0.5mm rgba(255,255,255,.9);
+  }
+  .vp .vp-composto img {
+    width: 5.4mm; height: 5.4mm;
+    object-fit: contain;
+    filter: drop-shadow(0 0.15mm 0.15mm rgba(0,0,0,.5));
+  }
+
+  .expansi {
+    position: absolute;
+    width: 3.65mm; height: 3.65mm;
+    z-index: 7;   /* acima do vp */
+  }
+  .expansi img {
+    width: 100%; height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 0.15mm 0.15mm rgba(0,0,0,.65));
+  }
+
+  /* ------------------------------------------------------------------ */
+  /* Contexto e id                                                       */
+  /* ------------------------------------------------------------------ */
+  .context {
+    position: absolute;
+    left: 2.45mm; top: 77.25mm;
+    width: 36.5mm; height: 7.3mm;
+    box-sizing: border-box;
+    z-index: 5;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    gap: 0.5mm;
+    font-size: calc(2.5mm * var(--esc, 1));
+    line-height: 1.15;
+    color: #1d1f22;
+  }
+  .context img {
+    height: calc(4mm * var(--esc, 1));
+    width: calc(4mm * var(--esc, 1));
+    object-fit: contain;
+    display: block;
+    flex: 0 0 auto;
+  }
+
+  .id {
+    position: absolute;
+    right: 2.45mm;   /* ancora pelo canto inferior direito: 53,55 / 84,55 */
+    bottom: 2.45mm;
+    z-index: 9;      /* acima do vp */
+    background: #b8babc;
+    color: #17191c;
+    font-family: ui-monospace, Consolas, "Courier New", monospace;
+    font-size: 2.2mm;
+    line-height: 1;
+    letter-spacing: 0.1mm;
+    padding: 0.55mm 0.7mm;
+    border-radius: 0.5mm;
+    font-weight: 600;
+  }
+</style>
+</head>
+<body>
+
+<div class="board" id="board"></div>
+
+<script>
+"use strict";
+
+/* ---------------------------------------------------------------------------
+   Imagens conhecidas (pasta imgs/). Gerado por gerar_cartas.py.
+--------------------------------------------------------------------------- */
+const IMGS = /* @IMGS@ */{"exp-colonies": "imgs/exp-colonies.svg", "exp-corporate": "imgs/exp-corporate.svg", "exp-prelude": "imgs/exp-prelude.svg", "exp-promo": "imgs/exp-promo.svg", "exp-turmoil": "imgs/exp-turmoil.svg", "exp-venus": "imgs/exp-venus.svg", "g-cathedral": "imgs/g-cathedral.png", "g-colony": "imgs/g-colony.png", "g-mars": "imgs/g-mars.png", "g-tr": "imgs/g-tr.png", "par-oxygen": "imgs/par-oxygen.png", "par-temperature": "imgs/par-temperature.png", "par-venus": "imgs/par-venus.png", "prod-heat": "imgs/prod-heat.png", "prod-megacredit": "imgs/prod-megacredit.png", "prod-plant": "imgs/prod-plant.png", "prod-power": "imgs/prod-power.png", "prod-steel": "imgs/prod-steel.png", "prod-titanium": "imgs/prod-titanium.png", "rec-animal": "imgs/rec-animal.png", "rec-asteroid": "imgs/rec-asteroid.png", "rec-camp": "imgs/rec-camp.png", "rec-card": "imgs/rec-card.png", "rec-fighter": "imgs/rec-fighter.png", "rec-floater": "imgs/rec-floater.png", "rec-heat": "imgs/rec-heat.png", "rec-hydroelectric-resource": "imgs/rec-hydroelectric-resource.png", "rec-megacredit": "imgs/rec-megacredit.png", "rec-microbe": "imgs/rec-microbe.png", "rec-plant": "imgs/rec-plant.png", "rec-power": "imgs/rec-power.png", "rec-science": "imgs/rec-science.png", "rec-steel": "imgs/rec-steel.png", "rec-titanium": "imgs/rec-titanium.png", "rec-wild": "imgs/rec-wild.png", "tag-animal": "imgs/tag-animal.png", "tag-building": "imgs/tag-building.png", "tag-city": "imgs/tag-city.png", "tag-earth": "imgs/tag-earth.png", "tag-event": "imgs/tag-event.png", "tag-jovian": "imgs/tag-jovian.png", "tag-microbe": "imgs/tag-microbe.png", "tag-plant": "imgs/tag-plant.png", "tag-power": "imgs/tag-power.png", "tag-science": "imgs/tag-science.png", "tag-space": "imgs/tag-space.png", "tag-venus": "imgs/tag-venus.png", "tag-wild": "imgs/tag-wild.png", "tile-city": "imgs/tile-city.svg", "tile-greenery": "imgs/tile-greenery.svg", "tile-ocean": "imgs/tile-ocean.svg"};
+
+/* Apelidos para notação curta da planilha -> arquivo de imagem. */
+const ALIAS = {
+  "Pw": "prod-power",
+  "Tt": "prod-titanium",
+  "Mc": "rec-megacredit",
+  "Ox": "par-oxygen",
+  "Tp": "par-temperature",
+  "Sc": "tag-science",
+  "Oc": "tile-ocean",
+  "Vn": "tag-venus",
+  "rec-hidroeletric": "rec-hydroelectric-resource",
+};
+
+function caminhoImagem(nome) {
+  nome = ALIAS[nome] || nome;
+  return IMGS[nome] || null;
+}
+
+/* ---------------------------------------------------------------------------
+   Dados das cartas (terraforming-mars-cards.csv). Gerado por gerar_cartas.py.
+--------------------------------------------------------------------------- */
+const CARTAS = /* @CARTAS@ */[{"id": "001", "title": "Campo de Treinamento de Colonizadores", "cost": "8", "type": "type-automated", "expansion": "exp-standard", "vp": "2", "tag17": "tag-building", "tag16": "tag-jovian", "tag15": "", "requisites": "par-oxygen ≤ 5", "tag12": "", "tag13": "", "tag14": ""}, {"id": "002", "title": "Consórcio de Mineração de Asteroides", "cost": "13", "type": "type-automated", "expansion": "exp-corporate", "vp": "1", "tag17": "tag-jovian", "tag16": "", "tag15": "", "requisites": "prod-titanium", "tag12": "", "tag13": "", "tag14": ""}, {"id": "003", "title": "Aquecimento de Poço Profundo", "cost": "13", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "tag-power", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "004", "title": "Semeação de Nuvens", "cost": "11", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "", "tag16": "", "tag15": "", "requisites": "3 tile-ocean", "tag12": "", "tag13": "", "tag14": ""}, {"id": "005", "title": "Busca por Vida", "cost": "3", "type": "type-activa", "expansion": "exp-standard", "vp": "3/rec-science", "tag17": "tag-science", "tag16": "", "tag15": "", "requisites": "par-oxygen ≤ 6", "tag12": "", "tag13": "", "tag14": ""}, {"id": "006", "title": "Guilda dos Inventores", "cost": "9", "type": "type-activa", "expansion": "exp-corporate", "vp": "", "tag17": "tag-science", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "007", "title": "Ferrovia Marciana", "cost": "13", "type": "type-activa", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "008", "title": "Capital", "cost": "26", "type": "type-automated", "expansion": "exp-standard", "vp": "*1/tile-ocean", "tag17": "tag-building", "tag16": "tag-city", "tag15": "", "requisites": "4 tile-ocean", "tag12": "", "tag13": "", "tag14": ""}, {"id": "009", "title": "Asteroide", "cost": "14", "type": "type-event", "expansion": "exp-standard", "vp": "", "tag17": "tag-event", "tag16": "tag-space", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "010", "title": "Cometa", "cost": "21", "type": "type-event", "expansion": "exp-standard", "vp": "", "tag17": "tag-event", "tag16": "tag-space", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "011", "title": "Asteroide Grande", "cost": "27", "type": "type-event", "expansion": "exp-standard", "vp": "", "tag17": "tag-event", "tag16": "tag-space", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "012", "title": "Importação de Água de Europa", "cost": "25", "type": "type-activa", "expansion": "exp-standard", "vp": "1/tag-jovian", "tag17": "tag-space", "tag16": "tag-jovian", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "013", "title": "Elevador Espacial", "cost": "27", "type": "type-activa", "expansion": "exp-corporate", "vp": "2", "tag17": "tag-building", "tag16": "tag-space", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "014", "title": "Centro de Desenvolvimento", "cost": "11", "type": "type-activa", "expansion": "exp-corporate", "vp": "", "tag17": "tag-building", "tag16": "tag-science", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "015", "title": "Magnetizador Equatorial", "cost": "11", "type": "type-activa", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "016", "title": "Cratera Domada", "cost": "24", "type": "type-automated", "expansion": "exp-standard", "vp": "1", "tag17": "tag-building", "tag16": "tag-city", "tag15": "", "requisites": "par-oxygen ≤ 7", "tag12": "", "tag13": "", "tag14": ""}, {"id": "017", "title": "Cidade de Noctis", "cost": "18", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "tag-city", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "018", "title": "Metano de Titã", "cost": "28", "type": "type-automated", "expansion": "exp-standard", "vp": "2", "tag17": "tag-space", "tag16": "tag-jovian", "tag15": "", "requisites": "2 par-oxygen", "tag12": "", "tag13": "", "tag14": ""}, {"id": "019", "title": "Hidrogênio Importado", "cost": "16", "type": "type-event", "expansion": "exp-standard", "vp": "", "tag17": "tag-event", "tag16": "tag-space", "tag15": "tag-earth", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "020", "title": "Posto Avançado de Pesquisa", "cost": "18", "type": "type-activa", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "tag-city", "tag15": "tag-science", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "021", "title": "Porto Espacial de Fobos", "cost": "25", "type": "type-automated", "expansion": "exp-standard", "vp": "3", "tag17": "tag-city", "tag16": "tag-space", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "022", "title": "Pó Polar Negro", "cost": "15", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "023", "title": "Algas Árticas", "cost": "12", "type": "type-activa", "expansion": "exp-standard", "vp": "", "tag17": "tag-plant", "tag16": "", "tag15": "", "requisites": "par-temperature ≤ -12", "tag12": "", "tag13": "", "tag14": ""}, {"id": "024", "title": "Predadores", "cost": "14", "type": "type-activa", "expansion": "exp-standard", "vp": "1/rec-animal", "tag17": "tag-animal", "tag16": "", "tag15": "", "requisites": "11 par-oxygen", "tag12": "", "tag13": "", "tag14": ""}, {"id": "025", "title": "Estação Espacial", "cost": "10", "type": "type-activa", "expansion": "exp-corporate", "vp": "1", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "026", "title": "Parque Nacional Eos Chasma", "cost": "16", "type": "type-automated", "expansion": "exp-standard", "vp": "1", "tag17": "tag-building", "tag16": "tag-plant", "tag15": "", "requisites": "-12 par-temperature", "tag12": "", "tag13": "", "tag14": ""}, {"id": "027", "title": "Nave Colônia Interestelar", "cost": "24", "type": "type-event", "expansion": "exp-corporate", "vp": "4", "tag17": "tag-event", "tag16": "tag-space", "tag15": "tag-earth", "requisites": "5 tag-science", "tag12": "", "tag13": "", "tag14": ""}, {"id": "028", "title": "Frota de Segurança", "cost": "12", "type": "type-activa", "expansion": "exp-corporate", "vp": "1/rec-floater", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "029", "title": "Cidade em Cúpula", "cost": "16", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "tag-city", "tag15": "", "requisites": "par-oxygen ≤ 9", "tag12": "", "tag13": "", "tag14": ""}, {"id": "030", "title": "Feixe Lunar", "cost": "13", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-power", "tag16": "tag-earth", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "031", "title": "Freio Aerodinâmico Ótimo", "cost": "7", "type": "type-activa", "expansion": "exp-standard", "vp": "", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "032", "title": "Cidade Subterrânea", "cost": "18", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "tag-city", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "033", "title": "Comedores de Regolito", "cost": "13", "type": "type-activa", "expansion": "exp-standard", "vp": "", "tag17": "tag-microbe", "tag16": "tag-science", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "034", "title": "Bactérias Produtoras de GEE", "cost": "8", "type": "type-activa", "expansion": "exp-standard", "vp": "", "tag17": "tag-microbe", "tag16": "tag-science", "tag15": "", "requisites": "4 par-oxygen", "tag12": "", "tag13": "", "tag14": ""}, {"id": "035", "title": "Formigas", "cost": "9", "type": "type-activa", "expansion": "exp-standard", "vp": "1/2 rec-microbe", "tag17": "tag-microbe", "tag16": "", "tag15": "", "requisites": "4 par-oxygen", "tag12": "", "tag13": "", "tag14": ""}, {"id": "036", "title": "Liberação de Gases Inertes", "cost": "14", "type": "type-event", "expansion": "exp-standard", "vp": "", "tag17": "tag-event", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "037", "title": "Asteroide Rico em Nitrogênio", "cost": "31", "type": "type-event", "expansion": "exp-standard", "vp": "", "tag17": "tag-event", "tag16": "tag-space", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "038", "title": "Construção de Rovers", "cost": "8", "type": "type-activa", "expansion": "exp-standard", "vp": "1", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "039", "title": "Colisão de Deimos", "cost": "31", "type": "type-event", "expansion": "exp-standard", "vp": "", "tag17": "tag-event", "tag16": "tag-space", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "040", "title": "Mineração de Asteroides", "cost": "30", "type": "type-automated", "expansion": "exp-standard", "vp": "2", "tag17": "tag-space", "tag16": "tag-jovian", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "041", "title": "Fábrica de Alimentos", "cost": "12", "type": "type-automated", "expansion": "exp-standard", "vp": "1", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "042", "title": "Arqueabactérias", "cost": "6", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-microbe", "tag16": "", "tag15": "", "requisites": "par-temperature ≤ -18", "tag12": "", "tag13": "", "tag14": ""}, {"id": "043", "title": "Processamento de Carbonatos", "cost": "6", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "044", "title": "Reserva Natural", "cost": "9", "type": "type-automated", "expansion": "exp-standard", "vp": "1", "tag17": "tag-building", "tag16": "tag-science", "tag15": "", "requisites": "par-oxygen ≤ 4", "tag12": "", "tag13": "", "tag14": ""}, {"id": "045", "title": "Energia Nuclear", "cost": "10", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "tag-power", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "046", "title": "Colheita de Raios", "cost": "8", "type": "type-automated", "expansion": "exp-corporate", "vp": "1", "tag17": "tag-power", "tag16": "", "tag15": "", "requisites": "3 tag-science", "tag12": "", "tag13": "", "tag14": ""}, {"id": "047", "title": "Algas", "cost": "10", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-plant", "tag16": "", "tag15": "", "requisites": "5 tile-ocean", "tag12": "", "tag13": "", "tag14": ""}, {"id": "048", "title": "Líquen Adaptado", "cost": "9", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-plant", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "049", "title": "Tardígrados", "cost": "4", "type": "type-activa", "expansion": "exp-corporate", "vp": "1/4 rec-microbe", "tag17": "tag-microbe", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "050", "title": "Vírus", "cost": "1", "type": "type-event", "expansion": "exp-corporate", "vp": "", "tag17": "tag-event", "tag16": "tag-microbe", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "051", "title": "Resort Miranda", "cost": "12", "type": "type-automated", "expansion": "exp-corporate", "vp": "1", "tag17": "tag-space", "tag16": "tag-jovian", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "052", "title": "Peixes", "cost": "9", "type": "type-activa", "expansion": "exp-standard", "vp": "1/rec-animal", "tag17": "tag-animal", "tag16": "", "tag15": "", "requisites": "+2 par-temperature", "tag12": "", "tag13": "", "tag14": ""}, {"id": "053", "title": "Lago Marineris", "cost": "18", "type": "type-automated", "expansion": "exp-standard", "vp": "2", "tag17": "", "tag16": "", "tag15": "", "requisites": "0 par-temperature", "tag12": "", "tag13": "", "tag14": ""}, {"id": "054", "title": "Animais Pequenos", "cost": "6", "type": "type-activa", "expansion": "exp-standard", "vp": "1/2 rec-animal", "tag17": "tag-animal", "tag16": "", "tag15": "", "requisites": "6 par-oxygen", "tag12": "", "tag13": "", "tag14": ""}, {"id": "055", "title": "Agricultura de Algas Marinhas", "cost": "17", "type": "type-automated", "expansion": "exp-standard", "vp": "1", "tag17": "tag-plant", "tag16": "", "tag15": "", "requisites": "6 tile-ocean", "tag12": "", "tag13": "", "tag14": ""}, {"id": "056", "title": "Mina", "cost": "4", "type": "type-automated", "expansion": "exp-corporate", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "057", "title": "Estaleiro de Vesta", "cost": "15", "type": "type-automated", "expansion": "exp-corporate", "vp": "1", "tag17": "tag-space", "tag16": "tag-jovian", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "058", "title": "Feixe de um Asteroide de Tório", "cost": "32", "type": "type-automated", "expansion": "exp-standard", "vp": "1", "tag17": "tag-space", "tag16": "tag-power", "tag15": "tag-jovian", "requisites": "tag-jovian", "tag12": "", "tag13": "", "tag14": ""}, {"id": "059", "title": "Mangue", "cost": "12", "type": "type-automated", "expansion": "exp-standard", "vp": "1", "tag17": "tag-plant", "tag16": "", "tag15": "", "requisites": "+4 par-temperature", "tag12": "", "tag13": "", "tag14": ""}, {"id": "060", "title": "Árvores", "cost": "13", "type": "type-automated", "expansion": "exp-standard", "vp": "1", "tag17": "tag-plant", "tag16": "", "tag15": "", "requisites": "-4 par-temperature", "tag12": "", "tag13": "", "tag14": ""}, {"id": "061", "title": "Consórcio do Grande Escarpamento", "cost": "6", "type": "type-automated", "expansion": "exp-corporate", "vp": "", "tag17": "", "tag16": "", "tag15": "", "requisites": "prod-steel", "tag12": "", "tag13": "", "tag14": ""}, {"id": "062", "title": "Depósito de Minério", "cost": "5", "type": "type-event", "expansion": "exp-corporate", "vp": "", "tag17": "tag-event", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "063", "title": "Expedição de Mineração", "cost": "12", "type": "type-event", "expansion": "exp-standard", "vp": "", "tag17": "tag-event", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "064", "title": "Área de Mineração", "cost": "4", "type": "type-automated", "expansion": "exp-corporate", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "065", "title": "Indústria de Construção", "cost": "6", "type": "type-automated", "expansion": "exp-corporate", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "066", "title": "Reivindicação de Área", "cost": "1", "type": "type-event", "expansion": "exp-corporate", "vp": "", "tag17": "tag-event", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "067", "title": "Direitos de Mineração", "cost": "9", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "068", "title": "Patrocinadores", "cost": "6", "type": "type-automated", "expansion": "exp-corporate", "vp": "", "tag17": "tag-earth", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "069", "title": "Catapulta Elétrica", "cost": "17", "type": "type-activa", "expansion": "exp-corporate", "vp": "1", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "par-oxygen ≤ 8", "tag12": "", "tag13": "", "tag14": ""}, {"id": "070", "title": "Catapulta Terrestre", "cost": "23", "type": "type-activa", "expansion": "exp-corporate", "vp": "2", "tag17": "tag-earth", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "071", "title": "Ligas Avançadas", "cost": "9", "type": "type-activa", "expansion": "exp-corporate", "vp": "", "tag17": "tag-science", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "072", "title": "Aves", "cost": "10", "type": "type-activa", "expansion": "exp-standard", "vp": "1/rec-animal", "tag17": "tag-animal", "tag16": "", "tag15": "", "requisites": "13 par-oxygen", "tag12": "", "tag13": "", "tag14": ""}, {"id": "073", "title": "Universidade de Marte", "cost": "8", "type": "type-activa", "expansion": "exp-corporate", "vp": "1", "tag17": "tag-building", "tag16": "tag-science", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "074", "title": "Realçadores Virais", "cost": "9", "type": "type-activa", "expansion": "exp-corporate", "vp": "", "tag17": "tag-microbe", "tag16": "tag-science", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "075", "title": "Reboque de Cometa", "cost": "23", "type": "type-event", "expansion": "exp-standard", "vp": "", "tag17": "tag-event", "tag16": "tag-space", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "076", "title": "Espelhos Espaciais", "cost": "3", "type": "type-activa", "expansion": "exp-standard", "vp": "", "tag17": "tag-space", "tag16": "tag-power", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "077", "title": "Energia do Vento Solar", "cost": "11", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-space", "tag16": "tag-power", "tag15": "tag-science", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "078", "title": "Asteroide de Gelo", "cost": "23", "type": "type-event", "expansion": "exp-standard", "vp": "", "tag17": "tag-event", "tag16": "tag-space", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "079", "title": "Extrator Quântico", "cost": "13", "type": "type-activa", "expansion": "exp-corporate", "vp": "", "tag17": "tag-power", "tag16": "tag-science", "tag15": "", "requisites": "4 tag-science", "tag12": "", "tag13": "", "tag14": ""}, {"id": "080", "title": "Asteroide de Gelo Gigante", "cost": "36", "type": "type-event", "expansion": "exp-standard", "vp": "", "tag17": "tag-event", "tag16": "tag-space", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "081", "title": "Colônia de Ganímedes", "cost": "20", "type": "type-automated", "expansion": "exp-standard", "vp": "1/tag-jovian", "tag17": "tag-city", "tag16": "tag-space", "tag15": "tag-jovian", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "082", "title": "Minas Penais de Calisto", "cost": "24", "type": "type-automated", "expansion": "exp-corporate", "vp": "2", "tag17": "tag-space", "tag16": "tag-jovian", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "083", "title": "Espelho Espacial Gigante", "cost": "17", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-space", "tag16": "tag-power", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "084", "title": "Sonda Trans-Netuno", "cost": "6", "type": "type-automated", "expansion": "exp-corporate", "vp": "1", "tag17": "tag-space", "tag16": "tag-science", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "085", "title": "Distrito Comercial", "cost": "16", "type": "type-automated", "expansion": "exp-corporate", "vp": "1/tile-city", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "086", "title": "Força de Trabalho Robótica", "cost": "9", "type": "type-automated", "expansion": "exp-corporate", "vp": "", "tag17": "tag-science", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "087", "title": "Gramíneas", "cost": "11", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-plant", "tag16": "", "tag15": "", "requisites": "-16 par-temperature", "tag12": "", "tag13": "", "tag14": ""}, {"id": "088", "title": "Urze", "cost": "6", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-plant", "tag16": "", "tag15": "", "requisites": "-14 par-temperature", "tag12": "", "tag13": "", "tag14": ""}, {"id": "089", "title": "Energia de Peróxido", "cost": "7", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "tag-power", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "090", "title": "Pesquisa", "cost": "11", "type": "type-automated", "expansion": "exp-corporate", "vp": "1", "tag17": "tag-science", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "091", "title": "Reparo Genético", "cost": "12", "type": "type-automated", "expansion": "exp-corporate", "vp": "2", "tag17": "tag-science", "tag16": "", "tag15": "", "requisites": "3 tag-science", "tag12": "", "tag13": "", "tag14": ""}, {"id": "092", "title": "Indústrias de Mineração de Io", "cost": "41", "type": "type-automated", "expansion": "exp-corporate", "vp": "1/tag-jovian", "tag17": "tag-space", "tag16": "tag-jovian", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "093", "title": "Arbustos", "cost": "10", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-plant", "tag16": "", "tag15": "", "requisites": "-10 par-temperature", "tag12": "", "tag13": "", "tag14": ""}, {"id": "094", "title": "Conversor de Massa", "cost": "8", "type": "type-activa", "expansion": "exp-corporate", "vp": "", "tag17": "tag-power", "tag16": "tag-science", "tag15": "", "requisites": "5 tag-science", "tag12": "", "tag13": "", "tag14": ""}, {"id": "095", "title": "Complexo de Física", "cost": "12", "type": "type-activa", "expansion": "exp-corporate", "vp": "2/rec-science", "tag17": "tag-building", "tag16": "tag-science", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "096", "title": "Estufas", "cost": "6", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "tag-plant", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "097", "title": "Zona Nuclear", "cost": "10", "type": "type-automated", "expansion": "exp-standard", "vp": "-2", "tag17": "tag-earth", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "098", "title": "Resort Tropical", "cost": "13", "type": "type-automated", "expansion": "exp-corporate", "vp": "2", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "099", "title": "Estação de Pedágio", "cost": "12", "type": "type-automated", "expansion": "exp-corporate", "vp": "", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "100", "title": "Geradores a Combustível", "cost": "1", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "tag-power", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "101", "title": "Siderúrgica de Ferro", "cost": "11", "type": "type-activa", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "102", "title": "Rede Elétrica", "cost": "18", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-power", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "103", "title": "Siderúrgica de Aço", "cost": "15", "type": "type-activa", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "104", "title": "Processadora de Minério", "cost": "13", "type": "type-activa", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "105", "title": "Escritório da Terra", "cost": "1", "type": "type-activa", "expansion": "exp-corporate", "vp": "", "tag17": "tag-earth", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "106", "title": "Empresa adquirida", "cost": "10", "type": "type-automated", "expansion": "exp-corporate", "vp": "", "tag17": "tag-earth", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "107", "title": "Arquivos de Mídia", "cost": "8", "type": "type-automated", "expansion": "exp-corporate", "vp": "", "tag17": "tag-earth", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "108", "title": "Cidade Aberta", "cost": "23", "type": "type-automated", "expansion": "exp-standard", "vp": "1", "tag17": "tag-building", "tag16": "tag-city", "tag15": "", "requisites": "12 par-oxygen", "tag12": "", "tag13": "", "tag14": ""}, {"id": "109", "title": "Grupo de Mídia", "cost": "6", "type": "type-activa", "expansion": "exp-corporate", "vp": "", "tag17": "tag-earth", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "110", "title": "Rede de Negócios", "cost": "4", "type": "type-activa", "expansion": "exp-corporate", "vp": "", "tag17": "tag-earth", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "111", "title": "Contatos de Negócios", "cost": "7", "type": "type-event", "expansion": "exp-corporate", "vp": "", "tag17": "tag-event", "tag16": "tag-earth", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "112", "title": "Comitê Subornado", "cost": "7", "type": "type-event", "expansion": "exp-corporate", "vp": "-2", "tag17": "tag-event", "tag16": "tag-earth", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "113", "title": "Energia Solar", "cost": "11", "type": "type-automated", "expansion": "exp-standard", "vp": "1", "tag17": "tag-building", "tag16": "tag-power", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "114", "title": "Filtros de Respiração", "cost": "11", "type": "type-automated", "expansion": "exp-standard", "vp": "2", "tag17": "tag-science", "tag16": "", "tag15": "", "requisites": "7 par-oxygen", "tag12": "", "tag13": "", "tag14": ""}, {"id": "115", "title": "Fotossíntese Artificial", "cost": "12", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-science", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "116", "title": "Lago Artificial", "cost": "15", "type": "type-automated", "expansion": "exp-standard", "vp": "1", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "-6 par-temperature", "tag12": "", "tag13": "", "tag14": ""}, {"id": "117", "title": "Energia Geotérmica", "cost": "11", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "tag-power", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "118", "title": "Agricultura", "cost": "16", "type": "type-automated", "expansion": "exp-standard", "vp": "2", "tag17": "tag-plant", "tag16": "", "tag15": "", "requisites": "+4 par-temperature", "tag12": "", "tag13": "", "tag14": ""}, {"id": "119", "title": "Selos Antipoeira", "cost": "2", "type": "type-automated", "expansion": "exp-standard", "vp": "1", "tag17": "", "tag16": "", "tag15": "", "requisites": "tile-ocean ≤ 3", "tag12": "", "tag13": "", "tag14": ""}, {"id": "120", "title": "Área Urbanizada", "cost": "10", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "tag-city", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "121", "title": "Sabotagem", "cost": "1", "type": "type-event", "expansion": "exp-corporate", "vp": "", "tag17": "tag-event", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "122", "title": "Musgo", "cost": "4", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-plant", "tag16": "", "tag15": "", "requisites": "3 tile-ocean", "tag12": "", "tag13": "", "tag14": ""}, {"id": "123", "title": "Centro Industrial", "cost": "4", "type": "type-activa", "expansion": "exp-corporate", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "124", "title": "Assaltantes Contratados", "cost": "1", "type": "type-event", "expansion": "exp-corporate", "vp": "", "tag17": "tag-event", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "125", "title": "Hackers", "cost": "3", "type": "type-automated", "expansion": "exp-corporate", "vp": "-1", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "126", "title": "Fábricas de GEE", "cost": "11", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "127", "title": "Reservatório Subterrâneo", "cost": "11", "type": "type-event", "expansion": "exp-standard", "vp": "", "tag17": "tag-event", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "128", "title": "Zona Ecológica", "cost": "12", "type": "type-activa", "expansion": "exp-standard", "vp": "1/2 rec-animal", "tag17": "tag-plant", "tag16": "tag-animal", "tag15": "", "requisites": "tile-greenery", "tag12": "", "tag13": "", "tag14": ""}, {"id": "129", "title": "Zepelins", "cost": "13", "type": "type-automated", "expansion": "exp-standard", "vp": "1", "tag17": "", "tag16": "", "tag15": "", "requisites": "5 par-oxygen", "tag12": "", "tag13": "", "tag14": ""}, {"id": "130", "title": "Vermes", "cost": "8", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-microbe", "tag16": "", "tag15": "", "requisites": "4 par-oxygen", "tag12": "", "tag13": "", "tag14": ""}, {"id": "131", "title": "Decompositores", "cost": "5", "type": "type-activa", "expansion": "exp-standard", "vp": "1/3 rec-microbe", "tag17": "tag-microbe", "tag16": "", "tag15": "", "requisites": "3 par-oxygen", "tag12": "", "tag13": "", "tag14": ""}, {"id": "132", "title": "Energia de Fusão", "cost": "14", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "tag-power", "tag15": "tag-science", "requisites": "2 Pw", "tag12": "", "tag13": "", "tag14": ""}, {"id": "133", "title": "Fungo Simbiótico", "cost": "4", "type": "type-activa", "expansion": "exp-standard", "vp": "", "tag17": "tag-microbe", "tag16": "", "tag15": "", "requisites": "-14 par-temperature", "tag12": "", "tag13": "", "tag14": ""}, {"id": "134", "title": "Fungo de Frio Extremo", "cost": "13", "type": "type-activa", "expansion": "exp-standard", "vp": "", "tag17": "tag-microbe", "tag16": "", "tag15": "", "requisites": "par-temperature ≤ -10", "tag12": "", "tag13": "", "tag14": ""}, {"id": "135", "title": "Ecossistemas Avançados", "cost": "11", "type": "type-automated", "expansion": "exp-standard", "vp": "3", "tag17": "tag-plant", "tag16": "tag-microbe", "tag15": "tag-animal", "requisites": "", "tag12": "tag-animal", "tag13": "tag-microbe", "tag14": "tag-plant"}, {"id": "136", "title": "Grande Represa", "cost": "12", "type": "type-automated", "expansion": "exp-standard", "vp": "1", "tag17": "tag-building", "tag16": "tag-power", "tag15": "", "requisites": "4 tile-ocean", "tag12": "", "tag13": "", "tag14": ""}, {"id": "137", "title": "Cartel", "cost": "8", "type": "type-automated", "expansion": "exp-corporate", "vp": "", "tag17": "tag-earth", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "138", "title": "Mina a Céu Aberto", "cost": "25", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "139", "title": "Energia das Ondas", "cost": "8", "type": "type-automated", "expansion": "exp-standard", "vp": "1", "tag17": "tag-power", "tag16": "", "tag15": "", "requisites": "3 tile-ocean", "tag12": "", "tag13": "", "tag14": ""}, {"id": "140", "title": "Fluxos de Lava", "cost": "18", "type": "type-event", "expansion": "exp-standard", "vp": "", "tag17": "tag-event", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "141", "title": "Usina Elétrica", "cost": "4", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "tag-power", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "142", "title": "Área de Mohole", "cost": "20", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "143", "title": "Grande Comboio", "cost": "36", "type": "type-event", "expansion": "exp-standard", "vp": "2", "tag17": "tag-event", "tag16": "tag-space", "tag15": "tag-earth", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "144", "title": "Mina de Titânio", "cost": "7", "type": "type-automated", "expansion": "exp-corporate", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "145", "title": "Energia de Estresse Tectônico", "cost": "18", "type": "type-automated", "expansion": "exp-standard", "vp": "1", "tag17": "tag-building", "tag16": "tag-power", "tag15": "", "requisites": "2 tag-science", "tag12": "", "tag13": "", "tag14": ""}, {"id": "146", "title": "Musgo Nitrofílico", "cost": "8", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-plant", "tag16": "", "tag15": "", "requisites": "3 tile-ocean", "tag12": "", "tag13": "", "tag14": ""}, {"id": "147", "title": "Herbívoros", "cost": "12", "type": "type-activa", "expansion": "exp-standard", "vp": "1/2 rec-animal", "tag17": "tag-animal", "tag16": "", "tag15": "", "requisites": "8 par-oxygen", "tag12": "", "tag13": "", "tag14": ""}, {"id": "148", "title": "Insetos", "cost": "9", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-microbe", "tag16": "", "tag15": "", "requisites": "6 par-oxygen", "tag12": "", "tag13": "", "tag14": ""}, {"id": "149", "title": "Projeto Favorito do CEO", "cost": "1", "type": "type-event", "expansion": "exp-corporate", "vp": "", "tag17": "tag-event", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "150", "title": "Tecnologia Antigravidade", "cost": "14", "type": "type-activa", "expansion": "exp-corporate", "vp": "3", "tag17": "tag-science", "tag16": "", "tag15": "", "requisites": "7 tag-science", "tag12": "", "tag13": "", "tag14": ""}, {"id": "151", "title": "Empréstimo para Investimento", "cost": "3", "type": "type-event", "expansion": "exp-corporate", "vp": "", "tag17": "tag-event", "tag16": "tag-earth", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "152", "title": "Isolamento Térmico", "cost": "2", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "153", "title": "Tecnologia de Adaptação", "cost": "12", "type": "type-activa", "expansion": "exp-standard", "vp": "1", "tag17": "tag-science", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "154", "title": "Contrato de Conservação", "cost": "3", "type": "type-activa", "expansion": "exp-corporate", "vp": "", "tag17": "", "tag16": "", "tag15": "", "requisites": "0 par-temperature", "tag12": "", "tag13": "", "tag14": ""}, {"id": "155", "title": "Microrganismos Criados", "cost": "16", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-microbe", "tag16": "tag-science", "tag15": "", "requisites": "par-temperature ≤ -14", "tag12": "", "tag13": "", "tag14": ""}, {"id": "156", "title": "Tecnologia Padrão", "cost": "6", "type": "type-activa", "expansion": "exp-corporate", "vp": "", "tag17": "tag-science", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "157", "title": "Bactérias Redutoras de Nitrito", "cost": "11", "type": "type-activa", "expansion": "exp-standard", "vp": "", "tag17": "tag-microbe", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "158", "title": "Micróbios Industriais", "cost": "12", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "tag-microbe", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "159", "title": "Líquen", "cost": "7", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-plant", "tag16": "", "tag15": "", "requisites": "-24 par-temperature", "tag12": "", "tag13": "", "tag14": ""}, {"id": "160", "title": "Consórcio de Distribuição de Energia", "cost": "5", "type": "type-automated", "expansion": "exp-corporate", "vp": "", "tag17": "tag-power", "tag16": "", "tag15": "", "requisites": "2 Pw", "tag12": "", "tag13": "", "tag14": ""}, {"id": "161", "title": "Comboio de Europa", "cost": "15", "type": "type-event", "expansion": "exp-standard", "vp": "", "tag17": "tag-event", "tag16": "tag-space", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "162", "title": "GEE Importados", "cost": "7", "type": "type-event", "expansion": "exp-standard", "vp": "", "tag17": "tag-event", "tag16": "tag-space", "tag15": "tag-earth", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "163", "title": "Nitrogênio Importado", "cost": "23", "type": "type-event", "expansion": "exp-standard", "vp": "", "tag17": "tag-event", "tag16": "tag-space", "tag15": "tag-earth", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "164", "title": "Micro-Moinhos", "cost": "3", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "165", "title": "Geradores de Campo Magnético", "cost": "20", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "166", "title": "Ônibus Espaciais", "cost": "10", "type": "type-activa", "expansion": "exp-standard", "vp": "1", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "5 par-oxygen", "tag12": "", "tag13": "", "tag14": ""}, {"id": "167", "title": "Importação de GEE Avançados", "cost": "9", "type": "type-event", "expansion": "exp-standard", "vp": "", "tag17": "tag-event", "tag16": "tag-space", "tag15": "tag-earth", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "168", "title": "Moinhos de Vento", "cost": "6", "type": "type-automated", "expansion": "exp-standard", "vp": "1", "tag17": "tag-building", "tag16": "tag-power", "tag15": "", "requisites": "7 par-oxygen", "tag12": "", "tag13": "", "tag14": ""}, {"id": "169", "title": "Agricultura de Tundra", "cost": "16", "type": "type-automated", "expansion": "exp-standard", "vp": "2", "tag17": "tag-plant", "tag16": "", "tag15": "", "requisites": "-6 par-temperature", "tag12": "", "tag13": "", "tag14": ""}, {"id": "170", "title": "Asteroide de Amônia com Freio Aerodinâmico", "cost": "26", "type": "type-event", "expansion": "exp-standard", "vp": "", "tag17": "tag-event", "tag16": "tag-space", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "171", "title": "Domo de Campo Magnético", "cost": "5", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "172", "title": "Animais de Estimação", "cost": "10", "type": "type-activa", "expansion": "exp-standard", "vp": "1/2 rec-animal", "tag17": "tag-earth", "tag16": "tag-animal", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "173", "title": "Habitats Protegidos", "cost": "5", "type": "type-activa", "expansion": "exp-corporate", "vp": "", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "174", "title": "Vale Protegido", "cost": "23", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "tag-plant", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "175", "title": "Satélites", "cost": "10", "type": "type-automated", "expansion": "exp-corporate", "vp": "", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "176", "title": "Agricultura de Noctis", "cost": "10", "type": "type-automated", "expansion": "exp-standard", "vp": "1", "tag17": "tag-building", "tag16": "tag-plant", "tag15": "", "requisites": "-20 par-temperature", "tag12": "", "tag13": "", "tag14": ""}, {"id": "177", "title": "Usina de Eletrólise de Água", "cost": "12", "type": "type-activa", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "2 tile-ocean", "tag12": "", "tag13": "", "tag14": ""}, {"id": "178", "title": "Captadores de Calor", "cost": "6", "type": "type-automated", "expansion": "exp-standard", "vp": "-1", "tag17": "tag-building", "tag16": "tag-power", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "179", "title": "Fábrica de Solo", "cost": "9", "type": "type-automated", "expansion": "exp-standard", "vp": "1", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "180", "title": "Fábrica de Combustível", "cost": "6", "type": "type-automated", "expansion": "exp-corporate", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "181", "title": "Derretimento da Calota de Gelo", "cost": "5", "type": "type-event", "expansion": "exp-standard", "vp": "", "tag17": "tag-event", "tag16": "", "tag15": "", "requisites": "+2 par-temperature", "tag12": "", "tag13": "", "tag14": ""}, {"id": "182", "title": "Baluartes Corporativos", "cost": "11", "type": "type-automated", "expansion": "exp-corporate", "vp": "-2", "tag17": "tag-building", "tag16": "tag-city", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "183", "title": "Queima de Biomassa", "cost": "4", "type": "type-automated", "expansion": "exp-standard", "vp": "-1", "tag17": "tag-building", "tag16": "tag-power", "tag15": "", "requisites": "6 par-oxygen", "tag12": "", "tag13": "", "tag14": ""}, {"id": "184", "title": "Gado", "cost": "13", "type": "type-activa", "expansion": "exp-standard", "vp": "1/rec-animal", "tag17": "tag-animal", "tag16": "", "tag15": "", "requisites": "9 par-oxygen", "tag12": "", "tag13": "", "tag14": ""}, {"id": "185", "title": "Conferência do Olimpo", "cost": "10", "type": "type-activa", "expansion": "exp-corporate", "vp": "1", "tag17": "tag-building", "tag16": "tag-earth", "tag15": "tag-science", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "186", "title": "Trajes Antirradiação", "cost": "6", "type": "type-automated", "expansion": "exp-corporate", "vp": "1", "tag17": "", "tag16": "", "tag15": "", "requisites": "2 tile-city", "tag12": "", "tag13": "", "tag14": ""}, {"id": "187", "title": "Bombeio de aquífero", "cost": "18", "type": "type-activa", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "188", "title": "Inundação", "cost": "7", "type": "type-event", "expansion": "exp-standard", "vp": "-1", "tag17": "tag-event", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "189", "title": "Economia de Energia", "cost": "15", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-power", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "190", "title": "Captura de Calor Local", "cost": "1", "type": "type-event", "expansion": "exp-standard", "vp": "", "tag17": "tag-event", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "191", "title": "Extração de Permafrost", "cost": "8", "type": "type-event", "expansion": "exp-standard", "vp": "", "tag17": "tag-event", "tag16": "", "tag15": "", "requisites": "-8 par-temperature", "tag12": "", "tag13": "", "tag14": ""}, {"id": "192", "title": "Concurso de Invenções", "cost": "2", "type": "type-event", "expansion": "exp-corporate", "vp": "", "tag17": "tag-event", "tag16": "tag-science", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "193", "title": "Plantação", "cost": "15", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-plant", "tag16": "", "tag15": "", "requisites": "2 tag-science", "tag12": "", "tag13": "", "tag14": ""}, {"id": "194", "title": "Infraestrutura de Energia", "cost": "4", "type": "type-activa", "expansion": "exp-corporate", "vp": "", "tag17": "tag-building", "tag16": "tag-power", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "195", "title": "Trabalhadores Contratados", "cost": "0", "type": "type-event", "expansion": "exp-corporate", "vp": "-1", "tag17": "tag-event", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "196", "title": "Observatório Lagrange", "cost": "9", "type": "type-automated", "expansion": "exp-corporate", "vp": "1", "tag17": "tag-space", "tag16": "tag-science", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "197", "title": "Terraformação de Ganímedes", "cost": "33", "type": "type-automated", "expansion": "exp-corporate", "vp": "2", "tag17": "tag-space", "tag16": "tag-jovian", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "198", "title": "Ônibus de Imigrantes", "cost": "31", "type": "type-automated", "expansion": "exp-standard", "vp": "1/3 tile-city", "tag17": "tag-space", "tag16": "tag-earth", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "199", "title": "Área Restrita", "cost": "11", "type": "type-activa", "expansion": "exp-corporate", "vp": "", "tag17": "tag-science", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "200", "title": "Cidade dos Imigrantes", "cost": "13", "type": "type-activa", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "tag-city", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "201", "title": "Extração de Energia", "cost": "3", "type": "type-automated", "expansion": "exp-corporate", "vp": "-1", "tag17": "tag-power", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "202", "title": "Detonações Subterrâneas", "cost": "6", "type": "type-activa", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "203", "title": "Soletta", "cost": "35", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "204", "title": "Demonstração de Tecnologia", "cost": "5", "type": "type-event", "expansion": "exp-corporate", "vp": "", "tag17": "tag-event", "tag16": "tag-space", "tag15": "tag-science", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "205", "title": "Fábrica Química", "cost": "8", "type": "type-automated", "expansion": "exp-standard", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "206", "title": "Design Especial", "cost": "4", "type": "type-event", "expansion": "exp-standard", "vp": "", "tag17": "tag-event", "tag16": "tag-science", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "207", "title": "Laboratório de Ciência", "cost": "13", "type": "type-automated", "expansion": "exp-corporate", "vp": "1", "tag17": "tag-building", "tag16": "tag-science", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "208", "title": "Central de IA", "cost": "21", "type": "type-activa", "expansion": "exp-corporate", "vp": "1", "tag17": "tag-building", "tag16": "tag-science", "tag15": "", "requisites": "3 tag-science", "tag12": "", "tag13": "", "tag14": ""}, {"id": "209", "title": "Asteroide Pequeno", "cost": "10", "type": "type-event", "expansion": "exp-promo", "vp": "", "tag17": "tag-event", "tag16": "tag-space", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "210", "title": "Robôs Autorreplicantes", "cost": "7", "type": "type-activa", "expansion": "exp-promo", "vp": "", "tag17": "", "tag16": "", "tag15": "", "requisites": "2 tag-science", "tag12": "", "tag13": "", "tag14": ""}, {"id": "211", "title": "Algas da Neve", "cost": "12", "type": "type-automated", "expansion": "exp-promo", "vp": "", "tag17": "tag-plant", "tag16": "", "tag15": "", "requisites": "2 tile-ocean", "tag12": "", "tag13": "", "tag14": ""}, {"id": "212", "title": "Pinguins", "cost": "7", "type": "type-activa", "expansion": "exp-promo", "vp": "1/rec-animal", "tag17": "tag-animal", "tag16": "", "tag15": "", "requisites": "8 tile-ocean", "tag12": "", "tag13": "", "tag14": ""}, {"id": "213", "title": "Cartógrafos Aéreos", "cost": "11", "type": "type-activa", "expansion": "exp-venus", "vp": "1", "tag17": "tag-venus", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "214", "title": "Torneio Aeroesportivo", "cost": "7", "type": "type-event", "expansion": "exp-venus", "vp": "1", "tag17": "tag-event", "tag16": "", "tag15": "", "requisites": "5 rec-floater", "tag12": "", "tag13": "", "tag14": ""}, {"id": "215", "title": "Expedição de Raspagem de Ar", "cost": "13", "type": "type-event", "expansion": "exp-venus", "vp": "", "tag17": "tag-event", "tag16": "tag-venus", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "216", "title": "Laboratório de Planitia Atlanta", "cost": "10", "type": "type-automated", "expansion": "exp-venus", "vp": "2", "tag17": "tag-science", "tag16": "tag-venus", "tag15": "", "requisites": "3 tag-science", "tag12": "", "tag13": "", "tag14": ""}, {"id": "217", "title": "Atmoscoop", "cost": "22", "type": "type-automated", "expansion": "exp-venus", "vp": "1", "tag17": "tag-space", "tag16": "tag-jovian", "tag15": "", "requisites": "3 tag-science", "tag12": "", "tag13": "", "tag14": ""}, {"id": "218", "title": "Cometa para Vênus", "cost": "11", "type": "type-event", "expansion": "exp-venus", "vp": "", "tag17": "tag-event", "tag16": "tag-space", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "219", "title": "Trajes Anticorrosivos", "cost": "8", "type": "type-automated", "expansion": "exp-venus", "vp": "", "tag17": "tag-venus", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "220", "title": "Cidade Aurora", "cost": "15", "type": "type-automated", "expansion": "exp-venus", "vp": "3", "tag17": "tag-city", "tag16": "tag-space", "tag15": "", "requisites": "4 tag-science", "tag12": "", "tag13": "", "tag14": ""}, {"id": "221", "title": "Exportação de Deutério", "cost": "11", "type": "type-activa", "expansion": "exp-venus", "vp": "", "tag17": "tag-space", "tag16": "tag-power", "tag15": "tag-venus", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "222", "title": "Dirigíveis", "cost": "11", "type": "type-activa", "expansion": "exp-venus", "vp": "", "tag17": "tag-venus", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "223", "title": "Balões Extratores", "cost": "21", "type": "type-activa", "expansion": "exp-venus", "vp": "", "tag17": "tag-venus", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "224", "title": "Extremófilos", "cost": "3", "type": "type-activa", "expansion": "exp-venus", "vp": "1/3 rec-microbe", "tag17": "tag-microbe", "tag16": "tag-venus", "tag15": "", "requisites": "2 tag-science", "tag12": "", "tag13": "", "tag14": ""}, {"id": "225", "title": "Módulos Habitacionais Flutuantes", "cost": "5", "type": "type-activa", "expansion": "exp-venus", "vp": "1/2 rec-floater", "tag17": "tag-venus", "tag16": "", "tag15": "", "requisites": "2 tag-science", "tag12": "", "tag13": "", "tag14": ""}, {"id": "226", "title": "Precipitação Forçada", "cost": "8", "type": "type-activa", "expansion": "exp-venus", "vp": "", "tag17": "tag-venus", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "227", "title": "Biodomos de Freya", "cost": "14", "type": "type-automated", "expansion": "exp-venus", "vp": "2", "tag17": "tag-plant", "tag16": "tag-venus", "tag15": "", "requisites": "10 par-venus", "tag12": "", "tag13": "", "tag14": ""}, {"id": "228", "title": "Importação de GEE de Vênus", "cost": "23", "type": "type-event", "expansion": "exp-venus", "vp": "", "tag17": "tag-event", "tag16": "tag-space", "tag15": "tag-venus", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "229", "title": "Protetor Solar Gigante", "cost": "27", "type": "type-automated", "expansion": "exp-venus", "vp": "", "tag17": "tag-space", "tag16": "tag-venus", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "230", "title": "Girópolis", "cost": "20", "type": "type-automated", "expansion": "exp-venus", "vp": "", "tag17": "tag-building", "tag16": "tag-city", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "231", "title": "Hidrogênio para Vênus", "cost": "11", "type": "type-event", "expansion": "exp-venus", "vp": "", "tag17": "tag-event", "tag16": "tag-space", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "232", "title": "Pesquisa de Enxofre de Io", "cost": "17", "type": "type-automated", "expansion": "exp-venus", "vp": "2", "tag17": "tag-jovian", "tag16": "tag-science", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "233", "title": "Mineração de Ishtar", "cost": "5", "type": "type-automated", "expansion": "exp-venus", "vp": "", "tag17": "tag-venus", "tag16": "", "tag15": "", "requisites": "8 par-venus", "tag12": "", "tag13": "", "tag14": ""}, {"id": "234", "title": "Micro-Raspadores de Correntes de Jato", "cost": "12", "type": "type-activa", "expansion": "exp-venus", "vp": "", "tag17": "tag-venus", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "235", "title": "Sombreamento Local", "cost": "4", "type": "type-activa", "expansion": "exp-venus", "vp": "", "tag17": "tag-venus", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "236", "title": "Metrópole Lunar", "cost": "21", "type": "type-automated", "expansion": "exp-venus", "vp": "2", "tag17": "tag-city", "tag16": "tag-space", "tag15": "tag-earth", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "237", "title": "Alimentos de Luxo", "cost": "8", "type": "type-automated", "expansion": "exp-venus", "vp": "2", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "tag-venus", "tag13": "tag-jovian", "tag14": "tag-earth"}, {"id": "238", "title": "Base Maxwell", "cost": "18", "type": "type-activa", "expansion": "exp-venus", "vp": "3", "tag17": "tag-city", "tag16": "tag-venus", "tag15": "", "requisites": "12 par-venus", "tag12": "", "tag13": "", "tag14": ""}, {"id": "239", "title": "Cota de Mineração", "cost": "5", "type": "type-automated", "expansion": "exp-venus", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "tag-venus", "tag13": "tag-jovian", "tag14": "tag-earth"}, {"id": "240", "title": "Fábrica Neutralizadora", "cost": "7", "type": "type-automated", "expansion": "exp-venus", "vp": "", "tag17": "tag-venus", "tag16": "", "tag15": "", "requisites": "10 par-venus", "tag12": "", "tag13": "", "tag14": ""}, {"id": "241", "title": "Omnicourt", "cost": "11", "type": "type-automated", "expansion": "exp-venus", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "tag-venus", "tag13": "tag-jovian", "tag14": "tag-earth"}, {"id": "242", "title": "Reflatores Orbitais", "cost": "26", "type": "type-automated", "expansion": "exp-venus", "vp": "", "tag17": "tag-space", "tag16": "tag-venus", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "243", "title": "Impactos de Rotacionadores", "cost": "6", "type": "type-activa", "expansion": "exp-venus", "vp": "", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "par-venus ≤ 14", "tag12": "", "tag13": "", "tag14": ""}, {"id": "244", "title": "Apoio ao Planeta Irmão", "cost": "7", "type": "type-automated", "expansion": "exp-venus", "vp": "", "tag17": "tag-earth", "tag16": "tag-venus", "tag15": "", "requisites": "", "tag12": "tag-venus", "tag13": "tag-earth", "tag14": ""}, {"id": "245", "title": "Rede Solar", "cost": "7", "type": "type-automated", "expansion": "exp-venus", "vp": "1", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "tag-venus", "tag13": "tag-jovian", "tag14": "tag-earth"}, {"id": "246", "title": "Asteroide Gerador de Rotação", "cost": "16", "type": "type-event", "expansion": "exp-venus", "vp": "", "tag17": "tag-event", "tag16": "tag-space", "tag15": "", "requisites": "par-venus ≤ 10", "tag12": "", "tag13": "", "tag14": ""}, {"id": "247", "title": "Academias Patrocinadas", "cost": "9", "type": "type-automated", "expansion": "exp-venus", "vp": "1", "tag17": "tag-earth", "tag16": "tag-science", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "248", "title": "Estratópolis", "cost": "22", "type": "type-activa", "expansion": "exp-venus", "vp": "1/3 rec-floater", "tag17": "tag-city", "tag16": "tag-venus", "tag15": "", "requisites": "2 tag-science", "tag12": "", "tag13": "", "tag14": ""}, {"id": "249", "title": "Aves Estratosféricas", "cost": "12", "type": "type-activa", "expansion": "exp-venus", "vp": "1/rec-animal", "tag17": "tag-animal", "tag16": "tag-venus", "tag15": "", "requisites": "12 par-venus", "tag12": "", "tag13": "", "tag14": ""}, {"id": "250", "title": "Exportação de Enxofre", "cost": "21", "type": "type-automated", "expansion": "exp-venus", "vp": "", "tag17": "tag-space", "tag16": "tag-venus", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "251", "title": "Bactérias Comedoras de Enxofre", "cost": "6", "type": "type-activa", "expansion": "exp-venus", "vp": "", "tag17": "tag-microbe", "tag16": "tag-venus", "tag15": "", "requisites": "6 par-venus", "tag12": "", "tag13": "", "tag14": ""}, {"id": "252", "title": "Contrato de Terraformação", "cost": "8", "type": "type-automated", "expansion": "exp-venus", "vp": "", "tag17": "tag-earth", "tag16": "", "tag15": "", "requisites": "25 g-tr", "tag12": "", "tag13": "", "tag14": ""}, {"id": "253", "title": "Termófilos", "cost": "9", "type": "type-activa", "expansion": "exp-venus", "vp": "", "tag17": "tag-microbe", "tag16": "tag-venus", "tag15": "", "requisites": "6 par-venus", "tag12": "", "tag13": "", "tag14": ""}, {"id": "254", "title": "Água para Vênus", "cost": "9", "type": "type-event", "expansion": "exp-venus", "vp": "", "tag17": "tag-event", "tag16": "tag-space", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "255", "title": "Governador de Vênus", "cost": "4", "type": "type-automated", "expansion": "exp-venus", "vp": "", "tag17": "tag-venus", "tag16": "", "tag15": "", "requisites": "", "tag12": "tag-venus", "tag13": "tag-venus", "tag14": ""}, {"id": "256", "title": "Magnetizador de Vênus", "cost": "7", "type": "type-activa", "expansion": "exp-venus", "vp": "", "tag17": "tag-venus", "tag16": "", "tag15": "", "requisites": "10 par-venus", "tag12": "", "tag13": "", "tag14": ""}, {"id": "257", "title": "Solos Venesianos", "cost": "20", "type": "type-automated", "expansion": "exp-venus", "vp": "", "tag17": "tag-plant", "tag16": "tag-venus", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "258", "title": "Estação de Passagem Venesiana", "cost": "9", "type": "type-activa", "expansion": "exp-venus", "vp": "1", "tag17": "tag-space", "tag16": "tag-venus", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "259", "title": "Animais Venesianos", "cost": "15", "type": "type-activa", "expansion": "exp-venus", "vp": "1/rec-animal", "tag17": "tag-animal", "tag16": "tag-science", "tag15": "tag-venus", "requisites": "18 par-venus", "tag12": "", "tag13": "", "tag14": ""}, {"id": "260", "title": "Insetos Venesianos", "cost": "5", "type": "type-activa", "expansion": "exp-venus", "vp": "1/2 rec-microbe", "tag17": "tag-microbe", "tag16": "tag-venus", "tag15": "", "requisites": "12 par-venus", "tag12": "", "tag13": "", "tag14": ""}, {"id": "261", "title": "Plantas Venesianas", "cost": "13", "type": "type-automated", "expansion": "exp-venus", "vp": "1", "tag17": "tag-plant", "tag16": "tag-venus", "tag15": "", "requisites": "16 par-venus", "tag12": "", "tag13": "", "tag14": ""}, {"id": "P36", "title": "Impressão de Casas", "cost": "10", "type": "type-automated", "expansion": "exp-prelude", "vp": "1", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "P37", "title": "Assentamento em Tubo de Lava", "cost": "15", "type": "type-automated", "expansion": "exp-prelude", "vp": "", "tag17": "tag-building", "tag16": "tag-city", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "P38", "title": "Investigação Marciana", "cost": "9", "type": "type-event", "expansion": "exp-prelude", "vp": "1", "tag17": "tag-science", "tag16": "tag-event", "tag15": "", "requisites": "par-oxygen ≤ 4", "tag12": "", "tag13": "", "tag14": ""}, {"id": "P39", "title": "PSICRÓFILOS", "cost": "2", "type": "type-activa", "expansion": "exp-prelude", "vp": "", "tag17": "tag-microbe", "tag16": "", "tag15": "", "requisites": "par-temperature ≤ -20", "tag12": "", "tag13": "", "tag14": ""}, {"id": "P40", "title": "COORDENAÇÃO DE PESQUISA", "cost": "4", "type": "type-automated", "expansion": "exp-prelude", "vp": "", "tag17": "tag-wild", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "P41", "title": "MEMORIAL SF", "cost": "7", "type": "type-automated", "expansion": "exp-prelude", "vp": "1", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "P42", "title": "Hotéis Espaciais", "cost": "12", "type": "type-automated", "expansion": "exp-prelude", "vp": "", "tag17": "tag-space", "tag16": "tag-earth", "tag15": "", "requisites": "", "tag12": "tag-earth", "tag13": "tag-earth", "tag14": ""}, {"id": "C01", "title": "Jatos Comerciais", "cost": "11", "type": "type-automated", "expansion": "exp-colonies", "vp": "1", "tag17": "", "tag16": "", "tag15": "", "requisites": "3 rec-floater", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C02", "title": "Ataque Aéreo", "cost": "0", "type": "type-event", "expansion": "exp-colonies", "vp": "", "tag17": "tag-event", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C03", "title": "Coletores Atmosféricos", "cost": "15", "type": "type-activa", "expansion": "exp-colonies", "vp": "", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C04", "title": "Serviços Comunitários", "cost": "13", "type": "type-automated", "expansion": "exp-colonies", "vp": "1", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C05", "title": "Recrutamento Forçado", "cost": "5", "type": "type-event", "expansion": "exp-colonies", "vp": "-1", "tag17": "tag-earth", "tag16": "tag-event", "tag15": "", "requisites": "", "tag12": "tag-earth", "tag13": "tag-earth", "tag14": ""}, {"id": "C06", "title": "Extrator de Corona", "cost": "10", "type": "type-automated", "expansion": "exp-colonies", "vp": "", "tag17": "tag-space", "tag16": "tag-power", "tag15": "", "requisites": "4 tag-science", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C07", "title": "Sono Criogênico", "cost": "10", "type": "type-activa", "expansion": "exp-colonies", "vp": "1", "tag17": "tag-science", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C08", "title": "Elevador da Terra", "cost": "43", "type": "type-automated", "expansion": "exp-colonies", "vp": "4", "tag17": "tag-space", "tag16": "tag-earth", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C09", "title": "Pesquisa Ecológica", "cost": "21", "type": "type-automated", "expansion": "exp-colonies", "vp": "1", "tag17": "tag-science", "tag16": "tag-plant", "tag15": "tag-microbe", "requisites": "tag-animal", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C10", "title": "Arrendamento de Flutuadores", "cost": "3", "type": "type-automated", "expansion": "exp-colonies", "vp": "", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C11", "title": "Protótipos de Flutuadores", "cost": "2", "type": "type-event", "expansion": "exp-colonies", "vp": "", "tag17": "tag-science", "tag16": "tag-event", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C12", "title": "Tecnologia de Flutuadores", "cost": "7", "type": "type-activa", "expansion": "exp-colonies", "vp": "", "tag17": "tag-science", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C13", "title": "Estação de Passagem Galileana", "cost": "15", "type": "type-automated", "expansion": "exp-colonies", "vp": "1", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C14", "title": "Taxação Pesada", "cost": "3", "type": "type-automated", "expansion": "exp-colonies", "vp": "-1", "tag17": "tag-earth", "tag16": "", "tag15": "", "requisites": "", "tag12": "tag-earth", "tag13": "tag-earth", "tag14": ""}, {"id": "C15", "title": "Colônia de Lua de Gelo", "cost": "23", "type": "type-automated", "expansion": "exp-colonies", "vp": "", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C16", "title": "Enxame de Impactores", "cost": "11", "type": "type-event", "expansion": "exp-colonies", "vp": "", "tag17": "tag-space", "tag16": "tag-event", "tag15": "", "requisites": "", "tag12": "tag-jovian", "tag13": "tag-jovian", "tag14": ""}, {"id": "C17", "title": "Nave Colônia Interplanetária", "cost": "12", "type": "type-event", "expansion": "exp-colonies", "vp": "", "tag17": "tag-space", "tag16": "tag-earth", "tag15": "tag-event", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C18", "title": "Lanternas Jovianas", "cost": "20", "type": "type-activa", "expansion": "exp-colonies", "vp": "1/2 rec-floater", "tag17": "tag-jovian", "tag16": "", "tag15": "", "requisites": "tag-jovian", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C19", "title": "Estação Flutuante de Júpiter", "cost": "9", "type": "type-activa", "expansion": "exp-colonies", "vp": "1", "tag17": "tag-jovian", "tag16": "", "tag15": "", "requisites": "3 tag-science", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C20", "title": "Governador Lunar", "cost": "4", "type": "type-automated", "expansion": "exp-colonies", "vp": "", "tag17": "tag-earth", "tag16": "", "tag15": "", "requisites": "", "tag12": "tag-earth", "tag13": "tag-earth", "tag14": "tag-earth"}, {"id": "C21", "title": "Exportações Lunares", "cost": "19", "type": "type-automated", "expansion": "exp-colonies", "vp": "", "tag17": "tag-space", "tag16": "tag-earth", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C22", "title": "Mineração Lunar", "cost": "11", "type": "type-automated", "expansion": "exp-colonies", "vp": "", "tag17": "tag-earth", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C23", "title": "Manipulação de Mercado", "cost": "1", "type": "type-event", "expansion": "exp-colonies", "vp": "", "tag17": "tag-earth", "tag16": "tag-event", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C24", "title": "Zoológico Marciano", "cost": "12", "type": "type-activa", "expansion": "exp-colonies", "vp": "1", "tag17": "tag-building", "tag16": "tag-animal", "tag15": "", "requisites": "2 tile-city", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C25", "title": "Colônia de Mineração", "cost": "20", "type": "type-automated", "expansion": "exp-colonies", "vp": "", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C26", "title": "Refúgio de Minorias", "cost": "5", "type": "type-automated", "expansion": "exp-colonies", "vp": "", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C27", "title": "Impressão Molecular", "cost": "11", "type": "type-automated", "expansion": "exp-colonies", "vp": "1", "tag17": "tag-science", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C28", "title": "Nitrogênio de Titã", "cost": "25", "type": "type-automated", "expansion": "exp-colonies", "vp": "1", "tag17": "tag-space", "tag16": "tag-jovian", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C29", "title": "Assentamento de Pioneiros", "cost": "13", "type": "type-automated", "expansion": "exp-colonies", "vp": "2", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "g-colony ≤ 1", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C30", "title": "Posto Avançado Produtivo", "cost": "0", "type": "type-automated", "expansion": "exp-colonies", "vp": "", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C31", "title": "Comunicações Quânticas", "cost": "8", "type": "type-automated", "expansion": "exp-colonies", "vp": "1", "tag17": "", "tag16": "", "tag15": "", "requisites": "4 tag-science", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C32", "title": "Observatório da Mancha Vermelha", "cost": "17", "type": "type-activa", "expansion": "exp-colonies", "vp": "2", "tag17": "tag-science", "tag16": "tag-jovian", "tag15": "", "requisites": "3 tag-science", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C33", "title": "Acampamentos de Refugiados", "cost": "10", "type": "type-activa", "expansion": "exp-colonies", "vp": "1/rec-camp", "tag17": "tag-earth", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C34", "title": "Colônia de Pesquisa", "cost": "20", "type": "type-automated", "expansion": "exp-colonies", "vp": "", "tag17": "tag-space", "tag16": "tag-science", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C35", "title": "Cargueiros da Fronteira", "cost": "4", "type": "type-activa", "expansion": "exp-colonies", "vp": "", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C36", "title": "Docas Celestes", "cost": "18", "type": "type-activa", "expansion": "exp-colonies", "vp": "2", "tag17": "tag-space", "tag16": "tag-earth", "tag15": "", "requisites": "", "tag12": "tag-earth", "tag13": "tag-earth", "tag14": ""}, {"id": "C37", "title": "Sonda Solar", "cost": "9", "type": "type-event", "expansion": "exp-colonies", "vp": "1", "tag17": "tag-space", "tag16": "tag-science", "tag15": "tag-event", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C38", "title": "Reflatores Solares", "cost": "23", "type": "type-automated", "expansion": "exp-colonies", "vp": "", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C39", "title": "Porto Espacial", "cost": "22", "type": "type-automated", "expansion": "exp-colonies", "vp": "", "tag17": "tag-building", "tag16": "tag-city", "tag15": "", "requisites": "g-colony", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C40", "title": "Colônia de Porto Espacial", "cost": "27", "type": "type-automated", "expansion": "exp-colonies", "vp": "1/2 g-colony", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "g-colony", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C41", "title": "Departamento de Spin-Off", "cost": "10", "type": "type-activa", "expansion": "exp-colonies", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C42", "title": "Peixe Subzero", "cost": "5", "type": "type-activa", "expansion": "exp-colonies", "vp": "1/2 rec-animal", "tag17": "tag-animal", "tag16": "", "tag15": "", "requisites": "-6 par-temperature", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C43", "title": "Raspagem de Ar de Titã", "cost": "21", "type": "type-activa", "expansion": "exp-colonies", "vp": "2", "tag17": "tag-jovian", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C44", "title": "Plataforma de Lançamento Flutuante de Titã", "cost": "18", "type": "type-activa", "expansion": "exp-colonies", "vp": "1", "tag17": "tag-jovian", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C45", "title": "Ônibus de Titã", "cost": "23", "type": "type-activa", "expansion": "exp-colonies", "vp": "1", "tag17": "tag-space", "tag16": "tag-jovian", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C46", "title": "Emissários Comerciais", "cost": "6", "type": "type-activa", "expansion": "exp-colonies", "vp": "", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C47", "title": "Colônia Comercial", "cost": "18", "type": "type-activa", "expansion": "exp-colonies", "vp": "", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "C48", "title": "Decompositores Urbanos", "cost": "6", "type": "type-automated", "expansion": "exp-colonies", "vp": "", "tag17": "tag-microbe", "tag16": "", "tag15": "", "requisites": "", "tag12": "g-colony", "tag13": "tile-city", "tag14": ""}, {"id": "C49", "title": "Motor de Dobra", "cost": "14", "type": "type-activa", "expansion": "exp-colonies", "vp": "2", "tag17": "tag-science", "tag16": "", "tag15": "", "requisites": "5 tag-science", "tag12": "", "tag13": "", "tag14": ""}, {"id": "T01", "title": "Lentes Aéreas", "cost": "2", "type": "type-automated", "expansion": "exp-turmoil", "vp": "-1", "tag17": "", "tag16": "", "tag15": "", "requisites": "Kelvinists party", "tag12": "", "tag13": "", "tag14": ""}, {"id": "T02", "title": "Delegado Banido", "cost": "0", "type": "type-event", "expansion": "exp-turmoil", "vp": "", "tag17": "tag-event", "tag16": "", "tag15": "", "requisites": "Chairman", "tag12": "", "tag13": "", "tag14": ""}, {"id": "T03", "title": "Metrópole Cultural", "cost": "20", "type": "type-automated", "expansion": "exp-turmoil", "vp": "", "tag17": "tag-building", "tag16": "tag-city", "tag15": "", "requisites": "Unity party", "tag12": "", "tag13": "", "tag14": ""}, {"id": "T04", "title": "Movimento da Diáspora", "cost": "7", "type": "type-automated", "expansion": "exp-turmoil", "vp": "1", "tag17": "tag-jovian", "tag16": "", "tag15": "", "requisites": "Reds party", "tag12": "", "tag13": "", "tag14": ""}, {"id": "T05", "title": "Analistas de Eventos", "cost": "5", "type": "type-activa", "expansion": "exp-turmoil", "vp": "", "tag17": "tag-science", "tag16": "", "tag15": "", "requisites": "Scientists party", "tag12": "", "tag13": "", "tag14": ""}, {"id": "T06", "title": "Contrato de OGM", "cost": "3", "type": "type-activa", "expansion": "exp-turmoil", "vp": "", "tag17": "tag-science", "tag16": "tag-microbe", "tag15": "", "requisites": "Greens party", "tag12": "", "tag13": "", "tag14": ""}, {"id": "T07", "title": "Centro de Mídia Marciana", "cost": "7", "type": "type-activa", "expansion": "exp-turmoil", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "Mars First party", "tag12": "", "tag13": "", "tag14": ""}, {"id": "T08", "title": "Salão do Parlamento", "cost": "8", "type": "type-automated", "expansion": "exp-turmoil", "vp": "1", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "Mars First party", "tag12": "", "tag13": "", "tag14": ""}, {"id": "T09", "title": "Escritório de RP", "cost": "7", "type": "type-automated", "expansion": "exp-turmoil", "vp": "", "tag17": "tag-earth", "tag16": "", "tag15": "", "requisites": "Unity party", "tag12": "", "tag13": "", "tag14": ""}, {"id": "T10", "title": "Celebrações Públicas", "cost": "8", "type": "type-event", "expansion": "exp-turmoil", "vp": "2", "tag17": "tag-event", "tag16": "", "tag15": "", "requisites": "Chairman", "tag12": "", "tag13": "", "tag14": ""}, {"id": "T11", "title": "Recrutamento", "cost": "2", "type": "type-event", "expansion": "exp-turmoil", "vp": "", "tag17": "tag-event", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "T12", "title": "Onda de Turismo Vermelha", "cost": "3", "type": "type-event", "expansion": "exp-turmoil", "vp": "", "tag17": "tag-earth", "tag16": "tag-event", "tag15": "", "requisites": "Reds party", "tag12": "", "tag13": "", "tag14": ""}, {"id": "T13", "title": "Mohole Patrocinado", "cost": "5", "type": "type-automated", "expansion": "exp-turmoil", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "Kelvinists party", "tag12": "", "tag13": "", "tag14": ""}, {"id": "T14", "title": "Pesquisa Apoiada", "cost": "3", "type": "type-automated", "expansion": "exp-turmoil", "vp": "", "tag17": "tag-science", "tag16": "", "tag15": "", "requisites": "Scientists party", "tag12": "", "tag13": "", "tag14": ""}, {"id": "T15", "title": "Domo da Vida Silvestre", "cost": "15", "type": "type-automated", "expansion": "exp-turmoil", "vp": "", "tag17": "tag-building", "tag16": "tag-plant", "tag15": "tag-animal", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "T16", "title": "Voto de Desconfiança", "cost": "5", "type": "type-event", "expansion": "exp-turmoil", "vp": "", "tag17": "tag-event", "tag16": "", "tag15": "", "requisites": "leader", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X01", "title": "Mineração a Laser ao Anoitecer", "cost": "8", "type": "type-automated", "expansion": "exp-promo", "vp": "", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "", "tag12": "tag-science", "tag13": "tag-science", "tag14": ""}, {"id": "X02", "title": "Inspeção de Projeto", "cost": "0", "type": "type-event", "expansion": "exp-promo", "vp": "", "tag17": "tag-event", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X03", "title": "Mercado de Energia", "cost": "3", "type": "type-activa", "expansion": "exp-promo", "vp": "", "tag17": "tag-power", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X04", "title": "Laboratório de Alta Tecnologia", "cost": "17", "type": "type-activa", "expansion": "exp-promo", "vp": "1", "tag17": "tag-building", "tag16": "tag-science", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X05", "title": "Comércio Interplanetário", "cost": "27", "type": "type-automated", "expansion": "exp-promo", "vp": "1", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X06", "title": "Ação Judicial", "cost": "2", "type": "type-event", "expansion": "exp-promo", "vp": "-1", "tag17": "tag-earth", "tag16": "tag-event", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X07", "title": "Ligas de Mercúrio", "cost": "3", "type": "type-activa", "expansion": "exp-promo", "vp": "", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "2 tag-science", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X08", "title": "Varrido Orbital", "cost": "14", "type": "type-activa", "expansion": "exp-promo", "vp": "2", "tag17": "tag-space", "tag16": "tag-earth", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X09", "title": "Aliança Política", "cost": "4", "type": "type-event", "expansion": "exp-promo", "vp": "", "tag17": "tag-event", "tag16": "", "tag15": "", "requisites": "leader leader", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X10", "title": "Plásticos Rego", "cost": "10", "type": "type-activa", "expansion": "exp-promo", "vp": "1", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X11", "title": "Surfar em Saturno", "cost": "13", "type": "type-activa", "expansion": "exp-promo", "vp": "1", "tag17": "tag-jovian", "tag16": "tag-earth", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X12", "title": "Toro de Stanford", "cost": "12", "type": "type-automated", "expansion": "exp-promo", "vp": "2", "tag17": "tag-space", "tag16": "tag-city", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X13", "title": "Propaganda", "cost": "4", "type": "type-activa", "expansion": "exp-promo", "vp": "", "tag17": "tag-earth", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X14", "title": "Sistema de Desvio de Asteroides", "cost": "13", "type": "type-activa", "expansion": "exp-promo", "vp": "1/rec-asteroid", "tag17": "tag-building", "tag16": "tag-space", "tag15": "tag-earth", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X15", "title": "Escavamento de Asteroides", "cost": "16", "type": "type-activa", "expansion": "exp-promo", "vp": "1/2 rec-asteroid", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X16", "title": "Mira de Cometa", "cost": "17", "type": "type-activa", "expansion": "exp-promo", "vp": "", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X17", "title": "Varredura de Local de Colisão", "cost": "4", "type": "type-event", "expansion": "exp-promo", "vp": "1", "tag17": "tag-event", "tag16": "", "tag15": "", "requisites": "- Plants (any)", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X18", "title": "Tecnologia de Ponta", "cost": "12", "type": "type-activa", "expansion": "exp-promo", "vp": "1", "tag17": "tag-science", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X19", "title": "Impactores Direcionados", "cost": "8", "type": "type-activa", "expansion": "exp-promo", "vp": "", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X20", "title": "Apoio à Diversidade", "cost": "1", "type": "type-event", "expansion": "exp-promo", "vp": "", "tag17": "tag-event", "tag16": "", "tag15": "", "requisites": "9", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X21", "title": "Cidade de Campo de Força", "cost": "29", "type": "type-automated", "expansion": "exp-promo", "vp": "", "tag17": "tag-building", "tag16": "tag-power", "tag15": "tag-city", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X22", "title": "Nutrientes Importados", "cost": "14", "type": "type-event", "expansion": "exp-promo", "vp": "", "tag17": "tag-earth", "tag16": "tag-event", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X23", "title": "Embaixada Joviana", "cost": "14", "type": "type-automated", "expansion": "exp-promo", "vp": "1", "tag17": "tag-building", "tag16": "tag-jovian", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X24", "title": "Escudo Magnético", "cost": "24", "type": "type-automated", "expansion": "exp-promo", "vp": "", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "", "tag12": "tag-power", "tag13": "tag-power", "tag14": "tag-power"}, {"id": "X25", "title": "Indústrias de Carne", "cost": "5", "type": "type-activa", "expansion": "exp-promo", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X26", "title": "Metalúrgica de Fundição", "cost": "4", "type": "type-activa", "expansion": "exp-promo", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X27", "title": "Lago de Mohole", "cost": "31", "type": "type-activa", "expansion": "exp-promo", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X28", "title": "Batatas", "cost": "2", "type": "type-automated", "expansion": "exp-promo", "vp": "", "tag17": "tag-plant", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X29", "title": "Medições Subcrostais", "cost": "20", "type": "type-activa", "expansion": "exp-promo", "vp": "2", "tag17": "tag-building", "tag16": "tag-science", "tag15": "tag-earth", "requisites": "", "tag12": "", "tag13": "tag-science", "tag14": ""}, {"id": "X30", "title": "Contrato de Solo Fértil", "cost": "8", "type": "type-activa", "expansion": "exp-promo", "vp": "", "tag17": "tag-microbe", "tag16": "tag-earth", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X31", "title": "Colisão de Deimos", "cost": "31", "type": "type-event", "expansion": "exp-promo", "vp": "", "tag17": "tag-space", "tag16": "tag-event", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X32", "title": "Grande Represa", "cost": "15", "type": "type-automated", "expansion": "exp-promo", "vp": "1", "tag17": "tag-building", "tag16": "tag-power", "tag15": "", "requisites": "4 tile-ocean", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X33", "title": "Geradores de Campo Magnético", "cost": "22", "type": "type-automated", "expansion": "exp-promo", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X34", "title": "Direitos de Asteroides", "cost": "10", "type": "type-activa", "expansion": "exp-promo", "vp": "", "tag17": "tag-space", "tag16": "tag-earth", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X35", "title": "Pesquisa Bactovirológica", "cost": "10", "type": "type-automated", "expansion": "exp-promo", "vp": "", "tag17": "tag-science", "tag16": "tag-microbe", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X36", "title": "Fábrica de Bioimpressão", "cost": "7", "type": "type-activa", "expansion": "exp-promo", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X37", "title": "Colheita", "cost": "4", "type": "type-event", "expansion": "exp-promo", "vp": "", "tag17": "tag-plant", "tag16": "tag-event", "tag15": "", "requisites": "3 tile-greenery", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X38", "title": "Esportes ao Ar Livre", "cost": "8", "type": "type-automated", "expansion": "exp-promo", "vp": "1", "tag17": "", "tag16": "", "tag15": "", "requisites": "tile-city (any) / tile-ocean", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X44", "title": "16 Psyche", "cost": "31", "type": "type-automated", "expansion": "exp-promo", "vp": "2", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X45", "title": "Polinizadores Robóticos", "cost": "9", "type": "type-automated", "expansion": "exp-promo", "vp": "", "tag17": "", "tag16": "", "tag15": "", "requisites": "4 par-oxygen", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X46", "title": "Supercapacitores", "cost": "4", "type": "type-activa", "expansion": "exp-promo", "vp": "", "tag17": "tag-building", "tag16": "tag-power", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X47", "title": "Impactores Gélidos", "cost": "15", "type": "type-activa", "expansion": "exp-promo", "vp": "", "tag17": "tag-space", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X48", "title": "Uso Direcionado de Calor", "cost": "1", "type": "type-activa", "expansion": "exp-promo", "vp": "", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X50", "title": "Sistema de Aquedutos", "cost": "9", "type": "type-automated", "expansion": "exp-promo", "vp": "1", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "tile-city / tile-ocean", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X51", "title": "Astra Mechanica", "cost": "7", "type": "type-automated", "expansion": "exp-promo", "vp": "", "tag17": "tag-science", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X52", "title": "Nanossistemas de Carbono", "cost": "14", "type": "type-activa", "expansion": "exp-promo", "vp": "1", "tag17": "tag-building", "tag16": "tag-science", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X53", "title": "Sistemas Ciberia", "cost": "17", "type": "type-automated", "expansion": "exp-promo", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X56", "title": "Ordem Hermética de Marte", "cost": "10", "type": "type-automated", "expansion": "exp-promo", "vp": "", "tag17": "", "tag16": "", "tag15": "", "requisites": "par-oxygen ≤ 4", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X57", "title": "Escritório de Homeostase", "cost": "16", "type": "type-activa", "expansion": "exp-promo", "vp": "", "tag17": "tag-building", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X58", "title": "Kaguya Tech", "cost": "10", "type": "type-automated", "expansion": "exp-promo", "vp": "", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X59", "title": "Nômades de Marte", "cost": "13", "type": "type-activa", "expansion": "exp-promo", "vp": "", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X60", "title": "Corpo de Silvicultura Marciana", "cost": "6", "type": "type-activa", "expansion": "exp-promo", "vp": "", "tag17": "tag-building", "tag16": "tag-plant", "tag15": "", "requisites": "2 tile-greenery", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X61", "title": "Consultores de Energia Neptunianos", "cost": "14", "type": "type-activa", "expansion": "exp-promo", "vp": "1/rec-hidroeletric", "tag17": "tag-power", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X62", "title": "Naves Vermelhas", "cost": "2", "type": "type-activa", "expansion": "exp-promo", "vp": "", "tag17": "", "tag16": "", "tag15": "", "requisites": "4 par-oxygen", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X63", "title": "Logística Solar", "cost": "20", "type": "type-activa", "expansion": "exp-promo", "vp": "", "tag17": "tag-space", "tag16": "tag-earth", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X64", "title": "Missão de São José de Copertino", "cost": "7", "type": "type-activa", "expansion": "exp-promo", "vp": "1/g-cathedral", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X66", "title": "Teslaract", "cost": "14", "type": "type-activa", "expansion": "exp-promo", "vp": "", "tag17": "tag-building", "tag16": "tag-power", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X67", "title": "", "cost": "", "type": "type-", "expansion": "", "vp": "", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X68", "title": "", "cost": "", "type": "", "expansion": "", "vp": "1", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X69", "title": "", "cost": "", "type": "", "expansion": "", "vp": "1", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X70", "title": "", "cost": "", "type": "", "expansion": "", "vp": "1", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X71", "title": "", "cost": "", "type": "", "expansion": "", "vp": "2", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X72", "title": "", "cost": "", "type": "", "expansion": "", "vp": "", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X73", "title": "", "cost": "", "type": "", "expansion": "", "vp": "", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X74", "title": "", "cost": "", "type": "", "expansion": "", "vp": "", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X75", "title": "", "cost": "", "type": "", "expansion": "", "vp": "10 rec-animal : -1/ tile-city", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X76", "title": "", "cost": "", "type": "", "expansion": "", "vp": "", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}, {"id": "X79", "title": "", "cost": "", "type": "", "expansion": "", "vp": "1", "tag17": "", "tag16": "", "tag15": "", "requisites": "", "tag12": "", "tag13": "", "tag14": ""}];
+
+/* ---------------------------------------------------------------------------
+   Montagem
+--------------------------------------------------------------------------- */
+const board = document.getElementById("board");
+
+function el(tag, cls, pai) {
+  const n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (pai) pai.appendChild(n);
+  return n;
+}
+
+function imgEm(pai, nome, cls) {
+  const src = caminhoImagem(nome);
+  if (!src) return null;
+  const img = document.createElement("img");
+  img.src = src;
+  if (cls) img.className = cls;
+  img.title = nome;
+  pai.appendChild(img);
+  return img;
+}
+
+function slotImg(pai, x, y, nome) {
+  const d = el("div", "slot-img", pai);
+  d.style.left = x + "mm";
+  d.style.top = y + "mm";
+  const img = document.createElement("img");
+  img.src = caminhoImagem(nome) || ("imgs/" + nome + ".png");
+  img.title = nome;
+  d.appendChild(img);
+  return d;
+}
+
+/* Token de requisites/contexto: texto ou imagem. */
+function tokenRq(pai, t) {
+  const arquivo = caminhoImagem(t);
+  if (arquivo) {
+    imgEm(pai, t);
+    return;
+  }
+  const txt = el("span", "rq-txt", pai);
+  txt.textContent = t;
+}
+
+function renderTokens(pai, texto) {
+  const tokens = (texto || "").trim().split(/\s+/).filter(Boolean);
+  for (const t of tokens) tokenRq(pai, t);
+  return tokens.length > 0;
+}
+
+/* Reduz fontes e ícones do requisites/contexto até caber na caixa.
+   A escala é aplicada pela variável CSS --esc. */
+function ajustarEscala(caixa, minimo) {
+  caixa.style.setProperty("--esc", 1);
+  const n = caixa.children.length;
+  if (!n) return;
+  const distancia = caixa.clientWidth - 0.3;
+  let largura = 0;
+  for (const filho of caixa.children) largura += filho.offsetWidth;
+  if (n > 1) {
+    const gapPx = parseFloat(getComputedStyle(caixa).columnGap) || 0;
+    largura += gapPx * (n - 1);
+  }
+  if (largura > distancia) {
+    const esc = Math.max(minimo, distancia / largura);
+    caixa.style.setProperty("--esc", esc.toFixed(3));
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   VP: "2" | "1/tile-city" | "1/2 rec-microbe" | "*1/tile-ocean" | "-2"
+   Número no globo de Marte; o que vem depois de "/" (ou sobrar à esquerda)
+   é listado abaixo como "/" + ícones/texto.
+--------------------------------------------------------------------------- */
+function renderVP(cfg, pai) {
+  const valor = (cfg.vp || "").trim();
+  if (!valor) return;
+
+  const partes = valor.split("/");
+  const esquerda = (partes[0] || "").trim().split(/\s+/).filter(Boolean);
+  const direita = (partes[1] || "").trim().split(/\s+/).filter(Boolean);
+
+  /* número do lado esquerdo (aceita *, -, .) */
+  let numero = "";
+  const extras = [];
+  for (const t of esquerda) {
+    if (!numero && /^[-*.]?\d+$/.test(t.replace(/[.,]$/, ""))) {
+      numero = t.replace(/\*/g, "");
+    } else {
+      extras.push(t);
+    }
+  }
+
+  const caixa = el("div", "vp", pai);
+
+  const marcador = document.createElement("img");
+  marcador.className = "vp-marcador";
+  marcador.src = caminhoImagem("g-mars") || "imgs/g-mars.png";
+  caixa.appendChild(marcador);
+
+  const num = el("div", "vp-num", caixa);
+  num.textContent = numero || valor;
+
+  if (extras.length || direita.length) {
+    const linha = el("div", "vp-composto", caixa);
+    for (const t of extras) tokenRq(linha, t);
+    if (direita.length) {
+      if (extras.length) {
+        const sep1 = el("span", "sep", linha);
+        sep1.textContent = "/";
+      }
+      for (const t of direita) tokenRq(linha, t);
+    }
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Carta
+--------------------------------------------------------------------------- */
+const COLS7 = [2.45, 9.75, 17.05, 24.35, 31.65, 38.95, 46.25];
+const LINHAS = [
+  { y: 55.35, campos: ["tag21","tag22","tag23","tag24","tag25","tag26","tag27"] },
+  { y: 62.65, campos: ["tag31","tag32","tag33","tag34","tag35","tag36"] },
+  { y: 69.95, campos: ["tag41","tag42","tag43","tag44","tag45"] },
+];
+const TOP = { tag12: 9.75, tag13: 17.05, tag14: 24.35,
+              tag15: 31.65, tag16: 38.95, tag17: 46.25 };
+
+function renderCarta(cfg) {
+  const card = el("div", "card", board);
+  card.dataset.id = cfg.id;
+
+  /* bordas ------------------------------------------------------------- */
+  el("div", "borda-externa", card);
+  el("div", "borda-interna", card);
+
+  /* imagem principal ---------------------------------------------------- */
+  const caixaImg = el("div", "image", card);
+  const img = document.createElement("img");
+  img.src = "imgs/" + cfg.id + ".png";
+  img.alt = cfg.title;
+  img.onerror = () => { img.remove(); el("div", "image-sem-img", caixaImg); };
+  caixaImg.appendChild(img);
+
+  /* requisites ----------------------------------------------------------- */
+  if ((cfg.requisites || "").trim()) {
+    const rq = el("div", "requisites", card);
+    renderTokens(rq, cfg.requisites);
+    ajustarEscala(rq, 0.55);
+  }
+
+  /* título ---------------------------------------------------------------- */
+  const tipo = (cfg.type || "").toLowerCase();
+  const grad =
+    tipo.includes("event")   ? "grad-red"   :
+    tipo.includes("activa")  ? "grad-blue"  :
+    tipo.includes("active")  ? "grad-blue"  : "grad-green";
+  const titulo = el("div", "title " + grad, card);
+  titulo.textContent = cfg.title;
+
+  /* custo (slot tag11) ----------------------------------------------------- */
+  if ((cfg.cost || "").trim()) {
+    const custo = el("div", "slot-custo", card);
+    const imgC = document.createElement("img");
+    imgC.src = caminhoImagem("rec-megacredit") || "imgs/rec-megacredit.png";
+    custo.appendChild(imgC);
+    const nC = el("span", "custo-num", custo);
+    nC.textContent = cfg.cost;
+  }
+
+  /* tags da faixa superior -------------------------------------------------- */
+  for (const [campo, x] of Object.entries(TOP)) {
+    if (cfg[campo]) slotImg(card, x, 2.45, cfg[campo]);
+  }
+
+  /* linhas de tags/eixos abaixo da imagem ------------------------------------ */
+  for (const linha of LINHAS) {
+    linha.campos.forEach((campo, i) => {
+      if (cfg[campo]) slotImg(card, COLS7[i], linha.y, cfg[campo]);
+    });
+  }
+
+  /* vp + selos de expansão ---------------------------------------------------- */
+  renderVP(cfg, card);
+
+  const exp = (cfg.expansion || "").trim();
+  const selo1 = ["exp-corporate", "exp-promo", "exp-prelude", "exp-colonies"];
+  const selo2 = ["exp-venus", "exp-turmoil"];
+  let posSelo = null;
+  if (selo1.includes(exp))      posSelo = [49.9, 69.95];
+  else if (selo2.includes(exp)) posSelo = [49.9, 66.3];
+  if (posSelo) {
+    const d = el("div", "expansi", card);
+    d.style.left = posSelo[0] + "mm";
+    d.style.top  = posSelo[1] + "mm";
+    const imgE = document.createElement("img");
+    imgE.src = "imgs/" + exp + ".svg";
+    d.appendChild(imgE);
+  }
+
+  /* contexto ------------------------------------------------------------------ */
+  if ((cfg.context || "").trim()) {
+    const ctx = el("div", "context", card);
+    renderTokens(ctx, cfg.context);
+    ajustarEscala(ctx, 0.6);
+  }
+
+  /* id (canto inferior direito) ------------------------------------------------- */
+  const id = el("div", "id", card);
+  id.textContent = cfg.id;
+
+  /* reduz a fonte do título, se necessário ---------------------------------------- */
+  let tam = 3.2;
+  while (tam > 2.2 && titulo.scrollHeight > titulo.clientHeight + 0.5) {
+    tam -= 0.15;
+    titulo.style.fontSize = tam + "mm";
+  }
+}
+
+/* filtro opcional: cartas.html?only=008,035,T01 */
+const SO = new URLSearchParams(location.search).get("only");
+const filtrar = SO
+  ? new Set(SO.split(",").map(s => s.trim()))
+  : null;
+
+for (const c of CARTAS) {
+  if (!c.id || !c.title) continue;          /* linhas incompletas da planilha */
+  if (filtrar && !filtrar.has(String(c.id))) continue;
+  renderCarta(c);
+}
+</script>
+
+</body>
+</html>
