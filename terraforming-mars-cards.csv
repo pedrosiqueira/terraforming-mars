@@ -1,4 +1,4 @@
-Id	Title	Cost	Type	Expansion	vp	tag17	tag16	tag15	Requisites	tag12	tag13	tag14
+id	title	cost	type	expansion	vp	tag17	tag16	tag15	requisites	tag12	tag13	tag14
 001	Campo de Treinamento de Colonizadores	8	type-automated	exp-standard	2	tag-building	tag-jovian		par-oxygen ≤ 5			
 002	Consórcio de Mineração de Asteroides	13	type-automated	exp-corporate	1	tag-jovian			prod-titanium			
 003	Aquecimento de Poço Profundo	13	type-automated	exp-standard		tag-building	tag-power					
@@ -33,7 +33,7 @@ Id	Title	Cost	Type	Expansion	vp	tag17	tag16	tag15	Requisites	tag12	tag13	tag14
 032	Cidade Subterrânea	18	type-automated	exp-standard		tag-building	tag-city					
 033	Comedores de Regolito	13	type-activa	exp-standard		tag-microbe	tag-science					
 034	Bactérias Produtoras de GEE	8	type-activa	exp-standard		tag-microbe	tag-science		4 par-oxygen			
-035	Formigas	9	type-activa	exp-standard	1/2 rec-microbe	tag-microbe			4 par-oxygen			
+035	Formigas	9	type-activa	exp-standard	½ rec-microbe	tag-microbe			4 par-oxygen			
 036	Liberação de Gases Inertes	14	type-event	exp-standard		tag-event						
 037	Asteroide Rico em Nitrogênio	31	type-event	exp-standard		tag-event	tag-space					
 038	Construção de Rovers	8	type-activa	exp-standard	1	tag-building						
@@ -47,12 +47,12 @@ Id	Title	Cost	Type	Expansion	vp	tag17	tag16	tag15	Requisites	tag12	tag13	tag14
 046	Colheita de Raios	8	type-automated	exp-corporate	1	tag-power			3 tag-science			
 047	Algas	10	type-automated	exp-standard		tag-plant			5 tile-ocean			
 048	Líquen Adaptado	9	type-automated	exp-standard		tag-plant						
-049	Tardígrados	4	type-activa	exp-corporate	1/4 rec-microbe	tag-microbe						
+049	Tardígrados	4	type-activa	exp-corporate	¼ rec-microbe	tag-microbe						
 050	Vírus	1	type-event	exp-corporate		tag-event	tag-microbe					
 051	Resort Miranda	12	type-automated	exp-corporate	1	tag-space	tag-jovian					
 052	Peixes	9	type-activa	exp-standard	1/rec-animal	tag-animal			+2 par-temperature			
 053	Lago Marineris	18	type-automated	exp-standard	2				0 par-temperature			
-054	Animais Pequenos	6	type-activa	exp-standard	1/2 rec-animal	tag-animal			6 par-oxygen			
+054	Animais Pequenos	6	type-activa	exp-standard	½ rec-animal	tag-animal			6 par-oxygen			
 055	Agricultura de Algas Marinhas	17	type-automated	exp-standard	1	tag-plant			6 tile-ocean			
 056	Mina	4	type-automated	exp-corporate		tag-building						
 057	Estaleiro de Vesta	15	type-automated	exp-corporate	1	tag-space	tag-jovian					
@@ -126,10 +126,10 @@ Id	Title	Cost	Type	Expansion	vp	tag17	tag16	tag15	Requisites	tag12	tag13	tag14
 125	Hackers	3	type-automated	exp-corporate	-1							
 126	Fábricas de GEE	11	type-automated	exp-standard		tag-building						
 127	Reservatório Subterrâneo	11	type-event	exp-standard		tag-event						
-128	Zona Ecológica	12	type-activa	exp-standard	1/2 rec-animal	tag-plant	tag-animal		tile-greenery			
+128	Zona Ecológica	12	type-activa	exp-standard	½ rec-animal	tag-plant	tag-animal		tile-greenery			
 129	Zepelins	13	type-automated	exp-standard	1				5 par-oxygen			
 130	Vermes	8	type-automated	exp-standard		tag-microbe			4 par-oxygen			
-131	Decompositores	5	type-activa	exp-standard	1/3 rec-microbe	tag-microbe			3 par-oxygen			
+131	Decompositores	5	type-activa	exp-standard	⅓ rec-microbe	tag-microbe			3 par-oxygen			
 132	Energia de Fusão	14	type-automated	exp-standard		tag-building	tag-power	tag-science	2 Pw			
 133	Fungo Simbiótico	4	type-activa	exp-standard		tag-microbe			-14 par-temperature			
 134	Fungo de Frio Extremo	13	type-activa	exp-standard		tag-microbe			par-temperature ≤ -10			
@@ -145,7 +145,7 @@ Id	Title	Cost	Type	Expansion	vp	tag17	tag16	tag15	Requisites	tag12	tag13	tag14
 144	Mina de Titânio	7	type-automated	exp-corporate		tag-building						
 145	Energia de Estresse Tectônico	18	type-automated	exp-standard	1	tag-building	tag-power		2 tag-science			
 146	Musgo Nitrofílico	8	type-automated	exp-standard		tag-plant			3 tile-ocean			
-147	Herbívoros	12	type-activa	exp-standard	1/2 rec-animal	tag-animal			8 par-oxygen			
+147	Herbívoros	12	type-activa	exp-standard	½ rec-animal	tag-animal			8 par-oxygen			
 148	Insetos	9	type-automated	exp-standard		tag-microbe			6 par-oxygen			
 149	Projeto Favorito do CEO	1	type-event	exp-corporate		tag-event						
 150	Tecnologia Antigravidade	14	type-activa	exp-corporate	3	tag-science			7 tag-science			
@@ -170,7 +170,7 @@ Id	Title	Cost	Type	Expansion	vp	tag17	tag16	tag15	Requisites	tag12	tag13	tag14
 169	Agricultura de Tundra	16	type-automated	exp-standard	2	tag-plant			-6 par-temperature			
 170	Asteroide de Amônia com Freio Aerodinâmico	26	type-event	exp-standard		tag-event	tag-space					
 171	Domo de Campo Magnético	5	type-automated	exp-standard		tag-building						
-172	Animais de Estimação	10	type-activa	exp-standard	1/2 rec-animal	tag-earth	tag-animal					
+172	Animais de Estimação	10	type-activa	exp-standard	½ rec-animal	tag-earth	tag-animal					
 173	Habitats Protegidos	5	type-activa	exp-corporate								
 174	Vale Protegido	23	type-automated	exp-standard		tag-building	tag-plant					
 175	Satélites	10	type-automated	exp-corporate		tag-space						
@@ -196,7 +196,7 @@ Id	Title	Cost	Type	Expansion	vp	tag17	tag16	tag15	Requisites	tag12	tag13	tag14
 195	Trabalhadores Contratados	0	type-event	exp-corporate	-1	tag-event						
 196	Observatório Lagrange	9	type-automated	exp-corporate	1	tag-space	tag-science					
 197	Terraformação de Ganímedes	33	type-automated	exp-corporate	2	tag-space	tag-jovian					
-198	Ônibus de Imigrantes	31	type-automated	exp-standard	1/3 tile-city	tag-space	tag-earth					
+198	Ônibus de Imigrantes	31	type-automated	exp-standard	⅓ tile-city	tag-space	tag-earth					
 199	Área Restrita	11	type-activa	exp-corporate		tag-science						
 200	Cidade dos Imigrantes	13	type-activa	exp-standard		tag-building	tag-city					
 201	Extração de Energia	3	type-automated	exp-corporate	-1	tag-power						
@@ -222,8 +222,8 @@ Id	Title	Cost	Type	Expansion	vp	tag17	tag16	tag15	Requisites	tag12	tag13	tag14
 221	Exportação de Deutério	11	type-activa	exp-venus		tag-space	tag-power	tag-venus				
 222	Dirigíveis	11	type-activa	exp-venus		tag-venus						
 223	Balões Extratores	21	type-activa	exp-venus		tag-venus						
-224	Extremófilos	3	type-activa	exp-venus	1/3 rec-microbe	tag-microbe	tag-venus		2 tag-science			
-225	Módulos Habitacionais Flutuantes	5	type-activa	exp-venus	1/2 rec-floater	tag-venus			2 tag-science			
+224	Extremófilos	3	type-activa	exp-venus	⅓ rec-microbe	tag-microbe	tag-venus		2 tag-science			
+225	Módulos Habitacionais Flutuantes	5	type-activa	exp-venus	½ rec-floater	tag-venus			2 tag-science			
 226	Precipitação Forçada	8	type-activa	exp-venus		tag-venus						
 227	Biodomos de Freya	14	type-automated	exp-venus	2	tag-plant	tag-venus		10 par-venus			
 228	Importação de GEE de Vênus	23	type-event	exp-venus		tag-event	tag-space	tag-venus				
@@ -246,7 +246,7 @@ Id	Title	Cost	Type	Expansion	vp	tag17	tag16	tag15	Requisites	tag12	tag13	tag14
 245	Rede Solar	7	type-automated	exp-venus	1					tag-venus	tag-jovian	tag-earth
 246	Asteroide Gerador de Rotação	16	type-event	exp-venus		tag-event	tag-space		par-venus ≤ 10			
 247	Academias Patrocinadas	9	type-automated	exp-venus	1	tag-earth	tag-science					
-248	Estratópolis	22	type-activa	exp-venus	1/3 rec-floater	tag-city	tag-venus		2 tag-science			
+248	Estratópolis	22	type-activa	exp-venus	⅓ rec-floater	tag-city	tag-venus		2 tag-science			
 249	Aves Estratosféricas	12	type-activa	exp-venus	1/rec-animal	tag-animal	tag-venus		12 par-venus			
 250	Exportação de Enxofre	21	type-automated	exp-venus		tag-space	tag-venus					
 251	Bactérias Comedoras de Enxofre	6	type-activa	exp-venus		tag-microbe	tag-venus		6 par-venus			
@@ -258,7 +258,7 @@ Id	Title	Cost	Type	Expansion	vp	tag17	tag16	tag15	Requisites	tag12	tag13	tag14
 257	Solos Venesianos	20	type-automated	exp-venus		tag-plant	tag-venus					
 258	Estação de Passagem Venesiana	9	type-activa	exp-venus	1	tag-space	tag-venus					
 259	Animais Venesianos	15	type-activa	exp-venus	1/rec-animal	tag-animal	tag-science	tag-venus	18 par-venus			
-260	Insetos Venesianos	5	type-activa	exp-venus	1/2 rec-microbe	tag-microbe	tag-venus		12 par-venus			
+260	Insetos Venesianos	5	type-activa	exp-venus	½ rec-microbe	tag-microbe	tag-venus		12 par-venus			
 261	Plantas Venesianas	13	type-automated	exp-venus	1	tag-plant	tag-venus		16 par-venus			
 P36	Impressão de Casas	10	type-automated	exp-prelude	1	tag-building						
 P37	Assentamento em Tubo de Lava	15	type-automated	exp-prelude		tag-building	tag-city					
@@ -284,7 +284,7 @@ C14	Taxação Pesada	3	type-automated	exp-colonies	-1	tag-earth				tag-earth	tag
 C15	Colônia de Lua de Gelo	23	type-automated	exp-colonies		tag-space						
 C16	Enxame de Impactores	11	type-event	exp-colonies		tag-space	tag-event			tag-jovian	tag-jovian	
 C17	Nave Colônia Interplanetária	12	type-event	exp-colonies		tag-space	tag-earth	tag-event				
-C18	Lanternas Jovianas	20	type-activa	exp-colonies	1/2 rec-floater	tag-jovian			tag-jovian			
+C18	Lanternas Jovianas	20	type-activa	exp-colonies	½ rec-floater	tag-jovian			tag-jovian			
 C19	Estação Flutuante de Júpiter	9	type-activa	exp-colonies	1	tag-jovian			3 tag-science			
 C20	Governador Lunar	4	type-automated	exp-colonies		tag-earth				tag-earth	tag-earth	tag-earth
 C21	Exportações Lunares	19	type-automated	exp-colonies		tag-space	tag-earth					
@@ -306,9 +306,9 @@ C36	Docas Celestes	18	type-activa	exp-colonies	2	tag-space	tag-earth			tag-earth
 C37	Sonda Solar	9	type-event	exp-colonies	1	tag-space	tag-science	tag-event				
 C38	Reflatores Solares	23	type-automated	exp-colonies		tag-space						
 C39	Porto Espacial	22	type-automated	exp-colonies		tag-building	tag-city		g-colony			
-C40	Colônia de Porto Espacial	27	type-automated	exp-colonies	1/2 g-colony	tag-space			g-colony			
+C40	Colônia de Porto Espacial	27	type-automated	exp-colonies	½ g-colony	tag-space			g-colony			
 C41	Departamento de Spin-Off	10	type-activa	exp-colonies		tag-building						
-C42	Peixe Subzero	5	type-activa	exp-colonies	1/2 rec-animal	tag-animal			-6 par-temperature			
+C42	Peixe Subzero	5	type-activa	exp-colonies	½ rec-animal	tag-animal			-6 par-temperature			
 C43	Raspagem de Ar de Titã	21	type-activa	exp-colonies	2	tag-jovian						
 C44	Plataforma de Lançamento Flutuante de Titã	18	type-activa	exp-colonies	1	tag-jovian						
 C45	Ônibus de Titã	23	type-activa	exp-colonies	1	tag-space	tag-jovian					
@@ -346,7 +346,7 @@ X11	Surfar em Saturno	13	type-activa	exp-promo	1	tag-jovian	tag-earth
 X12	Toro de Stanford	12	type-automated	exp-promo	2	tag-space	tag-city					
 X13	Propaganda	4	type-activa	exp-promo		tag-earth						
 X14	Sistema de Desvio de Asteroides	13	type-activa	exp-promo	1/rec-asteroid	tag-building	tag-space	tag-earth				
-X15	Escavamento de Asteroides	16	type-activa	exp-promo	1/2 rec-asteroid	tag-space						
+X15	Escavamento de Asteroides	16	type-activa	exp-promo	½ rec-asteroid	tag-space						
 X16	Mira de Cometa	17	type-activa	exp-promo		tag-space						
 X17	Varredura de Local de Colisão	4	type-event	exp-promo	1	tag-event			- Plants (any)			
 X18	Tecnologia de Ponta	12	type-activa	exp-promo	1	tag-science						
