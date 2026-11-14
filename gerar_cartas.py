@@ -19,10 +19,12 @@ CSV = PASTA / "terraforming-mars-cards.csv"
 HTML = PASTA / "cartas.html"
 IMG_DIR = PASTA / "imgs"
 
-# Colunas do CSV -> campos usados pelo cartas.html
+# Colunas do CSV -> campos usados pelo cartas.html (os extras também são
+# carregados; o nome é normalizado para minúsculas, ex.: Tag21 -> tag21)
 COLUNAS = [
     "id", "title", "cost", "type", "expansion", "vp",
     "tag17", "tag16", "tag15", "requisites", "tag12", "tag13", "tag14",
+    "tag21", "tag31", "tag41",
 ]
 
 def ler_cartas():
@@ -36,9 +38,8 @@ def ler_cartas():
         cartas = []
         for linha in leitor:
             carta = {}
-            for campo in COLUNAS:
-                original = cabecalhos.get(campo)
-                valor = (linha.get(original) or "").strip() if original else ""
+            for campo, original in cabecalhos.items():
+                valor = (linha.get(original) or "").strip()
                 if campo == "cost":
                     valor = valor.lstrip("*")  # custos podem vir com "*"
                 carta[campo] = valor
