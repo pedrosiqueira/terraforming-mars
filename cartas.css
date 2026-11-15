@@ -1,0 +1,418 @@
+/* =====================================================================
+   Cartas de Terraforming Mars (personalizado)
+   Tamanho: 56 mm x 87 mm — todas as medidas estão diretamente em mm.
+   Tabela de divisões (x, y, largura, altura):
+
+     outer border   0,00   0,00  56,0  87,0  (só bordas, transparente)
+     inner border   2,45   2,45  51,1  82,1  (só bordas, transparente)
+     tag11 (custo)  2,45   2,45   7,3   7,3  (imagem + custo por cima)
+     requisites     9,75   2,45  21,9   7,3  (gradiente amarelo; z abaixo das tags)
+     tag12..tag17   9,75..46,25 y 2,45  7,3x7,3 (imagem)
+     title          2,45   9,75  51,1   7,3  (gradiente: verde/azul/vermelho)
+     image          2,45  17,05  51,1  38,3  (imagem)
+     tag21..tag27   2,45..46,25 y 55,35  7,3x7,3 (imagem)
+     tag31..tag36   2,45..38,95 y 62,65  7,3x7,3 (imagem)
+     expansion2    49,90  66,30   3,65  3,65 (imagem; z acima do vp)
+     tag41..tag45   2,45..31,65 y 69,95  7,3x7,3 (imagem)
+     vp            38,95  69,95  14,6  14,6  (imagem)
+     expansion1    49,90  69,95   3,65  3,65 (imagem; z acima do vp)
+     context        2,45  77,25  36,5   7,3  (texto pequeno)
+     id           (canto inf. direito em 53,55/84,55) (texto mono, fundo cinza)
+
+   Os dados vêm de cartas.csv. Para atualizar depois de
+   editar a planilha, rode:  python gerar_cartas.py  (regera dados.js)
+   Para testar só algumas cartas: cartas.html?only=008,035,T01
+   ===================================================================== */
+
+:root {
+  --margem: 2.45mm;   /* distância da borda externa até a borda interna */
+  --slot: 7.3mm;      /* lado de uma célula de tag/ícone */
+  --util: 51.1mm;     /* largura útil dentro da borda interna */
+}
+
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+body {
+  margin: 0;
+  background: #565c63;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+}
+
+@media screen {
+  body { zoom: 1.5; }
+}
+
+.board {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6mm;
+  justify-content: center;
+  padding: 10mm;
+}
+
+/* ------------------------------------------------------------------ */
+/* Carta                                                               */
+/* ------------------------------------------------------------------ */
+.card {
+  position: relative;
+  width: 56mm;
+  height: 87mm;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+}
+
+.borda-externa {
+  position: absolute;
+  left: 0; top: 0;
+  width: 56mm; height: 87mm;
+  box-sizing: border-box;
+  border: 0.4mm solid #14161a;
+  border-radius: 2.4mm;
+  z-index: 1;
+}
+
+.borda-interna {
+  position: absolute;
+  left: var(--margem); top: var(--margem);
+  width: var(--util); height: 82.1mm;
+  box-sizing: border-box;
+  border: 0.22mm solid #3a3d42;
+  border-radius: 1.6mm;
+  z-index: 1;
+  pointer-events: none;
+}
+
+@media print {
+  body { background: #fff; }
+  .board { gap: 4mm; padding: 6mm; }
+}
+
+@page {
+  size: A4 portrait;
+  margin: 5mm;
+}
+
+/* ------------------------------------------------------------------ */
+/* Faixa superior: custo + requisites + tags                           */
+/* ------------------------------------------------------------------ */
+.requisites {
+  position: absolute;
+  left: 9.75mm; top: var(--margem);
+  width: 21.9mm; height: var(--slot);
+  box-sizing: border-box;
+  border-radius: 1.1mm;
+  border: 0.18mm solid #8a6d12;
+  background: linear-gradient(180deg, #ffe894 0%, #eec04c 45%, #c9962a 100%);
+  z-index: 6;            /* abaixo das tags (z 8) */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5mm;
+  overflow: hidden;
+  color: #4c3704;
+  font-size: calc(3.2mm * var(--esc, 1));   /* escala ajustada em JS */
+}
+
+.requisites .rq-txt {
+  font-size: inherit;
+  line-height: 1;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.requisites img {
+  height: calc(6.4mm * var(--esc, 1));
+  width: calc(6.4mm * var(--esc, 1));
+  object-fit: contain;
+  display: block;
+  flex: 0 0 auto;
+}
+
+.slot-custo {
+  position: absolute;
+  left: var(--margem); top: var(--margem);
+  width: var(--slot); height: var(--slot);
+  z-index: 8;
+}
+.slot-custo img {
+  width: 100%; height: 100%;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 0.15mm 0.15mm rgba(0,0,0,.55));
+}
+.slot-custo .custo-num {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3.4mm;
+  font-weight: 800;
+  color: #4c2e00;
+  text-shadow: 0 0.1mm 0.1mm rgba(255,255,255,.55);
+}
+
+.slot-img {
+  position: absolute;
+  width: var(--slot); height: var(--slot);
+  z-index: 8;
+}
+.slot-img img {
+  width: 100%; height: 100%;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 0.15mm 0.15mm rgba(0,0,0,.5));
+}
+
+/* ------------------------------------------------------------------ */
+/* Linhas de efeito (tag21..27, tag31..36, tag41..45)                   */
+/* Cada célula tem no mínimo 7,3 mm, mas o conteúdo cresce para a       */
+/* direita e empurra as células seguintes — sem espremer.               */
+/* ------------------------------------------------------------------ */
+.efeito-linha {
+  position: absolute;
+  left: var(--margem);
+  height: var(--slot);
+  display: flex;
+  align-items: center;
+  z-index: 5;
+}
+.efeito-vazio {
+  flex: 0 0 auto;
+  width: var(--slot);
+}
+.efeito-cel {
+  display: flex;
+  align-items: center;
+  gap: 0.5mm;
+  min-width: var(--slot);
+  flex: 0 0 auto;
+  box-sizing: border-box;
+}
+.efeito-cel img {
+  width: 7.2mm; height: 7.2mm;
+  object-fit: contain;
+  display: block;
+  flex: 0 0 auto;
+  filter: drop-shadow(0 0.15mm 0.15mm rgba(0,0,0,.5));
+}
+/* célula só com texto (sem ícone): conteúdo centralizado no mínimo 7,3 mm */
+.efeito-cel.so-txt { justify-content: center; }
+.efeito-cel .ef-txt {
+  font-size: 3.6mm;
+  font-weight: 800;
+  line-height: 1;
+  color: #17191c;
+  white-space: nowrap;
+}
+.efeito-cel .ef-mais  { color: #2e7d1e; }
+.efeito-cel .ef-menos { color: #c0392b; }
+
+/* Marcador "any-": ícone com um círculo translúcido por cima,
+   gradiente amarelo -> vermelho, diâmetro 7,3 mm nas linhas de efeito. */
+.any-caixa {
+  position: relative;
+  display: block;
+  flex: 0 0 auto;
+}
+.any-circ {
+  position: absolute;
+  inset: -0.05mm;                       /* 7,2 + 0,1 = 7,3 mm de diâmetro */
+  border-radius: 50%;
+  box-sizing: border-box;
+  background: linear-gradient(180deg, #d92b12 0%, #e8791f 55%, #f2b52a 100%);
+  /* recorta o centro: sobra só a circunferência (anel de ~0,5 mm) */
+  -webkit-mask: radial-gradient(farthest-side,
+    #0000 calc(100% - 0.5mm), #000 calc(100% - 0.45mm));
+  mask: radial-gradient(farthest-side,
+    #0000 calc(100% - 0.5mm), #000 calc(100% - 0.45mm));
+  pointer-events: none;
+}
+
+/* ------------------------------------------------------------------ */
+/* Texto (coluna "texto"): parágrafo as-is que ocupa o espaço livre    */
+/* das linhas de efeito como água — começa na primeira célula livre    */
+/* em ordem de leitura e escorre para as linhas de baixo, sem nunca    */
+/* sobrepor as células ocupadas.                                       */
+/* ------------------------------------------------------------------ */
+.card-texto {
+  position: absolute;
+  height: var(--slot);
+  box-sizing: border-box;
+  overflow: hidden;
+  z-index: 5;
+  padding: 0.1mm 0.4mm;
+  font-size: 3.2mm;
+  line-height: 1.1;
+  color: #1d1f22;
+  text-align: left;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  overflow-wrap: break-word;
+}
+.sonda-mm {
+  position: absolute;
+  width: 10mm;
+  height: 0;
+  visibility: hidden;
+}
+
+/* ------------------------------------------------------------------ */
+/* Título                                                              */
+/* ------------------------------------------------------------------ */
+.title {
+  position: absolute;
+  left: var(--margem); top: 9.75mm;
+  width: var(--util); height: var(--slot);
+  box-sizing: border-box;
+  border: 0.18mm solid rgba(0,0,0,.5);
+  border-radius: 1.1mm;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: #fff;
+  font-weight: 700;
+  font-size: 3.2mm;
+  line-height: 1.05;
+  text-align: center;
+  text-shadow: 0 0.2mm 0.25mm rgba(0,0,0,.65);
+  padding: 0 0.6mm;
+}
+.grad-green {
+  background: linear-gradient(180deg, #a8d27a 0%, #5d962f 48%, #39701f 100%);
+}
+.grad-blue {
+  background: linear-gradient(180deg, #8ec5e6 0%, #3d85b3 48%, #23618c 100%);
+}
+.grad-red {
+  background: linear-gradient(180deg, #e69a9a 0%, #b03c3c 48%, #7e1f1f 100%);
+}
+
+/* ------------------------------------------------------------------ */
+/* Imagem principal                                                    */
+/* ------------------------------------------------------------------ */
+/* imagem principal: sem fundo — a área fica transparente quando a carta
+   ainda não tem banner em imgs/banner/                                 */
+.image {
+  position: absolute;
+  left: var(--margem); top: 17.05mm;
+  width: var(--util); height: 38.3mm;
+  z-index: 2;
+  overflow: hidden;
+}
+.image img {
+  width: 100%; height: 100%;
+  object-fit: contain;          /* mantém a proporção, como no ODG */
+  object-position: center top;
+  display: block;
+}
+
+/* ------------------------------------------------------------------ */
+/* VP + expansões                                                      */
+/* ------------------------------------------------------------------ */
+.vp {
+  position: absolute;
+  left: 38.95mm; top: 69.95mm;
+  width: 14.6mm; height: 14.6mm;
+  z-index: 4;
+}
+.vp img.vp-marcador {
+  position: absolute;
+  inset: 0;
+  width: 100%; height: 100%;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 0.2mm 0.3mm rgba(0,0,0,.55));
+}
+.vp .vp-linha {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4mm;
+  padding: 1mm;
+  box-sizing: border-box;
+}
+.vp .vp-num {
+  font-size: 5.2mm;
+  font-weight: 800;
+  color: #000;
+  -webkit-text-stroke: 0.5mm #d9a324;   /* borda dourada */
+  paint-order: stroke fill;
+  line-height: 1;
+}
+/* número menor quando divide a linha com ícones */
+.vp .vp-linha.multi .vp-num {
+  font-size: 4.2mm;
+}
+.vp .vp-linha .sep,
+.vp .vp-linha .txt {
+  font-size: 2.8mm;
+  font-weight: 800;
+  color: #000;
+  -webkit-text-stroke: 0.16mm #d9a324;
+  paint-order: stroke fill;
+  line-height: 1;
+}
+.vp .vp-linha img {
+  width: 5.4mm; height: 5.4mm;
+  object-fit: contain;
+  filter: drop-shadow(0 0.15mm 0.15mm rgba(0,0,0,.5));
+  flex: 0 0 auto;
+}
+
+.expansi {
+  position: absolute;
+  width: 3.65mm; height: 3.65mm;
+  z-index: 7;   /* acima do vp */
+}
+.expansi img {
+  width: 100%; height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 0.15mm 0.15mm rgba(0,0,0,.65));
+}
+
+/* ------------------------------------------------------------------ */
+/* Contexto e id                                                       */
+/* ------------------------------------------------------------------ */
+.context {
+  position: absolute;
+  left: var(--margem); top: 77.25mm;
+  width: 36.5mm; height: var(--slot);
+  box-sizing: border-box;
+  z-index: 5;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 0.5mm;
+  font-size: calc(2.5mm * var(--esc, 1));
+  line-height: 1.15;
+  color: #1d1f22;
+}
+.context img {
+  height: calc(4mm * var(--esc, 1));
+  width: calc(4mm * var(--esc, 1));
+  object-fit: contain;
+  display: block;
+  flex: 0 0 auto;
+}
+
+.id {
+  position: absolute;
+  right: var(--margem);   /* ancora pelo canto inferior direito: 53,55 / 84,55 */
+  bottom: var(--margem);
+  z-index: 9;      /* acima do vp */
+  background: #b8babc;
+  color: #17191c;
+  font-family: ui-monospace, Consolas, "Courier New", monospace;
+  font-size: 2.2mm;
+  line-height: 1;
+  letter-spacing: 0.1mm;
+  padding: 0.55mm 0.7mm;
+  border-radius: 0.5mm;
+  font-weight: 600;
+}

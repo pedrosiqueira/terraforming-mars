@@ -1,80 +1,82 @@
-"""Gera/atualiza o bloco de dados embutido em cartas.html.
+"""Gera dados.js, o arquivo de dados usado por cartas.html.
 
-Lê cartas.csv (separado por tabulações) e lista a pasta imgs/,
-depois reescreve os trechos marcados em cartas.html:
+Lê cartas.csv (separado por tabulações) e lista a pasta imgs/, depois
+escreve dados.js definindo duas constantes globais:
 
-    const IMGS   = /* @IMGS@ */   {...};
-    const CARTAS = /* @CARTAS@ */ [...];
+    const IMGS   = {nome: "imgs/nome.png", ...};
+    const CARTAS = [{id: "001", title: "...", ...}, ...];
 
-Todo o resto do arquivo permanece intocado.
+Os cabeçalhos do CSV são normalizados para minúsculas (Tag21 -> tag21) e
+todas as colunas são carregadas; quem decide o que usar é o cartas.js.
 """
 
 import csv
 import json
-import re
 from pathlib import Path
 
 PASTA = Path(__file__).resolve().parent
 CSV = PASTA / "cartas.csv"
-HTML = PASTA / "cartas.html"
 IMG_DIR = PASTA / "imgs"
+SAIDA = PASTA / "dados.js"
 
-# Colunas do CSV -> campos usados pelo cartas.html (os extras também são
-# carregados; o nome é normalizado para minúsculas, ex.: Tag21 -> tag21)
-COLUNAS = [
-    "id", "title", "cost", "type", "expansion", "vp",
-    "tag17", "tag16", "tag15", "requisites", "tag12", "tag13", "tag14",
-    "tag21", "tag31", "tag41",
-]
+EXTENSOES_IMAGEM = {".png", ".svg"}
+
 
 def ler_cartas():
     with CSV.open("r", encoding="utf-8-sig", newline="") as arquivo:
         leitor = csv.DictReader(arquivo, delimiter="\t")
-        # normaliza os cabeçalhos (Id -> id, Title -> title, ...)
+        # campo normalizado -> cabeçalho original (Id -> id, Title -> title, ...)
         cabecalhos = {
             (nome or "").strip().lower(): nome
             for nome in (leitor.fieldnames or [])
         }
         cartas = []
         for linha in leitor:
-            carta = {}
-            for campo, original in cabecalhos.items():
-                valor = (linha.get(original) or "").strip()
-                if campo == "cost":
-                    valor = valor.lstrip("*")  # custos podem vir com "*"
-                carta[campo] = valor
+            carta = {
+                campo: (linha.get(original) or "").strip()
+                for campo, original in cabecalhos.items()
+            }
+            carta["cost"] = carta.get("cost", "").lstrip("*")  # custos podem vir com "*"
             cartas.append(carta)
     return cartas
 
+
 def ler_imagens():
     """Mapa nome -> caminho relativo, a partir da pasta imgs/."""
-    imagens = {}
-    for arquivo in sorted(IMG_DIR.iterdir()):
-        if arquivo.suffix.lower() not in (".png", ".svg"):
-            continue
-        imagens[arquivo.stem] = "imgs/" + arquivo.name
-    return imagens
+    return {
+        arquivo.stem: f"imgs/{arquivo.name}"
+        for arquivo in sorted(IMG_DIR.iterdir())
+        if arquivo.suffix.lower() in EXTENSOES_IMAGEM
+    }
 
-def substituir(html, marcador, valor_json):
-    # o ';' terminador precisa estar no fim da linha (fora de qualquer string)
-    padrao = re.compile(
-        r"(/\* " + re.escape(marcador) + r" \*/)(.*?)(;[ \t]*$)",
-        re.DOTALL | re.MULTILINE,
-    )
-    if not padrao.search(html):
-        raise ValueError(f"Marcador '{marcador}' não encontrado em cartas.html")
-    return padrao.sub(lambda m: m.group(1) + valor_json + m.group(3), html, count=1)
+
+def js_objeto(nome, dicionario):
+    linhas = [
+        f"  {json.dumps(chave, ensure_ascii=False)}: {json.dumps(valor, ensure_ascii=False)},"
+        for chave, valor in dicionario.items()
+    ]
+    return f"const {nome} = {{\n" + "\n".join(linhas) + "\n};\n"
+
+
+def js_lista(nome, itens):
+    linhas = [f"  {json.dumps(item, ensure_ascii=False)}," for item in itens]
+    return f"const {nome} = [\n" + "\n".join(linhas) + "\n];\n"
+
 
 def main():
     cartas = ler_cartas()
     imagens = ler_imagens()
     print(f"CSV: {len(cartas)} linhas; imgs/: {len(imagens)} imagens")
 
-    html = HTML.read_text(encoding="utf-8")
-    html = substituir(html, "@IMGS@", json.dumps(imagens, ensure_ascii=False))
-    html = substituir(html, "@CARTAS@", json.dumps(cartas, ensure_ascii=False))
-    HTML.write_text(html, encoding="utf-8")
-    print(f"Atualizado: {HTML.name}")
+    conteudo = (
+        "// Gerado por gerar_cartas.py a partir de cartas.csv e imgs/. Não edite à mão.\n\n"
+        + js_objeto("IMGS", imagens)
+        + "\n"
+        + js_lista("CARTAS", cartas)
+    )
+    SAIDA.write_text(conteudo, encoding="utf-8")
+    print(f"Atualizado: {SAIDA.name}")
+
 
 if __name__ == "__main__":
     main()
