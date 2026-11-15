@@ -230,26 +230,33 @@ body {
 }
 
 /* ------------------------------------------------------------------ */
-/* Texto (coluna "texto"): parágrafo as-is que ocupa o espaço livre    */
-/* das linhas de efeito como água — começa na primeira célula livre    */
-/* em ordem de leitura e escorre para as linhas de baixo, sem nunca    */
-/* sobrepor as células ocupadas.                                       */
+/* Texto (coluna "text"): um único parágrafo sobre as 3 linhas de      */
+/* efeito. Blocos .txt-reserva (float, invisíveis) ocupam as áreas das */
+/* células, do selo e do VP; o texto escorre em volta sem sobrepô-las. */
 /* ------------------------------------------------------------------ */
 .card-texto {
   position: absolute;
-  height: var(--slot);
   box-sizing: border-box;
   overflow: hidden;
   z-index: 5;
-  padding: 0.1mm 0.4mm;
+  padding: 0 0.4mm;
   font-size: 3.2mm;
-  line-height: 1.1;
+  line-height: calc(var(--slot) / 2);   /* 2 linhas de texto por linha de efeito */
   color: #1d1f22;
   text-align: left;
   hyphens: auto;
   -webkit-hyphens: auto;
-  overflow-wrap: break-word;
+  overflow-wrap: anywhere;
 }
+.txt-reserva {
+  height: var(--slot);
+  /* ignora 0,15 mm no topo e na base de cada linha: uma linha de texto que
+     encosta na fronteira entre duas linhas de efeito não é afetada pela
+     vizinha por erro de arredondamento */
+  shape-outside: inset(0.15mm 0);
+}
+.txt-esq { float: left;  clear: left; }
+.txt-dir { float: right; clear: right; }
 .sonda-mm {
   position: absolute;
   width: 10mm;

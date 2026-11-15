@@ -201,24 +201,32 @@ function renderVP(cfg, pai) {
 }
 
 /* ---------------------------------------------------------------------------
-   Texto (coluna "text"): parágrafo as-is que ocupa o espaço livre das linhas
-   de efeito como água — começa logo depois do conteúdo ocupado de cada linha
-   e escorre para as linhas de baixo, sem nunca sobrepor ícones.
+   Texto (coluna "text"): um único parágrafo que ocupa o espaço livre das
+   linhas de efeito como água. Um contêiner cobre as três linhas e, dentro
+   dele, blocos "float" invisíveis reservam as áreas ocupadas (células de
+   efeito, selo de expansão, VP); o navegador faz o texto escorrer em volta,
+   sem nunca sobrepor os ícones.
 --------------------------------------------------------------------------- */
+const X_FIM = 51.1 + 2.45;                 /* borda direita útil */
+const Y_TEXTO = LINHAS[0].y;
+const ALTURA_TEXTO = 21.9;                 /* 3 linhas de 7,3 mm */
+const PAD_TEXTO = 0.4;                     /* recuo lateral do texto */
+const FOLGA_CONTEUDO = 0.2;                /* espaço depois do conteúdo ocupado */
 
-/* Uma fatia por linha de efeito: do fim do conteúdo ocupado até a borda
-   direita útil. Só entram fatias com pelo menos uma célula de largura. */
-function calcularFatias(cfg, card, celDom) {
+/* Para cada linha de efeito: largura (mm) a reservar à esquerda e à direita,
+   medidas a partir da borda útil do contêiner de texto. */
+function calcularReservas(cfg, card, celDom) {
   /* escala real px/mm (zoom da tela não afeta a proporção) */
   const sonda = el("div", "sonda-mm", card);
   const pxmm = sonda.offsetWidth / 10 || MM_PX;
   sonda.remove();
 
   const exp = (cfg.expansion || "").trim();
-  const fatias = [];
-  for (const linha of LINHAS) {
+  const larguraTexto = X_FIM - X_INICIO - 2 * PAD_TEXTO;
+  return LINHAS.map(linha => {
     let direita = X_INICIO + linha.largura;
     if (linha.seloAlto && SELOS[exp] === Y_SELO_ALTO) direita = X_SELO;
+    const dir = X_FIM - direita;
 
     let fimConteudo = X_INICIO;
     let temOcupado = false;
@@ -228,50 +236,40 @@ function calcularFatias(cfg, card, celDom) {
       temOcupado = true;
       fimConteudo = Math.max(fimConteudo, info.x + info.el.offsetWidth / pxmm);
     }
+    if (!temOcupado) return { esq: 0, dir };
 
-    if (!temOcupado) {
-      fatias.push({ x: X_INICIO, y: linha.y, w: direita - X_INICIO });
-      continue;
-    }
-    const x0 = fimConteudo + 0.2;                /* folga depois do conteúdo */
-    if (direita - x0 >= MIN_CELULA) fatias.push({ x: x0, y: linha.y, w: direita - x0 });
-  }
-  return fatias;
+    const x0 = fimConteudo + FOLGA_CONTEUDO;
+    /* sobrou menos que uma célula: a linha inteira fica reservada */
+    if (direita - x0 < MIN_CELULA) return { esq: larguraTexto, dir: 0 };
+    return { esq: x0 - X_INICIO, dir };
+  });
 }
 
-/* Distribui as palavras pelas fatias; devolve o que não coube. */
-function distribuirTexto(texto, fatias, card, tamFonte) {
-  let restante = texto;
-  for (const f of fatias) {
-    if (!restante) break;
-
-    const bloco = el("div", "card-texto", card);
-    posicionar(bloco, f.x, f.y, f.w);
-    bloco.style.fontSize = tamFonte + "mm";
-
-    const palavras = restante.split(/\s+/);
-    let cabem = palavras.length;
-    while (cabem > 0) {
-      bloco.textContent = palavras.slice(0, cabem).join(" ");
-      if (bloco.scrollHeight <= bloco.clientHeight + 0.5) break;
-      cabem--;
-    }
-    if (cabem <= 0) { bloco.textContent = ""; break; }
-    restante = palavras.slice(cabem).join(" ");
-  }
-  return restante;
+/* Bloco invisível de uma linha (7,3 mm de altura) que o texto contorna. */
+function reservar(bloco, lado, largura) {
+  const r = el("div", "txt-reserva txt-" + lado, bloco);
+  r.style.width = largura + "mm";
+  r.setAttribute("aria-hidden", "true");
 }
 
 function renderTexto(cfg, card, celDom) {
   const texto = (cfg.text || "").trim();
   if (!texto) return;
 
-  const fatias = calcularFatias(cfg, card, celDom);
+  const bloco = el("div", "card-texto", card);
+  posicionar(bloco, X_INICIO, Y_TEXTO, X_FIM - X_INICIO);
+  bloco.style.height = ALTURA_TEXTO + "mm";
+
+  for (const r of calcularReservas(cfg, card, celDom)) {
+    reservar(bloco, "esq", r.esq);
+    reservar(bloco, "dir", r.dir);
+  }
+  el("span", "", bloco).textContent = texto;
 
   /* se não couber, tenta de novo com fonte menor */
   for (let tam = 3.2; tam >= 2.3; tam -= 0.3) {
-    for (const b of card.querySelectorAll(".card-texto")) b.remove();
-    if (!distribuirTexto(texto, fatias, card, tam)) break;
+    bloco.style.fontSize = tam + "mm";
+    if (bloco.scrollHeight <= bloco.clientHeight + 0.5) break;
   }
 }
 
