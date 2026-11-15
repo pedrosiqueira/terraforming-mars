@@ -1,402 +1,269 @@
-id	title	cost	type	expansion	vp	tag17	tag16	tag15	requisites	tag12	tag13	tag14	texto	tag21	tag22	tag31	tag32	tag41	tag42
-001	Campo de Treinamento de Colonizadores	8	type-automated	exp-standard	2	tag-building	tag-jovian		par-oxygen ≤ 5				Requer oxigênio máximo 5%.						
-002	Consórcio de Mineração de Asteroides	13	type-automated	exp-corporate	1	tag-jovian			prod-titanium				Requer que tenhas produção de titânio. Diminui qualquer produção de titânio em 1 e aumenta a tua em 1.	-	prod-titanium	+	prod-titanium		
-003	Aquecimento de Poço Profundo	13	type-automated	exp-standard		tag-building	tag-power						Aumenta temperatura em 1. Aumenta tua produção de energia em 1.	par-temperature		prod-power			
-004	Semeação de Nuvens	11	type-automated	exp-standard					3 tile-ocean					-	prod-megacredit	-	prod-heat	+2	prod-plant
-005	Busca por Vida	3	type-activa	exp-standard	3/rec-science	tag-science			par-oxygen ≤ 6										
-006	Guilda dos Inventores	9	type-activa	exp-corporate		tag-science													
-007	Ferrovia Marciana	13	type-activa	exp-standard		tag-building													
-008	Capital	26	type-automated	exp-standard	*1/tile-ocean	tag-building	tag-city		4 tile-ocean						tile-city	-	prod-power	+5	prod-megacredit
-009	Asteroide	14	type-event	exp-standard		tag-event	tag-space							+	par-temperature	+2	rec-titanium	-3	rec-plant
-010	Cometa	21	type-event	exp-standard		tag-event	tag-space												
-011	Asteroide Grande	27	type-event	exp-standard		tag-event	tag-space												
-012	Importação de Água de Europa	25	type-activa	exp-standard	1/tag-jovian	tag-space	tag-jovian												
-013	Elevador Espacial	27	type-activa	exp-corporate	2	tag-building	tag-space												
-014	Centro de Desenvolvimento	11	type-activa	exp-corporate		tag-building	tag-science												
-015	Magnetizador Equatorial	11	type-activa	exp-standard		tag-building													
-016	Cratera Domada	24	type-automated	exp-standard	1	tag-building	tag-city		par-oxygen ≤ 7										
-017	Cidade de Noctis	18	type-automated	exp-standard		tag-building	tag-city												
-018	Metano de Titã	28	type-automated	exp-standard	2	tag-space	tag-jovian		2 par-oxygen										
-019	Hidrogênio Importado	16	type-event	exp-standard		tag-event	tag-space	tag-earth											
-020	Posto Avançado de Pesquisa	18	type-activa	exp-standard		tag-building	tag-city	tag-science											
-021	Porto Espacial de Fobos	25	type-automated	exp-standard	3	tag-city	tag-space												
-022	Pó Polar Negro	15	type-automated	exp-standard															
-023	Algas Árticas	12	type-activa	exp-standard		tag-plant			par-temperature ≤ -12										
-024	Predadores	14	type-activa	exp-standard	1/rec-animal	tag-animal			11 par-oxygen										
-025	Estação Espacial	10	type-activa	exp-corporate	1	tag-space													
-026	Parque Nacional Eos Chasma	16	type-automated	exp-standard	1	tag-building	tag-plant		-12 par-temperature										
-027	Nave Colônia Interestelar	24	type-event	exp-corporate	4	tag-event	tag-space	tag-earth	5 tag-science										
-028	Frota de Segurança	12	type-activa	exp-corporate	1/rec-floater	tag-space													
-029	Cidade em Cúpula	16	type-automated	exp-standard		tag-building	tag-city		par-oxygen ≤ 9										
-030	Feixe Lunar	13	type-automated	exp-standard		tag-power	tag-earth												
-031	Freio Aerodinâmico Ótimo	7	type-activa	exp-standard		tag-space													
-032	Cidade Subterrânea	18	type-automated	exp-standard		tag-building	tag-city												
-033	Comedores de Regolito	13	type-activa	exp-standard		tag-microbe	tag-science												
-034	Bactérias Produtoras de GEE	8	type-activa	exp-standard		tag-microbe	tag-science		4 par-oxygen										
-035	Formigas	9	type-activa	exp-standard	½ rec-microbe	tag-microbe			4 par-oxygen										
-036	Liberação de Gases Inertes	14	type-event	exp-standard		tag-event													
-037	Asteroide Rico em Nitrogênio	31	type-event	exp-standard		tag-event	tag-space												
-038	Construção de Rovers	8	type-activa	exp-standard	1	tag-building													
-039	Colisão de Deimos	31	type-event	exp-standard		tag-event	tag-space												
-040	Mineração de Asteroides	30	type-automated	exp-standard	2	tag-space	tag-jovian												
-041	Fábrica de Alimentos	12	type-automated	exp-standard	1	tag-building													
-042	Arqueabactérias	6	type-automated	exp-standard		tag-microbe			par-temperature ≤ -18										
-043	Processamento de Carbonatos	6	type-automated	exp-standard		tag-building													
-044	Reserva Natural	9	type-automated	exp-standard	1	tag-building	tag-science		par-oxygen ≤ 4										
-045	Energia Nuclear	10	type-automated	exp-standard		tag-building	tag-power												
-046	Colheita de Raios	8	type-automated	exp-corporate	1	tag-power			3 tag-science										
-047	Algas	10	type-automated	exp-standard		tag-plant			5 tile-ocean										
-048	Líquen Adaptado	9	type-automated	exp-standard		tag-plant													
-049	Tardígrados	4	type-activa	exp-corporate	¼ rec-microbe	tag-microbe													
-050	Vírus	1	type-event	exp-corporate		tag-event	tag-microbe												
-051	Resort Miranda	12	type-automated	exp-corporate	1	tag-space	tag-jovian												
-052	Peixes	9	type-activa	exp-standard	1/rec-animal	tag-animal			+2 par-temperature										
-053	Lago Marineris	18	type-automated	exp-standard	2				0 par-temperature										
-054	Animais Pequenos	6	type-activa	exp-standard	½ rec-animal	tag-animal			6 par-oxygen										
-055	Agricultura de Algas Marinhas	17	type-automated	exp-standard	1	tag-plant			6 tile-ocean										
-056	Mina	4	type-automated	exp-corporate		tag-building													
-057	Estaleiro de Vesta	15	type-automated	exp-corporate	1	tag-space	tag-jovian												
-058	Feixe de um Asteroide de Tório	32	type-automated	exp-standard	1	tag-space	tag-power	tag-jovian	tag-jovian										
-059	Mangue	12	type-automated	exp-standard	1	tag-plant			+4 par-temperature										
-060	Árvores	13	type-automated	exp-standard	1	tag-plant			-4 par-temperature										
-061	Consórcio do Grande Escarpamento	6	type-automated	exp-corporate					prod-steel										
-062	Depósito de Minério	5	type-event	exp-corporate		tag-event													
-063	Expedição de Mineração	12	type-event	exp-standard		tag-event													
-064	Área de Mineração	4	type-automated	exp-corporate		tag-building													
-065	Indústria de Construção	6	type-automated	exp-corporate		tag-building													
-066	Reivindicação de Área	1	type-event	exp-corporate		tag-event													
-067	Direitos de Mineração	9	type-automated	exp-standard		tag-building													
-068	Patrocinadores	6	type-automated	exp-corporate		tag-earth													
-069	Catapulta Elétrica	17	type-activa	exp-corporate	1	tag-building			par-oxygen ≤ 8										
-070	Catapulta Terrestre	23	type-activa	exp-corporate	2	tag-earth													
-071	Ligas Avançadas	9	type-activa	exp-corporate		tag-science													
-072	Aves	10	type-activa	exp-standard	1/rec-animal	tag-animal			13 par-oxygen										
-073	Universidade de Marte	8	type-activa	exp-corporate	1	tag-building	tag-science												
-074	Realçadores Virais	9	type-activa	exp-corporate		tag-microbe	tag-science												
-075	Reboque de Cometa	23	type-event	exp-standard		tag-event	tag-space												
-076	Espelhos Espaciais	3	type-activa	exp-standard		tag-space	tag-power												
-077	Energia do Vento Solar	11	type-automated	exp-standard		tag-space	tag-power	tag-science											
-078	Asteroide de Gelo	23	type-event	exp-standard		tag-event	tag-space												
-079	Extrator Quântico	13	type-activa	exp-corporate		tag-power	tag-science		4 tag-science										
-080	Asteroide de Gelo Gigante	36	type-event	exp-standard		tag-event	tag-space												
-081	Colônia de Ganímedes	20	type-automated	exp-standard	1/tag-jovian	tag-city	tag-space	tag-jovian											
-082	Minas Penais de Calisto	24	type-automated	exp-corporate	2	tag-space	tag-jovian												
-083	Espelho Espacial Gigante	17	type-automated	exp-standard		tag-space	tag-power												
-084	Sonda Trans-Netuno	6	type-automated	exp-corporate	1	tag-space	tag-science												
-085	Distrito Comercial	16	type-automated	exp-corporate	1/tile-city	tag-building													
-086	Força de Trabalho Robótica	9	type-automated	exp-corporate		tag-science													
-087	Gramíneas	11	type-automated	exp-standard		tag-plant			-16 par-temperature										
-088	Urze	6	type-automated	exp-standard		tag-plant			-14 par-temperature										
-089	Energia de Peróxido	7	type-automated	exp-standard		tag-building	tag-power												
-090	Pesquisa	11	type-automated	exp-corporate	1	tag-science													
-091	Reparo Genético	12	type-automated	exp-corporate	2	tag-science			3 tag-science										
-092	Indústrias de Mineração de Io	41	type-automated	exp-corporate	1/tag-jovian	tag-space	tag-jovian												
-093	Arbustos	10	type-automated	exp-standard		tag-plant			-10 par-temperature										
-094	Conversor de Massa	8	type-activa	exp-corporate		tag-power	tag-science		5 tag-science										
-095	Complexo de Física	12	type-activa	exp-corporate	2/rec-science	tag-building	tag-science												
-096	Estufas	6	type-automated	exp-standard		tag-building	tag-plant												
-097	Zona Nuclear	10	type-automated	exp-standard	-2	tag-earth													
-098	Resort Tropical	13	type-automated	exp-corporate	2	tag-building													
-099	Estação de Pedágio	12	type-automated	exp-corporate		tag-space													
-100	Geradores a Combustível	1	type-automated	exp-standard		tag-building	tag-power												
-101	Siderúrgica de Ferro	11	type-activa	exp-standard		tag-building													
-102	Rede Elétrica	18	type-automated	exp-standard		tag-power													
-103	Siderúrgica de Aço	15	type-activa	exp-standard		tag-building													
-104	Processadora de Minério	13	type-activa	exp-standard		tag-building													
-105	Escritório da Terra	1	type-activa	exp-corporate		tag-earth													
-106	Empresa adquirida	10	type-automated	exp-corporate		tag-earth													
-107	Arquivos de Mídia	8	type-automated	exp-corporate		tag-earth													
-108	Cidade Aberta	23	type-automated	exp-standard	1	tag-building	tag-city		12 par-oxygen										
-109	Grupo de Mídia	6	type-activa	exp-corporate		tag-earth													
-110	Rede de Negócios	4	type-activa	exp-corporate		tag-earth													
-111	Contatos de Negócios	7	type-event	exp-corporate		tag-event	tag-earth												
-112	Comitê Subornado	7	type-event	exp-corporate	-2	tag-event	tag-earth												
-113	Energia Solar	11	type-automated	exp-standard	1	tag-building	tag-power												
-114	Filtros de Respiração	11	type-automated	exp-standard	2	tag-science			7 par-oxygen										
-115	Fotossíntese Artificial	12	type-automated	exp-standard		tag-science													
-116	Lago Artificial	15	type-automated	exp-standard	1	tag-building			-6 par-temperature										
-117	Energia Geotérmica	11	type-automated	exp-standard		tag-building	tag-power												
-118	Agricultura	16	type-automated	exp-standard	2	tag-plant			+4 par-temperature										
-119	Selos Antipoeira	2	type-automated	exp-standard	1				tile-ocean ≤ 3										
-120	Área Urbanizada	10	type-automated	exp-standard		tag-building	tag-city												
-121	Sabotagem	1	type-event	exp-corporate		tag-event													
-122	Musgo	4	type-automated	exp-standard		tag-plant			3 tile-ocean										
-123	Centro Industrial	4	type-activa	exp-corporate		tag-building													
-124	Assaltantes Contratados	1	type-event	exp-corporate		tag-event													
-125	Hackers	3	type-automated	exp-corporate	-1														
-126	Fábricas de GEE	11	type-automated	exp-standard		tag-building													
-127	Reservatório Subterrâneo	11	type-event	exp-standard		tag-event													
-128	Zona Ecológica	12	type-activa	exp-standard	½ rec-animal	tag-plant	tag-animal		tile-greenery										
-129	Zepelins	13	type-automated	exp-standard	1				5 par-oxygen										
-130	Vermes	8	type-automated	exp-standard		tag-microbe			4 par-oxygen										
-131	Decompositores	5	type-activa	exp-standard	⅓ rec-microbe	tag-microbe			3 par-oxygen										
-132	Energia de Fusão	14	type-automated	exp-standard		tag-building	tag-power	tag-science	2 Pw										
-133	Fungo Simbiótico	4	type-activa	exp-standard		tag-microbe			-14 par-temperature										
-134	Fungo de Frio Extremo	13	type-activa	exp-standard		tag-microbe			par-temperature ≤ -10										
-135	Ecossistemas Avançados	11	type-automated	exp-standard	3	tag-plant	tag-microbe	tag-animal		tag-animal	tag-microbe	tag-plant							
-136	Grande Represa	12	type-automated	exp-standard	1	tag-building	tag-power		4 tile-ocean										
-137	Cartel	8	type-automated	exp-corporate		tag-earth													
-138	Mina a Céu Aberto	25	type-automated	exp-standard		tag-building													
-139	Energia das Ondas	8	type-automated	exp-standard	1	tag-power			3 tile-ocean										
-140	Fluxos de Lava	18	type-event	exp-standard		tag-event													
-141	Usina Elétrica	4	type-automated	exp-standard		tag-building	tag-power												
-142	Área de Mohole	20	type-automated	exp-standard		tag-building													
-143	Grande Comboio	36	type-event	exp-standard	2	tag-event	tag-space	tag-earth											
-144	Mina de Titânio	7	type-automated	exp-corporate		tag-building													
-145	Energia de Estresse Tectônico	18	type-automated	exp-standard	1	tag-building	tag-power		2 tag-science										
-146	Musgo Nitrofílico	8	type-automated	exp-standard		tag-plant			3 tile-ocean										
-147	Herbívoros	12	type-activa	exp-standard	½ rec-animal	tag-animal			8 par-oxygen										
-148	Insetos	9	type-automated	exp-standard		tag-microbe			6 par-oxygen										
-149	Projeto Favorito do CEO	1	type-event	exp-corporate		tag-event													
-150	Tecnologia Antigravidade	14	type-activa	exp-corporate	3	tag-science			7 tag-science										
-151	Empréstimo para Investimento	3	type-event	exp-corporate		tag-event	tag-earth												
-152	Isolamento Térmico	2	type-automated	exp-standard															
-153	Tecnologia de Adaptação	12	type-activa	exp-standard	1	tag-science													
-154	Contrato de Conservação	3	type-activa	exp-corporate					0 par-temperature										
-155	Microrganismos Criados	16	type-automated	exp-standard		tag-microbe	tag-science		par-temperature ≤ -14										
-156	Tecnologia Padrão	6	type-activa	exp-corporate		tag-science													
-157	Bactérias Redutoras de Nitrito	11	type-activa	exp-standard		tag-microbe													
-158	Micróbios Industriais	12	type-automated	exp-standard		tag-building	tag-microbe												
-159	Líquen	7	type-automated	exp-standard		tag-plant			-24 par-temperature										
-160	Consórcio de Distribuição de Energia	5	type-automated	exp-corporate		tag-power			2 Pw										
-161	Comboio de Europa	15	type-event	exp-standard		tag-event	tag-space												
-162	GEE Importados	7	type-event	exp-standard		tag-event	tag-space	tag-earth											
-163	Nitrogênio Importado	23	type-event	exp-standard		tag-event	tag-space	tag-earth											
-164	Micro-Moinhos	3	type-automated	exp-standard															
-165	Geradores de Campo Magnético	20	type-automated	exp-standard		tag-building													
-166	Ônibus Espaciais	10	type-activa	exp-standard	1	tag-space			5 par-oxygen										
-167	Importação de GEE Avançados	9	type-event	exp-standard		tag-event	tag-space	tag-earth											
-168	Moinhos de Vento	6	type-automated	exp-standard	1	tag-building	tag-power		7 par-oxygen										
-169	Agricultura de Tundra	16	type-automated	exp-standard	2	tag-plant			-6 par-temperature										
-170	Asteroide de Amônia com Freio Aerodinâmico	26	type-event	exp-standard		tag-event	tag-space												
-171	Domo de Campo Magnético	5	type-automated	exp-standard		tag-building													
-172	Animais de Estimação	10	type-activa	exp-standard	½ rec-animal	tag-earth	tag-animal												
-173	Habitats Protegidos	5	type-activa	exp-corporate															
-174	Vale Protegido	23	type-automated	exp-standard		tag-building	tag-plant												
-175	Satélites	10	type-automated	exp-corporate		tag-space													
-176	Agricultura de Noctis	10	type-automated	exp-standard	1	tag-building	tag-plant		-20 par-temperature										
-177	Usina de Eletrólise de Água	12	type-activa	exp-standard		tag-building			2 tile-ocean										
-178	Captadores de Calor	6	type-automated	exp-standard	-1	tag-building	tag-power												
-179	Fábrica de Solo	9	type-automated	exp-standard	1	tag-building													
-180	Fábrica de Combustível	6	type-automated	exp-corporate		tag-building													
-181	Derretimento da Calota de Gelo	5	type-event	exp-standard		tag-event			+2 par-temperature										
-182	Baluartes Corporativos	11	type-automated	exp-corporate	-2	tag-building	tag-city												
-183	Queima de Biomassa	4	type-automated	exp-standard	-1	tag-building	tag-power		6 par-oxygen										
-184	Gado	13	type-activa	exp-standard	1/rec-animal	tag-animal			9 par-oxygen										
-185	Conferência do Olimpo	10	type-activa	exp-corporate	1	tag-building	tag-earth	tag-science											
-186	Trajes Antirradiação	6	type-automated	exp-corporate	1				2 tile-city										
-187	Bombeio de aquífero	18	type-activa	exp-standard		tag-building													
-188	Inundação	7	type-event	exp-standard	-1	tag-event													
-189	Economia de Energia	15	type-automated	exp-standard		tag-power													
-190	Captura de Calor Local	1	type-event	exp-standard		tag-event													
-191	Extração de Permafrost	8	type-event	exp-standard		tag-event			-8 par-temperature										
-192	Concurso de Invenções	2	type-event	exp-corporate		tag-event	tag-science												
-193	Plantação	15	type-automated	exp-standard		tag-plant			2 tag-science										
-194	Infraestrutura de Energia	4	type-activa	exp-corporate		tag-building	tag-power												
-195	Trabalhadores Contratados	0	type-event	exp-corporate	-1	tag-event													
-196	Observatório Lagrange	9	type-automated	exp-corporate	1	tag-space	tag-science												
-197	Terraformação de Ganímedes	33	type-automated	exp-corporate	2	tag-space	tag-jovian												
-198	Ônibus de Imigrantes	31	type-automated	exp-standard	⅓ tile-city	tag-space	tag-earth												
-199	Área Restrita	11	type-activa	exp-corporate		tag-science													
-200	Cidade dos Imigrantes	13	type-activa	exp-standard		tag-building	tag-city												
-201	Extração de Energia	3	type-automated	exp-corporate	-1	tag-power													
-202	Detonações Subterrâneas	6	type-activa	exp-standard		tag-building													
-203	Soletta	35	type-automated	exp-standard		tag-space													
-204	Demonstração de Tecnologia	5	type-event	exp-corporate		tag-event	tag-space	tag-science											
-205	Fábrica Química	8	type-automated	exp-standard		tag-building													
-206	Design Especial	4	type-event	exp-standard		tag-event	tag-science												
-207	Laboratório de Ciência	13	type-automated	exp-corporate	1	tag-building	tag-science												
-208	Central de IA	21	type-activa	exp-corporate	1	tag-building	tag-science		3 tag-science										
-209	Asteroide Pequeno	10	type-event	exp-promo		tag-event	tag-space												
-210	Robôs Autorreplicantes	7	type-activa	exp-promo					2 tag-science										
-211	Algas da Neve	12	type-automated	exp-promo		tag-plant			2 tile-ocean										
-212	Pinguins	7	type-activa	exp-promo	1/rec-animal	tag-animal			8 tile-ocean										
-213	Cartógrafos Aéreos	11	type-activa	exp-venus	1	tag-venus													
-214	Torneio Aeroesportivo	7	type-event	exp-venus	1	tag-event			5 rec-floater										
-215	Expedição de Raspagem de Ar	13	type-event	exp-venus		tag-event	tag-venus												
-216	Laboratório de Planitia Atlanta	10	type-automated	exp-venus	2	tag-science	tag-venus		3 tag-science										
-217	Atmoscoop	22	type-automated	exp-venus	1	tag-space	tag-jovian		3 tag-science										
-218	Cometa para Vênus	11	type-event	exp-venus		tag-event	tag-space												
-219	Trajes Anticorrosivos	8	type-automated	exp-venus		tag-venus													
-220	Cidade Aurora	15	type-automated	exp-venus	3	tag-city	tag-space		4 tag-science										
-221	Exportação de Deutério	11	type-activa	exp-venus		tag-space	tag-power	tag-venus											
-222	Dirigíveis	11	type-activa	exp-venus		tag-venus													
-223	Balões Extratores	21	type-activa	exp-venus		tag-venus													
-224	Extremófilos	3	type-activa	exp-venus	⅓ rec-microbe	tag-microbe	tag-venus		2 tag-science										
-225	Módulos Habitacionais Flutuantes	5	type-activa	exp-venus	½ rec-floater	tag-venus			2 tag-science										
-226	Precipitação Forçada	8	type-activa	exp-venus		tag-venus													
-227	Biodomos de Freya	14	type-automated	exp-venus	2	tag-plant	tag-venus		10 par-venus										
-228	Importação de GEE de Vênus	23	type-event	exp-venus		tag-event	tag-space	tag-venus											
-229	Protetor Solar Gigante	27	type-automated	exp-venus		tag-space	tag-venus												
-230	Girópolis	20	type-automated	exp-venus		tag-building	tag-city												
-231	Hidrogênio para Vênus	11	type-event	exp-venus		tag-event	tag-space												
-232	Pesquisa de Enxofre de Io	17	type-automated	exp-venus	2	tag-jovian	tag-science												
-233	Mineração de Ishtar	5	type-automated	exp-venus		tag-venus			8 par-venus										
-234	Micro-Raspadores de Correntes de Jato	12	type-activa	exp-venus		tag-venus													
-235	Sombreamento Local	4	type-activa	exp-venus		tag-venus													
-236	Metrópole Lunar	21	type-automated	exp-venus	2	tag-city	tag-space	tag-earth											
-237	Alimentos de Luxo	8	type-automated	exp-venus	2					tag-venus	tag-jovian	tag-earth							
-238	Base Maxwell	18	type-activa	exp-venus	3	tag-city	tag-venus		12 par-venus										
-239	Cota de Mineração	5	type-automated	exp-venus		tag-building				tag-venus	tag-jovian	tag-earth							
-240	Fábrica Neutralizadora	7	type-automated	exp-venus		tag-venus			10 par-venus										
-241	Omnicourt	11	type-automated	exp-venus		tag-building				tag-venus	tag-jovian	tag-earth							
-242	Reflatores Orbitais	26	type-automated	exp-venus		tag-space	tag-venus												
-243	Impactos de Rotacionadores	6	type-activa	exp-venus		tag-space			par-venus ≤ 14										
-244	Apoio ao Planeta Irmão	7	type-automated	exp-venus		tag-earth	tag-venus			tag-venus	tag-earth								
-245	Rede Solar	7	type-automated	exp-venus	1					tag-venus	tag-jovian	tag-earth							
-246	Asteroide Gerador de Rotação	16	type-event	exp-venus		tag-event	tag-space		par-venus ≤ 10										
-247	Academias Patrocinadas	9	type-automated	exp-venus	1	tag-earth	tag-science												
-248	Estratópolis	22	type-activa	exp-venus	⅓ rec-floater	tag-city	tag-venus		2 tag-science										
-249	Aves Estratosféricas	12	type-activa	exp-venus	1/rec-animal	tag-animal	tag-venus		12 par-venus										
-250	Exportação de Enxofre	21	type-automated	exp-venus		tag-space	tag-venus												
-251	Bactérias Comedoras de Enxofre	6	type-activa	exp-venus		tag-microbe	tag-venus		6 par-venus										
-252	Contrato de Terraformação	8	type-automated	exp-venus		tag-earth			25 g-tr										
-253	Termófilos	9	type-activa	exp-venus		tag-microbe	tag-venus		6 par-venus										
-254	Água para Vênus	9	type-event	exp-venus		tag-event	tag-space												
-255	Governador de Vênus	4	type-automated	exp-venus		tag-venus				tag-venus	tag-venus								
-256	Magnetizador de Vênus	7	type-activa	exp-venus		tag-venus			10 par-venus										
-257	Solos Venesianos	20	type-automated	exp-venus		tag-plant	tag-venus												
-258	Estação de Passagem Venesiana	9	type-activa	exp-venus	1	tag-space	tag-venus												
-259	Animais Venesianos	15	type-activa	exp-venus	1/rec-animal	tag-animal	tag-science	tag-venus	18 par-venus										
-260	Insetos Venesianos	5	type-activa	exp-venus	½ rec-microbe	tag-microbe	tag-venus		12 par-venus										
-261	Plantas Venesianas	13	type-automated	exp-venus	1	tag-plant	tag-venus		16 par-venus										
-P36	Impressão de Casas	10	type-automated	exp-prelude	1	tag-building													
-P37	Assentamento em Tubo de Lava	15	type-automated	exp-prelude		tag-building	tag-city												
-P38	Investigação Marciana	9	type-event	exp-prelude	1	tag-science	tag-event		par-oxygen ≤ 4										
-P39	PSICRÓFILOS	2	type-activa	exp-prelude		tag-microbe			par-temperature ≤ -20										
-P40	COORDENAÇÃO DE PESQUISA	4	type-automated	exp-prelude		tag-wild													
-P41	MEMORIAL SF	7	type-automated	exp-prelude	1	tag-building													
-P42	Hotéis Espaciais	12	type-automated	exp-prelude		tag-space	tag-earth			tag-earth	tag-earth								
-C01	Jatos Comerciais	11	type-automated	exp-colonies	1				3 rec-floater										
-C02	Ataque Aéreo	0	type-event	exp-colonies		tag-event													
-C03	Coletores Atmosféricos	15	type-activa	exp-colonies															
-C04	Serviços Comunitários	13	type-automated	exp-colonies	1														
-C05	Recrutamento Forçado	5	type-event	exp-colonies	-1	tag-earth	tag-event			tag-earth	tag-earth								
-C06	Extrator de Corona	10	type-automated	exp-colonies		tag-space	tag-power		4 tag-science										
-C07	Sono Criogênico	10	type-activa	exp-colonies	1	tag-science													
-C08	Elevador da Terra	43	type-automated	exp-colonies	4	tag-space	tag-earth												
-C09	Pesquisa Ecológica	21	type-automated	exp-colonies	1	tag-science	tag-plant	tag-microbe	tag-animal										
-C10	Arrendamento de Flutuadores	3	type-automated	exp-colonies															
-C11	Protótipos de Flutuadores	2	type-event	exp-colonies		tag-science	tag-event												
-C12	Tecnologia de Flutuadores	7	type-activa	exp-colonies		tag-science													
-C13	Estação de Passagem Galileana	15	type-automated	exp-colonies	1	tag-space													
-C14	Taxação Pesada	3	type-automated	exp-colonies	-1	tag-earth				tag-earth	tag-earth								
-C15	Colônia de Lua de Gelo	23	type-automated	exp-colonies		tag-space													
-C16	Enxame de Impactores	11	type-event	exp-colonies		tag-space	tag-event			tag-jovian	tag-jovian								
-C17	Nave Colônia Interplanetária	12	type-event	exp-colonies		tag-space	tag-earth	tag-event											
-C18	Lanternas Jovianas	20	type-activa	exp-colonies	½ rec-floater	tag-jovian			tag-jovian										
-C19	Estação Flutuante de Júpiter	9	type-activa	exp-colonies	1	tag-jovian			3 tag-science										
-C20	Governador Lunar	4	type-automated	exp-colonies		tag-earth				tag-earth	tag-earth	tag-earth							
-C21	Exportações Lunares	19	type-automated	exp-colonies		tag-space	tag-earth												
-C22	Mineração Lunar	11	type-automated	exp-colonies		tag-earth													
-C23	Manipulação de Mercado	1	type-event	exp-colonies		tag-earth	tag-event												
-C24	Zoológico Marciano	12	type-activa	exp-colonies	1	tag-building	tag-animal		2 tile-city										
-C25	Colônia de Mineração	20	type-automated	exp-colonies		tag-space													
-C26	Refúgio de Minorias	5	type-automated	exp-colonies		tag-space													
-C27	Impressão Molecular	11	type-automated	exp-colonies	1	tag-science													
-C28	Nitrogênio de Titã	25	type-automated	exp-colonies	1	tag-space	tag-jovian												
-C29	Assentamento de Pioneiros	13	type-automated	exp-colonies	2	tag-space			g-colony ≤ 1										
-C30	Posto Avançado Produtivo	0	type-automated	exp-colonies															
-C31	Comunicações Quânticas	8	type-automated	exp-colonies	1				4 tag-science										
-C32	Observatório da Mancha Vermelha	17	type-activa	exp-colonies	2	tag-science	tag-jovian		3 tag-science										
-C33	Acampamentos de Refugiados	10	type-activa	exp-colonies	1/rec-camp	tag-earth													
-C34	Colônia de Pesquisa	20	type-automated	exp-colonies		tag-space	tag-science												
-C35	Cargueiros da Fronteira	4	type-activa	exp-colonies		tag-space													
-C36	Docas Celestes	18	type-activa	exp-colonies	2	tag-space	tag-earth			tag-earth	tag-earth								
-C37	Sonda Solar	9	type-event	exp-colonies	1	tag-space	tag-science	tag-event											
-C38	Reflatores Solares	23	type-automated	exp-colonies		tag-space													
-C39	Porto Espacial	22	type-automated	exp-colonies		tag-building	tag-city		g-colony										
-C40	Colônia de Porto Espacial	27	type-automated	exp-colonies	½ g-colony	tag-space			g-colony										
-C41	Departamento de Spin-Off	10	type-activa	exp-colonies		tag-building													
-C42	Peixe Subzero	5	type-activa	exp-colonies	½ rec-animal	tag-animal			-6 par-temperature										
-C43	Raspagem de Ar de Titã	21	type-activa	exp-colonies	2	tag-jovian													
-C44	Plataforma de Lançamento Flutuante de Titã	18	type-activa	exp-colonies	1	tag-jovian													
-C45	Ônibus de Titã	23	type-activa	exp-colonies	1	tag-space	tag-jovian												
-C46	Emissários Comerciais	6	type-activa	exp-colonies															
-C47	Colônia Comercial	18	type-activa	exp-colonies		tag-space													
-C48	Decompositores Urbanos	6	type-automated	exp-colonies		tag-microbe				g-colony	tile-city								
-C49	Motor de Dobra	14	type-activa	exp-colonies	2	tag-science			5 tag-science										
-T01	Lentes Aéreas	2	type-automated	exp-turmoil	-1				Kelvinists party										
-T02	Delegado Banido	0	type-event	exp-turmoil		tag-event			Chairman										
-T03	Metrópole Cultural	20	type-automated	exp-turmoil		tag-building	tag-city		Unity party										
-T04	Movimento da Diáspora	7	type-automated	exp-turmoil	1	tag-jovian			Reds party										
-T05	Analistas de Eventos	5	type-activa	exp-turmoil		tag-science			Scientists party										
-T06	Contrato de OGM	3	type-activa	exp-turmoil		tag-science	tag-microbe		Greens party										
-T07	Centro de Mídia Marciana	7	type-activa	exp-turmoil		tag-building			Mars First party										
-T08	Salão do Parlamento	8	type-automated	exp-turmoil	1	tag-building			Mars First party										
-T09	Escritório de RP	7	type-automated	exp-turmoil		tag-earth			Unity party										
-T10	Celebrações Públicas	8	type-event	exp-turmoil	2	tag-event			Chairman										
-T11	Recrutamento	2	type-event	exp-turmoil		tag-event													
-T12	Onda de Turismo Vermelha	3	type-event	exp-turmoil		tag-earth	tag-event		Reds party										
-T13	Mohole Patrocinado	5	type-automated	exp-turmoil		tag-building			Kelvinists party										
-T14	Pesquisa Apoiada	3	type-automated	exp-turmoil		tag-science			Scientists party										
-T15	Domo da Vida Silvestre	15	type-automated	exp-turmoil		tag-building	tag-plant	tag-animal											
-T16	Voto de Desconfiança	5	type-event	exp-turmoil		tag-event			leader										
-X01	Mineração a Laser ao Anoitecer	8	type-automated	exp-promo		tag-space				tag-science	tag-science								
-X02	Inspeção de Projeto	0	type-event	exp-promo		tag-event													
-X03	Mercado de Energia	3	type-activa	exp-promo		tag-power													
-X04	Laboratório de Alta Tecnologia	17	type-activa	exp-promo	1	tag-building	tag-science												
-X05	Comércio Interplanetário	27	type-automated	exp-promo	1	tag-space													
-X06	Ação Judicial	2	type-event	exp-promo	-1	tag-earth	tag-event												
-X07	Ligas de Mercúrio	3	type-activa	exp-promo		tag-space			2 tag-science										
-X08	Varrido Orbital	14	type-activa	exp-promo	2	tag-space	tag-earth												
-X09	Aliança Política	4	type-event	exp-promo		tag-event			leader leader										
-X10	Plásticos Rego	10	type-activa	exp-promo	1	tag-building													
-X11	Surfar em Saturno	13	type-activa	exp-promo	1	tag-jovian	tag-earth												
-X12	Toro de Stanford	12	type-automated	exp-promo	2	tag-space	tag-city												
-X13	Propaganda	4	type-activa	exp-promo		tag-earth													
-X14	Sistema de Desvio de Asteroides	13	type-activa	exp-promo	1/rec-asteroid	tag-building	tag-space	tag-earth											
-X15	Escavamento de Asteroides	16	type-activa	exp-promo	½ rec-asteroid	tag-space													
-X16	Mira de Cometa	17	type-activa	exp-promo		tag-space													
-X17	Varredura de Local de Colisão	4	type-event	exp-promo	1	tag-event			- Plants (any)										
-X18	Tecnologia de Ponta	12	type-activa	exp-promo	1	tag-science													
-X19	Impactores Direcionados	8	type-activa	exp-promo		tag-space													
-X20	Apoio à Diversidade	1	type-event	exp-promo		tag-event			9										
-X21	Cidade de Campo de Força	29	type-automated	exp-promo		tag-building	tag-power	tag-city											
-X22	Nutrientes Importados	14	type-event	exp-promo		tag-earth	tag-event												
-X23	Embaixada Joviana	14	type-automated	exp-promo	1	tag-building	tag-jovian												
-X24	Escudo Magnético	24	type-automated	exp-promo		tag-space				tag-power	tag-power	tag-power							
-X25	Indústrias de Carne	5	type-activa	exp-promo		tag-building													
-X26	Metalúrgica de Fundição	4	type-activa	exp-promo		tag-building													
-X27	Lago de Mohole	31	type-activa	exp-promo		tag-building													
-X28	Batatas	2	type-automated	exp-promo		tag-plant													
-X29	Medições Subcrostais	20	type-activa	exp-promo	2	tag-building	tag-science	tag-earth			tag-science								
-X30	Contrato de Solo Fértil	8	type-activa	exp-promo		tag-microbe	tag-earth												
-X31	Colisão de Deimos	31	type-event	exp-promo		tag-space	tag-event												
-X32	Grande Represa	15	type-automated	exp-promo	1	tag-building	tag-power		4 tile-ocean										
-X33	Geradores de Campo Magnético	22	type-automated	exp-promo		tag-building													
-X34	Direitos de Asteroides	10	type-activa	exp-promo		tag-space	tag-earth												
-X35	Pesquisa Bactovirológica	10	type-automated	exp-promo		tag-science	tag-microbe												
-X36	Fábrica de Bioimpressão	7	type-activa	exp-promo		tag-building													
-X37	Colheita	4	type-event	exp-promo		tag-plant	tag-event		3 tile-greenery										
-X38	Esportes ao Ar Livre	8	type-automated	exp-promo	1				tile-city (any) / tile-ocean										
-X44	16 Psyche	31	type-automated	exp-promo	2	tag-space													
-X45	Polinizadores Robóticos	9	type-automated	exp-promo					4 par-oxygen										
-X46	Supercapacitores	4	type-activa	exp-promo		tag-building	tag-power												
-X47	Impactores Gélidos	15	type-activa	exp-promo		tag-space													
-X48	Uso Direcionado de Calor	1	type-activa	exp-promo															
-X50	Sistema de Aquedutos	9	type-automated	exp-promo	1	tag-building			tile-city / tile-ocean										
-X51	Astra Mechanica	7	type-automated	exp-promo		tag-science													
-X52	Nanossistemas de Carbono	14	type-activa	exp-promo	1	tag-building	tag-science												
-X53	Sistemas Ciberia	17	type-automated	exp-promo		tag-building													
-X56	Ordem Hermética de Marte	10	type-automated	exp-promo					par-oxygen ≤ 4										
-X57	Escritório de Homeostase	16	type-activa	exp-promo		tag-building													
-X58	Kaguya Tech	10	type-automated	exp-promo															
-X59	Nômades de Marte	13	type-activa	exp-promo															
-X60	Corpo de Silvicultura Marciana	6	type-activa	exp-promo		tag-building	tag-plant		2 tile-greenery										
-X61	Consultores de Energia Neptunianos	14	type-activa	exp-promo	1/rec-hidroeletric	tag-power													
-X62	Naves Vermelhas	2	type-activa	exp-promo					4 par-oxygen										
-X63	Logística Solar	20	type-activa	exp-promo		tag-space	tag-earth												
-X64	Missão de São José de Copertino	7	type-activa	exp-promo	1/g-cathedral														
-X66	Teslaract	14	type-activa	exp-promo		tag-building	tag-power												
-X67			type-																
-X68					1														
-X69					1														
-X70					1														
-X71					2														
-X72																			
-X73																			
-X74																			
-X75					10 rec-animal : -1/ tile-city														
-X76																			
-X79					1														
+id	title	cost	type	expansion	vp	tag17	tag16	tag15	requisites	tag12	tag13	tag14	tag21	tag31	tag41	Texto
+001	Campo de Treinamento de Colonizadores	8	type-automated	exp-standard	2	tag-building	tag-jovian		par-oxygen ≤ 5							Requer Oxigênio 5% ou menos.
+002	Consórcio de Mineração de Asteroides	13	type-automated	exp-corporate	1	tag-jovian			prod-titanium				+ prod-titanium	- any-prod-titanium		Requer que tenhas produção de Titânio. Diminui qualquer produção de Titânio em 1 e aumenta a tua em 1.
+003	Aquecimento de Poço Profundo	13	type-automated	exp-standard		tag-building	tag-power						par-temperature	prod-power		Aumenta Temperatura em 1. Aumenta tua produção de Energia em 1.
+004	Semeação de Nuvens	11	type-automated	exp-standard					3 tile-ocean				+ prod-plant prod-plant	- prod-megacredit any-prod-heat		Requer 3 Oceanos. Diminui tua produção de M₡ em 1 e qualquer produção de Calor em 1. Aumenta tua produção de Planta em 2.
+005	Busca por Vida	3	type-activa	exp-standard	3/rec-science	tag-science			par-oxygen ≤ 6							Ação: Gasta 1 M₡ para revelar e descartar 1 carta do baralho; se ela tiver tag de Micróbio, adiciona 1 Ciência aqui. Requer Oxigênio 6% ou menos. 3 VPs se tiveres 1 ou mais Ciências aqui.
+006	Guilda dos Inventores	9	type-activa	exp-corporate		tag-science										Ação: Olha 1 carta do baralho e compra-a ou descarta-a.
+007	Ferrovia Marciana	13	type-activa	exp-standard		tag-building										Ação: Gasta 1 Energia para ganhar 1 M₡ por Cidade EM MARTE.
+008	Capital	26	type-automated	exp-standard	*1/tile-ocean	tag-building	tag-city		4 tile-ocean				tile-city	+5 prod-megacredit	-2 prod-power	Requer 4 Oceanos. Coloca 1 Cidade. Diminui tua produção de Energia em 2 e aumenta tua produção de M₡ em 5. 1 VP por Oceano ADJACENTE A ESTA CIDADE.
+009	Asteroide	14	type-event	exp-standard		tag-event	tag-space									Aumenta Temperatura em 1, ganha 2 Titânio. Remove até 3 Plantas de qualquer jogador.
+010	Cometa	21	type-event	exp-standard		tag-event	tag-space						par-temperature	2 rec-titanium	-3 any-rec-plant	Coloca 1 Oceano e aumenta Temperatura em 1. Remove até 3 Plantas de qualquer jogador.
+011	Asteroide Grande	27	type-event	exp-standard		tag-event	tag-space						+2 par-temperature	+4 rec-titanium	-4 rec-plant	Aumenta Temperatura em 2 e ganha 4 Titânio. Remove até 4 Plantas de qualquer jogador.
+012	Importação de Água de Europa	25	type-activa	exp-standard	1/tag-jovian	tag-space	tag-jovian									Ação: Gasta 12 M₡ (Titânio pode ser usado) para colocar 1 Oceano. 1 VP por tag Joviana tua.
+013	Elevador Espacial	27	type-activa	exp-corporate	2	tag-building	tag-space									Ação: Gasta 1 Aço para ganhar 5 M₡. Aumenta tua produção de Titânio em 1.
+014	Centro de Desenvolvimento	11	type-activa	exp-corporate		tag-building	tag-science									Ação: Gasta 1 Energia para ganhar 1 carta.
+015	Magnetizador Equatorial	11	type-activa	exp-standard		tag-building										Ação: Diminui tua produção de Energia em 1 para aumentar teu TR em 1.
+016	Cratera Domada	24	type-automated	exp-standard	1	tag-building	tag-city		par-oxygen ≤ 7							Requer Oxigênio 7% ou menos. Coloca 1 Cidade. Ganha 3 Plantas. Diminui tua produção de Energia em 1 e aumenta tua produção de M₡ em 3.
+017	Cidade de Noctis	18	type-automated	exp-standard		tag-building	tag-city									Coloca 1 Cidade NA ÁREA RESERVADA, ignorando restrições de colocação. Diminui tua produção de Energia em 1 e aumenta tua produção de M₡ em 3.
+018	Metano de Titã	28	type-automated	exp-standard	2	tag-space	tag-jovian		2 par-oxygen							Requer Oxigênio 2% ou mais. Aumenta tuas produções de Calor e Planta em 2 cada.
+019	Hidrogênio Importado	16	type-event	exp-standard		tag-event	tag-space	tag-earth								Ganha 3 Plantas, ou adiciona 3 Micróbios ou 2 Animais em OUTRA carta. Coloca 1 Oceano.
+020	Posto Avançado de Pesquisa	18	type-activa	exp-standard		tag-building	tag-city	tag-science								Efeito: Jogar carta te custa 1 M₡ a menos. Coloca 1 Cidade adjacente a NENHUMA OUTRA peça.
+021	Porto Espacial de Fobos	25	type-automated	exp-standard	3	tag-city	tag-space									Coloca 1 Cidade NA ÁREA RESERVADA e aumenta tua produção de Titânio em 1.
+022	Pó Polar Negro	15	type-automated	exp-standard												Coloca 1 Oceano. Diminui tua produção de M₡ em 2 e aumenta tua produção de Calor em 3.
+023	Algas Árticas	12	type-activa	exp-standard		tag-plant			par-temperature ≤ -12							Efeito: Quando qualquer jogador coloca um Oceano, ganhas 2 Plantas. Requer Temperatura -12 °C ou menos. Ganha 1 Planta.
+024	Predadores	14	type-activa	exp-standard	1/rec-animal	tag-animal			11 par-oxygen							Ação: Remove 1 Animal de qualquer carta para adicioná-lo aqui. Requer Oxigênio 11% ou mais. 1 VP por Animal aqui.
+025	Estação Espacial	10	type-activa	exp-corporate	1	tag-space										Efeito: Jogar carta de Espaço te custa 2 M₡ a menos.
+026	Parque Nacional Eos Chasma	16	type-automated	exp-standard	1	tag-building	tag-plant		-12 par-temperature							Requer Temperatura -12 °C ou mais. Adiciona 1 Animal em qualquer carta DE ANIMAL. Ganha 3 Plantas. Aumenta tua produção de M₡ em 2.
+027	Nave Colônia Interestelar	24	type-event	exp-corporate	4	tag-event	tag-space	tag-earth	5 tag-science							Requer 5 tags de Ciência.
+028	Frota de Segurança	12	type-activa	exp-corporate	1/rec-floater	tag-space										Ação: Gasta 1 Titânio para adicionar 1 Guerreiro aqui. 1 VP por Guerreiro aqui.
+029	Cidade em Cúpula	16	type-automated	exp-standard		tag-building	tag-city		par-oxygen ≤ 9							Requer Oxigênio 9% ou menos. Coloca 1 Cidade. Diminui tua produção de Energia em 1 e aumenta tua produção de M₡ em 3.
+030	Feixe Lunar	13	type-automated	exp-standard		tag-power	tag-earth									Diminui tua produção de M₡ em 2 e aumenta tuas produções de Calor e Energia em 2 cada.
+031	Freio Aerodinâmico Ótimo	7	type-activa	exp-standard		tag-space										Efeito: Quando jogares um Evento de Espaço, ganha 3 M₡ e 3 Calor.
+032	Cidade Subterrânea	18	type-automated	exp-standard		tag-building	tag-city									Coloca 1 Cidade. Diminui tua produção de Energia em 2 e aumenta tua produção de Aço em 2.
+033	Comedores de Regolito	13	type-activa	exp-standard		tag-microbe	tag-science									Ação: Adiciona 1 Micróbio aqui, ou remove 2 Micróbios daqui para aumentar Oxigênio em 1.
+034	Bactérias Produtoras de GEE	8	type-activa	exp-standard		tag-microbe	tag-science		4 par-oxygen							Ação: Adiciona 1 Micróbio aqui, ou remove 2 Micróbios daqui para aumentar Temperatura em 1. Requer Oxigênio 4% ou mais.
+035	Formigas	9	type-activa	exp-standard	½ rec-microbe	tag-microbe			4 par-oxygen							Ação: Remove 1 Micróbio de qualquer carta para adicioná-lo aqui. Requer Oxigênio 4% ou mais. 1 VP por 2 Micróbios aqui.
+036	Liberação de Gases Inertes	14	type-event	exp-standard		tag-event										Aumenta teu TR em 2.
+037	Asteroide Rico em Nitrogênio	31	type-event	exp-standard		tag-event	tag-space									Aumenta Temperatura em 1 e teu TR em 2. Aumenta tua produção de Planta em 1, ou 4 se tiveres 3 tags de Planta.
+038	Construção de Rovers	8	type-activa	exp-standard	1	tag-building										Efeito: Quando qualquer Cidade é colocada, ganha 2 M₡.
+039	Colisão de Deimos	31	type-event	exp-standard		tag-event	tag-space									Aumenta Temperatura em 3 e ganha 4 Aço. Remove até 8 Plantas de qualquer jogador.
+040	Mineração de Asteroides	30	type-automated	exp-standard	2	tag-space	tag-jovian									Aumenta tua produção de Titânio em 2.
+041	Fábrica de Alimentos	12	type-automated	exp-standard	1	tag-building										Diminui tua produção de Planta em 1 e aumenta tua produção de M₡ em 4.
+042	Arqueabactérias	6	type-automated	exp-standard		tag-microbe			par-temperature ≤ -18							Requer Temperatura -18 °C ou menos. Aumenta tua produção de Planta em 1.
+043	Processamento de Carbonatos	6	type-automated	exp-standard		tag-building										Diminui tua produção de Energia em 1 e aumenta tua produção de Calor em 3.
+044	Reserva Natural	9	type-automated	exp-standard	1	tag-building	tag-science		par-oxygen ≤ 4							Requer Oxigênio 4% ou menos. Coloca esta peça adjacente a NENHUMA OUTRA peça. Aumenta tua produção de M₡ em 1.
+045	Energia Nuclear	10	type-automated	exp-standard		tag-building	tag-power									Diminui tua produção de M₡ em 2 e aumenta tua produção de Energia em 3.
+046	Colheita de Raios	8	type-automated	exp-corporate	1	tag-power			3 tag-science							Requer 3 tags de Ciência. Aumenta tuas produções de Energia e M₡ em 1 cada.
+047	Algas	10	type-automated	exp-standard		tag-plant			5 tile-ocean							Requer 5 Oceanos. Ganha 1 Planta e aumenta tua produção de Planta em 2.
+048	Líquen Adaptado	9	type-automated	exp-standard		tag-plant										Aumenta tua produção de Planta em 1.
+049	Tardígrados	4	type-activa	exp-corporate	¼ rec-microbe	tag-microbe										Ação: Adiciona 1 Micróbio aqui. 1 VP por 4 Micróbios aqui.
+050	Vírus	1	type-event	exp-corporate		tag-event	tag-microbe									Remove até 2 Animais ou 5 Plantas de qualquer jogador.
+051	Resort Miranda	12	type-automated	exp-corporate	1	tag-space	tag-jovian									Aumenta tua produção de M₡ em 1 por tag de Terra tua.
+052	Peixes	9	type-activa	exp-standard	1/rec-animal	tag-animal			+2 par-temperature							Ação: Adiciona 1 Animal aqui. Requer Temperatura +2 °C ou mais. Diminui a produção de Planta de qualquer jogador em 1. 1 VP por Animal aqui.
+053	Lago Marineris	18	type-automated	exp-standard	2				0 par-temperature							Requer Temperatura 0 °C ou mais. Coloca 2 Oceanos.
+054	Animais Pequenos	6	type-activa	exp-standard	½ rec-animal	tag-animal			6 par-oxygen							Ação: Adiciona 1 Animal aqui. Requer Oxigênio 6% ou mais. Diminui a produção de Planta de qualquer jogador em 1. 1 VP por 2 Animais aqui.
+055	Agricultura de Algas Marinhas	17	type-automated	exp-standard	1	tag-plant			6 tile-ocean							Requer 6 Oceanos. Ganha 2 Plantas. Aumenta tua produção de M₡ em 2 e tua produção de Planta em 3.
+056	Mina	4	type-automated	exp-corporate		tag-building										Aumenta tua produção de Aço em 1.
+057	Estaleiro de Vesta	15	type-automated	exp-corporate	1	tag-space	tag-jovian									Aumenta tua produção de Titânio em 1.
+058	Feixe de um Asteroide de Tório	32	type-automated	exp-standard	1	tag-space	tag-power	tag-jovian	tag-jovian							Requer tag Joviana. Aumenta tuas produções de Calor e Energia em 3 cada.
+059	Mangue	12	type-automated	exp-standard	1	tag-plant			+4 par-temperature							Requer Temperatura +4 °C ou mais. Coloca 1 Vegetação EM UMA ÁREA RESERVADA PARA Oceano e aumenta Oxigênio em 1.
+060	Árvores	13	type-automated	exp-standard	1	tag-plant			-4 par-temperature							Requer Temperatura -4 °C ou mais. Ganha 1 Planta. Aumenta tua produção de Planta em 3.
+061	Consórcio do Grande Escarpamento	6	type-automated	exp-corporate					prod-steel							Requer que tenhas produção de Aço. Diminui a produção de Aço de qualquer jogador em 1 e aumenta a tua em 1.
+062	Depósito de Minério	5	type-event	exp-corporate		tag-event										Ganha 5 Aço.
+063	Expedição de Mineração	12	type-event	exp-standard		tag-event										Aumenta Oxigênio em 1. Remove 2 Plantas de qualquer jogador. Ganha 2 Aço.
+064	Área de Mineração	4	type-automated	exp-corporate		tag-building										Coloca esta peça em uma área com Aço ou Titânio, adjacente a outra peça tua. Aumenta tua produção daquele recurso em 1.
+065	Indústria de Construção	6	type-automated	exp-corporate		tag-building										Diminui tua produção de Energia em 1 e aumenta tua produção de Aço em 2.
+066	Reivindicação de Área	1	type-event	exp-corporate		tag-event										COLOCA TEU MARCADOR EM UMA ÁREA NÃO RESERVADA. SOMENTE TU PODERÁS COLOCAR UMA PEÇA ALI.
+067	Direitos de Mineração	9	type-automated	exp-standard		tag-building										Coloca esta peça em uma área com Aço ou Titânio. Aumenta tua produção daquele recurso em 1.
+068	Patrocinadores	6	type-automated	exp-corporate		tag-earth										Aumenta tua produção de M₡ em 2.
+069	Catapulta Elétrica	17	type-activa	exp-corporate	1	tag-building			par-oxygen ≤ 8							Ação: Gasta 1 Planta ou 1 Aço para ganhar 7 M₡. Requer Oxigênio 8% ou menos. Diminui tua produção de Energia em 1.
+070	Catapulta Terrestre	23	type-activa	exp-corporate	2	tag-earth										Efeito: Jogar carta te custa 2 M₡ a menos.
+071	Ligas Avançadas	9	type-activa	exp-corporate		tag-science										Efeito: Cada Titânio teu vale 1 M₡ extra. Cada Aço teu vale 1 M₡ extra.
+072	Aves	10	type-activa	exp-standard	1/rec-animal	tag-animal			13 par-oxygen							Ação: Adiciona 1 Animal aqui. Requer Oxigênio 13% ou mais. Diminui a produção de Planta de qualquer jogador em 2. 1 VP por Animal aqui.
+073	Universidade de Marte	8	type-activa	exp-corporate	1	tag-building	tag-science									Efeito: Quando jogares carta de Ciência, incluindo esta, podes descartar 1 carta da mão para ganhar 1 carta.
+074	Realçadores Virais	9	type-activa	exp-corporate		tag-microbe	tag-science									Efeito: Quando jogares carta de Planta, Micróbio ou Animal, incluindo esta, ganha 1 Planta ou adiciona 1 recurso NAQUELA CARTA.
+075	Reboque de Cometa	23	type-event	exp-standard		tag-event	tag-space									Coloca 1 Oceano. Aumenta o nível de Oxigênio em 1. Ganha 2 Plantas.
+076	Espelhos Espaciais	3	type-activa	exp-standard		tag-space	tag-power									Ação: Gasta 7 M₡ para aumentar tua produção de Energia em 1.
+077	Energia do Vento Solar	11	type-automated	exp-standard		tag-space	tag-power	tag-science								Ganha 2 Titânio. Aumenta tua produção de Energia em 1.
+078	Asteroide de Gelo	23	type-event	exp-standard		tag-event	tag-space									Coloca 2 Oceanos.
+079	Extrator Quântico	13	type-activa	exp-corporate		tag-power	tag-science		4 tag-science							Efeito: Jogar carta de Espaço te custa 2 M₡ a menos. Requer 4 tags de Ciência. Aumenta tua produção de Energia em 4.
+080	Asteroide de Gelo Gigante	36	type-event	exp-standard		tag-event	tag-space									Coloca 2 Oceanos. Aumenta Temperatura em 2. Remove até 6 Plantas de qualquer jogador.
+081	Colônia de Ganímedes	20	type-automated	exp-standard	1/tag-jovian	tag-city	tag-space	tag-jovian								Coloca 1 Cidade NA ÁREA RESERVADA. 1 VP por tag Joviana tua.
+082	Minas Penais de Calisto	24	type-automated	exp-corporate	2	tag-space	tag-jovian									Aumenta tua produção de M₡ em 3.
+083	Espelho Espacial Gigante	17	type-automated	exp-standard		tag-space	tag-power									Aumenta tua produção de Energia em 3.
+084	Sonda Trans-Netuno	6	type-automated	exp-corporate	1	tag-space	tag-science									
+085	Distrito Comercial	16	type-automated	exp-corporate	1/tile-city	tag-building										Coloca esta peça. Diminui tua produção de Energia em 1 e aumenta tua produção de M₡ em 4. 1 VP POR CIDADE ADJACENTE.
+086	Força de Trabalho Robótica	9	type-automated	exp-corporate		tag-science										Copia todas as produções de uma carta de Construção tua.
+087	Gramíneas	11	type-automated	exp-standard		tag-plant			-16 par-temperature							Requer Temperatura -16 °C ou mais. Ganha 3 Plantas. Aumenta tua produção de Planta em 1.
+088	Urze	6	type-automated	exp-standard		tag-plant			-14 par-temperature							Requer Temperatura -14 °C ou mais. Ganha 1 Planta. Aumenta tua produção de Planta em 1.
+089	Energia de Peróxido	7	type-automated	exp-standard		tag-building	tag-power									Diminui tua produção de M₡ em 1 e aumenta tua produção de Energia em 2.
+090	Pesquisa	11	type-automated	exp-corporate	1	tag-science										Ganha 2 cartas.
+091	Reparo Genético	12	type-automated	exp-corporate	2	tag-science			3 tag-science							Requer 3 tags de Ciência. Aumenta tua produção de M₡ em 2.
+092	Indústrias de Mineração de Io	41	type-automated	exp-corporate	1/tag-jovian	tag-space	tag-jovian									Aumenta tuas produções de Titânio e M₡ em 2 cada. 1 VP por tag Joviana tua.
+093	Arbustos	10	type-automated	exp-standard		tag-plant			-10 par-temperature							Requer Temperatura -10 °C ou mais. Ganha 2 Plantas. Aumenta tua produção de Planta em 2.
+094	Conversor de Massa	8	type-activa	exp-corporate		tag-power	tag-science		5 tag-science							Efeito: Jogar carta de Espaço te custa 2 M₡ a menos. Requer 5 tags de Ciência. Aumenta tua produção de Energia em 6.
+095	Complexo de Física	12	type-activa	exp-corporate	2/rec-science	tag-building	tag-science									Ação: Gasta 6 Energia para adicionar 1 Ciência aqui. 2 VPs por Ciência aqui.
+096	Estufas	6	type-automated	exp-standard		tag-building	tag-plant									Ganha 1 Planta por Cidade em jogo.
+097	Zona Nuclear	10	type-automated	exp-standard	-2	tag-earth										Coloca esta peça. Aumenta Temperatura em 2.
+098	Resort Tropical	13	type-automated	exp-corporate	2	tag-building										Diminui tua produção de Calor em 2 e aumenta tua produção de M₡ em 3.
+099	Estação de Pedágio	12	type-automated	exp-corporate		tag-space										Aumenta tua produção de M₡ em 1 por tag de Espaço de OUTROS JOGADORES.
+100	Geradores a Combustível	1	type-automated	exp-standard		tag-building	tag-power									Diminui tua produção de M₡ em 1 e aumenta tua produção de Energia em 1.
+101	Siderúrgica de Ferro	11	type-activa	exp-standard		tag-building										Ação: Gasta 4 Energia para ganhar 1 Aço e aumentar Oxigênio em 1.
+102	Rede Elétrica	18	type-automated	exp-standard		tag-power										Aumenta tua produção de Energia em 1 por tag de Energia tua, incluindo esta.
+103	Siderúrgica de Aço	15	type-activa	exp-standard		tag-building										Ação: Gasta 4 Energia para ganhar 2 Aço e aumentar Oxigênio em 1.
+104	Processadora de Minério	13	type-activa	exp-standard		tag-building										Ação: Gasta 4 Energia para ganhar 1 Titânio e aumentar Oxigênio em 1.
+105	Escritório da Terra	1	type-activa	exp-corporate		tag-earth										Efeito: Jogar carta de Terra te custa 3 M₡ a menos.
+106	Empresa adquirida	10	type-automated	exp-corporate		tag-earth										Aumenta tua produção de M₡ em 3.
+107	Arquivos de Mídia	8	type-automated	exp-corporate		tag-earth										Ganha 1 M₡ por Evento JÁ JOGADO por todos os jogadores.
+108	Cidade Aberta	23	type-automated	exp-standard	1	tag-building	tag-city		12 par-oxygen							Requer Oxigênio 12% ou mais. Coloca 1 Cidade. Ganha 2 Plantas. Diminui tua produção de Energia em 1 e aumenta tua produção de M₡ em 4.
+109	Grupo de Mídia	6	type-activa	exp-corporate		tag-earth										Efeito: Quando jogares carta de Evento, ganhas 3 M₡.
+110	Rede de Negócios	4	type-activa	exp-corporate		tag-earth										Ação: Olha 1 carta do baralho e compra-a ou descarta-a. Diminui tua produção de M₡ em 1.
+111	Contatos de Negócios	7	type-event	exp-corporate		tag-event	tag-earth									OLHA 4 CARTAS DO BARALHO. ESCOLHE 2 DELAS E DESCARTA O RESTO.
+112	Comitê Subornado	7	type-event	exp-corporate	-2	tag-event	tag-earth									Aumenta teu TR em 2.
+113	Energia Solar	11	type-automated	exp-standard	1	tag-building	tag-power									Aumenta tua produção de Energia em 1.
+114	Filtros de Respiração	11	type-automated	exp-standard	2	tag-science			7 par-oxygen							Requer Oxigênio 7% ou mais.
+115	Fotossíntese Artificial	12	type-automated	exp-standard		tag-science										Aumenta tua produção de Planta em 1 ou tua produção de Energia em 2.
+116	Lago Artificial	15	type-automated	exp-standard	1	tag-building			-6 par-temperature							Requer Temperatura -6 °C ou mais. Coloca 1 Oceano EM UMA ÁREA NÃO RESERVADA PARA Oceano.
+117	Energia Geotérmica	11	type-automated	exp-standard		tag-building	tag-power									Aumenta tua produção de Energia em 2.
+118	Agricultura	16	type-automated	exp-standard	2	tag-plant			+4 par-temperature							Requer Temperatura +4 °C ou mais. Ganha 2 Plantas. Aumenta tuas produções de M₡ e Planta em 2 cada.
+119	Selos Antipoeira	2	type-automated	exp-standard	1				tile-ocean ≤ 3							Requer 3 ou menos Oceanos.
+120	Área Urbanizada	10	type-automated	exp-standard		tag-building	tag-city									Coloca 1 Cidade ADJACENTE A PELO MENOS 2 OUTRAS CIDADES. Diminui tua produção de Energia em 1 e aumenta tua produção de M₡ em 2.
+121	Sabotagem	1	type-event	exp-corporate		tag-event										Remove até 3 Titânio de qualquer jogador, ou 4 Aço, ou 7 M₡.
+122	Musgo	4	type-automated	exp-standard		tag-plant			3 tile-ocean							Requer 3 Oceanos. Gasta 1 Planta. Aumenta tua produção de Planta em 1.
+123	Centro Industrial	4	type-activa	exp-corporate		tag-building										Ação: Gasta 7 M₡ para aumentar tua produção de Aço em 1. Coloca esta peça adjacente a uma Cidade.
+124	Assaltantes Contratados	1	type-event	exp-corporate		tag-event										Rouba até 2 Aço, ou 3 M₡, de qualquer jogador.
+125	Hackers	3	type-automated	exp-corporate	-1											Diminui tua produção de Energia em 1 e a produção de M₡ de qualquer jogador em 2. Aumenta tua produção de M₡ em 2.
+126	Fábricas de GEE	11	type-automated	exp-standard		tag-building										Diminui tua produção de Energia em 1 e aumenta tua produção de Calor em 4.
+127	Reservatório Subterrâneo	11	type-event	exp-standard		tag-event										Coloca 1 Oceano.
+128	Zona Ecológica	12	type-activa	exp-standard	½ rec-animal	tag-plant	tag-animal		tile-greenery							Efeito: Quando jogares carta de Animal ou Planta, incluindo esta, adiciona 1 Animal aqui. Requer que tenhas Vegetação. Coloca esta peça adjacente a qualquer Vegetação. 1 VP por 2 Animais aqui.
+129	Zepelins	13	type-automated	exp-standard	1				5 par-oxygen							Requer Oxigênio 5% ou mais. Aumenta tua produção de M₡ em 1 por Cidade EM MARTE.
+130	Vermes	8	type-automated	exp-standard		tag-microbe			4 par-oxygen							Requer Oxigênio 4% ou mais. Aumenta tua produção de Planta em 1 por 2 tags de Micróbio tuas, incluindo esta.
+131	Decompositores	5	type-activa	exp-standard	⅓ rec-microbe	tag-microbe			3 par-oxygen							Efeito: Quando jogares carta de Animal, Planta ou Micróbio, incluindo esta, adiciona 1 Micróbio aqui. Requer Oxigênio 3% ou mais. 1 VP por 3 Micróbios aqui.
+132	Energia de Fusão	14	type-automated	exp-standard		tag-building	tag-power	tag-science	2 Pw							Requer 2 tags de Energia. Aumenta tua produção de Energia em 3.
+133	Fungo Simbiótico	4	type-activa	exp-standard		tag-microbe			-14 par-temperature							Ação: Adiciona 1 Micróbio em OUTRA carta. Requer Temperatura -14 °C ou mais.
+134	Fungo de Frio Extremo	13	type-activa	exp-standard		tag-microbe			par-temperature ≤ -10							Ação: Ganha 1 Planta ou adiciona 2 Micróbios em OUTRA carta. Requer Temperatura -10 °C ou menos.
+135	Ecossistemas Avançados	11	type-automated	exp-standard	3	tag-plant	tag-microbe	tag-animal		tag-animal	tag-microbe	tag-plant				Requer tags de Planta, Micróbio e Animal.
+136	Grande Represa	12	type-automated	exp-standard	1	tag-building	tag-power		4 tile-ocean							Requer 4 Oceanos. Aumenta tua produção de Energia em 2.
+137	Cartel	8	type-automated	exp-corporate		tag-earth										Aumenta tua produção de M₡ em 1 por tag de Terra tua, incluindo esta.
+138	Mina a Céu Aberto	25	type-automated	exp-standard		tag-building										Aumenta Oxigênio em 2. Diminui tua produção de Energia em 2. Aumenta tua produção de Aço em 2 e tua produção de Titânio em 1.
+139	Energia das Ondas	8	type-automated	exp-standard	1	tag-power			3 tile-ocean							Requer 3 Oceanos. Aumenta tua produção de Energia em 1.
+140	Fluxos de Lava	18	type-event	exp-standard		tag-event										Coloca esta peça EM THARSIS THOLUS, ASCRAEUS MONS, PAVONIS MONS OU ARSIA MONS. Aumenta Temperatura em 2.
+141	Usina Elétrica	4	type-automated	exp-standard		tag-building	tag-power									Aumenta tua produção de Energia em 1.
+142	Área de Mohole	20	type-automated	exp-standard		tag-building										Coloca esta peça EM UMA ÁREA RESERVADA PARA Oceano. Aumenta tua produção de Calor em 4.
+143	Grande Comboio	36	type-event	exp-standard	2	tag-event	tag-space	tag-earth								Coloca 1 Oceano. Ganha 2 cartas. Ganha 5 Plantas ou adiciona 4 Animais em OUTRA carta.
+144	Mina de Titânio	7	type-automated	exp-corporate		tag-building										Aumenta tua produção de Titânio em 1.
+145	Energia de Estresse Tectônico	18	type-automated	exp-standard	1	tag-building	tag-power		2 tag-science							Requer 2 tags de Ciência. Aumenta tua produção de Energia em 3.
+146	Musgo Nitrofílico	8	type-automated	exp-standard		tag-plant			3 tile-ocean							Requer 3 Oceanos. Gasta 2 Plantas. Aumenta tua produção de Planta em 2.
+147	Herbívoros	12	type-activa	exp-standard	½ rec-animal	tag-animal			8 par-oxygen							Efeito: Quando colocares Vegetação, adiciona 1 Animal aqui. Requer Oxigênio 8% ou mais. Adiciona 1 Animal aqui. Diminui a produção de Planta de qualquer jogador em 1. 1 VP por 2 Animais aqui.
+148	Insetos	9	type-automated	exp-standard		tag-microbe			6 par-oxygen							Requer Oxigênio 6% ou mais. Aumenta tua produção de Planta em 1 por tag de Planta tua.
+149	Projeto Favorito do CEO	1	type-event	exp-corporate		tag-event										ADICIONA 1 RECURSO A 1 CARTA QUE TENHA PELO MENOS 1 RECURSO NELA.
+150	Tecnologia Antigravidade	14	type-activa	exp-corporate	3	tag-science			7 tag-science							Efeito: Jogar carta te custa 2 M₡ a menos. Requer 7 tags de Ciência.
+151	Empréstimo para Investimento	3	type-event	exp-corporate		tag-event	tag-earth									Ganha 10 M₡. Diminui tua produção de M₡ em 1.
+152	Isolamento Térmico	2	type-automated	exp-standard												Diminui tua produção de Calor em qualquer número e aumenta tua produção de M₡ no mesmo número.
+153	Tecnologia de Adaptação	12	type-activa	exp-standard	1	tag-science										Efeito: Teus requisitos globais são +2 ou -2, à tua escolha em cada caso.
+154	Contrato de Conservação	3	type-activa	exp-corporate					0 par-temperature							Ação: Gasta 8 Calor para aumentar teu TR em 1. Requer Temperatura 0 °C ou mais.
+155	Microrganismos Criados	16	type-automated	exp-standard		tag-microbe	tag-science		par-temperature ≤ -14							Requer Temperatura -14 °C ou menos. Aumenta tua produção de Planta em 2.
+156	Tecnologia Padrão	6	type-activa	exp-corporate		tag-science										Efeito: Quando gastares em um projeto padrão, exceto Vender Patentes, ganhas 3 M₡.
+157	Bactérias Redutoras de Nitrito	11	type-activa	exp-standard		tag-microbe										Ação: Adiciona 1 Micróbio aqui, ou remove 3 Micróbios daqui para aumentar teu TR em 1. Adiciona 3 Micróbios aqui.
+158	Micróbios Industriais	12	type-automated	exp-standard		tag-building	tag-microbe									Aumenta tuas produções de Energia e Aço em 1 cada.
+159	Líquen	7	type-automated	exp-standard		tag-plant			-24 par-temperature							Requer Temperatura -24 °C ou mais. Aumenta tua produção de Planta em 1.
+160	Consórcio de Distribuição de Energia	5	type-automated	exp-corporate		tag-power			2 Pw							Requer 2 tags de Energia. Diminui a produção de Energia de qualquer jogador em 1 e aumenta a tua em 1.
+161	Comboio de Europa	15	type-event	exp-standard		tag-event	tag-space									Coloca 1 Oceano e ganha 1 carta.
+162	GEE Importados	7	type-event	exp-standard		tag-event	tag-space	tag-earth								Ganha 3 Calor e aumenta tua produção de Calor em 1.
+163	Nitrogênio Importado	23	type-event	exp-standard		tag-event	tag-space	tag-earth								Aumenta teu TR em 1 e ganha 4 Plantas. Adiciona 3 Micróbios EM OUTRA carta e 2 Animais EM OUTRA carta.
+164	Micro-Moinhos	3	type-automated	exp-standard												Aumenta tua produção de Calor em 1.
+165	Geradores de Campo Magnético	20	type-automated	exp-standard		tag-building										Aumenta teu TR em 3. Diminui tua produção de Energia em 4 e aumenta tua produção de Planta em 2.
+166	Ônibus Espaciais	10	type-activa	exp-standard	1	tag-space			5 par-oxygen							Efeito: Jogar carta de Espaço te custa 2 M₡ a menos. Requer Oxigênio 5% ou mais. Diminui tua produção de Energia em 1 e aumenta tua produção de M₡ em 2.
+167	Importação de GEE Avançados	9	type-event	exp-standard		tag-event	tag-space	tag-earth								Aumenta tua produção de Calor em 2.
+168	Moinhos de Vento	6	type-automated	exp-standard	1	tag-building	tag-power		7 par-oxygen							Requer Oxigênio 7% ou mais. Aumenta tua produção de Energia em 1.
+169	Agricultura de Tundra	16	type-automated	exp-standard	2	tag-plant			-6 par-temperature							Requer Temperatura -6 °C ou mais. Ganha 1 Planta. Aumenta tua produção de Planta em 1 e tua produção de M₡ em 2.
+170	Asteroide de Amônia com Freio Aerodinâmico	26	type-event	exp-standard		tag-event	tag-space									Adiciona 2 Micróbios EM OUTRA carta. Aumenta tua produção de Calor em 3 e tua produção de Planta em 1.
+171	Domo de Campo Magnético	5	type-automated	exp-standard		tag-building										Aumenta teu TR em 1. Diminui tua produção de Energia em 2 e aumenta tua produção de Planta em 1.
+172	Animais de Estimação	10	type-activa	exp-standard	½ rec-animal	tag-earth	tag-animal									Efeito: Quando qualquer Cidade é colocada, adiciona 1 Animal aqui. ANIMAIS NÃO PODEM SER REMOVIDOS DAQUI. Adiciona 1 Animal aqui. 1 VP por 2 Animais aqui.
+173	Habitats Protegidos	5	type-activa	exp-corporate												OS ADVERSÁRIOS NÃO PODEM REMOVER TUAS Plantas, Animais ou Micróbios.
+174	Vale Protegido	23	type-automated	exp-standard		tag-building	tag-plant									Coloca 1 Vegetação EM UMA ÁREA RESERVADA PARA Oceano e aumenta Oxigênio em 1. Aumenta tua produção de M₡ em 2.
+175	Satélites	10	type-automated	exp-corporate		tag-space										Aumenta tua produção de M₡ em 1 por tag de Espaço tua, incluindo esta.
+176	Agricultura de Noctis	10	type-automated	exp-standard	1	tag-building	tag-plant		-20 par-temperature							Requer Temperatura -20 °C ou mais. Ganha 2 Plantas. Aumenta tua produção de M₡ em 1.
+177	Usina de Eletrólise de Água	12	type-activa	exp-standard		tag-building			2 tile-ocean							Ação: Gasta 3 Energia para aumentar Oxigênio em 1. Requer 2 Oceanos.
+178	Captadores de Calor	6	type-automated	exp-standard	-1	tag-building	tag-power									Diminui a produção de Calor de qualquer jogador em 2 e aumenta tua produção de Energia em 1.
+179	Fábrica de Solo	9	type-automated	exp-standard	1	tag-building										Diminui tua produção de Energia em 1 e aumenta tua produção de Planta em 1.
+180	Fábrica de Combustível	6	type-automated	exp-corporate		tag-building										Diminui tua produção de Energia em 1 e aumenta tuas produções de Titânio e M₡ em 1 cada.
+181	Derretimento da Calota de Gelo	5	type-event	exp-standard		tag-event			+2 par-temperature							Requer Temperatura +2 °C ou mais. Coloca 1 Oceano.
+182	Baluartes Corporativos	11	type-automated	exp-corporate	-2	tag-building	tag-city									Coloca 1 Cidade. Diminui tua produção de Energia em 1 e aumenta tua produção de M₡ em 3.
+183	Queima de Biomassa	4	type-automated	exp-standard	-1	tag-building	tag-power		6 par-oxygen							Requer Oxigênio 6% ou mais. Diminui a produção de Planta de qualquer jogador em 1 e aumenta tua produção de Energia em 2.
+184	Gado	13	type-activa	exp-standard	1/rec-animal	tag-animal			9 par-oxygen							Ação: Adiciona 1 Animal aqui. Requer Oxigênio 9% ou mais. Diminui tua produção de Planta em 1 e aumenta tua produção de M₡ em 2. 1 VP por Animal aqui.
+185	Conferência do Olimpo	10	type-activa	exp-corporate	1	tag-building	tag-earth	tag-science								Efeito: Quando jogares carta de Ciência, incluindo esta, adiciona 1 Ciência aqui, ou remove 1 Ciência daqui para ganhar 1 carta.
+186	Trajes Antirradiação	6	type-automated	exp-corporate	1				2 tile-city							Requer duas Cidades em jogo. Aumenta tua produção de M₡ em 1.
+187	Bombeio de aquífero	18	type-activa	exp-standard		tag-building										Ação: Gasta 8 M₡ (Aço pode ser usado) para colocar 1 Oceano.
+188	Inundação	7	type-event	exp-standard	-1	tag-event										Coloca 1 Oceano. SE HOUVER PEÇAS ADJACENTES A ESTE Oceano, PODES REMOVER 4 M₡ DO DONO DE UM DELES.
+189	Economia de Energia	15	type-automated	exp-standard		tag-power										Aumenta tua produção de Energia em 1 por Cidade em jogo.
+190	Captura de Calor Local	1	type-event	exp-standard		tag-event										Gasta 5 Calor para ganhar 4 Plantas, ou adicionar 2 Animais EM OUTRA carta.
+191	Extração de Permafrost	8	type-event	exp-standard		tag-event			-8 par-temperature							Requer Temperatura -8 °C ou mais. Coloca 1 Oceano.
+192	Concurso de Invenções	2	type-event	exp-corporate		tag-event	tag-science									OLHA 3 CARTAS DO BARALHO. ESCOLHE 1 E DESCARTA O RESTO.
+193	Plantação	15	type-automated	exp-standard		tag-plant			2 tag-science							Requer 2 tags de Ciência. Coloca 1 Vegetação e aumenta Oxigênio em 1.
+194	Infraestrutura de Energia	4	type-activa	exp-corporate		tag-building	tag-power									Ação: Gasta qualquer quantidade de Energia e ganha essa quantidade em M₡.
+195	Trabalhadores Contratados	0	type-event	exp-corporate	-1	tag-event										A próxima carta que jogares nesta geração custa 8 M₡ a menos.
+196	Observatório Lagrange	9	type-automated	exp-corporate	1	tag-space	tag-science									Ganha 1 carta.
+197	Terraformação de Ganímedes	33	type-automated	exp-corporate	2	tag-space	tag-jovian									Aumenta teu TR em 1 por tag Joviana tua, incluindo esta.
+198	Ônibus de Imigrantes	31	type-automated	exp-standard	⅓ tile-city	tag-space	tag-earth									Aumenta tua produção de M₡ em 5. 1 VP por 3 Cidades em jogo.
+199	Área Restrita	11	type-activa	exp-corporate		tag-science										Ação: Gasta 2 M₡ para ganhar 1 carta. Coloca esta peça.
+200	Cidade dos Imigrantes	13	type-activa	exp-standard		tag-building	tag-city									Efeito: Quando qualquer Cidade é colocada, incluindo esta, aumenta tua produção de M₡ em 1. Coloca 1 Cidade. Diminui tua produção de Energia em 1 e tua produção de M₡ em 2.
+201	Extração de Energia	3	type-automated	exp-corporate	-1	tag-power										Diminui a produção de Energia de qualquer jogador em 1 e aumenta a tua em 1.
+202	Detonações Subterrâneas	6	type-activa	exp-standard		tag-building										Ação: Gasta 10 M₡ para aumentar tua produção de Calor em 2.
+203	Soletta	35	type-automated	exp-standard		tag-space										Aumenta tua produção de Calor em 7.
+204	Demonstração de Tecnologia	5	type-event	exp-corporate		tag-event	tag-space	tag-science								Ganha 2 cartas.
+205	Fábrica Química	8	type-automated	exp-standard		tag-building										Aumenta teu TR em 2. Diminui tua produção de Energia em 1.
+206	Design Especial	4	type-event	exp-standard		tag-event	tag-science									A próxima carta que jogares nesta geração é +2 ou -2 nos requisitos globais, à tua escolha.
+207	Laboratório de Ciência	13	type-automated	exp-corporate	1	tag-building	tag-science									Aumenta tua produção de M₡ em 1 por 2 tags de Construção tuas, incluindo esta.
+208	Central de IA	21	type-activa	exp-corporate	1	tag-building	tag-science		3 tag-science							Ação: Ganha 2 cartas. Requer 3 tags de Ciência. Diminui tua produção de Energia em 1.
+209	Asteroide Pequeno	10	type-event	exp-promo		tag-event	tag-space									Aumenta Temperatura em 1. Remove até 2 Plantas de qualquer jogador.
+210	Robôs Autorreplicantes	7	type-activa	exp-promo					2 tag-science							Ação: Revela e coloca aqui 1 carta de ESPAÇO OU CONSTRUÇÃO da mão, e coloca 2 recursos nela, OU dobra os recursos de uma carta aqui. Efeito: Cartas aqui podem ser jogadas como se da mão, com custo diminuído pelo número de recursos nela. Requer 2 tags de Ciência.
+211	Algas da Neve	12	type-automated	exp-promo		tag-plant			2 tile-ocean							Requer 2 Oceanos. Aumenta tuas produções de Planta e Calor em 1 cada.
+212	Pinguins	7	type-activa	exp-promo	1/rec-animal	tag-animal			8 tile-ocean							Ação: Adiciona 1 Animal aqui. Requer 8 Oceanos. 1 VP por Animal aqui.
+213	Cartógrafos Aéreos	11	type-activa	exp-venus	1	tag-venus										Ação: Adiciona 1 Flutuador em QUALQUER carta ou gasta 1 Flutuador daqui para ganhar 1 carta.
+214	Torneio Aeroesportivo	7	type-event	exp-venus	1	tag-event			5 rec-floater							Requer que tenhas 5 Flutuadores. Ganha 1 M₡ por Cidade em jogo.
+215	Expedição de Raspagem de Ar	13	type-event	exp-venus		tag-event	tag-venus									Aumenta Vênus em 1. Adiciona 3 Flutuadores em QUALQUER CARTA DE VÊNUS.
+216	Laboratório de Planitia Atlanta	10	type-automated	exp-venus	2	tag-science	tag-venus		3 tag-science							Requer 3 tags de Ciência. Ganha 2 cartas.
+217	Atmoscoop	22	type-automated	exp-venus	1	tag-space	tag-jovian		3 tag-science							Requer 3 tags de Ciência. Aumenta Temperatura em 2, ou Vênus em 2. Adiciona 2 Flutuadores em QUALQUER carta.
+218	Cometa para Vênus	11	type-event	exp-venus		tag-event	tag-space									Aumenta Vênus em 1. Remove até 4 M₡ de qualquer jogador COM CARTA DE VÊNUS EM JOGO.
+219	Trajes Anticorrosivos	8	type-automated	exp-venus		tag-venus										Aumenta tua produção de M₡ em 2. Adiciona 1 recurso em QUALQUER CARTA DE VÊNUS.
+220	Cidade Aurora	15	type-automated	exp-venus	3	tag-city	tag-space		4 tag-science							Requer 4 tags de Ciência. Coloca 1 Cidade NA ÁREA RESERVADA. Diminui tua produção de Energia em 1. Aumenta tua produção de Titânio em 1.
+221	Exportação de Deutério	11	type-activa	exp-venus		tag-space	tag-power	tag-venus								Ação: Adiciona 1 Flutuador aqui OU gasta 1 Flutuador daqui para aumentar tua produção de Energia em 1.
+222	Dirigíveis	11	type-activa	exp-venus		tag-venus										Ação: Adiciona 1 Flutuador em QUALQUER carta. Efeito: Quando jogares carta de Vênus, Flutuadores aqui podem ser usados como 3 M₡ cada.
+223	Balões Extratores	21	type-activa	exp-venus		tag-venus										Ação: Adiciona 1 Flutuador aqui, ou remove 2 Flutuadores daqui para aumentar Vênus em 1. Adiciona 3 Flutuadores aqui.
+224	Extremófilos	3	type-activa	exp-venus	⅓ rec-microbe	tag-microbe	tag-venus		2 tag-science							Ação: Adiciona 1 Micróbio em QUALQUER carta. Requer 2 tags de Ciência. 1 VP por 3 Micróbios aqui.
+225	Módulos Habitacionais Flutuantes	5	type-activa	exp-venus	½ rec-floater	tag-venus			2 tag-science							Ação: Gasta 2 M₡ para adicionar 1 Flutuador em QUALQUER carta. Requer 2 tags de Ciência. 1 VP por 2 Flutuadores aqui.
+226	Precipitação Forçada	8	type-activa	exp-venus		tag-venus										Ação: Gasta 2 M₡ para adicionar 1 Flutuador aqui, OU gasta 2 Flutuadores daqui para aumentar Vênus em 1.
+227	Biodomos de Freya	14	type-automated	exp-venus	2	tag-plant	tag-venus		10 par-venus							Requer Vênus 10% ou mais. Adiciona 2 Micróbios ou 2 Animais em outra carta de Vênus. Diminui tua produção de Energia em 1 e aumenta tua produção de M₡ em 2.
+228	Importação de GEE de Vênus	23	type-event	exp-venus		tag-event	tag-space	tag-venus								Aumenta Vênus em 1. Aumenta tua produção de Calor em 3.
+229	Protetor Solar Gigante	27	type-automated	exp-venus		tag-space	tag-venus									Aumenta Vênus em 3.
+230	Girópolis	20	type-automated	exp-venus		tag-building	tag-city									Coloca 1 Cidade. Diminui tua produção de Energia em 2. Aumenta tua produção de M₡ em 1 por tag tua de Vênus e de Terra.
+231	Hidrogênio para Vênus	11	type-event	exp-venus		tag-event	tag-space									Aumenta Vênus em 1. Adiciona 1 Flutuador EM UMA CARTA DE VÊNUS por tag Joviana tua.
+232	Pesquisa de Enxofre de Io	17	type-automated	exp-venus	2	tag-jovian	tag-science									Ganha 1 carta, ou ganha 3 se tiveres pelo menos 3 tags de Vênus.
+233	Mineração de Ishtar	5	type-automated	exp-venus		tag-venus			8 par-venus							Requer Vênus 8% ou mais. Aumenta tua produção de Titânio em 1.
+234	Micro-Raspadores de Correntes de Jato	12	type-activa	exp-venus		tag-venus										Ação: Gasta 1 Titânio para adicionar 2 Flutuadores aqui, ou gasta 2 Flutuadores daqui para aumentar Vênus em 1.
+235	Sombreamento Local	4	type-activa	exp-venus		tag-venus										Ação: Adiciona 1 Flutuador aqui, ou gasta 1 Flutuador daqui para aumentar tua produção de M₡ em 1.
+236	Metrópole Lunar	21	type-automated	exp-venus	2	tag-city	tag-space	tag-earth								Coloca 1 Cidade NA ÁREA RESERVADA. Aumenta tua produção de M₡ em 1 por tag de Terra tua, incluindo esta.
+237	Alimentos de Luxo	8	type-automated	exp-venus	2					tag-venus	tag-jovian	tag-earth				Requer tags de Vênus, Terra e Joviana.
+238	Base Maxwell	18	type-activa	exp-venus	3	tag-city	tag-venus		12 par-venus							Ação: Adiciona 1 recurso em OUTRA CARTA DE VÊNUS. Requer Vênus 12% ou mais. Coloca 1 Cidade NA ÁREA RESERVADA. Diminui tua produção de Energia em 1.
+239	Cota de Mineração	5	type-automated	exp-venus		tag-building				tag-venus	tag-jovian	tag-earth				Requer tags de Vênus, Terra e Joviana. Aumenta tua produção de Aço em 2.
+240	Fábrica Neutralizadora	7	type-automated	exp-venus		tag-venus			10 par-venus							Requer Vênus 10% ou mais. Aumenta Vênus em 1.
+241	Omnicourt	11	type-automated	exp-venus		tag-building				tag-venus	tag-jovian	tag-earth				Requer tags de Vênus, Terra e Joviana. Aumenta teu TR em 2.
+242	Reflatores Orbitais	26	type-automated	exp-venus		tag-space	tag-venus									Aumenta Vênus em 2. Aumenta tua produção de Calor em 2.
+243	Impactos de Rotacionadores	6	type-activa	exp-venus		tag-space			par-venus ≤ 14							Ação: Gasta 6 M₡ (Titânio pode ser usado) para adicionar 1 Asteróide aqui ou gasta 1 Asteróide daqui para aumentar Vênus em 1. Requer Vênus 14% ou menos.
+244	Apoio ao Planeta Irmão	7	type-automated	exp-venus		tag-earth	tag-venus			tag-venus	tag-earth					Requer tags de Vênus e Terra. Aumenta tua produção de M₡ em 3.
+245	Rede Solar	7	type-automated	exp-venus	1					tag-venus	tag-jovian	tag-earth				Requer tags de Vênus, Terra e Joviana. Ganha 2 cartas.
+246	Asteroide Gerador de Rotação	16	type-event	exp-venus		tag-event	tag-space		par-venus ≤ 10							Requer Vênus 10% ou menos. Aumenta Vênus em 2.
+247	Academias Patrocinadas	9	type-automated	exp-venus	1	tag-earth	tag-science									Descarta 1 carta da tua mão e ENTÃO ganha 3 cartas. Todos os ADVERSÁRIOS ganham 1 carta.
+248	Estratópolis	22	type-activa	exp-venus	⅓ rec-floater	tag-city	tag-venus		2 tag-science							Ação: Adiciona 2 Flutuadores em QUALQUER CARTA DE VÊNUS. Requer 2 tags de Ciência. Coloca 1 Cidade NA ÁREA RESERVADA. Aumenta tua produção de M₡ em 2. 1 VP por 3 Flutuadores aqui.
+249	Aves Estratosféricas	12	type-activa	exp-venus	1/rec-animal	tag-animal	tag-venus		12 par-venus							Ação: Adiciona 1 Animal aqui. Requer Vênus 12% ou mais. Gasta 1 Flutuador de qualquer carta. 1 VP por Animal aqui.
+250	Exportação de Enxofre	21	type-automated	exp-venus		tag-space	tag-venus									Aumenta Vênus em 1. Aumenta tua produção de M₡ em 1 por tag de Vênus tua, incluindo esta.
+251	Bactérias Comedoras de Enxofre	6	type-activa	exp-venus		tag-microbe	tag-venus		6 par-venus							Ação: Adiciona 1 Micróbio aqui, ou gasta qualquer número de Micróbios aqui para ganhar o triplo da quantidade em M₡. Requer Vênus 6% ou mais.
+252	Contrato de Terraformação	8	type-automated	exp-venus		tag-earth			25 g-tr							Requer que tenhas 25 de TR ou mais. Aumenta tua produção de M₡ em 4.
+253	Termófilos	9	type-activa	exp-venus		tag-microbe	tag-venus		6 par-venus							Ação: Adiciona 1 Micróbio em QUALQUER CARTA DE VÊNUS ou gasta 2 Micróbios daqui para aumentar Vênus em 1. Requer Vênus 6% ou mais.
+254	Água para Vênus	9	type-event	exp-venus		tag-event	tag-space									Aumenta Vênus em 1.
+255	Governador de Vênus	4	type-automated	exp-venus		tag-venus				tag-venus	tag-venus					Requer 2 tags de Vênus. Aumenta tua produção de M₡ em 2.
+256	Magnetizador de Vênus	7	type-activa	exp-venus		tag-venus			10 par-venus							Ação: Diminui tua produção de Energia em 1 para aumentar Vênus em 1. Requer Vênus 10% ou mais.
+257	Solos Venesianos	20	type-automated	exp-venus		tag-plant	tag-venus									Aumenta Vênus em 1. Adiciona 2 Micróbios EM OUTRA carta. Aumenta tua produção de Planta em 1.
+258	Estação de Passagem Venesiana	9	type-activa	exp-venus	1	tag-space	tag-venus									Efeito: Jogar carta de Vênus te custa 2 M₡ a menos.
+259	Animais Venesianos	15	type-activa	exp-venus	1/rec-animal	tag-animal	tag-science	tag-venus	18 par-venus							Efeito: Quando jogares carta de Ciência, incluindo esta, adiciona 1 Animal aqui.
+260	Insetos Venesianos	5	type-activa	exp-venus	½ rec-microbe	tag-microbe	tag-venus		12 par-venus							Ação: Adiciona 1 Micróbio aqui. Requer Vênus 12% ou mais. 1 VP por 2 Micróbios aqui.
+261	Plantas Venesianas	13	type-automated	exp-venus	1	tag-plant	tag-venus		16 par-venus							Requer Vênus 16% ou mais. Aumenta Vênus em 1. Adiciona 1 Micróbio ou 1 Animal em OUTRA CARTA DE VÊNUS.
+P36	Impressão de Casas	10	type-automated	exp-prelude	1	tag-building										Aumenta tua produção de Aço em 1.
+P37	Assentamento em Tubo de Lava	15	type-automated	exp-prelude		tag-building	tag-city									Coloca 1 Cidade em uma ÁREA VULCÂNICA, ignorando restrições de colocação. Diminui tua produção de Energia em 1 e aumenta tua produção de M₡ em 2.
+P38	Investigação Marciana	9	type-event	exp-prelude	1	tag-science	tag-event		par-oxygen ≤ 4							Requer Oxigênio 4% ou menos. Ganha 2 cartas.
+P39	PSICRÓFILOS	2	type-activa	exp-prelude		tag-microbe			par-temperature ≤ -20							Ação: Adiciona 1 Micróbio aqui. Efeito: Quando jogares carta de Planta, Micróbios aqui podem ser usados como 2 M₡ cada. Requer Temperatura -20 °C ou menos.
+P40	COORDENAÇÃO DE PESQUISA	4	type-automated	exp-prelude		tag-wild										Esta tag Curinga conta como qualquer tag.
+P41	MEMORIAL SF	7	type-automated	exp-prelude	1	tag-building										Ganha 1 carta.
+P42	Hotéis Espaciais	12	type-automated	exp-prelude		tag-space	tag-earth			tag-earth	tag-earth					Requer 2 tags de Terra. Aumenta tua produção de M₡ em 4.
