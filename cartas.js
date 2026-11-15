@@ -398,9 +398,30 @@ function topoLivreContexto(celDom, fimTexto) {
   return Math.min(topo, Y_CONTEXTO_BASE);
 }
 
+const LARGURA_CARTA = 56;
+const LARGURA_CONTEXTO_COM_VP = 36.5;      /* termina onde começa o VP (38,95) */
+const FOLGA_ID = 0.5;
+
+/* Com VP, o contexto fica à esquerda dele. Sem VP, ocupa a largura útil toda,
+   menos o que ainda estiver no canto direito: o selo de expansão e o id. */
+function larguraContexto(cfg, card) {
+  if ((cfg.vp || "").trim()) return LARGURA_CONTEXTO_COM_VP;
+
+  let direita = X_FIM;
+  if (Object.hasOwn(SELOS, (cfg.expansion || "").trim())) direita = X_SELO;
+
+  const id = card.querySelector(".id");
+  if (id) {
+    const pxmm = card.offsetWidth / LARGURA_CARTA;
+    direita = Math.min(direita, X_FIM - id.offsetWidth / pxmm - FOLGA_ID);
+  }
+  return direita - X_INICIO;
+}
+
 function renderContexto(cfg, card, celDom, fimTexto) {
   if (!(cfg.context || "").trim()) return;
   const ctx = el("div", "context", card);
+  ctx.style.width = larguraContexto(cfg, card) + "mm";
   renderTokens(ctx, cfg.context);
 
   /* altura máxima = do topo livre até a base; a mínima (1 linha) vem do CSS */
@@ -441,8 +462,8 @@ function renderCarta(cfg) {
   const fimTexto = renderTexto(cfg, card, celDom);
   renderVP(cfg, card);
   renderSelo(cfg, card);
+  renderId(cfg, card);                          /* antes do contexto: ele mede o id */
   renderContexto(cfg, card, celDom, fimTexto);
-  renderId(cfg, card);
   ajustarTitulo(titulo);
 }
 

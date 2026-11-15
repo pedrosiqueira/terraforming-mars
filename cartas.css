@@ -17,7 +17,8 @@
      vp            38,95  69,95  14,6  14,6  (imagem)
      expansion1    49,90  69,95   3,65  3,65 (imagem; z acima do vp)
      context        2,45  77,25  36,5   7,3  (texto pequeno, borda superior; ancorado
-                                           embaixo e cresce para cima nas linhas livres)
+                                           embaixo e cresce para cima nas linhas livres;
+                                           sem vp, a largura aumenta até o selo/id)
      id           (canto inf. direito em 53,55/84,55) (texto mono, fundo cinza)
 
    Os dados vêm de cartas.csv. Para atualizar depois de
@@ -393,7 +394,7 @@ body {
 .context {
   position: absolute;
   left: var(--margem); bottom: var(--margem);
-  width: 36.5mm; min-height: var(--slot);
+  min-height: var(--slot);     /* a largura é definida em JS: 36,5 mm com VP, mais larga sem */
   box-sizing: border-box;
   z-index: 5;
   overflow: hidden;
