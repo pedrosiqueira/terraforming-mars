@@ -1,0 +1,672 @@
+id	title	cost	vp	type	expansion	requisites	tag17	tag16	tag15	tag12	tag13	tag14	tag21	tag22	tag31	tag32	tag41	tag42	text	context
+001	Campo de Treinamento de Colonizadores	8	2	type-automated	exp-standard	par-oxygen ≤ 5	tag-building	tag-jovian											Requer Oxigênio 5% ou menos.	Preparando a colonização das luas de Júpiter.
+002	Consórcio de Mineração de Asteroides	13	1	type-automated	exp-corporate	prod-titanium	tag-jovian						+	prod-titanium	-	any-prod-titanium			Requer que tenhas produção de Titânio. Diminui qualquer produção de Titânio em 1 e aumenta a tua em 1.	Seu controle sobre o mercado de titânio se aperta.
+003	Aquecimento de Poço Profundo	13		type-automated	exp-standard		tag-building	tag-power					par-temperature		prod-power				Aumenta Temperatura em 1. Aumenta tua produção de Energia em 1.	Escavando fundo para encontrar o calor do núcleo.
+004	Semeação de Nuvens	11		type-automated	exp-standard	3 tile-ocean							+	prod-plant prod-plant	-	prod-megacredit any-prod-heat			Requer 3 Oceanos. Diminui tua produção de M₡ em 1 e qualquer produção de Calor em 1. Aumenta tua produção de Planta em 2.	Reduz a radiação solar, mas estimula o crescimento das plantas.
+005	Busca por Vida	3	rec-science : 3	type-activa	exp-standard	par-oxygen ≤ 6	tag-science												Ação: Gasta 1 M₡ para revelar e descartar 1 carta do baralho; se ela tiver tag de Micróbio, adiciona 1 Ciência aqui. Requer Oxigênio 6% ou menos. 3 VPs se tiveres 1 ou mais Ciências aqui.	Encontrar formas de vida nativas seria a maior descoberta da história, então vamos descobrir!
+006	Guilda dos Inventores	9		type-activa	exp-corporate		tag-science												Ação: Olha 1 carta do baralho e compra-a ou descarta-a.	Quando grandes mentes se encontram, novas ideias abundam.
+007	Ferrovia Marciana	13		type-activa	exp-standard		tag-building												Ação: Gasta 1 Energia para ganhar 1 M₡ por Cidade EM MARTE.	Transporte rápido e barato para cargas e gente.
+008	Capital	26	*1/tile-ocean	type-automated	exp-standard	4 tile-ocean	tag-building	tag-city					tile-city		+5	prod-megacredit	-2	prod-power	Requer 4 Oceanos. Coloca 1 Cidade. Diminui tua produção de Energia em 2 e aumenta tua produção de M₡ em 5. 1 VP por Oceano ADJACENTE A ESTA CIDADE.	•Com sua localização ideal e todas as suas instalações, esta é a verdadeira capital de Marte.
+009	Asteroide	14		type-event	exp-standard		tag-event	tag-space											Aumenta Temperatura em 1, ganha 2 Titânio. Remove até 3 Plantas de qualquer jogador.	O que aquelas plantas estão fazendo na nossa zona de impacto?
+010	Cometa	21		type-event	exp-standard		tag-event	tag-space					par-temperature		+2	rec-titanium	-3	any-rec-plant	Coloca 1 Oceano e aumenta Temperatura em 1. Remove até 3 Plantas de qualquer jogador.	Preparem-se para ser craterados!
+011	Asteroide Grande	27		type-event	exp-standard		tag-event	tag-space					+2	par-temperature	+4	rec-titanium	-4	rec-plant	Aumenta Temperatura em 2 e ganha 4 Titânio. Remove até 4 Plantas de qualquer jogador.	Há muitas áreas desabitadas para derrubá-lo.
+012	Importação de Água de Europa	25	1/tag-jovian	type-activa	exp-standard		tag-space	tag-jovian											Ação: Gasta 12 M₡ (Titânio pode ser usado) para colocar 1 Oceano. 1 VP por tag Joviana tua.	Com sua baixa gravidade, essa lua gelada joviana é ideal para exportação de água em massa.
+013	Elevador Espacial	27	2	type-activa	exp-corporate		tag-building	tag-space											Ação: Gasta 1 Aço para ganhar 5 M₡. Aumenta tua produção de Titânio em 1.	Um bonde ultrarresistente até a órbita geoestacionária, permitindo custos de exportação razoáveis.
+014	Centro de Desenvolvimento	11		type-activa	exp-corporate		tag-building	tag-science											Ação: Gasta 1 Energia para ganhar 1 carta.	Garantindo um fluxo constante de ideias.
+015	Magnetizador Equatorial	11		type-activa	exp-standard		tag-building												Ação: Diminui tua produção de Energia em 1 para aumentar teu TR em 1.	Fios supercondutores contornando o globo para criar um campo magnético.
+016	Cratera Domada	24	1	type-automated	exp-standard	par-oxygen ≤ 7	tag-building	tag-city											Requer Oxigênio 7% ou menos. Coloca 1 Cidade. Ganha 3 Plantas. Diminui tua produção de Energia em 1 e aumenta tua produção de M₡ em 3.	Uma área espaçosa para uma grande cidade.
+017	Cidade de Noctis	18		type-automated	exp-standard		tag-building	tag-city											Coloca 1 Cidade NA ÁREA RESERVADA, ignorando restrições de colocação. Diminui tua produção de Energia em 1 e aumenta tua produção de M₡ em 3.	Em Noctis Labyrinthus, onde a névoa é cinzenta.
+018	Metano de Titã	28	2	type-automated	exp-standard	2 par-oxygen	tag-space	tag-jovian											Requer Oxigênio 2% ou mais. Aumenta tuas produções de Calor e Planta em 2 cada.	Usar o metano líquido de Titã como combustível adicionará carbono e calor a Marte.
+019	Hidrogênio Importado	16		type-event	exp-standard		tag-event	tag-space	tag-earth										Ganha 3 Plantas, ou adiciona 3 Micróbios ou 2 Animais em OUTRA carta. Coloca 1 Oceano.	Um elemento crucial, leve, porém caro.
+020	Posto Avançado de Pesquisa	18		type-activa	exp-standard		tag-building	tag-city	tag-science										Efeito: Jogar carta te custa 1 M₡ a menos. Coloca 1 Cidade adjacente a NENHUMA OUTRA peça.	Encontrando novas maneiras de fazer as coisas.
+021	Porto Espacial de Fobos	25	3	type-automated	exp-standard		tag-city	tag-space											Coloca 1 Cidade NA ÁREA RESERVADA e aumenta tua produção de Titânio em 1.	A porta de entrada para Marte.
+022	Pó Polar Negro	15		type-automated	exp-standard														Coloca 1 Oceano. Diminui tua produção de M₡ em 2 e aumenta tua produção de Calor em 3.	O pó espalhado absorve o calor do Sol. Mas precisa ser renovado após cada nevasca.
+023	Algas Árticas	12		type-activa	exp-standard	par-temperature ≤ -12	tag-plant												Efeito: Quando qualquer jogador coloca um Oceano, ganhas 2 Plantas. Requer Temperatura -12 °C ou menos. Ganha 1 Planta.	Adequada para temperaturas congelantes.
+024	Predadores	14	1/rec-animal	type-activa	exp-standard	11 par-oxygen	tag-animal												Ação: Remove 1 Animal de qualquer carta para adicioná-lo aqui. Requer Oxigênio 11% ou mais. 1 VP por Animal aqui.	Leões e tigres e ursos, meu Deus!
+025	Estação Espacial	10	1	type-activa	exp-corporate		tag-space												Efeito: Jogar carta de Espaço te custa 2 M₡ a menos.	Compre hoje mesmo em www.fryxgames.se.
+026	Parque Nacional Eos Chasma	16	1	type-automated	exp-standard	-12 par-temperature	tag-building	tag-plant											Requer Temperatura -12 °C ou mais. Adiciona 1 Animal em qualquer carta DE ANIMAL. Ganha 3 Plantas. Aumenta tua produção de M₡ em 2.	Uma maravilha do mundo, fazendo maravilhas pelos negócios do turismo.
+027	Nave Colônia Interestelar	24	4	type-event	exp-corporate	5 tag-science	tag-event	tag-space	tag-earth										Requer 5 tags de Ciência.	A novos horizontes e a uma galáxia desconhecida.
+028	Frota de Segurança	12	1/rec-floater	type-activa	exp-corporate		tag-space												Ação: Gasta 1 Titânio para adicionar 1 Guerreiro aqui. 1 VP por Guerreiro aqui.	Mantendo a paz pela força.
+029	Cidade em Cúpula	16		type-automated	exp-standard	par-oxygen ≤ 9	tag-building	tag-city											Requer Oxigênio 9% ou menos. Coloca 1 Cidade. Diminui tua produção de Energia em 1 e aumenta tua produção de M₡ em 3.	Numa atmosfera rarefeita, a pressão normal pode sustentar uma cúpula protetora sobre a cidade.
+030	Feixe Lunar	13		type-automated	exp-standard		tag-power	tag-earth											Diminui tua produção de M₡ em 2 e aumenta tuas produções de Calor e Energia em 2 cada.	Um enorme feixe de energia. Difícil de coletar, mas quem se importa?
+031	Freio Aerodinâmico Ótimo	7		type-activa	exp-standard		tag-space												Efeito: Quando jogares um Evento de Espaço, ganha 3 M₡ e 3 Calor.	Aperfeiçoar a arte da análise balística e de materiais pode aumentar a eficiência e economizar dinheiro.
+032	Cidade Subterrânea	18		type-automated	exp-standard		tag-building	tag-city											Coloca 1 Cidade. Diminui tua produção de Energia em 2 e aumenta tua produção de Aço em 2.	Escavar é caro, mas proporciona proteção e materiais de construção.
+033	Comedores de Regolito	13		type-activa	exp-standard		tag-microbe	tag-science											Ação: Adiciona 1 Micróbio aqui, ou remove 2 Micróbios daqui para aumentar Oxigênio em 1.	Vivendo nas rochas e excretando oxigênio.
+034	Bactérias Produtoras de GEE	8		type-activa	exp-standard	4 par-oxygen	tag-microbe	tag-science											Ação: Adiciona 1 Micróbio aqui, ou remove 2 Micróbios daqui para aumentar Temperatura em 1. Requer Oxigênio 4% ou mais.	Trabalhando pela biosfera e pela atmosfera ao mesmo tempo.
+035	Formigas	9	½ rec-microbe	type-activa	exp-standard	4 par-oxygen	tag-microbe												Ação: Remove 1 Micróbio de qualquer carta para adicioná-lo aqui. Requer Oxigênio 4% ou mais. 1 VP por 2 Micróbios aqui.	Embora sejam uma parte importante de muitos ecossistemas, as formigas também podem ser prejudiciais a outros organismos.
+036	Liberação de Gases Inertes	14		type-event	exp-standard		tag-event												Aumenta teu TR em 2.	Precisamos de nitrogênio e outros gases inertes para aumentar a pressão atmosférica. Mas vamos ficar longe do hélio.
+037	Asteroide Rico em Nitrogênio	31		type-event	exp-standard		tag-event	tag-space											Aumenta Temperatura em 1 e teu TR em 2. Aumenta tua produção de Planta em 1, ou 4 se tiveres 3 tags de Planta.	Adicionar nitrogênio a Marte tanto engrossa a atmosfera com N2 quanto fornece fertilizante para as plantas.
+038	Construção de Rovers	8	1	type-activa	exp-standard		tag-building												Efeito: Quando qualquer Cidade é colocada, ganha 2 M₡.	Fornecendo veículos de transporte seguros.
+039	Colisão de Deimos	31		type-event	exp-standard		tag-event	tag-space											Aumenta Temperatura em 3 e ganha 4 Aço. Remove até 8 Plantas de qualquer jogador.	Nós não usamos essa lua mesmo.
+040	Mineração de Asteroides	30	2	type-automated	exp-standard		tag-space	tag-jovian											Aumenta tua produção de Titânio em 2.	Onde a gravidade é baixa e os minerais raros abundam.
+041	Fábrica de Alimentos	12	1	type-automated	exp-standard		tag-building												Diminui tua produção de Planta em 1 e aumenta tua produção de M₡ em 4.	Para a população em crescimento.
+042	Arqueabactérias	6		type-automated	exp-standard	par-temperature ≤ -18	tag-microbe												Requer Temperatura -18 °C ou menos. Aumenta tua produção de Planta em 1.	Bactérias fotossintetizantes especializadas em ambientes extremos.
+043	Processamento de Carbonatos	6		type-automated	exp-standard		tag-building												Diminui tua produção de Energia em 1 e aumenta tua produção de Calor em 3.	Minerais comuns podem ser convertidos em dióxido de carbono, aumentando o efeito estufa.
+044	Reserva Natural	9	1	type-automated	exp-standard	par-oxygen ≤ 4	tag-building	tag-science											Requer Oxigênio 4% ou menos. Coloca esta peça adjacente a NENHUMA OUTRA peça. Aumenta tua produção de M₡ em 1.	Criando um parque nacional com formas de relevo e ambientes marcianos originais.
+045	Energia Nuclear	10		type-automated	exp-standard		tag-building	tag-power											Diminui tua produção de M₡ em 2 e aumenta tua produção de Energia em 3.	Uma maneira simples de satisfazer suas necessidades energéticas.
+046	Colheita de Raios	8	1	type-automated	exp-corporate	3 tag-science	tag-power												Requer 3 tags de Ciência. Aumenta tuas produções de Energia e M₡ em 1 cada.	Supercapacitores flutuantes conectando nuvens por um fio supercondutor. As descargas provocadas e coletadas são transmitidas a um receptor.
+047	Algas	10		type-automated	exp-standard	5 tile-ocean	tag-plant												Requer 5 Oceanos. Ganha 1 Planta e aumenta tua produção de Planta em 2.	Fotossintetizantes básicos em ambientes aquosos.
+048	Líquen Adaptado	9		type-automated	exp-standard		tag-plant												Aumenta tua produção de Planta em 1.	Adequado até para o início da terraformação.
+049	Tardígrados	4	¼ rec-microbe	type-activa	exp-corporate		tag-microbe												Ação: Adiciona 1 Micróbio aqui. 1 VP por 4 Micróbios aqui.	Essas criaturas microscópicas sobrevivem ao congelamento, à ebulição, à dessecação, à radiação intensa e à força bruta.
+050	Vírus	1		type-event	exp-corporate		tag-event	tag-microbe											Remove até 2 Animais ou 5 Plantas de qualquer jogador.	O vírus é transitório, passando do líquido para o ar e para transfusões de sangue.
+051	Resort Miranda	12	1	type-automated	exp-corporate		tag-space	tag-jovian											Aumenta tua produção de M₡ em 1 por tag de Terra tua.	Situado em Verona Rupes, o maior paredão vertical do sistema solar, o resort atrai muitos dos aventureiros entre os ricos da Terra.
+052	Peixes	9	1/rec-animal	type-activa	exp-standard	+2 par-temperature	tag-animal												Ação: Adiciona 1 Animal aqui. Requer Temperatura +2 °C ou mais. Diminui a produção de Planta de qualquer jogador em 1. 1 VP por Animal aqui.	Barracudas marcianas? Por que não!
+053	Lago Marineris	18	2	type-automated	exp-standard	0 par-temperature													Requer Temperatura 0 °C ou mais. Coloca 2 Oceanos.	Encher o Valles Marineris exige muita água.
+054	Animais Pequenos	6	½ rec-animal	type-activa	exp-standard	6 par-oxygen	tag-animal												Ação: Adiciona 1 Animal aqui. Requer Oxigênio 6% ou mais. Diminui a produção de Planta de qualquer jogador em 1. 1 VP por 2 Animais aqui.	Capazes de viver em condições escassas.
+055	Agricultura de Algas Marinhas	17	1	type-automated	exp-standard	6 tile-ocean	tag-plant												Requer 6 Oceanos. Ganha 2 Plantas. Aumenta tua produção de M₡ em 2 e tua produção de Planta em 3.	Os oceanos recém-formados são muito ricos em minerais, perfeitos para a produção de alimentos.
+056	Mina	4		type-automated	exp-corporate		tag-building												Aumenta tua produção de Aço em 1.	A principal indústria de exportação de Marte também fornece materiais de construção ao planeta.
+057	Estaleiro de Vesta	15	1	type-automated	exp-corporate		tag-space	tag-jovian											Aumenta tua produção de Titânio em 1.	O orgulho do cinturão de asteroides.
+058	Feixe de um Asteroide de Tório	32	1	type-automated	exp-standard	tag-jovian	tag-space	tag-power	tag-jovian										Requer tag Joviana. Aumenta tuas produções de Calor e Energia em 3 cada.	A energia nuclear é segura, principalmente quando está num asteroide remoto rico em elementos radioativos.
+059	Mangue	12	1	type-automated	exp-standard	+4 par-temperature	tag-plant												Requer Temperatura +4 °C ou mais. Coloca 1 Vegetação EM UMA ÁREA RESERVADA PARA Oceano e aumenta Oxigênio em 1.	Uma floresta de várzea criará um ecossistema onde novas espécies possam prosperar.
+060	Árvores	13	1	type-automated	exp-standard	-4 par-temperature	tag-plant												Requer Temperatura -4 °C ou mais. Ganha 1 Planta. Aumenta tua produção de Planta em 3.	Fornecendo frutas, madeira e novos habitats.
+061	Consórcio do Grande Escarpamento	6		type-automated	exp-corporate	prod-steel													Requer que tenhas produção de Aço. Diminui a produção de Aço de qualquer jogador em 1 e aumenta a tua em 1.	A fronteira entre as planícies do norte e os planaltos do sul é rica em minerais. Controle-a, e você controlará o negócio global de mineração.
+062	Depósito de Minério	5		type-event	exp-corporate		tag-event												Ganha 5 Aço.	Ainda quase intocado, Marte oferece fácil acesso a muitos minerais úteis.
+063	Expedição de Mineração	12		type-event	exp-standard		tag-event												Aumenta Oxigênio em 1. Remove 2 Plantas de qualquer jogador. Ganha 2 Aço.	Escavando impiedosamente áreas ricas.
+064	Área de Mineração	4		type-automated	exp-corporate		tag-building												Coloca esta peça em uma área com Aço ou Titânio, adjacente a outra peça tua. Aumenta tua produção daquele recurso em 1.	É mais fácil reivindicar territórios onde você já tem atividades estabelecidas.
+065	Indústria de Construção	6		type-automated	exp-corporate		tag-building												Diminui tua produção de Energia em 1 e aumenta tua produção de Aço em 2.	Acelerando a construção da infraestrutura.
+066	Reivindicação de Área	1		type-event	exp-corporate		tag-event												COLOCA TEU MARCADOR EM UMA ÁREA NÃO RESERVADA. SOMENTE TU PODERÁS COLOCAR UMA PEÇA ALI.	Adquirindo áreas estratégicas de terreno.
+067	Direitos de Mineração	9		type-automated	exp-standard		tag-building												Coloca esta peça em uma área com Aço ou Titânio. Aumenta tua produção daquele recurso em 1.	As batalhas pelas riquezas marcianas às vezes começam num tribunal.
+068	Patrocinadores	6		type-automated	exp-corporate		tag-earth												Aumenta tua produção de M₡ em 2.	Dispostos a apoiar seus projetos.
+069	Catapulta Elétrica	17	1	type-activa	exp-corporate	par-oxygen ≤ 8	tag-building												Ação: Gasta 1 Planta ou 1 Aço para ganhar 7 M₡. Requer Oxigênio 8% ou menos. Diminui tua produção de Energia em 1.	Uma rampa de aceleração de 200 km na encosta do Pavonis Mons, lançando mercadorias de exportação ao espaço.
+070	Catapulta Terrestre	23	2	type-activa	exp-corporate		tag-earth												Efeito: Jogar carta te custa 2 M₡ a menos.	Quando a exportação da Terra fica mais fácil, tudo fica mais barato.
+071	Ligas Avançadas	9		type-activa	exp-corporate		tag-science												Efeito: Cada Titânio teu vale 1 M₡ extra. Cada Aço teu vale 1 M₡ extra.	Os mais recentes avanços da metalurgia dão a você vantagem na competição.
+072	Aves	10	1/rec-animal	type-activa	exp-standard	13 par-oxygen	tag-animal												Ação: Adiciona 1 Animal aqui. Requer Oxigênio 13% ou mais. Diminui a produção de Planta de qualquer jogador em 2. 1 VP por Animal aqui.	Trazendo vida aos céus.
+073	Universidade de Marte	8	1	type-activa	exp-corporate		tag-building	tag-science											Efeito: Quando jogares carta de Ciência, incluindo esta, podes descartar 1 carta da mão para ganhar 1 carta.	Um grande passo rumo à compreensão de Marte.
+074	Realçadores Virais	9		type-activa	exp-corporate		tag-microbe	tag-science											Efeito: Quando jogares carta de Planta, Micróbio ou Animal, incluindo esta, ganha 1 Planta ou adiciona 1 recurso NAQUELA CARTA.	Cepas de vírus geneticamente modificados podem ser usadas para introduzir genes favoráveis em outros organismos.
+075	Reboque de Cometa	23		type-event	exp-standard		tag-event	tag-space											Coloca 1 Oceano. Aumenta o nível de Oxigênio em 1. Ganha 2 Plantas.	Freando-o na atmosfera, obtemos seu conteúdo sem o impacto.
+076	Espelhos Espaciais	3		type-activa	exp-standard		tag-space	tag-power											Ação: Gasta 7 M₡ para aumentar tua produção de Energia em 1.	Espelhos ultrafinos refletindo a luz solar até receptores na superfície.
+077	Energia do Vento Solar	11		type-automated	exp-standard		tag-space	tag-power	tag-science										Ganha 2 Titânio. Aumenta tua produção de Energia em 1.	Usando as tempestades solares a seu favor.
+078	Asteroide de Gelo	23		type-event	exp-standard		tag-event	tag-space											Coloca 2 Oceanos.	Precisamos da água dele aqui embaixo.
+079	Extrator Quântico	13		type-activa	exp-corporate	4 tag-science	tag-power	tag-science											Efeito: Jogar carta de Espaço te custa 2 M₡ a menos. Requer 4 tags de Ciência. Aumenta tua produção de Energia em 4.	Extraindo da própria estrutura do espaço.
+080	Asteroide de Gelo Gigante	36		type-event	exp-standard		tag-event	tag-space											Coloca 2 Oceanos. Aumenta Temperatura em 2. Remove até 6 Plantas de qualquer jogador.	Derrube-o! Quanto maior, melhor.
+081	Colônia de Ganímedes	20	1/tag-jovian	type-automated	exp-standard		tag-city	tag-space	tag-jovian										Coloca 1 Cidade NA ÁREA RESERVADA. 1 VP por tag Joviana tua.	Colonizando a maior lua do maior planeta.
+082	Minas Penais de Calisto	24	2	type-automated	exp-corporate		tag-space	tag-jovian											Aumenta tua produção de M₡ em 3.	Você sempre quis ser um diretor de presídio, não é?
+083	Espelho Espacial Gigante	17		type-automated	exp-standard		tag-space	tag-power											Aumenta tua produção de Energia em 3.	Quilômetros quadrados de luz solar extra refletidos para uma usina receptora.
+084	Sonda Trans-Netuno	6	1	type-automated	exp-corporate		tag-space	tag-science												Explorando os objetos do cinturão de Kuiper.
+085	Distrito Comercial	16	1/tile-city	type-automated	exp-corporate		tag-building												Coloca esta peça. Diminui tua produção de Energia em 1 e aumenta tua produção de M₡ em 4. 1 VP POR CIDADE ADJACENTE.	Aproveitando os centros densamente povoados.
+086	Força de Trabalho Robótica	9		type-automated	exp-corporate		tag-science												Copia todas as produções de uma carta de Construção tua.	Ampliando sua capacidade de produção.
+087	Gramíneas	11		type-automated	exp-standard	-16 par-temperature	tag-plant												Requer Temperatura -16 °C ou mais. Ganha 3 Plantas. Aumenta tua produção de Planta em 1.	Enraizando-se em cada fenda e canteiro de solo.
+088	Urze	6		type-automated	exp-standard	-14 par-temperature	tag-plant												Requer Temperatura -14 °C ou mais. Ganha 1 Planta. Aumenta tua produção de Planta em 1.	Estabilizando o solo.
+089	Energia de Peróxido	7		type-automated	exp-standard		tag-building	tag-power											Diminui tua produção de M₡ em 1 e aumenta tua produção de Energia em 2.	O solo marciano está cheio de agentes oxidantes.
+090	Pesquisa	11	1	type-automated	exp-corporate		tag-science												Ganha 2 cartas.	Com excelência técnica, você desbloqueará muitas coisas maravilhosas.
+091	Reparo Genético	12	2	type-automated	exp-corporate	3 tag-science	tag-science												Requer 3 tags de Ciência. Aumenta tua produção de M₡ em 2.	Combate o dano inevitável da radiação cósmica e reverte muitos sintomas do envelhecimento.
+092	Indústrias de Mineração de Io	41	1/tag-jovian	type-automated	exp-corporate		tag-space	tag-jovian											Aumenta tuas produções de Titânio e M₡ em 2 cada. 1 VP por tag Joviana tua.	Fornecendo combustível e minerais valiosos.
+093	Arbustos	10		type-automated	exp-standard	-10 par-temperature	tag-plant												Requer Temperatura -10 °C ou mais. Ganha 2 Plantas. Aumenta tua produção de Planta em 2.	Dando alguma proteção contra o vento às espécies menores.
+094	Conversor de Massa	8		type-activa	exp-corporate	5 tag-science	tag-power	tag-science											Efeito: Jogar carta de Espaço te custa 2 M₡ a menos. Requer 5 tags de Ciência. Aumenta tua produção de Energia em 6.	1 kg = MUITA energia.
+095	Complexo de Física	12	2/rec-science	type-activa	exp-corporate		tag-building	tag-science											Ação: Gasta 6 Energia para adicionar 1 Ciência aqui. 2 VPs por Ciência aqui.	Isso causava apagões antes da invenção dos supercapacitores.
+096	Estufas	6		type-automated	exp-standard		tag-building	tag-plant											Ganha 1 Planta por Cidade em jogo.	Lugares para realizar pesquisas e experimentos biológicos.
+097	Zona Nuclear	10	-2	type-automated	exp-standard		tag-earth												Coloca esta peça. Aumenta Temperatura em 2.	Detonar armas nucleares obsoletas vindas da Terra é um método eficiente para elevar a temperatura.
+098	Resort Tropical	13	2	type-automated	exp-corporate		tag-building												Diminui tua produção de Calor em 2 e aumenta tua produção de M₡ em 3.	Usando a produção de calor para atrair turistas.
+099	Estação de Pedágio	12		type-automated	exp-corporate		tag-space												Aumenta tua produção de M₡ em 1 por tag de Espaço de OUTROS JOGADORES.	Licenciada pelo 'governo'
+100	Geradores a Combustível	1		type-automated	exp-standard		tag-building	tag-power											Diminui tua produção de M₡ em 1 e aumenta tua produção de Energia em 1.	Fornecimento de energia simples, porém limitado.
+101	Siderúrgica de Ferro	11		type-activa	exp-standard		tag-building												Ação: Gasta 4 Energia para ganhar 1 Aço e aumentar Oxigênio em 1.	A eletrólise do solo marciano produz ferro e oxigênio, tornando-se uma parte importante da terraformação.
+102	Rede Elétrica	18		type-automated	exp-standard		tag-power												Aumenta tua produção de Energia em 1 por tag de Energia tua, incluindo esta.	Aproveitando com eficiência sua produção de energia.
+103	Siderúrgica de Aço	15		type-activa	exp-standard		tag-building												Ação: Gasta 4 Energia para ganhar 2 Aço e aumentar Oxigênio em 1.	Transformar o solo em aço e oxigênio soa bem. Só que exige muita energia.
+104	Processadora de Minério	13		type-activa	exp-standard		tag-building												Ação: Gasta 4 Energia para ganhar 1 Titânio e aumentar Oxigênio em 1.	Processando minério.
+105	Escritório da Terra	1		type-activa	exp-corporate		tag-earth												Efeito: Jogar carta de Terra te custa 3 M₡ a menos.	Coordenando entregas e apoio do planeta natal.
+106	Empresa adquirida	10		type-automated	exp-corporate		tag-earth												Aumenta tua produção de M₡ em 3.	Essa empresa interplanetária certamente dará retorno.
+107	Arquivos de Mídia	8		type-automated	exp-corporate		tag-earth												Ganha 1 M₡ por Evento JÁ JOGADO por todos os jogadores.	Acessando informações sobre eventos passados para planejar melhor o futuro.
+108	Cidade Aberta	23	1	type-automated	exp-standard	12 par-oxygen	tag-building	tag-city											Requer Oxigênio 12% ou mais. Coloca 1 Cidade. Ganha 2 Plantas. Diminui tua produção de Energia em 1 e aumenta tua produção de M₡ em 4.	Condições ainda não muito confortáveis, mas que liberdade!!
+109	Grupo de Mídia	6		type-activa	exp-corporate		tag-earth												Efeito: Quando jogares carta de Evento, ganhas 3 M₡.	Lucrando com cada história espetacular.
+110	Rede de Negócios	4		type-activa	exp-corporate		tag-earth												Ação: Olha 1 carta do baralho e compra-a ou descarta-a. Diminui tua produção de M₡ em 1.	Investir em eventos sociais pode abrir novas oportunidades.
+111	Contatos de Negócios	7		type-event	exp-corporate		tag-event	tag-earth											OLHA 4 CARTAS DO BARALHO. ESCOLHE 2 DELAS E DESCARTA O RESTO.	Dinheiro e informação costumam ser intercambiáveis.
+112	Comitê Subornado	7	-2	type-event	exp-corporate		tag-event	tag-earth											Aumenta teu TR em 2.	Influenciando as pessoas no poder.
+113	Energia Solar	11	1	type-automated	exp-standard		tag-building	tag-power											Aumenta tua produção de Energia em 1.	Talvez a fonte de energia mais prontamente disponível em Marte.
+114	Filtros de Respiração	11	2	type-automated	exp-standard	7 par-oxygen	tag-science												Requer Oxigênio 7% ou mais.	Permitindo fácil acesso ao ambiente ainda bastante hostil.
+115	Fotossíntese Artificial	12		type-automated	exp-standard		tag-science												Aumenta tua produção de Planta em 1 ou tua produção de Energia em 2.	A fotossíntese artificial foi obtida quimicamente pelo prof. Åkermark et. al. em 2021. Sua aplicação à terraformação ainda está por vir.
+116	Lago Artificial	15	1	type-automated	exp-standard	-6 par-temperature	tag-building												Requer Temperatura -6 °C ou mais. Coloca 1 Oceano EM UMA ÁREA NÃO RESERVADA PARA Oceano.	Paisagismo é tão natural quanto terraformação.
+117	Energia Geotérmica	11		type-automated	exp-standard		tag-building	tag-power											Aumenta tua produção de Energia em 2.	Aproveitando o calor do núcleo pelas fendas da crosta.
+118	Agricultura	16	2	type-automated	exp-standard	+4 par-temperature	tag-plant												Requer Temperatura +4 °C ou mais. Ganha 2 Plantas. Aumenta tuas produções de M₡ e Planta em 2 cada.	Finalmente podemos ter uma produção de alimentos decente, permitindo um rápido aumento populacional.
+119	Selos Antipoeira	2	1	type-automated	exp-standard	tile-ocean ≤ 3													Requer 3 ou menos Oceanos.	Vedação hermética para manter a poeira de tamanho micrômetro fora de prédios, veículos e trajes.
+120	Área Urbanizada	10		type-automated	exp-standard		tag-building	tag-city											Coloca 1 Cidade ADJACENTE A PELO MENOS 2 OUTRAS CIDADES. Diminui tua produção de Energia em 1 e aumenta tua produção de M₡ em 2.	Quando a população começar a disparar, as cidades acabarão se fundindo em grandes áreas urbanas.
+121	Sabotagem	1		type-event	exp-corporate		tag-event												Remove até 3 Titânio de qualquer jogador, ou 4 Aço, ou 7 M₡.	Ninguém saberá quem fez.
+122	Musgo	4		type-automated	exp-standard	3 tile-ocean	tag-plant												Requer 3 Oceanos. Gasta 1 Planta. Aumenta tua produção de Planta em 1.	Eficientes formadores de solo.
+123	Centro Industrial	4		type-activa	exp-corporate		tag-building												Ação: Gasta 7 M₡ para aumentar tua produção de Aço em 1. Coloca esta peça adjacente a uma Cidade.	Destinada à indústria pesada, esta área não é o lugar mais agradável de Marte.
+124	Assaltantes Contratados	1		type-event	exp-corporate		tag-event												Rouba até 2 Aço, ou 3 M₡, de qualquer jogador.	Temos um uso melhor para esses recursos.
+125	Hackers	3	-1	type-automated	exp-corporate														Diminui tua produção de Energia em 1 e a produção de M₡ de qualquer jogador em 2. Aumenta tua produção de M₡ em 2.	Muito antiético, muito ilegal, muito lucrativo.
+126	Fábricas de GEE	11		type-automated	exp-standard		tag-building												Diminui tua produção de Energia em 1 e aumenta tua produção de Calor em 4.	Sintetizando potentes gases de efeito estufa (GEEs) e liberando-os na atmosfera.
+127	Reservatório Subterrâneo	11		type-event	exp-standard		tag-event												Coloca 1 Oceano.	Também conhecido como aquífero. Estoure um e você terá muita água.
+128	Zona Ecológica	12	½ rec-animal	type-activa	exp-standard	tile-greenery	tag-plant	tag-animal											Efeito: Quando jogares carta de Animal ou Planta, incluindo esta, adiciona 1 Animal aqui. Requer que tenhas Vegetação. Coloca esta peça adjacente a qualquer Vegetação. 1 VP por 2 Animais aqui.	Uma área isolada onde uma multidão de espécies desenvolve um ecossistema.
+129	Zepelins	13	1	type-automated	exp-standard	5 par-oxygen													Requer Oxigênio 5% ou mais. Aumenta tua produção de M₡ em 1 por Cidade EM MARTE.	Uma maneira relativamente barata de viajar entre as cidades do planeta.
+130	Vermes	8		type-automated	exp-standard	4 par-oxygen	tag-microbe												Requer Oxigênio 4% ou mais. Aumenta tua produção de Planta em 1 por 2 tags de Micróbio tuas, incluindo esta.	Se movendo pelo solo, 'processando-o'.
+131	Decompositores	5	⅓ rec-microbe	type-activa	exp-standard	3 par-oxygen	tag-microbe												Efeito: Quando jogares carta de Animal, Planta ou Micróbio, incluindo esta, adiciona 1 Micróbio aqui. Requer Oxigênio 3% ou mais. 1 VP por 3 Micróbios aqui.	Decompor organismos mortos é essencial para formar um solo sustentável.
+132	Energia de Fusão	14		type-automated	exp-standard	2 Pw	tag-building	tag-power	tag-science										Requer 2 tags de Energia. Aumenta tua produção de Energia em 3.	Tecnologia de ponta.
+133	Fungo Simbiótico	4		type-activa	exp-standard	-14 par-temperature	tag-microbe												Ação: Adiciona 1 Micróbio em OUTRA carta. Requer Temperatura -14 °C ou mais.	Criando condições mutuamente benéficas.
+134	Fungo de Frio Extremo	13		type-activa	exp-standard	par-temperature ≤ -10	tag-microbe												Ação: Ganha 1 Planta ou adiciona 2 Micróbios em OUTRA carta. Requer Temperatura -10 °C ou menos.	Cepas adaptadas capazes de formar relações simbióticas com outros organismos.
+135	Ecossistemas Avançados	11	3	type-automated	exp-standard		tag-plant	tag-microbe	tag-animal	tag-animal	tag-microbe	tag-plant							Requer tags de Planta, Micróbio e Animal.	Construir ecossistemas funcionais e dinâmicos exige muitos ingredientes.
+136	Grande Represa	12	1	type-automated	exp-standard	4 tile-ocean	tag-building	tag-power											Requer 4 Oceanos. Aumenta tua produção de Energia em 2.	Deixando os processos naturais fazerem o trabalho.
+137	Cartel	8		type-automated	exp-corporate		tag-earth												Aumenta tua produção de M₡ em 1 por tag de Terra tua, incluindo esta.	Nós vemos isso como irmandade.
+138	Mina a Céu Aberto	25		type-automated	exp-standard		tag-building												Aumenta Oxigênio em 2. Diminui tua produção de Energia em 2. Aumenta tua produção de Aço em 2 e tua produção de Titânio em 1.	Não é exatamente ecologicamente correto simplesmente escavar a superfície, mas pode ser lucrativo.
+139	Energia das Ondas	8	1	type-automated	exp-standard	3 tile-ocean	tag-power												Requer 3 Oceanos. Aumenta tua produção de Energia em 1.	Bem, veja, primeiro você precisa de algumas ondas...
+140	Fluxos de Lava	18		type-event	exp-standard		tag-event												Coloca esta peça EM THARSIS THOLUS, ASCRAEUS MONS, PAVONIS MONS OU ARSIA MONS. Aumenta Temperatura em 2.	Liberando fluxos de lava tremendos de um dos vulcões gigantescos de Marte.
+141	Usina Elétrica	4		type-automated	exp-standard		tag-building	tag-power											Aumenta tua produção de Energia em 1.	Equipamento padrão, produção normal.
+142	Área de Mohole	20		type-automated	exp-standard		tag-building												Coloca esta peça EM UMA ÁREA RESERVADA PARA Oceano. Aumenta tua produção de Calor em 4.	Túneis que descem até o magma fundido, liberando calor e gases.
+143	Grande Comboio	36	2	type-event	exp-standard		tag-event	tag-space	tag-earth										Coloca 1 Oceano. Ganha 2 cartas. Ganha 5 Plantas ou adiciona 4 Animais em OUTRA carta.	Entrega enorme vinda da Terra.
+144	Mina de Titânio	7		type-automated	exp-corporate		tag-building												Aumenta tua produção de Titânio em 1.	O titânio é útil à indústria espacial por causa de sua grande resistência.
+145	Energia de Estresse Tectônico	18	1	type-automated	exp-standard	2 tag-science	tag-building	tag-power											Requer 2 tags de Ciência. Aumenta tua produção de Energia em 3.	Depois de descobrir como prever terremotos, foi só questão de tempo até se tornar viável explorar as energias enormes envolvidas.
+146	Musgo Nitrofílico	8		type-automated	exp-standard	3 tile-ocean	tag-plant												Requer 3 Oceanos. Gasta 2 Plantas. Aumenta tua produção de Planta em 2.	Feito sob medida para prosperar na rocha salgada marciana.
+147	Herbívoros	12	½ rec-animal	type-activa	exp-standard	8 par-oxygen	tag-animal												Efeito: Quando colocares Vegetação, adiciona 1 Animal aqui. Requer Oxigênio 8% ou mais. Adiciona 1 Animal aqui. Diminui a produção de Planta de qualquer jogador em 1. 1 VP por 2 Animais aqui.	Habitando as colinas verdes de Marte.
+148	Insetos	9		type-automated	exp-standard	6 par-oxygen	tag-microbe												Requer Oxigênio 6% ou mais. Aumenta tua produção de Planta em 1 por tag de Planta tua.	Polinizando flores e espalhando sementes.
+149	Projeto Favorito do CEO	1		type-event	exp-corporate		tag-event												ADICIONA 1 RECURSO A 1 CARTA QUE TENHA PELO MENOS 1 RECURSO NELA.	Com a atenção do chefe máximo, os envolvidos certamente darão o seu melhor.
+150	Tecnologia Antigravidade	14	3	type-activa	exp-corporate	7 tag-science	tag-science												Efeito: Jogar carta te custa 2 M₡ a menos. Requer 7 tags de Ciência.	Finalmente bem-sucedida, a antigravidade revolucionará tudo, dos lares à indústria e às viagens espaciais.
+151	Empréstimo para Investimento	3		type-event	exp-corporate		tag-event	tag-earth											Ganha 10 M₡. Diminui tua produção de M₡ em 1.	Fazer um empréstimo para financiar aquele projeto urgente.
+152	Isolamento Térmico	2		type-automated	exp-standard														Diminui tua produção de Calor em qualquer número e aumenta tua produção de M₡ no mesmo número.	Melhor isolamento significa menor gasto de energia.
+153	Tecnologia de Adaptação	12	1	type-activa	exp-standard		tag-science												Efeito: Teus requisitos globais são +2 ou -2, à tua escolha em cada caso.	Empurrando os limites do possível.
+154	Contrato de Conservação	3		type-activa	exp-corporate	0 par-temperature													Ação: Gasta 8 Calor para aumentar teu TR em 1. Requer Temperatura 0 °C ou mais.	Responsável por estabelecer temperaturas confortáveis.
+155	Microrganismos Criados	16		type-automated	exp-standard	par-temperature ≤ -14	tag-microbe	tag-science											Requer Temperatura -14 °C ou menos. Aumenta tua produção de Planta em 2.	Especializados em condições extremamente frias.
+156	Tecnologia Padrão	6		type-activa	exp-corporate		tag-science												Efeito: Quando gastares em um projeto padrão, exceto Vender Patentes, ganhas 3 M₡.	Soluções padrão lapidadas à perfeição.
+157	Bactérias Redutoras de Nitrito	11		type-activa	exp-standard		tag-microbe												Ação: Adiciona 1 Micróbio aqui, ou remove 3 Micróbios daqui para aumentar teu TR em 1. Adiciona 3 Micróbios aqui.	Usando os nitritos do solo para liberar nitrogênio na atmosfera.
+158	Micróbios Industriais	12		type-automated	exp-standard		tag-building	tag-microbe											Aumenta tuas produções de Energia e Aço em 1 cada.	A produção de combustível e o refino de metais podem ser programados em microrganismos.
+159	Líquen	7		type-automated	exp-standard	-24 par-temperature	tag-plant												Requer Temperatura -24 °C ou mais. Aumenta tua produção de Planta em 1.	De crescimento lento, mas muito resistente.
+160	Consórcio de Distribuição de Energia	5		type-automated	exp-corporate	2 Pw	tag-power												Requer 2 tags de Energia. Diminui a produção de Energia de qualquer jogador em 1 e aumenta a tua em 1.	Dominar o mercado de energia permite fazer aquisições hostis.
+161	Comboio de Europa	15		type-event	exp-standard		tag-event	tag-space											Coloca 1 Oceano e ganha 1 carta.	Trazendo gelo e outros suprimentos essenciais da lua joviana Europa.
+162	GEE Importados	7		type-event	exp-standard		tag-event	tag-space	tag-earth										Ganha 3 Calor e aumenta tua produção de Calor em 1.	Gases de efeito estufa (GEE) para reter o calor.
+163	Nitrogênio Importado	23		type-event	exp-standard		tag-event	tag-space	tag-earth										Aumenta teu TR em 1 e ganha 4 Plantas. Adiciona 3 Micróbios EM OUTRA carta e 2 Animais EM OUTRA carta.	Fornecendo o nitrogênio necessário na atmosfera e para a biomassa.
+164	Micro-Moinhos	3		type-automated	exp-standard														Aumenta tua produção de Calor em 1.	Pequenos moinhos de vento produzidos em massa que convertem um pouco do vento sempre presente em calor.
+165	Geradores de Campo Magnético	20		type-automated	exp-standard		tag-building												Aumenta teu TR em 3. Diminui tua produção de Energia em 4 e aumenta tua produção de Planta em 2.	Ao gerar um campo magnético, você pode proteger os organismos da radiação cósmica.
+166	Ônibus Espaciais	10	1	type-activa	exp-standard	5 par-oxygen	tag-space												Efeito: Jogar carta de Espaço te custa 2 M₡ a menos. Requer Oxigênio 5% ou mais. Diminui tua produção de Energia em 1 e aumenta tua produção de M₡ em 2.	Auxiliados pela baixa gravidade na subida, e pela atmosfera crescente ao planar para o pouso.
+167	Importação de GEE Avançados	9		type-event	exp-standard		tag-event	tag-space	tag-earth										Aumenta tua produção de Calor em 2.	Gases de efeito estufa (GEE) com efeito aprimorado.
+168	Moinhos de Vento	6	1	type-automated	exp-standard	7 par-oxygen	tag-building	tag-power											Requer Oxigênio 7% ou mais. Aumenta tua produção de Energia em 1.	Finalmente temos ventos mais úteis.
+169	Agricultura de Tundra	16	2	type-automated	exp-standard	-6 par-temperature	tag-plant												Requer Temperatura -6 °C ou mais. Ganha 1 Planta. Aumenta tua produção de Planta em 1 e tua produção de M₡ em 2.	Cultivando o solo descongelado sobre a rocha-mãe congelada.
+170	Asteroide de Amônia com Freio Aerodinâmico	26		type-event	exp-standard		tag-event	tag-space											Adiciona 2 Micróbios EM OUTRA carta. Aumenta tua produção de Calor em 3 e tua produção de Planta em 1.	A amônia é um gás de efeito estufa, além de ser uma fonte conveniente de nitrogênio para os organismos.
+171	Domo de Campo Magnético	5		type-automated	exp-standard		tag-building												Aumenta teu TR em 1. Diminui tua produção de Energia em 2 e aumenta tua produção de Planta em 1.	Protegendo uma área limitada da radiação cósmica.
+172	Animais de Estimação	10	½ rec-animal	type-activa	exp-standard		tag-earth	tag-animal											Efeito: Quando qualquer Cidade é colocada, adiciona 1 Animal aqui. ANIMAIS NÃO PODEM SER REMOVIDOS DAQUI. Adiciona 1 Animal aqui. 1 VP por 2 Animais aqui.	Não seria a mesma coisa sem eles.
+173	Habitats Protegidos	5		type-activa	exp-corporate														OS ADVERSÁRIOS NÃO PODEM REMOVER TUAS Plantas, Animais ou Micróbios.	O ambiente hostil não é a única ameaça aos seus projetos ecológicos.
+174	Vale Protegido	23		type-automated	exp-standard		tag-building	tag-plant											Coloca 1 Vegetação EM UMA ÁREA RESERVADA PARA Oceano e aumenta Oxigênio em 1. Aumenta tua produção de M₡ em 2.	Um vale fértil com densidade e umidade do ar maiores, mas que precisa de proteção quando os oceanos subirem.
+175	Satélites	10		type-automated	exp-corporate		tag-space												Aumenta tua produção de M₡ em 1 por tag de Espaço tua, incluindo esta.	Coordenando o tráfego orbital.
+176	Agricultura de Noctis	10	1	type-automated	exp-standard	-20 par-temperature	tag-building	tag-plant											Requer Temperatura -20 °C ou mais. Ganha 2 Plantas. Aumenta tua produção de M₡ em 1.	Aproveitando a atmosfera singularmente densa e úmida nos cânions de Noctis Labyrinthus.
+177	Usina de Eletrólise de Água	12		type-activa	exp-standard	2 tile-ocean	tag-building												Ação: Gasta 3 Energia para aumentar Oxigênio em 1. Requer 2 Oceanos.	A eletrólise da água produz oxigênio e hidrogênio, ambos gases muito úteis.
+178	Captadores de Calor	6	-1	type-automated	exp-standard		tag-building	tag-power											Diminui a produção de Calor de qualquer jogador em 2 e aumenta tua produção de Energia em 1.	Usando gradientes de temperatura para produzir energia.
+179	Fábrica de Solo	9	1	type-automated	exp-standard		tag-building												Diminui tua produção de Energia em 1 e aumenta tua produção de Planta em 1.	Há muitos elementos nocivos a remover.
+180	Fábrica de Combustível	6		type-automated	exp-corporate		tag-building												Diminui tua produção de Energia em 1 e aumenta tuas produções de Titânio e M₡ em 1 cada.	Com seu poço gravitacional raso, Marte é um bom anfitrião para a indústria espacial, e foguetes precisam de combustível.
+181	Derretimento da Calota de Gelo	5		type-event	exp-standard	+2 par-temperature	tag-event												Requer Temperatura +2 °C ou mais. Coloca 1 Oceano.	Recuperando a água dos polos.
+182	Baluartes Corporativos	11	-2	type-automated	exp-corporate		tag-building	tag-city											Coloca 1 Cidade. Diminui tua produção de Energia em 1 e aumenta tua produção de M₡ em 3.	Uma cidade dedicada exclusivamente à sua corporação.
+183	Queima de Biomassa	4	-1	type-automated	exp-standard	6 par-oxygen	tag-building	tag-power											Requer Oxigênio 6% ou mais. Diminui a produção de Planta de qualquer jogador em 1 e aumenta tua produção de Energia em 2.	Queimar madeira é fácil.
+184	Gado	13	1/rec-animal	type-activa	exp-standard	9 par-oxygen	tag-animal												Ação: Adiciona 1 Animal aqui. Requer Oxigênio 9% ou mais. Diminui tua produção de Planta em 1 e aumenta tua produção de M₡ em 2. 1 VP por Animal aqui.	Fornecendo carne, lã, couro etc.
+185	Conferência do Olimpo	10	1	type-activa	exp-corporate		tag-building	tag-earth	tag-science										Efeito: Quando jogares carta de Ciência, incluindo esta, adiciona 1 Ciência aqui, ou remove 1 Ciência daqui para ganhar 1 carta.	A elite científica, reunida no topo do Olympus Mons, o ponto mais alto do sistema solar.
+186	Trajes Antirradiação	6	1	type-automated	exp-corporate	2 tile-city													Requer duas Cidades em jogo. Aumenta tua produção de M₡ em 1.	Novos tecidos sintéticos, capazes de proteger da radiação cósmica, estão virando alta moda.
+187	Bombeio de aquífero	18		type-activa	exp-standard		tag-building												Ação: Gasta 8 M₡ (Aço pode ser usado) para colocar 1 Oceano.	Os reservatórios subterrâneos de água podem ser explorados de forma controlada, para construir oceanos com segurança até o nível desejado.
+188	Inundação	7	-1	type-event	exp-standard		tag-event												Coloca 1 Oceano. SE HOUVER PEÇAS ADJACENTES A ESTE Oceano, PODES REMOVER 4 M₡ DO DONO DE UM DELES.	Cuidado com os tsunamis.
+189	Economia de Energia	15		type-automated	exp-standard		tag-power												Aumenta tua produção de Energia em 1 por Cidade em jogo.	Minimizando o gasto urbano de energia.
+190	Captura de Calor Local	1		type-event	exp-standard		tag-event												Gasta 5 Calor para ganhar 4 Plantas, ou adicionar 2 Animais EM OUTRA carta.	A vida pode se beneficiar de pontos quentes locais.
+191	Extração de Permafrost	8		type-event	exp-standard	-8 par-temperature	tag-event												Requer Temperatura -8 °C ou mais. Coloca 1 Oceano.	Descongelando o subsolo.
+192	Concurso de Invenções	2		type-event	exp-corporate		tag-event	tag-science											OLHA 3 CARTAS DO BARALHO. ESCOLHE 1 E DESCARTA O RESTO.	Engajando a comunidade científica numa área de sua escolha.
+193	Plantação	15		type-automated	exp-standard	2 tag-science	tag-plant												Requer 2 tags de Ciência. Coloca 1 Vegetação e aumenta Oxigênio em 1.	Ao focar numa área limitada, podem ser tomadas medidas úteis para melhorar as condições locais da vida vegetal.
+194	Infraestrutura de Energia	4		type-activa	exp-corporate		tag-building	tag-power											Ação: Gasta qualquer quantidade de Energia e ganha essa quantidade em M₡.	Eficiência por meio da flexibilidade.
+195	Trabalhadores Contratados	0	-1	type-event	exp-corporate		tag-event												A próxima carta que jogares nesta geração custa 8 M₡ a menos.	Há muitos que trabalhariam para nós por quase nada em troca de uma passagem para Marte.
+196	Observatório Lagrange	9	1	type-automated	exp-corporate		tag-space	tag-science											Ganha 1 carta.	Numa órbita estacionária distante do planeta, permitindo medições muito precisas.
+197	Terraformação de Ganímedes	33	2	type-automated	exp-corporate		tag-space	tag-jovian											Aumenta teu TR em 1 por tag Joviana tua, incluindo esta.	Por que parar em Marte?
+198	Ônibus de Imigrantes	31	⅓ tile-city	type-automated	exp-standard		tag-space	tag-earth											Aumenta tua produção de M₡ em 5. 1 VP por 3 Cidades em jogo.	O mundo novo atrai cada vez mais imigrantes do velho.
+199	Área Restrita	11		type-activa	exp-corporate		tag-science												Ação: Gasta 2 M₡ para ganhar 1 carta. Coloca esta peça.	Um lugar para realizar pesquisas secretas, impedindo as pessoas erradas de entrar. Ou de sair.
+200	Cidade dos Imigrantes	13		type-activa	exp-standard		tag-building	tag-city											Efeito: Quando qualquer Cidade é colocada, incluindo esta, aumenta tua produção de M₡ em 1. Coloca 1 Cidade. Diminui tua produção de Energia em 1 e tua produção de M₡ em 2.	Cuidar dos imigrantes é caro, mas começará a compensar quando eles começarem a trabalhar para você na sociedade em crescimento.
+201	Extração de Energia	3	-1	type-automated	exp-corporate		tag-power												Diminui a produção de Energia de qualquer jogador em 1 e aumenta a tua em 1.	Eles precisam dela. Mas nós precisamos mais.
+202	Detonações Subterrâneas	6		type-activa	exp-standard		tag-building												Ação: Gasta 10 M₡ para aumentar tua produção de Calor em 2.	A radiação da explosão nuclear é blindada, mas com o tempo, o calor continua chegando até nós.
+203	Soletta	35		type-automated	exp-standard		tag-space												Aumenta tua produção de Calor em 7.	Espelhos enormes e ultrafinos focando a luz solar no planeta vermelho.
+204	Demonstração de Tecnologia	5		type-event	exp-corporate		tag-event	tag-space	tag-science										Ganha 2 cartas.	Testando técnicas de lançamento, equipamentos espaciais e o que mais.
+205	Fábrica Química	8		type-automated	exp-standard		tag-building												Aumenta teu TR em 2. Diminui tua produção de Energia em 1.	Certos compostos aromáticos podem absorver radiação perigosa sem se quebrar.
+206	Design Especial	4		type-event	exp-standard		tag-event	tag-science											A próxima carta que jogares nesta geração é +2 ou -2 nos requisitos globais, à tua escolha.	Se não é viável, então torne-o viável.
+207	Laboratório de Ciência	13	1	type-automated	exp-corporate		tag-building	tag-science											Aumenta tua produção de M₡ em 1 por 2 tags de Construção tuas, incluindo esta.	Fornecer cuidados de saúde ao público pode ser lucrativo, além de nobre.
+208	Central de IA	21	1	type-activa	exp-corporate	3 tag-science	tag-building	tag-science											Ação: Ganha 2 cartas. Requer 3 tags de Ciência. Diminui tua produção de Energia em 1.	42
+209	Asteroide Pequeno	10		type-event	exp-promo		tag-event	tag-space											Aumenta Temperatura em 1. Remove até 2 Plantas de qualquer jogador.	Eu fiz aquela cratera - posso dar nome a ela?
+210	Robôs Autorreplicantes	7		type-activa	exp-promo	2 tag-science													Ação: Revela e coloca aqui 1 carta de ESPAÇO OU CONSTRUÇÃO da mão, e coloca 2 recursos nela, OU dobra os recursos de uma carta aqui. Efeito: Cartas aqui podem ser jogadas como se da mão, com custo diminuído pelo número de recursos nela. Requer 2 tags de Ciência.	...autorreplicando-se, autorreplicando-se, autorreplicando-se...
+211	Algas da Neve	12		type-automated	exp-promo	2 tile-ocean	tag-plant												Requer 2 Oceanos. Aumenta tuas produções de Planta e Calor em 1 cada.	Protegida pelo gelo e pelo microambiente que cria dentro dele, escurecendo o gelo.
+212	Pinguins	7	1/rec-animal	type-activa	exp-promo	8 tile-ocean	tag-animal												Ação: Adiciona 1 Animal aqui. Requer 8 Oceanos. 1 VP por Animal aqui.	Todo mundo ama pinguins. E os pinguins amam os novos oceanos e geleiras de Marte.
+213	Cartógrafos Aéreos	11	1	type-activa	exp-venus		tag-venus												Ação: Adiciona 1 Flutuador em QUALQUER carta ou gasta 1 Flutuador daqui para ganhar 1 carta.	Investigando oportunidades nos padrões de vento e na composição atmosférica.
+214	Torneio Aeroesportivo	7	1	type-event	exp-venus	5 rec-floater	tag-event												Requer que tenhas 5 Flutuadores. Ganha 1 M₡ por Cidade em jogo.	Um evento esportivo espetacular.
+215	Expedição de Raspagem de Ar	13		type-event	exp-venus		tag-event	tag-venus											Aumenta Vênus em 1. Adiciona 3 Flutuadores em QUALQUER CARTA DE VÊNUS.	Convertendo CO2 em materiais de nanotubos que sustentam sua infraestrutura flutuante.
+216	Laboratório de Planitia Atlanta	10	2	type-automated	exp-venus	3 tag-science	tag-science	tag-venus											Requer 3 tags de Ciência. Ganha 2 cartas.	Examinando o ambiente extremo da menor elevação de Vênus.
+217	Atmoscoop	22	1	type-automated	exp-venus	3 tag-science	tag-space	tag-jovian											Requer 3 tags de Ciência. Aumenta Temperatura em 2, ou Vênus em 2. Adiciona 2 Flutuadores em QUALQUER carta.	Coletando hidrogênio da alta atmosfera de Júpiter enquanto frena na atmosfera.
+218	Cometa para Vênus	11		type-event	exp-venus		tag-event	tag-space											Aumenta Vênus em 1. Remove até 4 M₡ de qualquer jogador COM CARTA DE VÊNUS EM JOGO.	Direcionando-o a um lugar quase seguro.
+219	Trajes Anticorrosivos	8		type-automated	exp-venus		tag-venus												Aumenta tua produção de M₡ em 2. Adiciona 1 recurso em QUALQUER CARTA DE VÊNUS.	Permitindo acesso ao hostil ambiente venusiano.
+220	Cidade Aurora	15	3	type-automated	exp-venus	4 tag-science	tag-city	tag-space											Requer 4 tags de Ciência. Coloca 1 Cidade NA ÁREA RESERVADA. Diminui tua produção de Energia em 1. Aumenta tua produção de Titânio em 1.	Orbitando Mercúrio, sempre pouco antes do nascer do sol - o tempo parece parar.
+221	Exportação de Deutério	11		type-activa	exp-venus		tag-space	tag-power	tag-venus										Ação: Adiciona 1 Flutuador aqui OU gasta 1 Flutuador daqui para aumentar tua produção de Energia em 1.	A razão D/H em Vênus é 100 vezes maior que na Terra, o que torna vantajoso extraí-lo e usá-lo em usinas de fusão.
+222	Dirigíveis	11		type-activa	exp-venus		tag-venus												Ação: Adiciona 1 Flutuador em QUALQUER carta. Efeito: Quando jogares carta de Vênus, Flutuadores aqui podem ser usados como 3 M₡ cada.	O jeito venusiano de viajar.
+223	Balões Extratores	21		type-activa	exp-venus		tag-venus												Ação: Adiciona 1 Flutuador aqui, ou remove 2 Flutuadores daqui para aumentar Vênus em 1. Adiciona 3 Flutuadores aqui.	Processando a atmosfera, enviando pequenos pacotes de materiais úteis à superfície.
+224	Extremófilos	3	⅓ rec-microbe	type-activa	exp-venus	2 tag-science	tag-microbe	tag-venus											Ação: Adiciona 1 Micróbio em QUALQUER carta. Requer 2 tags de Ciência. 1 VP por 3 Micróbios aqui.	Sobrevivendo até na superfície de Vênus.
+225	Módulos Habitacionais Flutuantes	5	½ rec-floater	type-activa	exp-venus	2 tag-science	tag-venus												Ação: Gasta 2 M₡ para adicionar 1 Flutuador em QUALQUER carta. Requer 2 tags de Ciência. 1 VP por 2 Flutuadores aqui.	Vivendo nas nuvens.
+226	Precipitação Forçada	8		type-activa	exp-venus		tag-venus												Ação: Gasta 2 M₡ para adicionar 1 Flutuador aqui, OU gasta 2 Flutuadores daqui para aumentar Vênus em 1.	Liberando aerossóis que ligam gases indesejados, fazendo-os chover até a superfície.
+227	Biodomos de Freya	14	2	type-automated	exp-venus	10 par-venus	tag-plant	tag-venus											Requer Vênus 10% ou mais. Adiciona 2 Micróbios ou 2 Animais em outra carta de Vênus. Diminui tua produção de Energia em 1 e aumenta tua produção de M₡ em 2.	Um lugar seguro para começar o ecossistema, nas montanhas do norte, onde as condições são apenas levemente infernais.
+228	Importação de GEE de Vênus	23		type-event	exp-venus		tag-event	tag-space	tag-venus										Aumenta Vênus em 1. Aumenta tua produção de Calor em 3.	Menos CO2 em Vênus e mais em Marte ajuda a terraformar ambos os planetas.
+229	Protetor Solar Gigante	27		type-automated	exp-venus		tag-space	tag-venus											Aumenta Vênus em 3.	Reduzindo drasticamente a temperatura para fazer o CO2 precipitar, diminuindo o efeito estufa.
+230	Girópolis	20		type-automated	exp-venus		tag-building	tag-city											Coloca 1 Cidade. Diminui tua produção de Energia em 2. Aumenta tua produção de M₡ em 1 por tag tua de Vênus e de Terra.	Uma cidade rotativa, criando 1G no perímetro. Perfeita para quem volta da Terra ou de Vênus.
+231	Hidrogênio para Vênus	11		type-event	exp-venus		tag-event	tag-space											Aumenta Vênus em 1. Adiciona 1 Flutuador EM UMA CARTA DE VÊNUS por tag Joviana tua.	Facilmente coletado dos gigantes gasosos, o hidrogênio pode aumentar a capacidade de flutuação ou ser convertido em preciosa água.
+232	Pesquisa de Enxofre de Io	17	2	type-automated	exp-venus		tag-jovian	tag-science											Ganha 1 carta, ou ganha 3 se tiveres pelo menos 3 tags de Vênus.	Encontrando novos usos para todo o enxofre que sai do empreendimento venusiano.
+233	Mineração de Ishtar	5		type-automated	exp-venus	8 par-venus	tag-venus												Requer Vênus 8% ou mais. Aumenta tua produção de Titânio em 1.	As montanhas do continente norte de Vênus estão cheias de metais interessantes.
+234	Micro-Raspadores de Correntes de Jato	12		type-activa	exp-venus		tag-venus												Ação: Gasta 1 Titânio para adicionar 2 Flutuadores aqui, ou gasta 2 Flutuadores daqui para aumentar Vênus em 1.	Liberados aos milhões para remover gases indesejados.
+235	Sombreamento Local	4		type-activa	exp-venus		tag-venus												Ação: Adiciona 1 Flutuador aqui, ou gasta 1 Flutuador daqui para aumentar tua produção de M₡ em 1.	Fornecendo áreas temperadas para clientes ricos.
+236	Metrópole Lunar	21	2	type-automated	exp-venus		tag-city	tag-space	tag-earth										Coloca 1 Cidade NA ÁREA RESERVADA. Aumenta tua produção de M₡ em 1 por tag de Terra tua, incluindo esta.	A maior cidade da Lua.
+237	Alimentos de Luxo	8	2	type-automated	exp-venus					tag-venus	tag-jovian	tag-earth							Requer tags de Vênus, Terra e Joviana.	Já experimentou o salmão de enxofre venusiano?
+238	Base Maxwell	18	3	type-activa	exp-venus	12 par-venus	tag-city	tag-venus											Ação: Adiciona 1 recurso em OUTRA CARTA DE VÊNUS. Requer Vênus 12% ou mais. Coloca 1 Cidade NA ÁREA RESERVADA. Diminui tua produção de Energia em 1.	Uma base de operações muito necessária nas altas montanhas do continente Ishtar.
+239	Cota de Mineração	5		type-automated	exp-venus		tag-building			tag-venus	tag-jovian	tag-earth							Requer tags de Vênus, Terra e Joviana. Aumenta tua produção de Aço em 2.	Sua influência generalizada resulta num contrato do Governo Mundial.
+240	Fábrica Neutralizadora	7		type-automated	exp-venus	10 par-venus	tag-venus												Requer Vênus 10% ou mais. Aumenta Vênus em 1.	Removendo os ácidos sulfúricos.
+241	Omnicourt	11		type-automated	exp-venus		tag-building			tag-venus	tag-jovian	tag-earth							Requer tags de Vênus, Terra e Joviana. Aumenta teu TR em 2.	Construindo os corredores do poder.
+242	Reflatores Orbitais	26		type-automated	exp-venus		tag-space	tag-venus											Aumenta Vênus em 2. Aumenta tua produção de Calor em 2.	Terraformação dupla, redirecionando a luz solar de Vênus para Marte.
+243	Impactos de Rotacionadores	6		type-activa	exp-venus	par-venus ≤ 14	tag-space												Ação: Gasta 6 M₡ (Titânio pode ser usado) para adicionar 1 Asteróide aqui ou gasta 1 Asteróide daqui para aumentar Vênus em 1. Requer Vênus 14% ou menos.	Usando o ângulo oblíquo para aumentar a rotação global e assim diminuir a duração do dia.
+244	Apoio ao Planeta Irmão	7		type-automated	exp-venus		tag-earth	tag-venus		tag-venus	tag-earth								Requer tags de Vênus e Terra. Aumenta tua produção de M₡ em 3.	Bem-vindo ao clube da 1G.
+245	Rede Solar	7	1	type-automated	exp-venus					tag-venus	tag-jovian	tag-earth							Requer tags de Vênus, Terra e Joviana. Ganha 2 cartas.	Conectando os planetas à Nuvem.
+246	Asteroide Gerador de Rotação	16		type-event	exp-venus	par-venus ≤ 10	tag-event	tag-space											Requer Vênus 10% ou menos. Aumenta Vênus em 2.	Esmague um asteroide pesado num ângulo inclinado para aumentar a rotação de Vênus, reduzindo a duração do dia.
+247	Academias Patrocinadas	9	1	type-automated	exp-venus		tag-earth	tag-science											Descarta 1 carta da tua mão e ENTÃO ganha 3 cartas. Todos os ADVERSÁRIOS ganham 1 carta.	Concedendo independência às universidades, mas com um 'incentivo' para ajudar você.
+248	Estratópolis	22	⅓ rec-floater	type-activa	exp-venus	2 tag-science	tag-city	tag-venus											Ação: Adiciona 2 Flutuadores em QUALQUER CARTA DE VÊNUS. Requer 2 tags de Ciência. Coloca 1 Cidade NA ÁREA RESERVADA. Aumenta tua produção de M₡ em 2. 1 VP por 3 Flutuadores aqui.	Um centro de comércio nas nuvens frescas.
+249	Aves Estratosféricas	12	1/rec-animal	type-activa	exp-venus	12 par-venus	tag-animal	tag-venus											Ação: Adiciona 1 Animal aqui. Requer Vênus 12% ou mais. Gasta 1 Flutuador de qualquer carta. 1 VP por Animal aqui.	Vivendo no ar espesso, nidificando em estruturas feitas pelo homem, longe da fornalha ao nível do solo.
+250	Exportação de Enxofre	21		type-automated	exp-venus		tag-space	tag-venus											Aumenta Vênus em 1. Aumenta tua produção de M₡ em 1 por tag de Vênus tua, incluindo esta.	Afinal, já temos enxofre demais.
+251	Bactérias Comedoras de Enxofre	6		type-activa	exp-venus	6 par-venus	tag-microbe	tag-venus											Ação: Adiciona 1 Micróbio aqui, ou gasta qualquer número de Micróbios aqui para ganhar o triplo da quantidade em M₡. Requer Vênus 6% ou mais.	Convertendo-o em materiais úteis.
+252	Contrato de Terraformação	8		type-automated	exp-venus	25 g-tr	tag-earth												Requer que tenhas 25 de TR ou mais. Aumenta tua produção de M₡ em 4.	Um negócio lucrativo para um terraformador comprovado.
+253	Termófilos	9		type-activa	exp-venus	6 par-venus	tag-microbe	tag-venus											Ação: Adiciona 1 Micróbio em QUALQUER CARTA DE VÊNUS ou gasta 2 Micróbios daqui para aumentar Vênus em 1. Requer Vênus 6% ou mais.	Prosperando no calor extremo, fazendo o seu trabalho por você.
+254	Água para Vênus	9		type-event	exp-venus		tag-event	tag-space											Aumenta Vênus em 1.	Há um pouco na atmosfera daqui, mas nem de longe o suficiente.
+255	Governador de Vênus	4		type-automated	exp-venus		tag-venus			tag-venus	tag-venus								Requer 2 tags de Vênus. Aumenta tua produção de M₡ em 2.	Trazer ordem à colonização e terraformação de Vênus é um trabalho bem remunerado.
+256	Magnetizador de Vênus	7		type-activa	exp-venus	10 par-venus	tag-venus												Ação: Diminui tua produção de Energia em 1 para aumentar Vênus em 1. Requer Vênus 10% ou mais.	Depois de reduzir os elementos mais corrosivos da atmosfera, cabos podem ser implantados ao redor do equador, com a corrente criando um campo magnético.
+257	Solos Venesianos	20		type-automated	exp-venus		tag-plant	tag-venus											Aumenta Vênus em 1. Adiciona 2 Micróbios EM OUTRA carta. Aumenta tua produção de Planta em 1.	Seus componentes únicos também podem ser usados em Marte.
+258	Estação de Passagem Venesiana	9	1	type-activa	exp-venus		tag-space	tag-venus											Efeito: Jogar carta de Vênus te custa 2 M₡ a menos.	Conectando ônibus espaciais atmosféricos a voos interplanetários.
+259	Animais Venesianos	15	1/rec-animal	type-activa	exp-venus	18 par-venus	tag-animal	tag-science	tag-venus										Efeito: Quando jogares carta de Ciência, incluindo esta, adiciona 1 Animal aqui.	Engenharia genética pesada é necessária para esse trabalho.
+260	Insetos Venesianos	5	½ rec-microbe	type-activa	exp-venus	12 par-venus	tag-microbe	tag-venus											Ação: Adiciona 1 Micróbio aqui. Requer Vênus 12% ou mais. 1 VP por 2 Micróbios aqui.	Com carapaça de quitina engenheirada para resistir ao ambiente corrosivo.
+261	Plantas Venesianas	13	1	type-automated	exp-venus	16 par-venus	tag-plant	tag-venus											Requer Vênus 16% ou mais. Aumenta Vênus em 1. Adiciona 1 Micróbio ou 1 Animal em OUTRA CARTA DE VÊNUS.	Começando a biosfera pra valer.
+P36	Impressão de Casas	10	1	type-automated	exp-prelude		tag-building												Aumenta tua produção de Aço em 1.	Especialistas em solo, a Aphrodite conquistou contratos de desenvolvimento para as colônias de Vênus, iniciando um programa de terraformação dedicado.
+P37	Assentamento em Tubo de Lava	15		type-automated	exp-prelude		tag-building	tag-city											Coloca 1 Cidade em uma ÁREA VULCÂNICA, ignorando restrições de colocação. Diminui tua produção de Energia em 1 e aumenta tua produção de M₡ em 2.	Esse novo avanço limita o poder corporativo, mas também torna a população de Marte uma aliada poderosa para acelerar o processo de terraformação.
+P38	Investigação Marciana	9	1	type-event	exp-prelude	par-oxygen ≤ 4	tag-science	tag-event											Requer Oxigênio 4% ou menos. Ganha 2 cartas.	Vários assentamentos iniciais se uniram nas Comunidades Arcadianas. Essa sociedade em constante expansão está investindo na terraformação de seu novo lar...
+P39	Psicrófilos	2		type-activa	exp-prelude	par-temperature ≤ -20	tag-microbe												Ação: Adiciona 1 Micróbio aqui. Efeito: Quando jogares carta de Planta, Micróbios aqui podem ser usados como 2 M₡ cada. Requer Temperatura -20 °C ou menos.	Todas as mercadorias que circulam entre luas e planetas exigem um distribuidor. A Aridor tem todas as conexões e a infraestrutura para estabelecer rotas comerciais eficientes por todo o sistema solar.
+P40	Coordenação de Pesquisa	4		type-automated	exp-prelude		tag-wild												Esta tag Curinga conta como qualquer tag.	Um mundo novo precisa de um ecossistema completo. Participando de um programa de preservação de espécies, a Arklight está pronta para introduzir uma variedade de espécies em Marte.
+P41	Memorial SF	7	1	type-automated	exp-prelude		tag-building												Ganha 1 carta.	Os ambientalistas estão tornando cada vez mais difícil conduzir operações bem-sucedidas em Marte.
+P42	Hotéis Espaciais	12		type-automated	exp-prelude	Et;Et	tag-space	tag-earth		tag-earth	tag-earth								Requer 2 tags de Terra. Aumenta tua produção de M₡ em 4.	Quando os minerais ficaram mais raros na Terra, muitas corporações recorreram aos asteroides em busca de mais. A AstroDrill transformou isso numa arte, desmantelando rapidamente centenas de pequenos asteroides do cinturão principal de asteroides e permitindo a exportação de uma grande variedade de materiais.
+C01	Jatos Comerciais	11	1	type-automated	exp-colonies	3 Fl													(Requer que tenhas 3 Flutuadores. Aumenta tua produção de M₡ em 2. Adiciona 2 Flutuadores em QUALQUER carta.)	
+C02	Ataque Aéreo	0		type-event	exp-colonies		Event												(Gasta 1 Flutuador. Rouba 5 M₡ de qualquer jogador.)	
+C03	Coletores Atmosféricos	15		type-activa	exp-colonies														(Ação: Adiciona 1 Flutuador aqui, ou gasta 1 Flutuador daqui para ganhar 2 Titânio, ou 3 Energia, ou 4 Calor. Adiciona 2 Flutuadores em QUALQUER carta.)	
+C04	Serviços Comunitários	13	1	type-automated	exp-colonies														(Aumenta tua produção de M₡ em 1 por CARTA SEM TAGS, incluindo esta.)	
+C05	Recrutamento Forçado	5	-1	type-event	exp-colonies	Et;Et	Earth	Event											(Requer 2 tags de Terra. A próxima carta que jogares nesta geração custa 16 M₡ a menos.)	
+C06	Extrator de Corona	10		type-automated	exp-colonies	4 Sc	Space	Power											(Requer 4 tags de Ciência. Aumenta tua produção de Energia em 4.)	
+C07	Sono Criogênico	10	1	type-activa	exp-colonies		Science												(Efeito: Ao negociar, gasta 1 recurso a menos por isso.)	
+C08	Elevador da Terra	43	4	type-automated	exp-colonies		Space	Earth											(Aumenta tua produção de Titânio em 3.)	
+C09	Pesquisa Ecológica	21	1	type-automated	exp-colonies		Science	Plant	Microbe	Animal									(Aumenta tua produção de Planta em 1 por colônia tua. Adiciona 1 Animal em OUTRA carta e 2 Micróbios em OUTRA carta.)	
+C10	Arrendamento de Flutuadores	3		type-automated	exp-colonies														(Aumenta tua produção de M₡ em 1 por 3 Flutuadores teus.)	
+C11	Protótipos de Flutuadores	2		type-event	exp-colonies		Science	Event											(Adiciona 2 Flutuadores em OUTRA carta.)	
+C12	Tecnologia de Flutuadores	7		type-activa	exp-colonies		Science												(Ação: Adiciona 1 Flutuador em OUTRA carta.)	
+C13	Estação de Passagem Galileana	15	1	type-automated	exp-colonies		Space												(Aumenta tua produção de M₡ em 1 por tag Joviana em jogo.)	
+C14	Taxação Pesada	3	-1	type-automated	exp-colonies	Et;Et	Earth												(Requer 2 tags de Terra. Aumenta tua produção de M₡ em 2 e ganha 4 M₡.)	
+C15	Colônia de Lua de Gelo	23		type-automated	exp-colonies		Space												(Coloca 1 colônia e 1 Oceano.)	
+C16	Enxame de Impactores	11		type-event	exp-colonies	Jv;Jv	Space	Event											(Requer 2 tags Jovianas. Ganha 12 Calor. Remove até 2 Plantas de qualquer jogador.)	
+C17	Nave Colônia Interplanetária	12		type-event	exp-colonies		Space	Earth	Event										(Coloca 1 colônia.)	
+C18	Lanternas Jovianas	20	½ rec-floater	type-activa	exp-colonies	Jv	Jovian												(Ação: Gasta 1 Titânio para adicionar 2 Flutuadores aqui. Requer tag Joviana. Aumenta teu TR em 1. Adiciona 2 Flutuadores em QUALQUER carta. 1 VP por 2 Flutuadores aqui.)	
+C19	Estação Flutuante de Júpiter	9	1	type-activa	exp-colonies	3 Sc	Jovian												(Ação: Adiciona 1 Flutuador em uma CARTA JOVIANA, ou ganha 1 M₡ por Flutuador aqui (MÁX 4, não gasta Flutuador). Requer 3 tags de Ciência.)	
+C20	Governador Lunar	4		type-automated	exp-colonies	Et;Et;Et	Earth												(Requer 3 tags de Terra. Aumenta tua produção de M₡ em 2.)	
+C21	Exportações Lunares	19		type-automated	exp-colonies		Space	Earth											(Aumenta tua produção de Planta em 2 ou tua produção de M₡ em 5.)	
+C22	Mineração Lunar	11		type-automated	exp-colonies		Earth												(Aumenta tua produção de Titânio em 1 por 2 tags de Terra tuas, incluindo esta.)	
+C23	Manipulação de Mercado	1		type-event	exp-colonies		Earth	Event											(AUMENTA UMA FAIXA DE TILE DE COLÔNIA em 1. DIMINUI OUTRA FAIXA DE TILE DE COLÔNIA em 1.)	
+C24	Zoológico Marciano	12	1	type-activa	exp-colonies	2 Ct	Building	Animal											(Ação: Ganha 1 M₡ por Animal aqui. Requer 2 Cidades em jogo.)	
+C25	Colônia de Mineração	20		type-automated	exp-colonies		Space												(Aumenta tua produção de Titânio em 1. Coloca 1 colônia.)	
+C26	Refúgio de Minorias	5		type-automated	exp-colonies		Space												(Diminui tua produção de M₡ em 2. Coloca 1 colônia.)	
+C27	Impressão Molecular	11	1	type-automated	exp-colonies		Science												(Ganha 1 M₡ por Cidade em jogo. Ganha 1 M₡ por colônia em jogo.)	
+C28	Nitrogênio de Titã	25	1	type-automated	exp-colonies		Space	Jovian											(Aumenta teu TR em 2. Adiciona 2 Flutuadores em uma CARTA JOVIANA.)	
+C29	Assentamento de Pioneiros	13	2	type-automated	exp-colonies	Cl ≤ 1	Space												(Requer que tenhas no 1 colônia ou menos. Diminui tua produção de M₡ em 2. Coloca 1 colônia.)	
+C30	Posto Avançado Produtivo	0		type-automated	exp-colonies														(RECEBE TODOS OS TEUS BÔNUS DE COLÔNIA.)	
+C31	Comunicações Quânticas	8	1	type-automated	exp-colonies	4 Sc													(Requer 4 tags de Ciência. Aumenta tua produção de M₡ em 1 por colônia em jogo.)	
+C32	Observatório da Mancha Vermelha	17	2	type-activa	exp-colonies	3 Sc	Science	Jovian											(Ação: Adiciona 1 Flutuador aqui, ou gasta 1 flutuador daqui para ganhar 1 carta. Requer 3 tags de Ciência. Ganha 2 cartas.)	
+C33	Acampamentos de Refugiados	10	1/rec-camp	type-activa	exp-colonies		Earth												(Ação: Diminui tua produção de M₡ em 1 para adicionar 1 Acampamento aqui. 1 VP por Acampamento aqui.)	Esta é uma corporação padrão, fazendo coisas padrão. Não há efeitos especiais ou ações para acompanhar. É uma boa corporação para começar se você está terraformando um planeta pela primeira vez.
+C34	Colônia de Pesquisa	20		type-automated	exp-colonies		Space	Science											(Coloca 1 colônia. PODE SER COLOCADA ONDE JÁ TENHAS COLÔNIA. Ganha 2 cartas.)	Novas linhas aéreas para novos planetas.
+C35	Cargueiros da Fronteira	4		type-activa	exp-colonies		Space												(Efeito: Ao negociar, gasta 1 recurso a menos por isso.)	
+C36	Docas Celestes	18	2	type-activa	exp-colonies	Et;Et	Space	Earth											(Efeito: Jogar carta te custa 1 M₡ a menos. Requer 2 tags de Terra. Ganha 1 Frota Comercial.)	Muito difícil de prevenir.
+C37	Sonda Solar	9	1	type-event	exp-colonies		Space	Science	Event										(Ganha 1 carta por 3 tags de Ciência tuas, incluindo esta.)	
+C38	Reflatores Solares	23		type-automated	exp-colonies		Space												(Aumenta tua produção de Calor em 5.)	A tecnologia de flutuadores é aplicável em muitos campos diferentes, o que a torna estrategicamente significativa.
+C39	Porto Espacial	22		type-automated	exp-colonies	Cl	Building	City											(Requer 1 colônia. Diminui tua produção de Energia em 1 e aumenta tua produção de M₡ em 4. Coloca 1 Cidade. Ganha 1 Frota Comercial.)	
+C40	Colônia de Porto Espacial	27	½ g-colony	type-automated	exp-colonies	Cl	Space												(Requer colônia. Coloca 1 colônia. PODE SER COLOCADA NA TILE DE COLÔNIA ONDE JÁ TENHAS COLÔNIA. Ganha 1 Frota Comercial. 1 VP por 2 colônias em jogo.)	Uma sociedade para todos.
+C41	Departamento de Spin-Off	10		type-activa	exp-colonies		Building												(Efeito: Quando jogares carta com custo básico de 20 M₡ OU MAIS, ganha 1 carta. Aumenta tua produção de M₡ em 2.)	
+C42	Peixe Subzero	5	½ rec-animal	type-activa	exp-colonies	-6 Tp	Animal												(Ação: Adiciona 1 Animal aqui. Requer Temperatura -6 °C ou mais. Diminui a produção de Planta de qualquer jogador em 1. 1 VP por 2 Animais aqui.)	Trabalho forçado é questionável, mas eficiente.
+C43	Raspagem de Ar de Titã	21	2	type-activa	exp-colonies		Jovian												(Ação: Gasta 1 Titânio para adicionar 2 Flutuadores aqui, ou gasta 2 Flutuadores aqui para aumentar teu TR em 1.)	
+C44	Plataforma de Lançamento Flutuante de Titã	18	1	type-activa	exp-colonies		Jovian												(Ação: Adiciona 1 Flutuador em QUALQUER CARTA JOVIANA, ou gasta 1 Flutuador daqui para negociar gratuitamente. Adiciona 2 Flutuadores em QUALQUER CARTA JOVIANA.)	Andando na luz do Sol.
+C45	Ônibus de Titã	23	1	type-activa	exp-colonies		Space	Jovian											(Ação: Adiciona 2 Flutuadores em QUALQUER CARTA JOVIANA, ou gasta qualquer número de Flutuadores aqui para ganhar o mesmo número de Titânios.)	
+C46	Emissários Comerciais	6		type-activa	exp-colonies														(Efeito: Ao negociar, primeiro podes aumentar aquela faixa de Tile de Colônia em 1.)	Permitindo que a tripulação durma a maior parte de cada viagem.
+C47	Colônia Comercial	18		type-activa	exp-colonies		Space												(Efeito: Ao negociar, primeiro podes aumentar aquela faixa de Tile de Colônia em 1. Coloca 1 colônia.)	
+C48	Decompositores Urbanos	6		type-automated	exp-colonies	Cl;Ct	Microbe												(Requer que tenhas 1 Cidade e 1 colônia em jogo. Aumenta tua produção de Planta em 1 e adiciona 2 Micróbios em OUTRA carta.)	Quase impossível devido à gravidade da Terra.
+C49	Motor de Dobra	14	2	type-activa	exp-colonies	5 Sc	Science												(Efeito: Jogar carta de Espaço te custa 4 M₡ a menos. Requer 5 tags de Ciência.)	
+T01	Lentes Aéreas	2	-1	type-automated	exp-turmoil	Kelvinists party													(Requer que os Kelvinistas estejam no poder ou que tenhas 2 delegados lá. Remove até 2 Plantas de qualquer jogador. Aumenta tua produção de Calor em 2.)	O confinamento garantido torna as colônias espaciais ideais para experimentos ecológicos.
+T02	Delegado Banido	0		type-event	exp-turmoil	Chairman	Event												(Requer que sejas o Presidente. Remove qualquer delegado NÃO-LÍDER.)	
+T03	Metrópole Cultural	20		type-automated	exp-turmoil	Unity party	Building	City											(Requer que a Unidade esteja no poder ou que tenhas 2 delegados lá. Diminui tua produção de Energia em 1 e aumenta tua produção de M₡ em 3. Coloca 1 Cidade. Coloca 2 delegados em 1 partido.)	Tornando veículos e plataformas flutuantes disponíveis para uso público.
+T04	Movimento da Diáspora	7	1	type-automated	exp-turmoil	Reds party	Jovian												(Requer que os Vermelhos estejam no poder ou que tenhas 2 delegados lá. Ganha 1 M₡ por tag Joviana em jogo.)	
+T05	Analistas de Eventos	5		type-activa	exp-turmoil	Scientists party	Science												(Efeito: Tens influência +1. Requer que os Cientistas estejam no poder ou que tenhas 2 delegados lá.)	Testando novos conceitos de estruturas flutuantes.
+T06	Contrato de OGM	3		type-activa	exp-turmoil	Greens party	Science	Microbe											(Efeito: Quando jogares carta de Planta, Animal ou Micróbio, incluindo esta, ganha 2 M₡. Requer que os Verdes estejam no poder ou que tenhas 2 delegados lá.)	
+T07	Centro de Mídia Marciana	7		type-activa	exp-turmoil	Mars First party	Building												(Ação: Gasta 3 M₡ para adicionar 1 delegado a qualquer partido. Requer que Marte Primeiro esteja no poder ou que tenhas 2 delegados lá. Aumenta tua produção de M₡ em 2.)	Do cálculo à realidade, dos veículos flutuantes às cidades flutuantes.
+T08	Salão do Parlamento	8	1	type-automated	exp-turmoil	Mars First party	Building												(Requer que Marte Primeiro esteja no poder ou que tenhas 2 delegados lá. Aumenta tua produção de M₡ em 1 por 3 tags de Construção tuas, incluindo esta.)	
+T09	Escritório de RP	7		type-automated	exp-turmoil	Unity party	Earth												(Requer que a Unidade esteja no poder ou que tenhas 2 delegados lá. Ganha 1 TR. Ganha 1 M₡ por tag de Terra tua, incluindo esta.)	
+T10	Celebrações Públicas	8	2	type-event	exp-turmoil	Chairman	Event												(Requer que sejas o Presidente.)	Conectando voos de longa distância e ônibus das luas jovianas.
+T11	Recrutamento	2		type-event	exp-turmoil		Event												(Troca 1 delegado NEUTRO NÃO-LÍDER por um dos teus da reserva.)	Dando às pessoas a chance de contribuir.
+T12	Onda de Turismo Vermelha	3		type-event	exp-turmoil	Reds party	Earth	Event											(Requer que os Vermelhos estejam no poder ou que tenhas 2 delegados lá. Ganha 1 M₡ por ÁREA VAZIA ADJACENTE A TUAS PEÇAS.)	
+T13	Mohole Patrocinado	5		type-automated	exp-turmoil	Kelvinists party	Building												(Requer que os Kelvinistas estejam no poder ou que tenhas 2 delegados lá. Aumenta tua produção de Calor em 2.)	Acesso total à água para uso e exportação.
+T14	Pesquisa Apoiada	3		type-automated	exp-turmoil	Scientists party	Science												(Requer que os Cientistas estejam no poder ou que tenhas 2 delegados lá. Ganha 2 cartas.)	
+T15	Domo da Vida Silvestre	15		type-automated	exp-turmoil	Greens party	Building	Plant	Animal										(Requer que os Verdes estejam no poder ou que tenhas 2 delegados lá. Coloca 1 Vegetação e aumenta Oxigênio em 1.)	Há muitos asteroides e luas pequenas por aí, apenas esperando para se juntar a Marte.
+T16	Voto de Desconfiança	5		type-event	exp-turmoil	leader	Event												(Requer que tenhas um Líder de Partido em qualquer partido e que o Presidente em exercício seja neutro. Remove o Presidente NEUTRO e move teu próprio delegado (da reserva) para lá. Ganha 1 TR.)	
+X01	Mineração a Laser ao Anoitecer	8		type-automated	exp-promo	Sc;Sc	Space												(Requer 2 tags de Ciência. Diminui tua produção de Energia em 1 e aumenta tua produção de Titânio em 1. Ganha 4 Titânio.)	Rumando para um novo refúgio para a humanidade.
+X02	Inspeção de Projeto	0		type-event	exp-promo		Event												(USA UMA AÇÃO DE CARTA QUE JÁ TENHA SIDO USADA NESTA GERAÇÃO.)	
+X03	Mercado de Energia	3		type-activa	exp-promo		Power												(Ação: Gasta 2X M₡ para ganhar X Energia, ou diminui tua produção de Energia em 1 para ganhar 8 M₡.)	
+X04	Laboratório de Alta Tecnologia	17	1	type-activa	exp-promo		Building	Science											(Ação: Gasta qualquer quantidade de Energia para olhar o mesmo número de cartas do baralho. ESCOLHE 1 E DESCARTA O RESTO.)	Alimentando-se da alta atmosfera de Júpiter, essas lanternas fornecem luz extra para as luas galileanas.
+X05	Comércio Interplanetário	27	1	type-automated	exp-promo		Space												(Aumenta tua produção de M₡ em 1 por tag diferente tua, incluindo esta.)	
+X06	Ação Judicial	2	-1	type-event	exp-promo		Earth	Event											(Rouba 3 M₡ de um jogador que REMOVEU TEUS RECURSOS OU DIMINUIU TUA PRODUÇÃO nesta geração. Coloca esta carta virada para baixo na PILHA DE EVENTOS DAQUELE JOGADOR.)	Expandindo sua estação para comportar mais turistas, mineradores e burocratas.
+X07	Ligas de Mercúrio	3		type-activa	exp-promo	2 Sc	Space												(Efeito: Teus Titânios valem 1 M₡ extra. Requer 2 tags de Ciência.)	
+X08	Varrido Orbital	14	2	type-activa	exp-promo		Space	Earth											(Ação: Ganha 1 M₡ por tag de Ciência tua. Diminui tua produção de M₡ em 2.)	A população lunar agora escolheu um líder.
+X09	Aliança Política	4		type-event	exp-promo exp-turmoil	leader leader	Event												(Requer que tenhas 2 Líderes de Partido. Ganha 1 TR.)	Sementes e eletrônicos são apenas alguns dos produtos de Luna. 'Pó da Lua' pode não ser o que você pensa que é.
+X10	Plásticos Rego	10	1	type-activa	exp-promo		Building												(Efeito: Teus Aços valem 1 M₡ extra.)	
+X11	Surfar em Saturno	13	1	type-activa	exp-promo		Jovian	Earth											(Ação: Gasta 1 Flutuador daqui para ganhar 1 M₡ por Flutuador aqui, INCLUINDO O FLUTUADOR GASTO (MÁX 5). Adiciona 1 Flutuador aqui por tag de Terra tua, incluindo esta.)	Como se já não houvesse buracos suficientes lá.
+X12	Toro de Stanford	12	2	type-automated	exp-promo		Space	City											(Coloca 1 Cidade NO ESPAÇO, fora e separado do planeta.)	
+X13	Propaganda	4		type-activa	exp-promo		Earth												(Efeito: Quando jogares carta com custo básico de 20 M₡ ou mais, aumenta tua produção de M₡ em 1.)	Seu relatório estava preciso... em sua maioria.
+X14	Sistema de Desvio de Asteroides	13	1/rec-asteroid	type-activa	exp-promo		Building	Space	Earth										(Ação: REVELA E DESCARTA 1 carta do baralho. Se ela tiver tag de Espaço, adiciona 1 Asteróide aqui. Diminui tua produção de Energia em 1. 1 VP por Asteróide aqui.)	
+X15	Escavamento de Asteroides	16	½ rec-asteroid	type-activa	exp-promo		Space												(Ação: Gasta 1 Titânio para adicionar 1 Asteróide aqui e aumentar tua produção de M₡ em 1. 1 VP por 2 Asteróides aqui.)	Transportando animais 'exóticos' da Terra.
+X16	Mira de Cometa	17		type-activa	exp-promo		Space												(Ação: Gasta 1 Titânio para adicionar 1 Asteróide em QUALQUER CARTA ou remove 1 Asteróide daqui para colocar 1 Oceano.)	
+X17	Varredura de Local de Colisão	4	1	type-event	exp-promo	- Plants (any)	Event												(REQUER QUE UM JOGADOR TENHA REMOVIDO PLANTAS DE OUTRO JOGADOR NESTA GERAÇÃO. Ganha 1 Titânio ou 2 Aço.)	Utilizando as riquezas de um mundo alienígena.
+X18	Tecnologia de Ponta	12	1	type-activa	exp-promo		Science												(Efeito: Jogar carta com requisito te custa 2 M₡ a menos.)	
+X19	Impactores Direcionados	8		type-activa	exp-promo		Space												(Ação: Gasta 6 M₡ (Titânio pode ser usado) para adicionar 1 Asteróide em QUALQUER CARTA, ou remove 1 Asteróide daqui para aumentar Temperatura em 1.)	
+X20	Apoio à Diversidade	1		type-event	exp-promo	9	Event												(Requer que tenhas 9 tipos diferentes de recursos. Ganha 1 TR.)	Um refúgio seguro para minorias perseguidas.
+X21	Cidade de Campo de Força	29		type-automated	exp-promo		Building	Power	City										(Aumenta tua produção de M₡ em 2, aumenta tua produção de Energia em 1, ganha 3 Plantas e coloca 1 Cidade.)	Tornando materiais e produtos exóticos acessíveis ao público.
+X22	Nutrientes Importados	14		type-event	exp-promo		Earth	Event											(Ganha 4 Plantas e adiciona 4 Micróbios em OUTRA CARTA.)	
+X23	Embaixada Joviana	14	1	type-automated	exp-promo		Building	Jovian											(Aumenta teu TR em 1.)	
+X24	Escudo Magnético	24		type-automated	exp-promo	3 Pw	Space												(Requer 3 tags de Energia. Aumenta teu TR em 4.)	Movendo o excesso de atmosfera para Marte.
+X25	Indústrias de Carne	5		type-activa	exp-promo		Building												(Efeito: Ao ganhar um Animal em QUALQUER CARTA, ganha 2 M₡.)	
+X26	Metalúrgica de Fundição	4		type-activa	exp-promo		Building												(Ação: Gasta 5 Calor para ganhar 3 Aço.)	Ganhando um ponto de apoio num mundo novo.
+X27	Lago de Mohole	31		type-activa	exp-promo		Building												(Ação: Adiciona 1 Micróbio ou Animal em OUTRA carta. Efeito: Ganha 3 Plantas. Aumenta Temperatura em 1 e coloca 1 Oceano.)	
+X28	Batatas	2		type-automated	exp-promo		Plant												(Perde 2 Plantas. Aumenta tua produção de M₡ em 2.)	Não há muito por aqui para distrair você do trabalho.
+X29	Medições Subcrostais	20	2	type-activa	exp-promo	Sc;Sc	Building	Science	Earth										(Ação: Ganha 1 carta. Requer 2 tags de Ciência.)	
+X30	Contrato de Solo Fértil	8		type-activa	exp-promo		Microbe	Earth											(Efeito: Ao ganhar um Micróbio em QUALQUER CARTA, também ganha 1 M₡. Ganha 3 Plantas.)	Transferência instantânea de informação por meio de partículas acopladas quanticamente.
+X31	Colisão de Deimos	31		type-event	exp-promo		Space	Event											(Aumenta Temperatura em 3 e ganha 4 Aço. Coloca esta peça SEM ADJACÊNCIA a nenhuma Cidade. Remove até 6 Plantas de qualquer jogador.)	
+X32	Grande Represa	15	1	type-automated	exp-promo	4 Oc	Building	Power											(Requer 4 Oceanos. Aumenta tua produção de Energia em 2. Coloca esta peça ADJACENTE a um Oceano.)	Flutuando na tempestade vermelha de Júpiter, estudando o ambiente único.
+X33	Geradores de Campo Magnético	22		type-automated	exp-promo		Building												(Diminui tua produção de Energia em 4 e aumenta tua produção de Planta em 2. Aumenta teu TR em 3. Coloca esta peça.)	
+X34	Direitos de Asteroides	10		type-activa	exp-promo		Space	Earth											(Ação: Gasta 1 M₡ para adicionar 1 Asteróide em QUALQUER carta, OU gasta 1 Asteróide daqui para aumentar tua produção de M₡ em 1 ou ganhar 2 Titânio. Ganha 2 Asteróides aqui.)	Isso melhorará sua imagem humanitária, valendo bem o custo.
+X35	Pesquisa Bactovirológica	10		type-automated	exp-promo		Science	Microbe											(Ganha 1 carta. Adiciona 1 Micróbio em UMA CARTA TUA por tag de Ciência tua, incluindo esta.)	Realizando pesquisas sigilosas numa instalação adequadamente isolada.
+X36	Fábrica de Bioimpressão	7		type-activa	exp-promo		Building												(Ação: Gasta 2 Energia para ganhar 2 Plantas OU para adicionar 1 Animal em OUTRA carta.)	
+X37	Colheita	4		type-event	exp-promo	3 Gn	Plant	Event											(Requer que tenhas 3 Vegetações em jogo. Ganha 12 M₡.)	
+X38	Esportes ao Ar Livre	8	1	type-automated	exp-promo	Ct (any) / Oc													(Requer qualquer Cidade adjacente a um Oceano. Aumenta tua produção de M₡ em 2.)	Cuidando do comércio no sistema solar externo.
+X44	16 Psyche	31	2	type-automated	exp-promo		Space												(Aumenta tua produção de Titânio em 2. Ganha 3 Titânio.)	
+X45	Polinizadores Robóticos	9		type-automated	exp-promo	4 Ox													(Requer Oxigênio 4% ou mais. Aumenta tua produção de Planta em 1. Ganha 1 Planta por tag de Planta tua.)	Cuidando do reabastecimento e das transferências entre ônibus espaciais e naves interplanetárias.
+X46	Supercapacitores	4		type-activa	exp-promo		Building	Power											(Aumenta tua produção de M₡ em 1.)	
+X47	Impactores Gélidos	15		type-activa	exp-promo		Space												(Ação: Gasta 10 M₡ (Titânio pode ser usado) para adicionar 2 Asteróides aqui, ou gasta 1 Asteróide daqui para colocar 1 Oceano. O PRIMEIRO JOGADOR ESCOLHE ONDE DEVES COLOCÁ-LO.)	Sonda extremamente resistente ao calor, coletando informações.
+X48	Uso Direcionado de Calor	1		type-activa	exp-promo														(Ação: Gasta 3 Calor para ganhar 4 M₡, ou 2 Plantas.)	Refletores espaciais gigantes para aquecer a superfície marciana.
+X50	Sistema de Aquedutos	9	1	type-automated	exp-promo	Ct / Oc	Building												(Requer que tenhas uma Cidade ao lado de um Oceano. Revela cartas do baralho até revelares 3 cartas com tag de Construção. Ganha-as e descarta o resto.)	
+X51	Astra Mechanica	7		type-automated	exp-promo		Science												(DEVOLVE 2 DOS TEUS EVENTOS JOGADOS PARA A MÃO. NÃO PODEM SER CARTAS QUE COLOQUEM PEÇAS ESPECIAIS.)	Recebendo quantidades crescentes de mercadorias das novas colônias.
+X52	Nanossistemas de Carbono	14	1	type-activa	exp-promo		Building	Science											(Efeito: Quando jogares carta de Ciência, incluindo esta, adiciona 1 Grafeno aqui. Efeito: Quando jogares carta de Espaço ou Cidade, Grafenos aqui podem ser usados como 4 M₡ cada.)	
+X53	Sistemas Ciberia	17		type-automated	exp-promo		Building												(Aumenta tua produção de Aço em 1. Copia as produções de 2 das tuas outras cartas com tags de Construção.)	
+X56	Ordem Hermética de Marte	10		type-automated	exp-promo	Ox ≤ 4													(Requer Oxigênio 4% ou menos. Aumenta tua produção de M₡ em 2. Ganha 1 M₡ por área vazia adjacente a tuas peças.)	Posicionada estrategicamente para se tornar o hub do tráfego da periferia.
+X57	Escritório de Homeostase	16		type-activa	exp-promo		Building												(Efeito: Ao aumentar Temperatura, ganha 3 M₡. Aumenta tua produção de Calor em 2.)	
+X58	Kaguya Tech	10		type-automated	exp-promo														(Aumenta tua produção de M₡ em 2. Ganha 1 carta. Remove 1 Vegetação tua (não afeta Oxigênio). Coloca 1 Cidade ali, ignorando restrições de colocação. Recebe os bônus da área como de costume.)	Por que não 11 indústrias de mineração?
+X59	Nômades de Marte	13		type-activa	exp-promo														(Ação: Move os Nômades para uma área adjacente não reservada e vazia, e recebe O BÔNUS DE ÁREA como se estivesses colocando uma tile especial ali. Nenhuma peça pode ser colocada na área dos Nômades. COLOCA OS NÔMADES (um cubo dourado) em uma área não reservada e vazia do tabuleiro.)	
+X60	Corpo de Silvicultura Marciana	6		type-activa	exp-promo	2 Gn	Building	Plant											(Efeito: Quando jogares carta de Construção, Plantas podem ser usadas como 3 M₡ cada. Requer que tenhas 2 Vegetações. Aumenta tua produção de Planta em 1.)	Com proteínas que impedem o congelamento dos fluidos corporais.
+X61	Consultores de Energia Neptunianos	14	1/rec-hidroeletric	type-activa	exp-promo		Power												(Efeito: Quando qualquer Oceano é colocado, podes gastar 5 M₡ (Aço pode ser usado) para aumentar tua produção de Energia em 1 e adicionar 1 Hidrelétrica aqui. 1 VP por Hidrelétrica aqui.)	
+X62	Naves Vermelhas	2		type-activa	exp-promo	4 Ox													(Ação: Ganha 1 M₡ por CIDADE E PEÇA ESPECIAL ADJACENTE A UM Oceano, independentemente do dono. Requer Oxigênio 4% ou mais.)	Rarefazendo a atmosfera enquanto envia nitrogênio muito necessário a Marte.
+X63	Logística Solar	20		type-activa	exp-promo		Space	Earth											(Efeito: Jogar carta de Terra te custa 2 M₡ a menos. Efeito: Quando qualquer jogador joga um evento espacial, podes ganhar 1 carta. Ganha 2 Titânio.)	
+X64	Missão de São José de Copertino	7	1/g-cathedral	type-activa	exp-promo														(Ação: Gasta 5 M₡ (Aço pode ser usado) para colocar 1 catedral (cubo prateado) em uma Cidade. Máx. 1 por Cidade. O DONO DA CIDADE PODE IMEDIATAMENTE COMPRAR 1 CARTA POR 2 M₡. 1 VP por catedral em jogo.)	Sua grande elevação reduz a espessura atmosférica e a turbulência.
+X66	Teslaract	14		type-activa	exp-promo		Building	Power											(Ação: Gasta tua produção de Energia para aumentar tua produção de Planta na mesma quantidade. Aumenta teu TR em 1.)	
+X67																				Levando riquezas ao espaço.
+X68			1																	Enviando seus próprios representantes para negociar um acordo melhor.
+X69			1																	
+X70			1																	Construindo um polo comercial para os recursos das colônias.
+X71			2																	Expandindo a biosfera nos quintais da sociedade.
+X72																				Distorcer a estrutura do espaço ao redor da nave proporciona excelentes atalhos em 4D.
+X73																				De tamanho próximo ao de Mercúrio, essa lua de Júpiter é composta de 40% gelo e 60% rocha.
+X74																				A conexão quântica instantânea de internet por todo o sistema solar chegou! Com a cultura popular se espalhando pelo espaço, as celebridades vão roubar a cena dos burocratas...
+X75			10 rec-animal : -1/ tile-city																	Especializada em infraestrutura atmosférica, a Celestic tem uma posição-chave quando se trata da colonização de Vênus e Titã.
+X76																				Estima-se que esse planeta anão, composto de rocha e gelo, represente 30% da massa total do cinturão de asteroides.
+X79			1																	A empreiteira asiática Mars Wall assumiu cedo a dianteira na construção de colônias e indústrias em Marte, tornando-se uma potência a ser levada a sério.
+																				As colônias de Vênus e Titã unem forças para desenvolver novos conceitos de estruturas e habitats flutuantes mais espaçosos.
+																				A infraestrutura em Vênus está sob constante ataque dos ácidos. Todos devem contribuir para a proteção desses assentamentos.
+																				O multibilionário Bard Hunter gosta de terraformação, principalmente quando envolve arremessar asteroides em Marte. Ele também tem um pressentimento de que isso vai dar retorno. Sua empresa CrediCor tem todos os recursos de que ele precisa para entrar de cabeça na disputa.
+																				Deixando os pesquisadores livres para seguir seus próprios interesses, sem interferência do governo.
+																				A influência dos Vermelhos é forte e alguns projetos de terraformação são paralisados. Sem aportes, a água evaporará lentamente dos oceanos.
+																				Detestamos ser os agourentos de novo, mas tememos que esses experimentos biológicos, por mais lucrativos que sejam, gerem animosidade contra o esforço de terraformação.
+																				Tendo desenvolvido um líquen de crescimento rápido adequado ao início da terraformação, a ambição desta corporação é liderar o domínio dos planetas, apesar de seu tamanho relativamente pequeno.
+																				A Ecotec estuda como os organismos procriam e interagem em ambientes extraterrestres. Sua cepa de bactérias metabolizadoras de perclorato foi fundamental para estabelecer o primeiro ecossistema estável em Marte.
+																				O Governo Mundial quer tornar Marte menos dependente de suprimentos da Terra, o que também abre caminho para a autonomia.
+																				Essa lua de Saturno é relativamente densa, comparada às outras luas de gelo, e pode ter um oceano líquido sob sua superfície.
+																				Essa lua de Júpiter tem um oceano enorme de água líquida sob sua superfície, tornando-a uma fonte primordial de importação de água para Marte.
+																				Quando a sociedade marciana cresceu, a Factorum firmou seu nome como o conglomerado industrial dominante do planeta.
+																				A maior lua do sistema solar, com potencial de terraformação parcial.
+																				Para tornar Marte habitável, há uma luta política constante para promover o esforço de terraformação. Para atrair mais corporações a Marte, as recompensas precisam superar os riscos.
+																				Um forte consenso político para aquecer Marte aumentará o risco de tempestades de poeira maiores e mais severas no futuro. Projetos bio de fixação de solo terão alta na demanda.
+																				Desenvolvedores de velas solares ultraleves, a Helion agora se volta à terraformação de Marte e de outros mundos. Promete ser um negócio lucrativo, já que a Helion já fez um modelo funcional de soletta, focando a luz solar no planeta congelado.
+																				Muitas pessoas que vivem em Marte se opõem à terraformação e ao seu impacto na paisagem. A longo prazo, o esforço de terraformação precisa de mais apoio da Terra.
+																				A transição para longe da dependência do petróleo foi dura. Agora o combustível nuclear está acabando, e teremos de abrir novos caminhos na tecnologia de energia.
+																				Encontrando financiamento onde as nações lutaram, a IC iniciou a colonização de Marte transformando o processo numa novela repleta de publicidade. Com a atenção da mídia e uma dianteira na colonização, a IC parte para a terraformação.
+																				A nova presidente do Governo Mundial é uma inspiração para toda a raça humana, e ela está tomando medidas para promover unidade e comércio pelas próximas décadas.
+																				A Inventrix usa cérebro, além de músculo, ao competir com outras megacorporações. Seu lema sendo 'Faça certo', a Inventrix é focada em pesquisa.
+																				A lua galileana mais interna de Júpiter tem 400 vulcões ativos, e é a lua mais densa do sistema solar.
+																				Colonos fogem da taxação pesada na Terra e em Marte para buscar uma vida nova além do Cinturão de Asteroides.
+																				Construindo infraestrutura no Cinturão de Kuiper além de Netuno para arremessar asteroides e cometas em Marte.
+																				A Lakefront é uma joint venture entre várias redes de hotéis que investem em imóveis nas áreas mais atraentes de Marte - o litoral.
+																				A nossa própria Lua é a porta natural entre as riquezas da Terra e o sistema solar além dela.
+																				A Manutech é especializada no fornecimento de componentes de aço e plástico. Sua organização eficiente leva a resultados rápidos, tornando-a uma concorrente de respeito na terraformação de Marte.
+																				Uma nova onda de imigrantes encontra seus lares em luas distantes. Vidas inteiras passadas em microgravidade criam toda uma nova gama de problemas de saúde a tratar.
+																				O boom de construção em Marte e outros lugares está no auge histórico! Mineração no sistema solar externo é um negócio lucrativo, mas é difícil torná-la segura e sustentável.
+																				As primeiras empresas privadas em Marte focavam em minerar e exportar minerais da superfície. À medida que as megacorporações chegam para terraformar, os mineradores se unem na Guilda para defender seus interesses. Com sua expertise e conhecimento do planeta, serão um concorrente de respeito na corrida.
+																				Essa misteriosa lua de Urano abriga algumas das paisagens mais estranhas do sistema solar, incluindo o maior paredão vertical conhecido pelo homem.
+																				Com asteroides se aproximando e um ambiente imprevisível, qualquer empreitada em Marte é um negócio arriscado. Como a única seguradora de Marte, a Mons Insurance tem muito o que fazer para dar conta de todos os sinistros.
+																				A Morning Star Inc foi formada quando a Inventrix decidiu cedo vender suas tecnologias específicas de Vênus. Agora os cientistas da MSI estão prontos para levar colônias humanas a Vênus.
+																				A prática de aquecer o solo antes da mineração levou a maiores rendimentos. Geólogos alertam que isso pode ter efeitos desestabilizadores no terreno.
+																				A Nirgal foi fundada quando os negócios locais se sentiram ameaçados pelas megacorporações em expansão constante. Estabelecida numa cúpula em Nirgal Vallis, a nova organização guarda-chuva dá voz a partes significativas da população marciana, e é frequentemente percebida como a alternativa não corporativa.
+																				Dando bom uso às poupanças das pessoas.
+																				A alta pressão de um aquífero subterrâneo pode ser usada para produção de energia quando a água é liberada.
+																				Produção orgânica de combustíveis e fertilizantes.
+																				A bioengenharia é da máxima importância em Marte, e você acabou de ganhar uma dianteira.
+																				O esverdeamento do planeta vermelho começou.
+																				Numerosos ativos na Terra que apoiam seus esforços em Marte.
+																				Cultivando flores, arbustos e árvores... mas principalmente batatas...
+																				De um benfeitor rico com absolutamente nenhuma agenda oculta.
+																				Os primeiros marcianos escreveram sua História da civilização pouco depois do anúncio da terraformação.
+																				Eu não fazia ideia de que vocês realmente podiam fazer isso.
+																				Ele vai apoiar você, mas quer algo grande com o nome dele.
+																				Nada estimula novos avanços ecológicos como ter um campo de testes biológico.
+																				As grandes luas de Júpiter são ótimas para mineração.
+																				Você encontrou um grande!
+																				Impacto profundo em Marte antes que muitos se mudem para lá.
+																				Explorando o lugar mais vulcânico do sistema solar.
+																				Se seus gastos excedem sua renda, sua manutenção será sua ruína.
+																				Permitindo um crescimento constante da sociedade marciana.
+																				Entrega de metal. Sem freios.
+																				Sua aquisição desta empresa conecta você a todo o mercado de metais.
+																				Seu valor está no seu metal.
+																				Descendo até o calor do manto.
+																				Aproveitando todos os minerais que você escava.
+																				Marte precisa dele para elevar a pressão do ar.
+																				Materiais chegam à órbita da Terra de todo o sistema solar, para serem montados em naves interplanetárias.
+																				Os polos de Marte têm abundância de água e dióxido de carbono, prontos para a coleta.
+																				Uma base sólida para suas necessidades de energia.
+																				Ter os contatos certos para cada problema científico.
+																				O investimento foi alto, mas está compensando agora.
+																				Uma instalação protótipo para eletrólise do regolito em oxigênio e ferro.
+																				Atender às necessidades da sociedade é bom, porque é a sua sociedade.
+																				Um subcontratado fornecendo energia e material para seus projetos.
+																				Permitindo acelerar sua colonização.
+																				Seu trabalho inicial de terraformação para a UNMI é levado em conta pelo Comitê de Terraformação.
+																				A Agência Espacial da Aliança Ocidental tem muito poder de barganha, agora à sua disposição.
+																				Impressão 3D em larga escala - em Marte.
+																				Tubos de lava gigantes podem fornecer proteção para os primeiros assentamentos em Marte.
+																				Uma investigação minuciosa da geologia de Marte.
+																				Bactérias amantes do frio, preparando o solo para o novo ecossistema.
+																				Ao combinar diferentes competências, muitos projetos podem se beneficiar de novas maneiras.
+																				Uma homenagem àqueles que nos inspiraram a vir.
+																				O turismo espacial foi uma das mais importantes fontes de renda da indústria espacial.
+																				Como fita adesiva, a ciência pode ser aplicada a quase tudo.
+																				Manipular a atmosfera é central para a terraformação. Mudança climática feita pelo homem em sua melhor forma.
+																				Vozes fortes na sala do conselho defendendo ideias ambiciosas e às vezes irrealistas.
+																				Um lugar para comércio e logística.
+																				Controlando o fluxo de informação e de fundos.
+																				Juntando-se à primeira leva de colonos das luas distantes.
+																				Uma estrutura central para as comunidades flutuantes.
+																				Cortando investimentos fracos para encontrar novos.
+																				Bem conectado tanto a políticos quanto a burocratas não eleitos.
+																				Investindo pesado na produção de materiais básicos.
+																				Há muitos asteroides ricos em metal entre Marte e Júpiter.
+																				Alfred Nobel inventou a dinamite e usou sua riqueza para promover a ciência.
+																				As primeiras colônias foram construídas em torno de empreitadas de mineração. Muitas ainda operam.
+																				Agradando ao Governo Mundial ao apoiar a civilização humana onde quer que ela se espalhe.
+																				Uma missão para preservar áreas de ambiente original em Marte.
+																				Muitas ideias entram na arrancada do novo lar da humanidade.
+																				Por sorte, você vendeu seus ativos pouco antes da crise. Outros não tiveram a mesma sorte.
+																				Dominando a política marciana inicial.
+																				Usando seus truquezinhos sujos para ganhar terreno.
+																				Estabelecendo rotas de entrega eficientes.
+																				Permitindo uma integração econômica eficiente.
+																				Garantindo financiamento adicional para seus esforços de terraformação.
+																				Como chefe do Conselho de Desenvolvimento de Vênus, você é responsável por garantir o progresso.
+																				Uma grande sombra solar no espaço, colocada no ponto de Lagrange entre o Sol e Vênus, reduzindo a radiação solar.
+																				A melhor linha de ação, por acaso, coincide com seus interesses.
+																				Ceres é o polo comercial do cinturão de asteroides, onde você encontra compradores independentes do sistema solar externo.
+																				Oferecendo esportes únicos e entardeceres incríveis nos hotéis flutuando entre as nuvens.
+																				Finalmente, as colônias têm seu próprio voto no Comitê de Terraformação. E você controla as colônias ...
+																				Obtendo benefícios especiais para suas colônias.
+																				Sua presença em Vênus lhe concede assentos extras no Comitê de Terraformação.
+																				Produzindo exportações e materiais de construção a partir de ar espesso.
+																				Reivindicando o ponto perfeito.
+																				O que não pode ser usado como gás flutuante pode ser exportado.
+																				Sondando os planaltos em busca de riquezas e oportunidades.
+																				Representando as luas de Saturno e Júpiter.
+																				Os pontos de Lagrange são locais adequados de decolagem para diferentes mundos.
+																				Estimulando o crescimento de ossos e músculos para compensar os efeitos da baixa gravidade.
+																				Prometendo interromper seus esforços de terraformação - por enquanto.
+																				Aplicando lições de diferentes ambientes conforme o solo começa a descongelar.
+																				Obtendo acesso a terras cultivadas por outra corporação.
+																				Pequenos doadores também são bem-vindos.
+																				Investigando a adequação para projetos atmosféricos em diferentes altitudes em Vênus.
+																				Serviços de trem e ônibus espacial, recepcionando os cientistas rumo à Conferência Olympus.
+																				Algo parecido não funcionaria em Vênus?
+																				Colônias independentes contribuindo para a terraformação.
+																				Encontrando locais adequados para seus projetos de terraformação em Vênus.
+																				Logística em larga escala para materiais e mão de obra.
+																				Majoritariamente importação, já que o salmão de enxofre local não fez sucesso em outros lugares.
+																				Como presidente, você pode implementar iniciativas do Governo Mundial que se alinham aos seus interesses.
+																				A Palladin Shipping, com sede no asteroide Pallas, é a principal transitária do Cinturão. Eles desenvolveram capacidade para mover asteroides, o que se tornou muito útil para a terraformação de Marte.
+																				Novas regulamentações permitem o uso de vetores virais para criar espécies vegetais e animais mais fortes. Se não tivermos cuidado, esses vírus podem surpreender nosso próprio sistema imunológico...
+																				A comunidade científica está construindo teorias sobre nosso universo que vão além do que podemos validar empiricamente. Projetos que dependem dessas ideias podem se revelar ineficazes.
+																				Responsável pela saúde marciana, a Pharmacy Union mobiliza sua equipe de combate a doenças para lutar contra vírus mortais. Eles esperam um dia desenvolver uma cura universal.
+																				Vendo oportunidades e lucros em aproveitar o desenvolvimento que outras corporações trazem à paisagem marciana, a Philares adora a ação em Marte!
+																				Visando ser a líder em soluções espaciais para a era de Marte, a PhoboLog adquiriu vários programas espaciais nacionais. Isso lhes deu acesso a muita infraestrutura e tecnologia existentes, e eles não vão deixar essa vantagem ser desperdiçada.
+																				Esse planeta anão e seu companheiro Caronte vagam pelo espaço entre Netuno e o cinturão de Kuiper.
+																				A Lua é um trampolim perfeito para o sistema solar, e a mineradora Point Luna tem o maior porto espacial de Luna, tornando-a uma parceira perfeita para inventores da Terra que queiram realizar seus projetos espaciais.
+																				A Polyphemos é a maior nave espacial do sistema solar, e uma corporação autônoma que move lentamente sua carga valiosa. Vários negócios lucrativos a posicionaram para entrar na corrida da terraformação também.
+																				Controlar uma das primeiras colônias ensinou a Poseidon a preservar a lei e a ordem. Eles agora são contratados como força policial na maioria das novas colônias, o que lhes dá uma presença valiosa no sistema solar.
+																				A Pristar está construindo sociedades marcianas sustentáveis onde moradores e turistas podem experimentar a beleza intocada de Marte. Sua abordagem de preservação os torna muito populares, mas também um tanto pouco confiáveis aos olhos do Comitê de Terraformação.
+																				As descobertas atuais ainda não estão maduras para lucro, mas esse dia virá e fará tudo valer a pena!
+																				Reciclar é o caminho do futuro, especialmente num planeta estéril como Marte, o que faz da Recyclon uma construtora eficiente da sociedade marciana.
+																				Enquanto testemunhamos toda a consequência do aquecimento global na Terra, devemos estar preparados para o aumento da oposição contra a mudança climática feita pelo homem em Marte também.
+																				O Governo Mundial está emitindo várias diretrizes para regular o assentamento e o comércio em Marte, mas nem todos querem ser governados de um planeta distante...
+																				Um aumento significativo do sentimento democrático pelas cidades marcianas pode levar a uma população fora de controle, ameaçando o poder corporativo.
+																				Comprando participações em negócios diversos, espera-se que a Robinson Industries logo influencie todos os aspectos da vida marciana.
+																				As corporações formam alianças para proteger melhor seus interesses e ativos. Mas isso pode alienar a população e, na verdade, aumentar o risco de hostilidades.
+																				Fornecendo às colônias manutenção e entregas de ferramentas, descartáveis e qualquer outra coisa de que possam precisar da Terra ou de outros mundos. Seu catálogo recente inclui mais de 50 milhões de itens e serviços!
+																				Tendo adquirido os direitos de mineração em várias luas de Saturno, a Saturn Systems acumulou muita experiência ao longo dos anos. Como fornecedora de metais raros, naves espaciais e combustível, a empresa tornou-se indispensável aos planetas externos. A Saturn Systems está agora pronta para desempenhar um papel-chave na terraformação de Marte.
+																				A nova política de explorar antes de explorar pode retardar a terraformação, mas nos deixará mais bem preparados para projetos futuros.
+																				A Septem Tribus é uma sociedade secreta, com o objetivo de controlar o desenvolvimento em Marte. Representada por think tanks e grupos de lobby, buscam influência em cada corredor do poder.
+																				Perfurar moholes e inundá-los permite acesso à água líquida. Mas a evaporação causará aumento de neve e geleiras, o que aumentará o albedo de Marte e terá um efeito resfriador.
+																				Vemos um comércio florescente no sistema solar! Mas as explosões solares representam uma ameaça constante a toda a infraestrutura espacial, e nossos modelos preveem uma grande erupção em nossa vida...
+																				IAs sofisticadas agora são confiadas para controlar todo tipo de sistema. Esses sistemas ficam cada vez mais integrados - o que acontece se uma IA importante começar a se comportar estranhamente?
+																				A atual explosão de técnicas de biomanipulação para a terraformação abrirá, com o tempo, uma gama de novos produtos.
+																				A Spire é uma gerenciadora de projetos especialista, coordenando diferentes áreas de expertise. O nome da empresa é inspirado em sua sede na Terra, uma torre de 2 km de altura.
+																				Detentora das patentes de várias linhagens genéticas essenciais, a Splice é a parceira natural para qualquer projeto envolvendo microrganismos adaptados.
+																				A cada ano, os melhores cientistas da humanidade passam uma semana juntos debatendo os maiores desafios do esforço de terraformação.
+																				A Stormcraft foi pioneira no airscrapping de Júpiter, colhendo gases de efeito estufa para exportação. Suas naves flutuantes especializadas conseguem alcançar as altitudes e formações de nuvens mais lucrativas.
+																				Mesmo que os Vermelhos atrapalhem a terraformação, eles são respeitados por defender valores além do lucro. Esses valores ajudam a formar comunidades fortes.
+																				A população local está bastante envolvida em cultivar a vida em Marte. Os projetos de plantas são especialmente esperados a se beneficiar do envolvimento local de longo prazo.
+																				Queimando o solo para liberar dióxido de carbono.
+																				Você não é bem-vindo em nossas salas.
+																				Ao patrocinar a cultura e a criatividade sob sua cúpula, você tem os meios para influenciar a opinião popular.
+																				Cada vez mais pessoas se sentem alienadas pelos acontecimentos em Marte e na Terra. Vamos ajudá-las a encontrar um novo lar!
+																				Por alguns conhecidos como os profetas, por outros conhecidos como os oportunistas.
+																				Uma permissão especial para usar organismos geneticamente modificados sem restrição.
+																				Controle a mídia e você controlará a opinião pública.
+																				Um edifício marcante para o Parlamento de Tharsis.
+																				Trocando favores com o Comitê de Terraformação e vendendo suas notícias.
+																				Convidando todos para celebrar o progresso humano.
+																				Junte-se a nós, e sua voz será ouvida.
+																				Ahh, areia vermelha, que delícia. Tire uma foto!
+																				Conseguindo o Governo Mundial como parceiro.
+																				Obtendo subsídios do Governo Mundial para avançar suas tecnologias.
+																				Uma floresta encantadora cheia de vida. Será que foi um erro importar mosquitos?
+																				O Presidente continua a decepcionar - precisamos de uma nova liderança para encarar a crise atual.
+																				Influência suficiente para controlar nações inteiras, e um exército de advogados e empresários, levaram a Teractor direto ao topo. E agora o céu está chamando. A corporação mais forte da Terra quer dominar o espaço também...
+																				Terraformação e desenvolvimento espacial são o futuro. A TerraLabs é uma extensa rede de pesquisa na Terra focada em entregar novas tecnologias e patentes para essa nova era. Em vez de vender todas as suas patentes, agora começam a executar seus próprios projetos em Marte...
+																				Com a primeira grande cidade veio uma comunidade social que não podia ser controlada pelas corporações. Determinados a ter um líder eleito, trabalhadores e funcionários de todas as corporações formaram a República de Tharsis.
+																				Conforme as reservas de petróleo se esgotavam na Terra, a nórdica ThorGate surgiu como a nova líder mundial no campo da energia, com sua tecnologia de ponta. Agora que as colônias em Marte crescem, a ThorGate lidera a busca por soluções energéticas viáveis.
+																				A maior lua de Saturno tem uma atmosfera densa e oceanos líquidos de metano.
+																				A maior lua de órbita retrógrada, Triton orbita Netuno.
+																				Construtores do maior supercomputador hiper-avançado até hoje, a Tycho consome vastas quantidades de energia. Essa poderosa ferramenta para achar nova tecnologia os auxiliará na corrida por proeminência em Marte e outros mundos.
+																				A UNMI é a organização que executa os próprios projetos de terraformação do Governo Mundial. Após o anúncio da terraformação, a UNMI passou a ter concorrência de várias corporações, mas ainda é uma força importante por trás do desenvolvimento de Marte.
+																				A Utopia é um dos grandes capitalistas de risco em Marte, comprando outras empresas para desmontá-las em busca de recursos, ou vendendo-as em partes. O fundador Edward Lewis gosta de lucros rápidos, golfe marciano e corridas de cavalo em baixa gravidade.
+																				Uma comunidade de empreendedores tecnológicos une forças para investir na exploração espacial.
+																				Tarifas altas e burocracia em Marte fazem Vênus parecer mais atraente para grandes investimentos corporativos.
+																				Fundada por três ganhadores do Prêmio Nobel, a Viron desenvolveu aprimoradores virais, capazes de modificar diversos organismos e torná-los mais eficientes. Esses organismos são então usados em vários processos.
+																				Uma corporação nascida do financiamento coletivo de novas inovações. Sempre inclinada a iniciar projetos que possam ganhar apoio público, além de prêmios de inovação.
+																				Perfurar sob os antigos vulcões marcianos é uma ótima maneira de obter conhecimento sobre a geologia marciana, e liberar magma para calor parece promissor - e um tanto perigoso.
+																				Poderosas facções rebeldes desafiam o Governo Mundial na Terra e em outros lugares. Se os conflitos escalarem para guerra civil, eles podem precisar cortar suas despesas de terraformação em Marte.
+																				Tratando o solo mercuriano em brasas ao pôr do sol, coletando os metais fundidos separados.
+																				Todo mundo parece se preocupar mais em dar o seu melhor quando a chegada dos inspetores está marcada.
+																				Coordenar a oferta e a demanda de energia lhe dá uma posição flexível.
+																				Equipamento caro e pesquisadores altamente qualificados focando em projetos avançados.
+																				Deutério, diamantes e delícias.
+																				Nos vemos no tribunal.
+																				Estudar as ligas naturais do solo mercuriano levou a um avanço na ciência dos materiais.
+																				Destroços na órbita baixa da Terra são um perigo em crescimento constante para o tráfego espacial.
+																				Acho que ambos podemos nos beneficiar deste acordo.
+																				Plásticos à base de silício para o dia a dia. Feitos a partir do regolito marciano.
+																				Acredite na fama e torne-se um cavaleiro das nuvens nesse novo esporte radical!
+																				Um mundo à parte dentro de uma roda espacial gigante, girando lentamente para criar gravidade artificial.
+																				Grandes projetos geram grandes manchetes.
+																				Protegendo a Terra e Marte de asteroides em rota de colisão. E lembrando as pessoas disso.
+																				Criando colônias ao habitar o interior de asteroides e girando-os para gerar gravidade artificial.
+																				"Dando um novo significado a ""estrelas cadentes"""
+																				Transformando a nova cratera num parque nacional.
+																				"""Escolhemos ir à Lua nesta década e fazer as outras coisas, não porque são fáceis, mas porque são difíceis."" - JFK."
+																				Empurrando asteroides rumo a Marte, entregando enormes quantidades de calor.
+																				Poder fornecer uma grande variedade de produtos torna você um parceiro de confiança do Governo Mundial.
+																				Protegendo uma área ao desviar a radiação de partículas para uma torre central, que converte a radiação em energia que alimenta o campo magnético desviador.
+																				Fornecendo elementos essenciais à vida biológica, porém escassos em Marte.
+																				Um lugar para negociar acordos comerciais e regulamentações com o sistema solar externo.
+																				Gerar um campo magnético no ponto de Lagrange L1 desviará a radiação solar de Marte.
+																				Carneando as demandas por alimentos ricos em proteína.
+																				Fundindo minérios e materiais reciclados para novos usos.
+																				Escavar um Mohole e depois inundá-lo é uma excelente maneira de criar uma zona de temperatura ambiente, umidade e água líquida.
+																				Excelente e robusta fonte de alimento para qualquer planeta.
+																				A observação direta do manto e do núcleo traz tanto surpresas quanto percepções em planetologia.
+																				Assumindo a responsabilidade de preparar o solo para o cultivo.
+																				Nós não usamos essa lua mesmo.
+																				Deixando os processos naturais fazerem o trabalho.
+																				Ao gerar um campo magnético, você pode proteger os organismos da radiação cósmica.
+																				Adquirindo os direitos de vários asteroides que você pode alugar para mineradores, ou minerar você mesmo.
+																				Desenvolvendo design genético e celular para microrganismos.
+																				Introduzindo novas espécies sob demanda.
+																				Fornecendo alimentos e outros produtos biológicos para o mercado.
+																				Numa paisagem diversificada há muitas oportunidades para exercitar-se e divertir-se.
+																				O que parecia ficção tornou-se ciência.
+																				Por que parar quando você tem um conceito vencedor?
+																				Trabalhando lado a lado para realizar nossos sonhos.
+																				Investindo numa promissora empresa start-up.
+																				Não esqueça o capacete.
+																				O asteroide 16 Psyche tem metais o bastante para durar bastante tempo.
+																				Zunindo por aí, deixando as flores felizes.
+																				Camadas condutoras moleculares, separadas por isolamento molecular, armazenando grandes quantidades de energia.
+																				Entregando cometas nas áreas solicitadas.
+																				Redirecionando o excesso de calor para terras agrícolas e assentamentos.
+																				Plantas fixadoras de solo em combinação com bactérias que convertem sais em materiais de construção.
+																				Levar água às partes áridas de Marte nos permitirá construir a infraestrutura mais rápido.
+																				Desenvolvendo ainda mais projetos bem-sucedidos de engenharia espacial.
+																				Grafeno - mais leve que o titânio, mais forte que o aço.
+																				Usando automação robótica superior para melhorar sua produção.
+																				Impulsionando seu começo com tecnologias comprovadas.
+																				Fazendo a luz solar produzir eletricidade em vez de calor.
+																				Solidão é mais fácil de encontrar em Marte que na Terra.
+																				Regula o processo de terraformação e tem supervisão especial da elevação da temperatura.
+																				A Kaguya Tech desenvolveu um material de construção à base de celulose como alternativa ao aço, e visa construir assentamentos em Marte de forma barata e eficiente.
+																				Pessoas livres que viajam pela vastidão de Marte, os Nômades fazem questão de não abusar dos recursos de que vivem.
+																				Plantando florestas para fornecer madeira para construção, a MLC é conhecida pela qualidade e pelos bons preços.
+																				Aproveitando o poder bruto dos oceanos para trazer o conforto moderno a você e sua família.
+																				Com ventos mais fortes, o transporte por navio ou navio-patins é tão viável quanto na Terra.
+																				A Solar Logistics criou os primeiros ônibus espaciais não tripulados a circular entre Marte e a Terra, estabelecendo uma rota comercial essencial.
+																				Uma ordem religiosa dedicada ao santo padroeiro dos astronautas. Desligados das raízes da humanidade na Terra, muitas pessoas em Marte buscarão orientação espiritual.
+																				Com tantos mundos para desenvolver, bons planejadores urbanos estão em falta.
+																				Ao usar campos magnéticos para proteger organismos da radiação cósmica, cultivar plantas em Marte ficará muito mais fácil.
+																				Fertilizando o solo com nitratos, fosfatos, bactérias, vermes e fungos.
+																				Tornando mercadorias locais e importadas acessíveis.
+																				Dai-nos seus doentes e seus feridos.
+																				Melhorando a saúde e o humor geral.
+																				Tornando suas cidades belas.
+																				Apostas altas, exceto para a casa.
+																				Protegido pelos campos magnéticos locais.
+																				Revestimento de superfície projetado para descarregar a eletricidade estática causada pela poeira marciana.
+																				Ratos! Isso está fugindo do controle.
+																				Monitorar o clima significa melhor planejamento e operações diárias mais suaves.
+																				Projetadas para absorver calor tanto quanto luz.
+																				Aproveitando gradientes e variações de calor para a produção de energia.
+																				Correndo para os primeiros depósitos, aceitando o baixo teor.
+																				
+																				

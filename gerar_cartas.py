@@ -1,6 +1,6 @@
 """Gera/atualiza o bloco de dados embutido em cartas.html.
 
-Lê terraforming-mars-cards.csv (separado por tabulações) e lista a pasta imgs/,
+Lê cartas.csv (separado por tabulações) e lista a pasta imgs/,
 depois reescreve os trechos marcados em cartas.html:
 
     const IMGS   = /* @IMGS@ */   {...};
@@ -15,7 +15,7 @@ import re
 from pathlib import Path
 
 PASTA = Path(__file__).resolve().parent
-CSV = PASTA / "terraforming-mars-cards.csv"
+CSV = PASTA / "cartas.csv"
 HTML = PASTA / "cartas.html"
 IMG_DIR = PASTA / "imgs"
 
