@@ -210,6 +210,7 @@ function renderVP(cfg, pai) {
 const X_FIM = 51.1 + 2.45;                 /* borda direita útil */
 const Y_TEXTO = LINHAS[0].y;
 const ALTURA_TEXTO = 21.9;                 /* 3 linhas de 7,3 mm */
+const LINHAS_POR_CELULA = 2;               /* linhas de texto por linha de efeito */
 const PAD_TEXTO = 0.4;                     /* recuo lateral do texto */
 const FOLGA_CONTEUDO = 0.2;                /* espaço depois do conteúdo ocupado */
 
@@ -252,9 +253,11 @@ function reservar(bloco, lado, largura) {
   r.setAttribute("aria-hidden", "true");
 }
 
+/* Devolve o y (mm) onde termina a última linha de texto usada; sem texto,
+   devolve o topo da área de texto. */
 function renderTexto(cfg, card, celDom) {
   const texto = (cfg.text || "").trim();
-  if (!texto) return;
+  if (!texto) return Y_TEXTO;
 
   const bloco = el("div", "card-texto", card);
   posicionar(bloco, X_INICIO, Y_TEXTO, X_FIM - X_INICIO);
@@ -265,12 +268,20 @@ function renderTexto(cfg, card, celDom) {
     reservar(bloco, "dir", r.dir);
   }
   el("span", "", bloco).textContent = texto;
+  const marca = el("span", "", bloco);          /* vazio: marca onde o texto termina */
 
   /* se não couber, tenta de novo com fonte menor */
   for (let tam = 3.2; tam >= 2.3; tam -= 0.3) {
     bloco.style.fontSize = tam + "mm";
     if (bloco.scrollHeight <= bloco.clientHeight + 0.5) break;
   }
+
+  /* última linha usada (0..5), medida em proporção da altura do contêiner,
+     o que a deixa independente de zoom e de conversão px/mm */
+  const nLinhas = LINHAS.length * LINHAS_POR_CELULA;
+  const centro = marca.offsetTop + marca.offsetHeight / 2;
+  const idx = Math.min(nLinhas - 1, Math.floor(centro / (bloco.clientHeight / nLinhas)));
+  return Y_TEXTO + (idx + 1) * (MIN_CELULA / LINHAS_POR_CELULA);
 }
 
 /* ---------------------------------------------------------------------------
@@ -367,11 +378,37 @@ function renderSelo(cfg, card) {
   d.appendChild(img);
 }
 
-function renderContexto(cfg, card) {
+/* Contexto: ancorado na última linha (84,55 mm) e, se faltar espaço, cresce
+   para cima sobre as linhas livres — sem células de efeito nem texto. A borda
+   superior acompanha o topo. A fonte diminui até caber no espaço disponível. */
+const Y_CONTEXTO_BASE = 77.25;             /* topo da última linha */
+const Y_CONTEXTO_FIM = 84.55;
+const ESC_CONTEXTO_MIN = 0.6;
+const ESC_CONTEXTO_PASSO = 0.05;
+
+/* Topo (mm) do espaço que o contexto pode ocupar: logo abaixo da última
+   linha de efeito com células e da última linha de texto. */
+function topoLivreContexto(celDom, fimTexto) {
+  let topo = Math.max(Y_TEXTO, fimTexto);
+  for (const linha of LINHAS) {
+    if (linha.campos.some(campo => celDom[campo])) {
+      topo = Math.max(topo, linha.y + MIN_CELULA);
+    }
+  }
+  return Math.min(topo, Y_CONTEXTO_BASE);
+}
+
+function renderContexto(cfg, card, celDom, fimTexto) {
   if (!(cfg.context || "").trim()) return;
   const ctx = el("div", "context", card);
   renderTokens(ctx, cfg.context);
-  ajustarEscala(ctx, 0.6);
+
+  /* altura máxima = do topo livre até a base; a mínima (1 linha) vem do CSS */
+  ctx.style.maxHeight = (Y_CONTEXTO_FIM - topoLivreContexto(celDom, fimTexto)) + "mm";
+  for (let esc = 1; esc >= ESC_CONTEXTO_MIN - 1e-9; esc -= ESC_CONTEXTO_PASSO) {
+    ctx.style.setProperty("--esc", esc.toFixed(2));
+    if (ctx.scrollHeight <= ctx.clientHeight + 0.5) break;
+  }
 }
 
 function renderId(cfg, card) {
@@ -401,10 +438,10 @@ function renderCarta(cfg) {
   renderCusto(cfg, card);
   renderTagsTopo(cfg, card);
   const celDom = renderLinhasEfeito(cfg, card);
-  renderTexto(cfg, card, celDom);
+  const fimTexto = renderTexto(cfg, card, celDom);
   renderVP(cfg, card);
   renderSelo(cfg, card);
-  renderContexto(cfg, card);
+  renderContexto(cfg, card, celDom, fimTexto);
   renderId(cfg, card);
   ajustarTitulo(titulo);
 }

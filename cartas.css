@@ -16,7 +16,8 @@
      tag41..tag45   2,45..31,65 y 69,95  7,3x7,3 (imagem)
      vp            38,95  69,95  14,6  14,6  (imagem)
      expansion1    49,90  69,95   3,65  3,65 (imagem; z acima do vp)
-     context        2,45  77,25  36,5   7,3  (texto pequeno)
+     context        2,45  77,25  36,5   7,3  (texto pequeno, borda superior; ancorado
+                                           embaixo e cresce para cima nas linhas livres)
      id           (canto inf. direito em 53,55/84,55) (texto mono, fundo cinza)
 
    Os dados vêm de cartas.csv. Para atualizar depois de
@@ -386,16 +387,23 @@ body {
 /* ------------------------------------------------------------------ */
 /* Contexto e id                                                       */
 /* ------------------------------------------------------------------ */
+/* Contexto: ancorado embaixo (84,55 mm) e com altura do conteúdo, no mínimo
+   uma linha (7,3 mm). Cresce para cima até o max-height definido em JS, que
+   é o espaço livre sobre ele. Borda superior marca o topo. */
 .context {
   position: absolute;
-  left: var(--margem); top: 77.25mm;
-  width: 36.5mm; height: var(--slot);
+  left: var(--margem); bottom: var(--margem);
+  width: 36.5mm; min-height: var(--slot);
   box-sizing: border-box;
   z-index: 5;
   overflow: hidden;
   display: flex;
+  flex-wrap: wrap;
+  align-content: center;       /* uma linha de texto fica centrada na linha */
   align-items: center;
-  gap: 0.5mm;
+  column-gap: 0.5mm;
+  padding: 0 0.4mm;
+  border-top: 0.22mm solid #3a3d42;
   font-size: calc(2.5mm * var(--esc, 1));
   line-height: 1.15;
   color: #1d1f22;
