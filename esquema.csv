@@ -1,0 +1,57 @@
+ESQUEMA DAS CARTAS DE TERRAFORMING MARS (versão de 17/11/2026, separado por tabulações, UTF-8)
+Se este arquivo for entregue a uma nova sessão do Claude, a tarefa é: montar as cartas do cartas.csv em HTML seguindo exatamente as regras abaixo. As regras daqui valem mais do que qualquer suposição. Em caso de dúvida, perguntar ao usuário antes de decidir.
+
+1. ENTRADAS E SAÍDAS
+cartas.csv: uma carta por linha, separado por tabulações, UTF-8. Colunas: id, title, cost, vp, type, expansion, requisites, div17, div16, div15, div12, div13, div14, action, div71, div81, div91, text, context. Também devem ser aceitas as colunas opcionais action2, diva1 e divb1. Coluna vazia = o elemento não existe na carta. O id é texto (ex.: 001, P42).
+imgs/: ícones e artes. O nome do arquivo sem extensão é o nome usado no cartas.csv (tag-space -> imgs/tag-space.png). Extensões aceitas: png, svg, jpg, jpeg, webp, gif. imgs/g-mars é o fundo do vp e imgs/rec-megacredit é a moeda do custo. A arte de cada carta é o arquivo cujo nome é o id da carta (ex.: imgs/001.jpg), em imgs/ ou em subpasta; se não existir, nada é desenhado. imgs/banner/id.png existe mas NÃO é usado.
+Arquivos gerados (uma pasta só, ao lado do cartas.csv e de imgs/): gerar_cartas.py (lê cartas.csv e imgs/ e escreve dados.js com as constantes CARTAS e IMAGENS), dados.js, cartas.html, cartas.css e cartas.js (monta as cartas no navegador). Sempre que o CSV ou as imagens mudarem, rodar python3 gerar_cartas.py.
+
+2. REGRAS GERAIS
+a) Todas as medidas estão em milímetros. Origem no canto superior esquerdo da carta, exceto context e id (ver tabela). Na tabela: x e y = posição, l = largura, a = altura (decimais com vírgula).
+b) Se não tem x, o elemento é centralizado horizontalmente na carta.
+c) Se tem altura mas não tem largura, mantém a altura e escala a largura proporcionalmente à imagem; e o inverso também vale.
+d) Alinhamento do conteúdo: centralizado na horizontal e na vertical em title, vp, cost, requisites, tags (div12 a div17), action e action2. EXCEÇÃO (corrigida): em div71, div81, div91, diva1 e divb1 o conteúdo começa no canto esquerdo (x = 2,45) e é centralizado só na vertical dentro da linha de 7,3.
+e) Se o conteúdo de title, text, context ou de uma linha div não couber, a fonte (e os ícones, nas linhas) vai diminuindo até caber. O title pode ter até duas linhas.
+f) Texto de div71, div81, div91, diva1 e divb1: monoespaçado e em negrito; número com + (e o sinal + sozinho) em verde; número com - (e o sinal - sozinho) em vermelho. A mesma coloração vale em action e action2. Nas demais células e em requisites os sinais não são coloridos.
+g) Sem vp: não desenhar a imagem g-mars nem o texto do vp. Sem requisites: não desenhar o retângulo.
+h) FUNDO TRANSPARENTE: a página e as cartas não têm cor de fundo (pensando na impressão). Só têm preenchimento: gradientes de title e de requisites, cinza do id, a imagem g-mars e as imagens dos ícones. As bordas outer border e inner border são apenas linhas.
+i) Impressão: A4, 9 cartas por página (3 colunas x 3 linhas), cada carta com 56 x 87 mm reais (1 mm do esquema = 1 mm no papel). Na tela, a página tem um zoom e um filtro por id ou título.
+
+3. MEDIDAS E ELEMENTOS	x	y	l	a	obs
+outer border	0	0	56	87	Transparente, apenas bordas.
+inner border	2,45	2,45	51,1	82,1	Transparente, apenas bordas.
+cost	2,45	2,45		7,3	Imagem rec-megacredit com o valor de cost centralizado por cima (custo 0 também aparece).
+requisites	9,75	2,45	21,9	7,3	Retângulo com gradiente amarelo, em profundidade ABAIXO das divs. O conteúdo da coluna requisites (imagens e textos) fica centralizado nele. Ocupa o mesmo lugar de div12, div13 e div14. Nos requisitos, depois do número que acompanha par-oxygen ou par-venus escrever %, e depois do número de par-temperature escrever °C (ex.: par-oxygen ≤ 5 vira ≤ 5%).
+div12	9,75	2,45		7,3	Célula de 7,3 x 7,3, conteúdo centralizado. Coincide com o retângulo de requisites; não é usada pelos dados atuais.
+div13	17,05	2,45		7,3	Idem div12.
+div14	24,35	2,45		7,3	Idem div12.
+div15	31,65	2,45		7,3	Célula de 7,3 x 7,3, conteúdo centralizado. As tags (tag-*) são preenchidas da direita para a esquerda na ordem das colunas do CSV: div17, depois div16, depois div15.
+div16	38,95	2,45		7,3	Idem div15.
+div17	46,25	2,45		7,3	Idem div15.
+action		9,75		7,3	Sem x = centralizado. Se existir, empurra tudo o que está abaixo 7,3 mm para baixo (title, image, div71 a divb1 e text). NÃO empurra o que é ancorado embaixo: vp, expansion, context e id.
+action2		17,05		7,3	Só existe junto com action. Se existir, empurra mais 7,3 mm para baixo tudo o que está abaixo dele (title passa a y = 24,35).
+div71	2,45	46,25		7,3	Largura = a do conteúdo (no máximo 51,1; se passar, diminui). Começa no canto esquerdo. Empurrada por action/action2.
+div81	2,45	53,55		7,3	Idem div71.
+div91	2,45	60,85		7,3	Idem div71.
+diva1	2,45	68,15		7,3	Idem div71. Coluna ainda não existe no CSV.
+divb1	2,45	75,45		7,3	Idem div71. Coluna ainda não existe no CSV.
+title	2,45	9,75	51,1	7,3	Retângulo com gradiente conforme o type da carta: type-automated = verde, type-activa = azul, type-event = vermelho. Texto branco, negrito, até duas linhas. Empurrado por action/action2.
+image		17,05		29,2	Imagem cujo nome é o id da carta (ver entradas). Altura 29,2, largura proporcional, centralizada. Empurrada por action/action2 (termina onde começa div71).
+text	2,45	46,25			Um único elemento de texto (classe .card-texto) que ocupa o espaço livre até o fim da borda interna (y 84,55) e escorre como água: fica AO LADO do conteúdo de div71 a divb1 (à direita do que cada linha realmente ocupa, não abaixo da linha inteira) e contorna vp, expansion, id e context sem sobrepor. Começa em y 46,25 (mais os empurrões de action/action2). Alinhado à esquerda. A fonte diminui até caber. O text tem prioridade sobre o context: quando falta espaço, os dois diminuem juntos.
+vp	38,95	69,95		14,6	Imagem g-mars com o conteúdo da coluna vp centralizado por cima (número, ou ícones e frações como 1/rec-animal). Texto preto em negrito com contorno dourado (cor #d9a21b), não branco. Largura proporcional à imagem.
+expansion	49,9	69,95	3,65	3,65	Em profundidade ACIMA do vp. É o local da primeira imagem; se houver mais de uma, empilha para cima (cada uma 3,65 x 3,65). exp-standard não tem imagem e não desenha nada.
+context	2,45	84,55			x,y = canto inferior ESQUERDO. Texto em itálico, alinhado à esquerda, com borda superior. Ancorado na última linha e cresce para cima nas linhas livres (nunca sobe acima da parte de baixo da última linha div ocupada). Largura: até o vp (x 38,95) quando há vp; quando não há, até o fim da borda interna, descontada a largura do id. A fonte diminui até caber.
+id	53,55	84,55			x,y = canto inferior DIREITO. Em profundidade ACIMA do vp. Fonte pequena, monoespaçada, fundo cinza.
+
+4. GRAMÁTICA DOS TOKENS (colunas requisites, div*, action*, vp e expansion)
+Os tokens são separados por espaço. Exceção: / e * funcionam como separadores mesmo sem espaço (1/rec-animal = 1, /, rec-animal; *1/tile-ocean = *, 1, /, tile-ocean).
+Nome de ícone = prefixo + nome, vira a imagem de mesmo nome em imgs/. Prefixos: rec- (recursos), prod- (produções), tag- (tags), tile- (peças do tabuleiro), par- (parâmetros globais: par-oxygen, par-temperature, par-venus), g- (genéricos: g-tr, g-mars...), exp- (expansões).
+Prefixo any- antes do nome (any-prod-titanium, any-rec-plant) = vale para qualquer jogador: o mesmo ícone, com uma circunferência (anel) de gradiente vermelho-amarelo desenhada por cima dele.
+Números e sinais (+2, -2, 3, 12, +, -) são texto. Símbolos como →  :  *  (  )  ≤  ½  ⅓  ¼ são texto e aparecem como estão. O símbolo | significa ou e é desenhado como a palavra ou em itálico. Qualquer outra palavra (olha, compra, discarta, ROUBA, city) também é texto.
+Se um nome com prefixo de ícone não tiver imagem, vira texto e o gerar_cartas.py avisa.
+
+5. TAMANHOS INICIAIS ADOTADOS (reduzem sozinhos para caber)
+title 4,4 mm; text 2,6 mm; context 2,2 mm (itálico); cost 4,6 mm (3,9 com dois dígitos); linhas div71 a divb1 e action/action2 com fonte 4,2 mm e 4 mm e ícones de 6,6 mm de altura; tags com ícones de 7,3 mm; requisites com fonte 3,7 mm e ícones de 5,6 mm; vp com número em 7 mm (4,8 mm quando há ícones); id 1,9 mm.
+
+6. PENDÊNCIAS CONHECIDAS NOS DADOS
+Carta 007 (Ferrovia Marciana): a coluna action só tem city *, que não é ícone e aparece como texto. Parece linha incompleta no cartas.csv.

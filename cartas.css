@@ -1,472 +1,206 @@
-/* =====================================================================
-   Cartas de Terraforming Mars (personalizado)
-   Tamanho: 56 mm x 87 mm — todas as medidas estão diretamente em mm.
-   Tabela de divisões (x, y, largura, altura):
-
-     outer border   0,00   0,00  56,0  87,0  (só bordas, transparente)
-     inner border   2,45   2,45  51,1  82,1  (só bordas, transparente)
-     tag11 (custo)  2,45   2,45   7,3   7,3  (imagem + custo por cima)
-     requisites     9,75   2,45  21,9   7,3  (gradiente amarelo; z abaixo das tags)
-     tag12..tag17   9,75..46,25 y 2,45  7,3x7,3 (imagem)
-     title          2,45   9,75  51,1   7,3  (gradiente: verde/azul/vermelho)
-     action         2,45  17,05  51,1  7,3+  (só cartas com ação/efeito; se o
-                                            conteúdo precisar de mais altura a
-                                            linha desce e a imagem encolhe)
-     image          2,45  17,05  51,1  38,3  (imagem; com ação: top 24,35, base
-                                            sempre na 1ª linha de efeito)
-     tag21..tag27   2,45..46,25 y 55,35  7,3x7,3 (imagem; com ação: y 62,65)
-     tag31..tag36   2,45..38,95 y 62,65  7,3x7,3 (imagem; com ação: y 69,95)
-     expansion2    49,90  66,30   3,65  3,65 (imagem; z acima do vp)
-     tag41..tag45   2,45..31,65 y 69,95  7,3x7,3 (imagem; só cartas sem ação)
-     vp            38,95  69,95  14,6  14,6  (imagem)
-     expansion1    49,90  69,95   3,65  3,65 (imagem; z acima do vp)
-     context        2,45  77,25  36,5   7,3  (texto pequeno, borda superior; ancorado
-                                           embaixo e cresce para cima nas linhas livres;
-                                           sem vp, a largura aumenta até o selo/id)
-     id           (canto inf. direito em 53,55/84,55) (texto mono, fundo cinza)
-
-   Os dados vêm de cartas.csv. Para atualizar depois de
-   editar a planilha, rode:  python gerar_cartas.py  (regera dados.js)
-   Para testar só algumas cartas: cartas.html?only=008,035,T01
-   ===================================================================== */
-
 :root {
-  --margem: 2.45mm;   /* distância da borda externa até a borda interna */
-  --slot: 7.3mm;      /* lado de uma célula de tag/ícone */
-  --util: 51.1mm;     /* largura útil dentro da borda interna */
+  --mm: 2.6mm; /* tamanho de 1 mm da carta na tela; na impressão vira 1mm real */
+  --fonte: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif;
+  --mono: ui-monospace, "DejaVu Sans Mono", Menlo, Consolas, monospace;
+  --dourado: #d9a21b;
+  --verde: #178a2d;
+  --vermelho: #c4281c;
 }
 
-html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+* {
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
 
 body {
   margin: 0;
-  background: #565c63;
-  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  background: transparent;
+  font-family: var(--fonte);
 }
 
-@media screen {
-  body { zoom: 1.5; }
+.barra {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 16px;
+  background: #22262b;
+  color: #eee;
+  font-size: 14px;
 }
+.barra h1 { margin: 0; font-size: 16px; }
+.barra input[type="search"] { padding: 4px 8px; width: 220px; }
+.barra button { padding: 4px 12px; cursor: pointer; }
 
-.board {
+.grade {
   display: flex;
   flex-wrap: wrap;
-  gap: 6mm;
-  justify-content: center;
-  padding: 10mm;
+  gap: calc(4 * var(--mm));
+  padding: 16px;
 }
 
-/* ------------------------------------------------------------------ */
-/* Carta                                                               */
-/* ------------------------------------------------------------------ */
+/* ---------- carta ---------- */
 .card {
   position: relative;
-  width: 56mm;
-  height: 87mm;
+  flex: none;
+  width: calc(56 * var(--mm));
+  height: calc(87 * var(--mm));
   box-sizing: border-box;
-  flex: 0 0 auto;
+  overflow: hidden;
+  background: transparent;
+  color: #111;
+  font-family: var(--fonte);
 }
+.card > * { position: absolute; box-sizing: border-box; }
 
 .borda-externa {
-  position: absolute;
-  left: 0; top: 0;
-  width: 56mm; height: 87mm;
-  box-sizing: border-box;
-  border: 0.4mm solid #14161a;
-  border-radius: 2.4mm;
-  z-index: 1;
+  inset: 0;
+  border: calc(0.25 * var(--mm)) solid #111;
+  z-index: 6;
+  pointer-events: none;
 }
-
 .borda-interna {
-  position: absolute;
-  left: var(--margem); top: var(--margem);
-  width: var(--util); height: 82.1mm;
-  box-sizing: border-box;
-  border: 0.22mm solid #3a3d42;
-  border-radius: 1.6mm;
-  z-index: 1;
+  inset: calc(2.45 * var(--mm));
+  border: calc(0.15 * var(--mm)) solid #777;
+  z-index: 6;
   pointer-events: none;
 }
 
-@media print {
-  body { background: #fff; }
-  .board { gap: 4mm; padding: 6mm; }
-}
-
-@page {
-  size: A4 portrait;
-  margin: 5mm;
-}
-
-/* ------------------------------------------------------------------ */
-/* Faixa superior: custo + requisites + tags                           */
-/* ------------------------------------------------------------------ */
-.requisites {
-  position: absolute;
-  left: 9.75mm; top: var(--margem);
-  width: 21.9mm; height: var(--slot);
-  box-sizing: border-box;
-  border-radius: 1.1mm;
-  border: 0.18mm solid #8a6d12;
-  background: linear-gradient(180deg, #ffe894 0%, #eec04c 45%, #c9962a 100%);
-  z-index: 6;            /* abaixo das tags (z 8) */
+/* células de ícones e linhas de efeitos */
+.cel {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 0.5mm;
-  overflow: hidden;
-  color: #4c3704;
-  font-size: calc(3.2mm * var(--esc, 1));   /* escala ajustada em JS */
+  z-index: 2;
 }
 
-.requisites .rq-txt {
-  font-size: inherit;
-  line-height: 1;
-  font-weight: 700;
+/* linhas div71…divb1: começam no canto esquerdo (as demais células são centralizadas) */
+.cel.esq { justify-content: flex-start; }
+
+.itens {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(0.5 * var(--k, 1) * var(--mm));
   white-space: nowrap;
+  font-weight: 700;
+  line-height: 1;
 }
-
-.requisites img {
-  height: calc(6.4mm * var(--esc, 1));
-  width: calc(6.4mm * var(--esc, 1));
-  object-fit: contain;
-  display: block;
-  flex: 0 0 auto;
-}
-
-.slot-custo {
+.itens.mono .tx { font-family: var(--mono); }
+.itens .ic { display: block; flex: none; }
+/* any-: o mesmo ícone com uma circunferência de gradiente vermelho-amarelo por cima */
+.itens .ic-any { position: relative; display: block; flex: none; }
+.itens .ic-any img { display: block; width: 100%; height: 100%; }
+.itens .ic-any .anel {
   position: absolute;
-  left: var(--margem); top: var(--margem);
-  width: var(--slot); height: var(--slot);
-  z-index: 8;
+  inset: 0;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e11d1d, #ffd21a);
+  --esp: calc(0.55 * var(--k, 1) * var(--mm));
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - var(--esp)), #000 calc(100% - var(--esp)));
+  mask: radial-gradient(farthest-side, transparent calc(100% - var(--esp)), #000 calc(100% - var(--esp)));
 }
-.slot-custo img {
-  width: 100%; height: 100%;
-  object-fit: contain;
-  display: block;
-  filter: drop-shadow(0 0.15mm 0.15mm rgba(0,0,0,.55));
+.itens .ou { font-weight: 400; font-style: italic; font-size: 0.7em; }
+.itens .mais { color: var(--verde); }
+.itens .menos { color: var(--vermelho); }
+
+/* requisitos */
+.requisitos {
+  z-index: 1;
+  background: linear-gradient(#ffe680, #e3a900);
+  border: calc(0.15 * var(--mm)) solid #a67c00;
+  border-radius: calc(0.8 * var(--mm));
 }
-.slot-custo .custo-num {
+
+/* custo */
+.card-custo { z-index: 2; }
+.card-custo > img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.card-custo span {
   position: absolute;
   inset: 0;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 3.4mm;
   font-weight: 800;
-  color: #4c2e00;
-  text-shadow: 0 0.1mm 0.1mm rgba(255,255,255,.55);
+  color: #111;
 }
 
-.slot-img {
-  position: absolute;
-  width: var(--slot); height: var(--slot);
-  z-index: 8;
-}
-.slot-img img {
-  width: 100%; height: 100%;
-  object-fit: contain;
-  display: block;
-  filter: drop-shadow(0 0.15mm 0.15mm rgba(0,0,0,.5));
-}
-
-/* ------------------------------------------------------------------ */
-/* Linhas de efeito (tag21..27, tag31..36, tag41..45)                   */
-/* Cada célula tem no mínimo 7,3 mm, mas o conteúdo cresce para a       */
-/* direita e empurra as células seguintes — sem espremer.               */
-/* ------------------------------------------------------------------ */
-.efeito-linha {
-  position: absolute;
-  left: var(--margem);
-  height: var(--slot);
-  display: flex;
-  align-items: center;
-  z-index: 5;
-}
-.efeito-vazio {
-  flex: 0 0 auto;
-  width: var(--slot);
-}
-.efeito-cel {
-  display: flex;
-  align-items: center;
-  gap: 0.5mm;
-  min-width: var(--slot);
-  flex: 0 0 auto;
-  box-sizing: border-box;
-}
-.efeito-cel img {
-  width: 7.2mm; height: 7.2mm;
-  object-fit: contain;
-  display: block;
-  flex: 0 0 auto;
-  filter: drop-shadow(0 0.15mm 0.15mm rgba(0,0,0,.5));
-}
-/* célula só com texto (sem ícone): conteúdo centralizado no mínimo 7,3 mm */
-.efeito-cel.so-txt { justify-content: center; }
-.efeito-cel .ef-txt {
-  font-size: 3.6mm;
-  font-weight: 800;
-  line-height: 1;
-  color: #17191c;
-  white-space: nowrap;
-}
-.efeito-cel .ef-mais  { color: #2e7d1e; }
-.efeito-cel .ef-menos { color: #c0392b; }
-
-/* ------------------------------------------------------------------ */
-/* Linha de ação (coluna "action"): abaixo do title, antes da imagem.  */
-/* Altura mínima de 7,3 mm; conteúdo que não couber desce para linhas  */
-/* extra e a imagem principal encolhe (top/altura definidos em JS).    */
-/* ------------------------------------------------------------------ */
-.acao-linha {
-  position: absolute;
-  width: var(--util);
-  min-height: var(--slot);
-  box-sizing: border-box;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  align-content: center;
-  column-gap: 0.5mm;
-  z-index: 5;
-}
-.acao-linha img {
-  width: 7.2mm; height: 7.2mm;
-  object-fit: contain;
-  display: block;
-  flex: 0 0 auto;
-  filter: drop-shadow(0 0.15mm 0.15mm rgba(0,0,0,.5));
-}
-.acao-linha .ef-txt {
-  font-size: 3.6mm;
-  font-weight: 800;
-  line-height: 1;
-  color: #17191c;
-  white-space: nowrap;
-}
-.acao-linha .ef-mais  { color: #2e7d1e; }
-.acao-linha .ef-menos { color: #c0392b; }
-
-/* Marcador "any-": ícone com um círculo translúcido por cima,
-   gradiente amarelo -> vermelho, diâmetro 7,3 mm nas linhas de efeito. */
-.any-caixa {
-  position: relative;
-  display: block;
-  flex: 0 0 auto;
-}
-.any-circ {
-  position: absolute;
-  inset: -0.05mm;                       /* 7,2 + 0,1 = 7,3 mm de diâmetro */
-  border-radius: 50%;
-  box-sizing: border-box;
-  background: linear-gradient(180deg, #d92b12 0%, #e8791f 55%, #f2b52a 100%);
-  /* recorta o centro: sobra só a circunferência (anel de ~0,5 mm) */
-  -webkit-mask: radial-gradient(farthest-side,
-    #0000 calc(100% - 0.5mm), #000 calc(100% - 0.45mm));
-  mask: radial-gradient(farthest-side,
-    #0000 calc(100% - 0.5mm), #000 calc(100% - 0.45mm));
-  pointer-events: none;
-}
-
-/* ------------------------------------------------------------------ */
-/* Texto (coluna "text"): um único parágrafo sobre as 3 linhas de      */
-/* efeito. Blocos .txt-reserva (float, invisíveis) ocupam as áreas das */
-/* células, do selo e do VP; o texto escorre em volta sem sobrepô-las. */
-/* ------------------------------------------------------------------ */
-.card-texto {
-  position: absolute;
-  box-sizing: border-box;
-  overflow: hidden;
-  z-index: 5;
-  padding: 0 0.4mm;
-  font-size: 3.2mm;
-  line-height: calc(var(--slot) / 2);   /* 2 linhas de texto por linha de efeito */
-  color: #1d1f22;
-  text-align: left;
-  hyphens: auto;
-  -webkit-hyphens: auto;
-  overflow-wrap: anywhere;
-}
-.txt-reserva {
-  height: var(--slot);
-  /* ignora 0,15 mm no topo e na base de cada linha: uma linha de texto que
-     encosta na fronteira entre duas linhas de efeito não é afetada pela
-     vizinha por erro de arredondamento */
-  shape-outside: inset(0.15mm 0);
-}
-.txt-esq { float: left;  clear: left; }
-.txt-dir { float: right; clear: right; }
-.sonda-mm {
-  position: absolute;
-  width: 10mm;
-  height: 0;
-  visibility: hidden;
-}
-
-/* ------------------------------------------------------------------ */
-/* Título                                                              */
-/* ------------------------------------------------------------------ */
-.title {
-  position: absolute;
-  left: var(--margem); top: 9.75mm;
-  width: var(--util); height: var(--slot);
-  box-sizing: border-box;
-  border: 0.18mm solid rgba(0,0,0,.5);
-  border-radius: 1.1mm;
-  z-index: 4;
+/* título */
+.card-titulo {
+  z-index: 2;
   display: flex;
   align-items: center;
   justify-content: center;
-  overflow: hidden;
+  padding: 0 calc(0.8 * var(--mm));
   color: #fff;
   font-weight: 700;
-  font-size: 3.2mm;
   line-height: 1.05;
   text-align: center;
-  text-shadow: 0 0.2mm 0.25mm rgba(0,0,0,.65);
-  padding: 0 0.6mm;
+  text-shadow: 0 0 calc(0.4 * var(--mm)) rgba(0, 0, 0, 0.75);
 }
-.grad-green {
-  background: linear-gradient(180deg, #a8d27a 0%, #5d962f 48%, #39701f 100%);
-}
-.grad-blue {
-  background: linear-gradient(180deg, #8ec5e6 0%, #3d85b3 48%, #23618c 100%);
-}
-.grad-red {
-  background: linear-gradient(180deg, #e69a9a 0%, #b03c3c 48%, #7e1f1f 100%);
-}
+.card-titulo span { display: block; width: 100%; }
+.t-automatica { background: linear-gradient(#6cc451, #2b7c2f); }
+.t-ativa { background: linear-gradient(#58a6e8, #1b5ea8); }
+.t-evento { background: linear-gradient(#e8624f, #a52020); }
+.t-outro { background: linear-gradient(#999, #555); }
 
-/* ------------------------------------------------------------------ */
-/* Imagem principal                                                    */
-/* ------------------------------------------------------------------ */
-/* imagem principal: sem fundo — a área fica transparente quando a carta
-   ainda não tem banner em imgs/banner/                                 */
-.image {
-  position: absolute;
-  left: var(--margem); top: 17.05mm;
-  width: var(--util); height: 38.3mm;
+/* arte */
+.card-arte { z-index: 1; object-fit: contain; }
+
+/* texto e contexto (linhas posicionadas pelo cartas.js) */
+.card-texto { z-index: 2; color: #111; }
+.card-texto .lt, .card-context .lt { position: absolute; white-space: nowrap; }
+.card-context {
   z-index: 2;
-  overflow: hidden;
-}
-.image img {
-  width: 100%; height: 100%;
-  object-fit: contain;          /* mantém a proporção, como no ODG */
-  object-position: center top;
-  display: block;
+  font-style: italic;
+  color: #333;
+  border-top: calc(0.2 * var(--mm)) solid #444;
 }
 
-/* ------------------------------------------------------------------ */
-/* VP + expansões                                                      */
-/* ------------------------------------------------------------------ */
-.vp {
-  position: absolute;
-  left: 38.95mm; top: 69.95mm;
-  width: 14.6mm; height: 14.6mm;
-  z-index: 4;
-}
-.vp img.vp-marcador {
-  position: absolute;
-  inset: 0;
-  width: 100%; height: 100%;
-  object-fit: contain;
-  display: block;
-  filter: drop-shadow(0 0.2mm 0.3mm rgba(0,0,0,.55));
-}
-.vp .vp-linha {
+/* pontos de vitória */
+.card-vp { z-index: 3; }
+.card-vp > img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.card-vp .vp-txt {
   position: absolute;
   inset: 0;
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 0.4mm;
-  padding: 1mm;
-  box-sizing: border-box;
-}
-.vp .vp-num {
-  font-size: 5.2mm;
-  font-weight: 800;
-  color: #000;
-  -webkit-text-stroke: 0.5mm #d9a324;   /* borda dourada */
+  color: #111;
+  -webkit-text-stroke: calc(0.45 * var(--mm)) var(--dourado);
   paint-order: stroke fill;
-  line-height: 1;
 }
-/* número menor quando divide a linha com ícones */
-.vp .vp-linha.multi .vp-num {
-  font-size: 4.2mm;
-}
-.vp .vp-linha .sep,
-.vp .vp-linha .txt {
-  font-size: 2.8mm;
-  font-weight: 800;
-  color: #000;
-  -webkit-text-stroke: 0.16mm #d9a324;
-  paint-order: stroke fill;
-  line-height: 1;
-}
-.vp .vp-linha img {
-  width: 5.4mm; height: 5.4mm;
-  object-fit: contain;
-  filter: drop-shadow(0 0.15mm 0.15mm rgba(0,0,0,.5));
-  flex: 0 0 auto;
-}
+.card-vp .itens { font-weight: 800; }
 
-.expansi {
-  position: absolute;
-  width: 3.65mm; height: 3.65mm;
-  z-index: 7;   /* acima do vp */
-}
-.expansi img {
-  width: 100%; height: 100%;
-  object-fit: contain;
-  filter: drop-shadow(0 0.15mm 0.15mm rgba(0,0,0,.65));
-}
+/* expansão */
+.card-exp { z-index: 4; object-fit: contain; }
 
-/* ------------------------------------------------------------------ */
-/* Contexto e id                                                       */
-/* ------------------------------------------------------------------ */
-/* Contexto: ancorado embaixo (84,55 mm) e com altura do conteúdo, no mínimo
-   uma linha (7,3 mm). Cresce para cima até o max-height definido em JS, que
-   é o espaço livre sobre ele. Borda superior marca o topo. */
-.context {
-  position: absolute;
-  left: var(--margem); bottom: var(--margem);
-  min-height: var(--slot);     /* a largura é definida em JS: 36,5 mm com VP, mais larga sem */
-  box-sizing: border-box;
+/* id */
+.card-id {
   z-index: 5;
-  overflow: hidden;
   display: flex;
-  flex-wrap: wrap;
-  align-content: center;       /* uma linha de texto fica centrada na linha */
   align-items: center;
-  column-gap: 0.5mm;
-  padding: 0 0.4mm;
-  border-top: 0.22mm solid #3a3d42;
-  font-size: calc(2.5mm * var(--esc, 1));
-  line-height: 1.15;
-  color: #1d1f22;
-}
-.context img {
-  height: calc(4mm * var(--esc, 1));
-  width: calc(4mm * var(--esc, 1));
-  object-fit: contain;
-  display: block;
-  flex: 0 0 auto;
+  justify-content: center;
+  background: #c9c9c9;
+  color: #222;
+  font-family: var(--mono);
+  line-height: 1;
 }
 
-.id {
-  position: absolute;
-  right: var(--margem);   /* ancora pelo canto inferior direito: 53,55 / 84,55 */
-  bottom: var(--margem);
-  z-index: 9;      /* acima do vp */
-  background: #b8babc;
-  color: #17191c;
-  font-family: ui-monospace, Consolas, "Courier New", monospace;
-  font-size: 2.2mm;
-  line-height: 1;
-  letter-spacing: 0.1mm;
-  padding: 0.55mm 0.7mm;
-  border-radius: 0.5mm;
-  font-weight: 600;
+/* ---------- impressão: 9 cartas por A4 ---------- */
+@page { size: A4; margin: 18mm 21mm; }
+@media print {
+  :root { --mm: 1mm !important; }
+  body { background: transparent; }
+  .barra { display: none; }
+  .grade {
+    display: grid;
+    grid-template-columns: repeat(3, 56mm);
+    gap: 0;
+    padding: 0;
+  }
+  .card { break-inside: avoid; }
 }
