@@ -9,11 +9,15 @@
      requisites     9,75   2,45  21,9   7,3  (gradiente amarelo; z abaixo das tags)
      tag12..tag17   9,75..46,25 y 2,45  7,3x7,3 (imagem)
      title          2,45   9,75  51,1   7,3  (gradiente: verde/azul/vermelho)
-     image          2,45  17,05  51,1  38,3  (imagem)
-     tag21..tag27   2,45..46,25 y 55,35  7,3x7,3 (imagem)
-     tag31..tag36   2,45..38,95 y 62,65  7,3x7,3 (imagem)
+     action         2,45  17,05  51,1  7,3+  (só cartas com ação/efeito; se o
+                                            conteúdo precisar de mais altura a
+                                            linha desce e a imagem encolhe)
+     image          2,45  17,05  51,1  38,3  (imagem; com ação: top 24,35, base
+                                            sempre na 1ª linha de efeito)
+     tag21..tag27   2,45..46,25 y 55,35  7,3x7,3 (imagem; com ação: y 62,65)
+     tag31..tag36   2,45..38,95 y 62,65  7,3x7,3 (imagem; com ação: y 69,95)
      expansion2    49,90  66,30   3,65  3,65 (imagem; z acima do vp)
-     tag41..tag45   2,45..31,65 y 69,95  7,3x7,3 (imagem)
+     tag41..tag45   2,45..31,65 y 69,95  7,3x7,3 (imagem; só cartas sem ação)
      vp            38,95  69,95  14,6  14,6  (imagem)
      expansion1    49,90  69,95   3,65  3,65 (imagem; z acima do vp)
      context        2,45  77,25  36,5   7,3  (texto pequeno, borda superior; ancorado
@@ -209,6 +213,40 @@ body {
 }
 .efeito-cel .ef-mais  { color: #2e7d1e; }
 .efeito-cel .ef-menos { color: #c0392b; }
+
+/* ------------------------------------------------------------------ */
+/* Linha de ação (coluna "action"): abaixo do title, antes da imagem.  */
+/* Altura mínima de 7,3 mm; conteúdo que não couber desce para linhas  */
+/* extra e a imagem principal encolhe (top/altura definidos em JS).    */
+/* ------------------------------------------------------------------ */
+.acao-linha {
+  position: absolute;
+  width: var(--util);
+  min-height: var(--slot);
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  align-content: center;
+  column-gap: 0.5mm;
+  z-index: 5;
+}
+.acao-linha img {
+  width: 7.2mm; height: 7.2mm;
+  object-fit: contain;
+  display: block;
+  flex: 0 0 auto;
+  filter: drop-shadow(0 0.15mm 0.15mm rgba(0,0,0,.5));
+}
+.acao-linha .ef-txt {
+  font-size: 3.6mm;
+  font-weight: 800;
+  line-height: 1;
+  color: #17191c;
+  white-space: nowrap;
+}
+.acao-linha .ef-mais  { color: #2e7d1e; }
+.acao-linha .ef-menos { color: #c0392b; }
 
 /* Marcador "any-": ícone com um círculo translúcido por cima,
    gradiente amarelo -> vermelho, diâmetro 7,3 mm nas linhas de efeito. */

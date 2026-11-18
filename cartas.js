@@ -29,6 +29,18 @@ const LINHAS = [
   { y: 69.95, largura: 36.5, campos: ["tag41", "tag42", "tag43", "tag44", "tag45"] },
 ];
 
+/* Cartas com linha de ação (coluna "action"): a linha fica abaixo do title,
+   antes da imagem, e ocupa o espaço de uma linha de efeito — por isso estas
+   cartas usam só 2 linhas (sem a da tag4), deslocadas para baixo; a imagem
+   principal completa o espaço até a primeira linha. `seloAlto` passa para a
+   primeira linha, que passa a dividir espaço com o selo (Vênus/Turmoil). */
+const LINHAS_ACAO = [
+  { y: 62.65, largura: 51.1, campos: ["tag21", "tag22", "tag23", "tag24", "tag25", "tag26", "tag27"], seloAlto: true },
+  { y: 69.95, largura: 36.5, campos: ["tag31", "tag32", "tag33", "tag34", "tag35", "tag36"] },
+];
+
+const Y_ACAO = 17.05;             /* topo da linha de ação (= topo da imagem) */
+
 /* Tags da faixa superior: campo -> x (y fixo em 2.45) */
 const TAGS_TOPO = { tag15: 31.65, tag16: 38.95, tag17: 46.25 };
 const Y_TAGS_TOPO = 2.45;
@@ -208,15 +220,13 @@ function renderVP(cfg, pai) {
    sem nunca sobrepor os ícones.
 --------------------------------------------------------------------------- */
 const X_FIM = 51.1 + 2.45;                 /* borda direita útil */
-const Y_TEXTO = LINHAS[0].y;
-const ALTURA_TEXTO = 21.9;                 /* 3 linhas de 7,3 mm */
 const LINHAS_POR_CELULA = 2;               /* linhas de texto por linha de efeito */
 const PAD_TEXTO = 0.4;                     /* recuo lateral do texto */
 const FOLGA_CONTEUDO = 0.2;                /* espaço depois do conteúdo ocupado */
 
 /* Para cada linha de efeito: largura (mm) a reservar à esquerda e à direita,
    medidas a partir da borda útil do contêiner de texto. */
-function calcularReservas(cfg, card, celDom) {
+function calcularReservas(cfg, card, celDom, linhas) {
   /* escala real px/mm (zoom da tela não afeta a proporção) */
   const sonda = el("div", "sonda-mm", card);
   const pxmm = sonda.offsetWidth / 10 || MM_PX;
@@ -224,7 +234,7 @@ function calcularReservas(cfg, card, celDom) {
 
   const exp = (cfg.expansion || "").trim();
   const larguraTexto = X_FIM - X_INICIO - 2 * PAD_TEXTO;
-  return LINHAS.map(linha => {
+  return linhas.map(linha => {
     let direita = X_INICIO + linha.largura;
     if (linha.seloAlto && SELOS[exp] === Y_SELO_ALTO) direita = X_SELO;
     const dir = X_FIM - direita;
@@ -255,15 +265,17 @@ function reservar(bloco, lado, largura) {
 
 /* Devolve o y (mm) onde termina a última linha de texto usada; sem texto,
    devolve o topo da área de texto. */
-function renderTexto(cfg, card, celDom) {
+function renderTexto(cfg, card, celDom, linhas) {
+  const yTexto = linhas[0].y;
+  const alturaTexto = linhas.length * MIN_CELULA;
   const texto = (cfg.text || "").trim();
-  if (!texto) return Y_TEXTO;
+  if (!texto) return yTexto;
 
   const bloco = el("div", "card-texto", card);
-  posicionar(bloco, X_INICIO, Y_TEXTO, X_FIM - X_INICIO);
-  bloco.style.height = ALTURA_TEXTO + "mm";
+  posicionar(bloco, X_INICIO, yTexto, X_FIM - X_INICIO);
+  bloco.style.height = alturaTexto + "mm";
 
-  for (const r of calcularReservas(cfg, card, celDom)) {
+  for (const r of calcularReservas(cfg, card, celDom, linhas)) {
     reservar(bloco, "esq", r.esq);
     reservar(bloco, "dir", r.dir);
   }
@@ -278,10 +290,10 @@ function renderTexto(cfg, card, celDom) {
 
   /* última linha usada (0..5), medida em proporção da altura do contêiner,
      o que a deixa independente de zoom e de conversão px/mm */
-  const nLinhas = LINHAS.length * LINHAS_POR_CELULA;
+  const nLinhas = linhas.length * LINHAS_POR_CELULA;
   const centro = marca.offsetTop + marca.offsetHeight / 2;
   const idx = Math.min(nLinhas - 1, Math.floor(centro / (bloco.clientHeight / nLinhas)));
-  return Y_TEXTO + (idx + 1) * (MIN_CELULA / LINHAS_POR_CELULA);
+  return yTexto + (idx + 1) * (MIN_CELULA / LINHAS_POR_CELULA);
 }
 
 /* ---------------------------------------------------------------------------
@@ -292,9 +304,13 @@ function renderBordas(card) {
   el("div", "borda-interna", card);
 }
 
-/* Imagem principal: sem banner em imgs/banner/ a área fica transparente. */
-function renderBanner(cfg, card) {
+/* Imagem principal: sem banner em imgs/banner/ a área fica transparente.
+   O topo varia: cartas com linha de ação têm a imagem começando mais abaixo
+   (a linha de ação cresce sobre ela); a base termina sempre na 1ª linha. */
+function renderBanner(cfg, card, topo, altura) {
   const caixa = el("div", "image", card);
+  caixa.style.top = topo + "mm";
+  caixa.style.height = altura + "mm";
   const img = document.createElement("img");
   img.src = "imgs/banner/" + cfg.id + ".png";
   img.alt = cfg.title;
@@ -344,12 +360,33 @@ function renderTagsTopo(cfg, card) {
   }
 }
 
+/* ---------------------------------------------------------------------------
+   Linha de ação (coluna "action"): logo abaixo do title, antes da imagem.
+   Altura mínima de uma célula (7,3 mm); se o conteúdo precisar de mais, a
+   linha desce e a imagem principal encolhe. Devolve a altura real em mm
+   para posicionar a imagem.
+--------------------------------------------------------------------------- */
+function temAcao(cfg) {
+  return !!(cfg.action || "").trim();
+}
+
+function renderAcao(cfg, card) {
+  const sonda = el("div", "sonda-mm", card);
+  const pxmm = sonda.offsetWidth / 10 || MM_PX;
+  sonda.remove();
+
+  const linha = el("div", "acao-linha", card);
+  posicionar(linha, X_INICIO, Y_ACAO);
+  renderTokens(linha, cfg.action, tokenEfeito);
+  return Math.max(MIN_CELULA, linha.offsetHeight / pxmm);
+}
+
 /* Linhas de efeito: células de 7,3 mm mínimos, com o conteúdo crescendo para
    a direita (ex.: "- prod-megacredit prod-heat"). Devolve campo -> {el, x}
    para o texto medir o espaço ocupado. */
-function renderLinhasEfeito(cfg, card) {
+function renderLinhasEfeito(cfg, card, linhas) {
   const celDom = {};
-  for (const linha of LINHAS) {
+  for (const linha of linhas) {
     const fileira = el("div", "efeito-linha", card);
     fileira.style.top = linha.y + "mm";
     fileira.style.width = linha.largura + "mm";
@@ -388,9 +425,9 @@ const ESC_CONTEXTO_PASSO = 0.05;
 
 /* Topo (mm) do espaço que o contexto pode ocupar: logo abaixo da última
    linha de efeito com células e da última linha de texto. */
-function topoLivreContexto(celDom, fimTexto) {
-  let topo = Math.max(Y_TEXTO, fimTexto);
-  for (const linha of LINHAS) {
+function topoLivreContexto(celDom, fimTexto, linhas) {
+  let topo = Math.max(linhas[0].y, fimTexto);
+  for (const linha of linhas) {
     if (linha.campos.some(campo => celDom[campo])) {
       topo = Math.max(topo, linha.y + MIN_CELULA);
     }
@@ -418,14 +455,14 @@ function larguraContexto(cfg, card) {
   return direita - X_INICIO;
 }
 
-function renderContexto(cfg, card, celDom, fimTexto) {
+function renderContexto(cfg, card, celDom, fimTexto, linhas) {
   if (!(cfg.context || "").trim()) return;
   const ctx = el("div", "context", card);
   ctx.style.width = larguraContexto(cfg, card) + "mm";
   renderTokens(ctx, cfg.context);
 
   /* altura máxima = do topo livre até a base; a mínima (1 linha) vem do CSS */
-  ctx.style.maxHeight = (Y_CONTEXTO_FIM - topoLivreContexto(celDom, fimTexto)) + "mm";
+  ctx.style.maxHeight = (Y_CONTEXTO_FIM - topoLivreContexto(celDom, fimTexto, linhas)) + "mm";
   for (let esc = 1; esc >= ESC_CONTEXTO_MIN - 1e-9; esc -= ESC_CONTEXTO_PASSO) {
     ctx.style.setProperty("--esc", esc.toFixed(2));
     if (ctx.scrollHeight <= ctx.clientHeight + 0.5) break;
@@ -452,18 +489,21 @@ function renderCarta(cfg) {
   const card = el("div", "card", board);
   card.dataset.id = cfg.id;
 
+  const linhas = temAcao(cfg) ? LINHAS_ACAO : LINHAS;
+
   renderBordas(card);
-  renderBanner(cfg, card);
+  const topoImagem = temAcao(cfg) ? Y_ACAO + renderAcao(cfg, card) : Y_ACAO;
+  renderBanner(cfg, card, topoImagem, linhas[0].y - topoImagem);
   renderRequisites(cfg, card);
   const titulo = renderTitulo(cfg, card);
   renderCusto(cfg, card);
   renderTagsTopo(cfg, card);
-  const celDom = renderLinhasEfeito(cfg, card);
-  const fimTexto = renderTexto(cfg, card, celDom);
+  const celDom = renderLinhasEfeito(cfg, card, linhas);
+  const fimTexto = renderTexto(cfg, card, celDom, linhas);
   renderVP(cfg, card);
   renderSelo(cfg, card);
   renderId(cfg, card);                          /* antes do contexto: ele mede o id */
-  renderContexto(cfg, card, celDom, fimTexto);
+  renderContexto(cfg, card, celDom, fimTexto, linhas);
   ajustarTitulo(titulo);
 }
 
