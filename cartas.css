@@ -200,8 +200,10 @@ body {
 }
 
 /* ---------- impressão: 9 cartas por A4 ---------- */
-/* A4 deitado: 5 colunas x 2 linhas = 10 cartas por página, coladas umas nas outras */
-@page { size: A4 landscape; margin: 17mm 8mm; }
+/* A4 deitado (297 x 210 mm): 5 colunas x 2 linhas = 10 cartas por página, coladas umas nas outras.
+   O conjunto mede 280 x 174 mm, então as margens que o centralizam (e dão o máximo de folga
+   de cada lado) são (297-280)/2 = 8,5 mm nas laterais e (210-174)/2 = 18 mm em cima e embaixo. */
+@page { size: A4 landscape; margin: 18mm 8.5mm; }
 @media print {
   :root { --mm: 1mm !important; }
   body { background: transparent; }
