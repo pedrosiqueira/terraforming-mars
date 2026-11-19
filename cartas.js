@@ -153,10 +153,13 @@
         s.textContent = 'ou';
       } else {
         s.className = 'tx';
-        s.textContent = t + (suf[i] || '');
+        // ~ vira nbsp: nas linhas monoespaçadas (div71…) ocupa a largura de 1 caractere,
+        // então "~-" (colado) alinha com "+3" na linha de cima. Os ~ do começo não atrapalham a cor.
+        s.textContent = nb(t) + (suf[i] || '');
         if (cfg.colorir) {
-          if (/^\+/.test(t)) s.classList.add('mais');
-          else if (/^[-−]/.test(t)) s.classList.add('menos');
+          const sinal = t.replace(/^(~|&nbsp;)+/, '');
+          if (/^\+/.test(sinal)) s.classList.add('mais');
+          else if (/^[-−]/.test(sinal)) s.classList.add('menos');
         }
       }
       el.append(s);
