@@ -6,7 +6,10 @@ Uso: python3 gerar_cartas.py [cartas.csv]
 O dados.js tem duas constantes:
   CARTAS   – uma entrada por carta (só as colunas preenchidas)
   IMAGENS  – nome do arquivo sem extensão -> caminho em imgs/
-             (ícones como "tag-space" e a arte da carta, cujo nome é o id)
+             (ícones como "tag-space", "rec-megacredit", "g-mars"...)
+  BANNERS  – id da carta -> caminho da arte em imgs/banner/
+             (imgs/banner/001.png é a arte da carta 001; "id" é só o
+             nome-modelo e é ignorado)
 """
 import csv
 import json
@@ -55,13 +58,22 @@ def mapear_imagens():
         print("Aviso: pasta imgs/ não encontrada; usando a lista de imagens conhecida.")
         caminhos = IMGS_CONHECIDAS
     mapa = {}
+    banners = {}
     for caminho in caminhos:
-        nome = Path(caminho).stem
-        if nome in mapa:
-            print(f"Aviso: nome repetido em imgs/: {nome} ({caminho} ignorado)")
+        p = Path(caminho)
+        if p.parent.name == "banner":
+            if p.stem == "id":  # nome-modelo: imgs/banner/id.png -> imgs/banner/<id da carta>.png
+                continue
+            if p.stem in banners:
+                print(f"Aviso: banner repetido: {p.stem} ({caminho} ignorado)")
+                continue
+            banners[p.stem] = caminho
             continue
-        mapa[nome] = caminho
-    return mapa
+        if p.stem in mapa:
+            print(f"Aviso: nome repetido em imgs/: {p.stem} ({caminho} ignorado)")
+            continue
+        mapa[p.stem] = caminho
+    return mapa, banners
 
 
 def ler_cartas():
@@ -97,10 +109,14 @@ def conferir_icones(cartas, imagens):
 
 
 def main():
-    imagens = mapear_imagens()
+    imagens, banners = mapear_imagens()
     cartas = ler_cartas()
     conferir_icones(cartas, imagens)
-    com_arte = sum(1 for c in cartas if c["id"] in imagens)
+    ids = {c["id"] for c in cartas}
+    com_arte = sum(1 for i in ids if i in banners)
+    sem_carta = sorted(set(banners) - ids)
+    if sem_carta:
+        print(f"Aviso: banners sem carta no CSV: {', '.join(sem_carta[:10])}{'…' if len(sem_carta) > 10 else ''}")
 
     with open(SAIDA, "w", encoding="utf-8") as f:
         f.write("// Arquivo gerado por gerar_cartas.py — não edite à mão.\n")
@@ -109,9 +125,10 @@ def main():
             virgula = "," if i < len(cartas) - 1 else ""
             f.write("  " + json.dumps(carta, ensure_ascii=False) + virgula + "\n")
         f.write("];\n\n")
-        f.write("const IMAGENS = " + json.dumps(imagens, ensure_ascii=False, indent=2) + ";\n")
+        f.write("const IMAGENS = " + json.dumps(imagens, ensure_ascii=False, indent=2) + ";\n\n")
+        f.write("const BANNERS = " + json.dumps(banners, ensure_ascii=False, indent=2) + ";\n")
 
-    print(f"{len(cartas)} cartas, {len(imagens)} imagens ({com_arte} artes de carta) -> {SAIDA.name}")
+    print(f"{len(cartas)} cartas, {len(imagens)} imagens, {com_arte} artes em imgs/banner/ -> {SAIDA.name}")
 
 
 if __name__ == "__main__":

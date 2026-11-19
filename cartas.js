@@ -11,6 +11,13 @@
   const CTX_PAD_E = 0.5;   // recuo à esquerda do contexto (afasta do canto arredondado)
   const TEXT_PAD = 0.5;    // recuo lateral do text e das linhas div71… (não encostar na borda interna)
 
+  // Espaço inseparável (nbsp) em title, text e context: escreva ~ (ou &nbsp;) no cartas.csv.
+  // Ex.: "Gasta 5~M₡" nunca quebra a linha entre o 5 e o M₡.
+  const TERMO_NBSP = /~|&nbsp;/g;
+  const nb = (s) => s.replace(TERMO_NBSP, ' ');
+  // divide só nos espaços comuns: \s também pega o nbsp e desfaria o efeito
+  const palavrasDe = (s) => s.split(/[ \t\r\n]+/).filter(Boolean).map(nb);
+
   // ---------- medidas do esquema ----------
   const CEL = 7.3;
   const X0 = 2.45, Y0 = 2.45, LI = 51.1, AI = 82.1;
@@ -59,7 +66,7 @@
       if (!c[col]) continue;
       for (const t of tokenizar(c[col])) if (pareceIcone(t) && IMAGENS[nomeBase(t)]) precisadas.add(IMAGENS[nomeBase(t)]);
     }
-    if (IMAGENS[c.id]) precisadas.add(IMAGENS[c.id]);
+    if (BANNERS[c.id]) precisadas.add(BANNERS[c.id]);
   }
   await Promise.all([...precisadas].filter(Boolean).map(carregar));
   if (document.fonts && document.fonts.ready) await document.fonts.ready;
@@ -235,7 +242,7 @@
     const carta = document.createElement('article');
     carta.className = 'card ' + (TIPOS[c.type] || 't-outro').replace('t-', 'tipo-');
     carta.dataset.id = c.id;
-    carta.dataset.busca = (c.id + ' ' + (c.title || '')).toLowerCase();
+    carta.dataset.busca = (c.id + ' ' + nb(c.title || '').replace(/ /g, ' ')).toLowerCase();
     grade.append(carta);
     const pxmm = carta.getBoundingClientRect().width / CARTA_L;
 
@@ -277,7 +284,7 @@
     // título
     const tit = caixa(carta, 'card-titulo ' + (TIPOS[c.type] || 't-outro'), X0, Y_TITULO + D, LI, CEL);
     const span = document.createElement('span');
-    span.textContent = c.title || '';
+    span.textContent = nb(c.title || '');
     tit.append(span);
     let fsT = 4.4;
     for (; fsT > 1.6; fsT -= 0.1) {
@@ -285,8 +292,8 @@
       if (span.offsetHeight <= tit.clientHeight * 0.94 && span.scrollWidth <= span.clientWidth + 1) break;
     }
 
-    // arte (nome do arquivo = id da carta)
-    const srcArte = IMAGENS[c.id];
+    // arte: imgs/banner/<id>.png (001.png, 002.png, ...)
+    const srcArte = BANNERS[c.id];
     if (srcArte && ASP[srcArte]) {
       let h = A_ARTE, w = h * ASP[srcArte];
       if (w > LI) { w = LI; h = w / ASP[srcArte]; }
@@ -357,8 +364,8 @@
 
     // ---------- texto + contexto ----------
     const Ht = YF - yBase;
-    const palavrasT = c.text ? c.text.split(/\s+/) : [];
-    const palavrasC = c.context ? c.context.split(/\s+/) : [];
+    const palavrasT = c.text ? palavrasDe(c.text) : [];
+    const palavrasC = c.context ? palavrasDe(c.context) : [];
     const ctxL = c.vp ? VP.x - X0 : LI - idL - 0.5;
     const MIN_K = 0.45;
     let melhor = null;
