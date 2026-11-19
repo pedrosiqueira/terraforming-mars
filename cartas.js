@@ -8,6 +8,8 @@
   const FOLGA = 0.985;    // margem de segurança nas medidas de largura
   const FOLGA_LINHA = 1.2; // respiro (mm) entre o conteúdo de div71… e o texto ao lado
   const MIN_LIVRE = 9;     // largura mínima (mm) para o texto usar uma faixa ao lado de algo
+  const CTX_PAD_E = 0.5;   // recuo à esquerda do contexto (afasta do canto arredondado)
+  const TEXT_PAD = 0.5;    // recuo lateral do text e das linhas div71… (não encostar na borda interna)
 
   // ---------- medidas do esquema ----------
   const CEL = 7.3;
@@ -169,7 +171,8 @@
     const c = caixa(carta, classe, x, y, l, a);
     const itens = criarItens(str, cfg);
     c.append(itens);
-    caberLargura(itens, l - 0.6, pxmm);
+    // cfg.fixo: o ícone mantém exatamente a altura pedida (tags: 7,3 mm), sem encolher
+    if (!cfg.fixo) caberLargura(itens, l - 0.6, pxmm);
     return itens;
   }
 
@@ -230,7 +233,7 @@
   // ---------- montagem de uma carta ----------
   function montar(c, grade) {
     const carta = document.createElement('article');
-    carta.className = 'card';
+    carta.className = 'card ' + (TIPOS[c.type] || 't-outro').replace('t-', 'tipo-');
     carta.dataset.id = c.id;
     carta.dataset.busca = (c.id + ' ' + (c.title || '')).toLowerCase();
     grade.append(carta);
@@ -263,7 +266,7 @@
 
     // tags e demais células do cabeçalho
     for (const [col, x] of Object.entries(COLUNAS_DIV)) {
-      if (c[col]) celula(carta, pxmm, 'cel', x, Y0, CEL, CEL, c[col], { fs: 4, ih: CEL });
+      if (c[col]) celula(carta, pxmm, 'cel', x, Y0, CEL, CEL, c[col], { fs: 4, ih: CEL, fixo: true });
     }
 
     // ação / ação 2 empurram tudo que está abaixo
@@ -306,7 +309,7 @@
       const itens = celula(carta, pxmm, 'cel esq', X0, y, LI, CEL, c[col], { fs: 4.2, ih: 6.6, colorir: true, mono: true });
       // ocupa só a largura do conteúdo: o texto escorre ao lado, não abaixo
       const usada = itens.getBoundingClientRect().width / pxmm;
-      rects.push({ l: X0, t: y, r: Math.min(XF, X0 + usada + FOLGA_LINHA), b: y + CEL });
+      rects.push({ l: X0, t: y, r: Math.min(XF, X0 + TEXT_PAD + usada + FOLGA_LINHA), b: y + CEL });
       limiteInferior = Math.max(limiteInferior, y + CEL);
     });
 
@@ -362,20 +365,20 @@
 
     for (let k = 1; k >= MIN_K - 1e-9; k -= 0.025) {
       const fsT = 2.6 * k, fsC = 2.2 * k;
-      const fixos = rects.map((r) => ({ l: r.l - X0, t: r.t - yBase, r: r.r - X0, b: r.b - yBase }));
+      const fixos = rects.map((r) => ({ l: r.l - X0 - TEXT_PAD, t: r.t - yBase, r: r.r - X0 - TEXT_PAD, b: r.b - yBase }));
       let ctx = null;
       if (palavrasC.length) {
-        const linhas = quebrar(palavrasC, fsC, ctxL - 0.5, true);
+        const linhas = quebrar(palavrasC, fsC, ctxL - CTX_PAD_E - 0.25, true);
         if (!linhas) continue;
         const lhC = fsC * 1.16;
-        const h = 0.2 + 0.45 + linhas.length * lhC + 0.2;
+        const h = 0.2 + 0.45 + linhas.length * lhC + 0.45;
         if (YF - h < limiteInferior - 0.001) continue;
         ctx = { linhas, lh: lhC, h, fs: fsC };
-        fixos.push({ l: 0, t: YF - h - yBase, r: ctxL, b: YF - yBase });
+        fixos.push({ l: -TEXT_PAD, t: YF - h - yBase, r: ctxL - TEXT_PAD, b: YF - yBase });
       }
       let fl = { linhas: [], lh: fsT * 1.16 };
       if (palavrasT.length) {
-        fl = fluir(palavrasT, fsT, LI, Ht, fixos, false);
+        fl = fluir(palavrasT, fsT, LI - 2 * TEXT_PAD, Ht, fixos, false);
         if (!fl) continue;
       }
       melhor = { k, fsT, fl, ctx };
@@ -384,16 +387,16 @@
     if (!melhor) {
       // não coube nem no menor tamanho: renderiza assim mesmo e avisa
       const k = MIN_K, fsT = 2.6 * k, fsC = 2.2 * k;
-      const fixos = rects.map((r) => ({ l: r.l - X0, t: r.t - yBase, r: r.r - X0, b: r.b - yBase }));
+      const fixos = rects.map((r) => ({ l: r.l - X0 - TEXT_PAD, t: r.t - yBase, r: r.r - X0 - TEXT_PAD, b: r.b - yBase }));
       let ctx = null;
       if (palavrasC.length) {
-        const linhas = quebrar(palavrasC, fsC, ctxL - 0.5, true) || [c.context];
+        const linhas = quebrar(palavrasC, fsC, ctxL - CTX_PAD_E - 0.25, true) || [c.context];
         const lhC = fsC * 1.16;
-        const h = 0.2 + 0.45 + linhas.length * lhC + 0.2;
+        const h = 0.2 + 0.45 + linhas.length * lhC + 0.45;
         ctx = { linhas, lh: lhC, h, fs: fsC };
-        fixos.push({ l: 0, t: YF - h - yBase, r: ctxL, b: YF - yBase });
+        fixos.push({ l: -TEXT_PAD, t: YF - h - yBase, r: ctxL - TEXT_PAD, b: YF - yBase });
       }
-      const fl = palavrasT.length ? fluir(palavrasT, fsT, LI, Ht, fixos, true) : { linhas: [], lh: fsT * 1.16 };
+      const fl = palavrasT.length ? fluir(palavrasT, fsT, LI - 2 * TEXT_PAD, Ht, fixos, true) : { linhas: [], lh: fsT * 1.16 };
       melhor = { k, fsT, fl, ctx };
       console.warn(`Carta ${c.id}: texto/contexto não coube no menor tamanho.`);
     }
@@ -404,7 +407,7 @@
       for (const l of melhor.fl.linhas) {
         const d = document.createElement('div');
         d.className = 'lt';
-        d.style.left = u(l.x);
+        d.style.left = u(l.x + TEXT_PAD);
         d.style.top = u(l.y);
         d.style.lineHeight = u(melhor.fl.lh);
         d.textContent = l.t;
@@ -418,7 +421,7 @@
       linhas.forEach((txt, i) => {
         const d = document.createElement('div');
         d.className = 'lt';
-        d.style.left = u(0.25);
+        d.style.left = u(CTX_PAD_E);
         d.style.top = u(0.45 + i * lh);
         d.style.lineHeight = u(lh);
         d.textContent = txt;

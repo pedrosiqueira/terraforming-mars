@@ -49,21 +49,29 @@ body {
   height: calc(87 * var(--mm));
   box-sizing: border-box;
   overflow: hidden;
+  border-radius: calc(3 * var(--mm));
   background: transparent;
   color: #111;
   font-family: var(--fonte);
 }
 .card > * { position: absolute; box-sizing: border-box; }
 
+/* cor do tipo da carta (usada na borda interna) */
+.tipo-automatica { --cor-tipo: #2b7c2f; }
+.tipo-ativa { --cor-tipo: #1b5ea8; }
+.tipo-evento { --cor-tipo: #a52020; }
+
 .borda-externa {
   inset: 0;
   border: calc(0.25 * var(--mm)) solid #111;
+  border-radius: calc(3 * var(--mm));
   z-index: 6;
   pointer-events: none;
 }
 .borda-interna {
   inset: calc(2.45 * var(--mm));
-  border: calc(0.15 * var(--mm)) solid #777;
+  border: calc(0.3 * var(--mm)) solid var(--cor-tipo, #777);
+  border-radius: calc(1.5 * var(--mm));
   z-index: 6;
   pointer-events: none;
 }
@@ -77,7 +85,7 @@ body {
 }
 
 /* linhas div71…divb1: começam no canto esquerdo (as demais células são centralizadas) */
-.cel.esq { justify-content: flex-start; }
+.cel.esq { justify-content: flex-start; padding-left: calc(0.5 * var(--mm)); }
 
 .itens {
   flex: none;
@@ -188,19 +196,23 @@ body {
   color: #222;
   font-family: var(--mono);
   line-height: 1;
+  border-bottom-right-radius: calc(1.5 * var(--mm)); /* acompanha o canto da borda interna */
 }
 
 /* ---------- impressão: 9 cartas por A4 ---------- */
-@page { size: A4; margin: 18mm 21mm; }
+/* A4 deitado: 5 colunas x 2 linhas = 10 cartas por página, coladas umas nas outras */
+@page { size: A4 landscape; margin: 17mm 8mm; }
 @media print {
   :root { --mm: 1mm !important; }
   body { background: transparent; }
   .barra { display: none; }
   .grade {
     display: grid;
-    grid-template-columns: repeat(3, 56mm);
+    grid-template-columns: repeat(5, 56mm);
+    grid-auto-rows: 87mm;
     gap: 0;
     padding: 0;
+    width: 280mm;
   }
   .card { break-inside: avoid; }
 }
