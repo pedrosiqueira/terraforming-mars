@@ -37,8 +37,8 @@ body {
 .grade {
   display: flex;
   flex-wrap: wrap;
-  gap: calc(4 * var(--mm));
-  padding: 16px;
+  /* gap: calc(4 * var(--mm)); */
+  /* padding: 16px; */
 }
 
 /* ---------- carta ---------- */
