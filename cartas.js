@@ -10,6 +10,8 @@
   const MIN_LIVRE = 9;     // largura mínima (mm) para o texto usar uma faixa ao lado de algo
   const CTX_PAD_E = 0.5;   // recuo à esquerda do contexto (afasta do canto arredondado)
   const TEXT_PAD = 0.5;    // recuo lateral do text e das linhas div71… (não encostar na borda interna)
+  const SUP_ESCALA = 0.5;  // superscript-: altura do ícone pequeno = metade da altura do ícone de baixo
+  const SUP_SOBE = 0.08;   // quanto o ícone pequeno passa da borda de cima do ícone (fração da altura do ícone)
 
   // Espaço inseparável (nbsp) em title, text e context: escreva ~ (ou &nbsp;) no cartas.csv.
   // Ex.: "Gasta 5~M₡" nunca quebra a linha entre o 5 e o M₡.
@@ -38,7 +40,8 @@
     'div71', 'div81', 'div91', 'diva1', 'divb1', 'vp', 'expansion'];
 
   // ---------- tokens ----------
-  const nomeBase = (t) => (t.startsWith('any-') ? t.slice(4) : t);
+  // nome do arquivo de imagem de um token: tira os prefixos superscript- e any-
+  const nomeBase = (t) => t.replace(/^(?:superscript-)?(?:any-)?/, '');
   const pareceIcone = (t) => /^(rec|prod|tag|tile|par|g|exp)-[a-z0-9-]+$/.test(nomeBase(t));
 
   function tokenizar(s) {
@@ -120,8 +123,42 @@
     el.style.fontSize = `calc(${cfg.fs} * var(--k) * var(--mm))`;
     const tokens = tokenizar(str);
     const suf = cfg.sufixos ? sufixosDe(tokens) : {};
+    const mmk = (v) => `calc(${+v.toFixed(3)} * var(--k) * var(--mm))`;
+    let anterior = null; // último ícone desenhado, se o token imediatamente antes era um ícone
     tokens.forEach((t, i) => {
       const src = srcDe(t);
+      if (src && t.startsWith('superscript-')) {
+        // superscript-tag-venus: o mesmo tipo de ícone, pequeno, no canto superior direito do ícone anterior
+        const h = cfg.ih * SUP_ESCALA, w = h * ASP[src];
+        const sup = document.createElement('img');
+        sup.src = src;
+        sup.alt = nomeBase(t);
+        sup.draggable = false;
+        sup.style.height = mmk(h);
+        sup.style.width = mmk(w);
+        if (anterior) {
+          if (!anterior.classList.contains('ic-sup')) {
+            const env = document.createElement('span');
+            env.className = 'ic-sup';
+            env.style.width = anterior.style.width;
+            env.style.height = anterior.style.height;
+            env.style.marginRight = mmk(w / 2); // a metade que sobra à direita não invade o próximo item
+            el.insertBefore(env, anterior);
+            env.append(anterior);
+            anterior = env;
+          }
+          sup.className = 'ic-sup-img';
+          sup.style.top = mmk(-SUP_SOBE * cfg.ih);
+          sup.style.right = mmk(-w / 2);
+          anterior.append(sup);
+        } else {
+          // sem ícone antes: desenha o ícone pequeno solto, no alto da linha
+          sup.className = 'ic ic-sup-solo';
+          el.append(sup);
+          anterior = sup;
+        }
+        return;
+      }
       if (src) {
         const im = document.createElement('img');
         im.src = src;
@@ -139,14 +176,17 @@
           anel.className = 'anel';
           env.append(im, anel);
           el.append(env);
+          anterior = env;
         } else {
           im.className = 'ic';
           im.style.height = altura;
           im.style.width = largura;
           el.append(im);
+          anterior = im;
         }
         return;
       }
+      anterior = null;
       const s = document.createElement('span');
       if (t === '|') {
         s.className = 'ou';

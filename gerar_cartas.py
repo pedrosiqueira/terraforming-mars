@@ -23,7 +23,7 @@ PASTA_IMGS = AQUI / "imgs"
 SAIDA = AQUI / "dados.js"
 
 EXTENSOES = {".png", ".svg", ".jpg", ".jpeg", ".webp", ".gif"}
-ICONE = re.compile(r"^(?:any-)?((?:rec|prod|tag|tile|par|g|exp)-[a-z0-9-]+)$")
+ICONE = re.compile(r"^(?:superscript-)?(?:any-)?((?:rec|prod|tag|tile|par|g|exp)-[a-z0-9-]+)$")
 COLUNAS_SEM_TOKENS = {"id", "title", "cost", "text", "context"}
 # exp-standard não tem ícone de propósito (carta do jogo base)
 SEM_ICONE_OK = {"exp-standard"}

@@ -99,6 +99,12 @@ body {
 }
 .itens.mono .tx { font-family: var(--mono); }
 .itens .ic { display: block; flex: none; }
+/* superscript-: ícone pequeno no canto superior direito do ícone anterior
+   (ex.: rec-microbe superscript-tag-venus = micróbio com uma tag de Vênus no cantinho) */
+.itens .ic-sup { position: relative; display: block; flex: none; }
+.itens .ic-sup-img { position: absolute; display: block; }
+.itens .ic-sup-solo { align-self: flex-start; }
+
 /* any-: o mesmo ícone com uma circunferência de gradiente vermelho-amarelo por cima */
 .itens .ic-any { position: relative; display: block; flex: none; }
 .itens .ic-any img { display: block; width: 100%; height: 100%; }
