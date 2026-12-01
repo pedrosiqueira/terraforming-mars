@@ -1,4 +1,4 @@
-ESQUEMA DAS CARTAS DE TERRAFORMING MARS (versão de 18/11/2026, separado por tabulações, UTF-8)
+ESQUEMA DAS CARTAS DE TERRAFORMING MARS (versão de 01/12/2026, separado por tabulações, UTF-8)
 Se este arquivo for entregue a uma nova sessão do Claude, a tarefa é: montar as cartas do cartas.csv em HTML seguindo exatamente as regras abaixo. As regras daqui valem mais do que qualquer suposição. Em caso de dúvida, perguntar ao usuário antes de decidir.
 
 1. ENTRADAS E SAÍDAS
@@ -29,8 +29,9 @@ div14	24,35	2,45		7,3	Idem div12.
 div15	31,65	2,45		7,3	Célula de 7,3 x 7,3, conteúdo centralizado. As tags (tag-*) são preenchidas da direita para a esquerda na ordem das colunas do CSV: div17, depois div16, depois div15. O ícone da tag tem SEMPRE 7,3 de altura (largura proporcional); nunca diminui para caber.
 div16	38,95	2,45		7,3	Idem div15.
 div17	46,25	2,45		7,3	Idem div15.
-action		9,75		7,3	Sem x = centralizado. Se existir, empurra tudo o que está abaixo 7,3 mm para baixo (title, image, div71 a divb1 e text). NÃO empurra o que é ancorado embaixo: vp, expansion, context e id.
-action2		17,05		7,3	Só existe junto com action. Se existir, empurra mais 7,3 mm para baixo tudo o que está abaixo dele (title passa a y = 24,35).
+action		9,75		7,3	Sem x = centralizado. O conteúdo fica dentro de uma CAIXA DE BORDA AZUL (ver "Caixa da ação/efeito" abaixo). Se existir, empurra tudo o que está abaixo 7,3 mm para baixo (title, image, div71 a divb1 e text). NÃO empurra o que é ancorado embaixo: vp, expansion, context e id.
+action2		17,05		7,3	Junto com action forma UMA CAIXA DE BORDA AZUL SÓ em volta das duas linhas (ver "Caixa da ação/efeito"). Só existe junto com action. Se existir, empurra mais 7,3 mm para baixo tudo o que está abaixo dele (title passa a y = 24,35).
+Caixa da ação/efeito					Caixa em volta do conteúdo de action. Quando também existe action2, é UMA CAIXA SÓ em volta das duas linhas (sem linha divisória entre elas), com a largura da linha mais larga (mais os recuos) e altura de 14,1 mm (2 x 7,3 - 0,5), e o conteúdo de cada linha fica centralizado na sua faixa de 7,3 mm. Borda azul #1b5ea8 (a mesma cor das cartas do tipo ativo, var --azul) de 0,3 mm de espessura, cantos arredondados (raio 1,6 mm), sem preenchimento (transparente). Centralizada na horizontal; largura = a do conteúdo + 1 mm de recuo de cada lado (no máximo 50,5 mm; se passar, o conteúdo diminui). Com só action: altura 6,8 mm, centralizada na faixa de 7,3 mm (sobram 0,25 mm acima e abaixo). O ícone superscript- dentro dessa caixa não passa da borda azul.
 div71	2,45	46,25		7,3	Largura = a do conteúdo (no máximo 51,1; se passar, diminui). Começa no canto esquerdo. Empurrada por action/action2.
 div81	2,45	53,55		7,3	Idem div71.
 div91	2,45	60,85		7,3	Idem div71.
@@ -54,4 +55,4 @@ Se um nome com prefixo de ícone não tiver imagem, vira texto e o gerar_cartas.
 O termo ~ (ou &nbsp;) dentro de um token de texto vira um espaço inseparável de 1 caractere (ver regra j): "~-" é UM token de dois caracteres, a largura de "+3".
 
 5. TAMANHOS INICIAIS ADOTADOS (reduzem sozinhos para caber, exceto o custo e as tags, que ficam sempre com 7,3 de altura)
-title 4,4 mm; text 2,6 mm; context 2,2 mm (itálico); cost 4,6 mm (3,9 com dois dígitos); linhas div71 a divb1 e action/action2 com fonte 4,2 mm e 4 mm e ícones de 6,6 mm de altura; tags com ícones de 7,3 mm; ícone superscript- com metade da altura do ícone que ele acompanha; requisites com fonte 3,7 mm e ícones de 5,6 mm; vp com número em 7 mm (4,8 mm quando há ícones); id 1,9 mm.
+title 4,4 mm; text 2,6 mm; context 2,2 mm (itálico); cost 4,6 mm (3,9 com dois dígitos); linhas div71 a divb1 com fonte 4,2 mm e ícones de 6,6 mm de altura; action/action2 com fonte 3,8 mm e ícones de 5,6 mm de altura (cabem dentro da caixa azul); tags com ícones de 7,3 mm; ícone superscript- com metade da altura do ícone que ele acompanha; requisites com fonte 3,7 mm e ícones de 5,6 mm; vp com número em 7 mm (4,8 mm quando há ícones); id 1,9 mm.

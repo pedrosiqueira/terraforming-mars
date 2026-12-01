@@ -12,6 +12,7 @@
   const TEXT_PAD = 0.5;    // recuo lateral do text e das linhas div71… (não encostar na borda interna)
   const SUP_ESCALA = 0.5;  // superscript-: altura do ícone pequeno = metade da altura do ícone de baixo
   const SUP_SOBE = 0.08;   // quanto o ícone pequeno passa da borda de cima do ícone (fração da altura do ícone)
+  const SUP_SOBE_CAIXA = 0.04; // idem dentro da caixa azul de action/action2 (não pode passar da borda da caixa)
 
   // Espaço inseparável (nbsp) em title, text e context: escreva ~ (ou &nbsp;) no cartas.csv.
   // Ex.: "Gasta 5~M₡" nunca quebra a linha entre o 5 e o M₡.
@@ -148,7 +149,7 @@
             anterior = env;
           }
           sup.className = 'ic-sup-img';
-          sup.style.top = mmk(-SUP_SOBE * cfg.ih);
+          sup.style.top = mmk(-(cfg.caixa ? SUP_SOBE_CAIXA : SUP_SOBE) * cfg.ih);
           sup.style.right = mmk(-w / 2);
           anterior.append(sup);
         } else {
@@ -220,6 +221,7 @@
   function celula(carta, pxmm, classe, x, y, l, a, str, cfg) {
     const c = caixa(carta, classe, x, y, l, a);
     const itens = criarItens(str, cfg);
+    if (cfg.caixa) itens.classList.add('caixa-acao'); // borda azul em volta do conteúdo (action, action2)
     c.append(itens);
     // cfg.fixo: o ícone mantém exatamente a altura pedida (tags: 7,3 mm), sem encolher
     if (!cfg.fixo) caberLargura(itens, l - 0.6, pxmm);
@@ -321,8 +323,20 @@
 
     // ação / ação 2 empurram tudo que está abaixo
     const D = ((c.action ? 1 : 0) + (c.action2 ? 1 : 0)) * CEL;
-    if (c.action) celula(carta, pxmm, 'cel', X0, Y_ACAO, LI, CEL, c.action, { fs: 4, ih: 6.6, colorir: true });
-    if (c.action2) celula(carta, pxmm, 'cel', X0, Y_ACAO2, LI, CEL, c.action2, { fs: 4, ih: 6.6, colorir: true });
+    // caixa de borda azul (ícones um pouco menores para caberem dentro dela)
+    if (c.action && c.action2) {
+      // action + action2: UMA caixa só em volta das duas linhas, com a largura da mais larga
+      const RECUO = 1 + 0.3; // recuo lateral + espessura da borda
+      const cfgA = { fs: 3.8, ih: 5.6, colorir: true };
+      const i1 = celula(carta, pxmm, 'cel', X0 + RECUO, Y_ACAO, LI - 2 * RECUO, CEL, c.action, cfgA);
+      const i2 = celula(carta, pxmm, 'cel', X0 + RECUO, Y_ACAO2, LI - 2 * RECUO, CEL, c.action2, cfgA);
+      const lc = Math.max(i1.getBoundingClientRect().width, i2.getBoundingClientRect().width) / pxmm;
+      const lcx = Math.min(LI, lc + 2 * RECUO);
+      caixa(carta, 'caixa-acao-dupla', X0 + (LI - lcx) / 2, Y_ACAO + 0.25, lcx, 2 * CEL - 0.5);
+    } else {
+      if (c.action) celula(carta, pxmm, 'cel', X0, Y_ACAO, LI, CEL, c.action, { fs: 3.8, ih: 5.6, colorir: true, caixa: true });
+      if (c.action2) celula(carta, pxmm, 'cel', X0, Y_ACAO2, LI, CEL, c.action2, { fs: 3.8, ih: 5.6, colorir: true, caixa: true });
+    }
 
     // título
     const tit = caixa(carta, 'card-titulo ' + (TIPOS[c.type] || 't-outro'), X0, Y_TITULO + D, LI, CEL);

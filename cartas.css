@@ -3,6 +3,7 @@
   --fonte: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif;
   --mono: ui-monospace, "DejaVu Sans Mono", Menlo, Consolas, monospace;
   --dourado: #d9a21b;
+  --azul: #1b5ea8; /* borda da ação/efeito (a mesma cor das cartas do tipo ativo) */
   --verde: #178a2d;
   --vermelho: #c4281c;
 }
@@ -98,6 +99,15 @@ body {
   line-height: 1;
 }
 .itens.mono .tx { font-family: var(--mono); }
+/* ação / efeito (action, action2): caixa de borda azul arredondada em volta do conteúdo.
+   Altura 6,8 mm dentro da faixa de 7,3 mm, para duas caixas empilhadas não se encostarem. */
+.itens.caixa-acao {
+  box-sizing: border-box;
+  height: calc(6.8 * var(--mm));
+  padding: 0 calc(1 * var(--mm));
+  border: calc(0.3 * var(--mm)) solid var(--azul);
+  border-radius: calc(1.6 * var(--mm));
+}
 .itens .ic { display: block; flex: none; }
 /* superscript-: ícone pequeno no canto superior direito do ícone anterior
    (ex.: rec-microbe superscript-tag-venus = micróbio com uma tag de Vênus no cantinho) */
@@ -140,6 +150,14 @@ body {
   justify-content: center;
   font-weight: 800;
   color: #111;
+}
+
+/* action + action2: uma caixa só, em volta das duas linhas (altura 14,1 mm dentro das duas faixas de 7,3 mm) */
+.caixa-acao-dupla {
+  z-index: 1;
+  border: calc(0.3 * var(--mm)) solid var(--azul);
+  border-radius: calc(1.6 * var(--mm));
+  pointer-events: none;
 }
 
 /* título */
