@@ -5,13 +5,25 @@ from odf.table import Table, TableRow, TableCell
 from odf.text import P
 
 
+def texto_do_no(no):
+    """Texto de um nó do parágrafo, incluindo o que estiver dentro de <text:span>,
+    <text:a> etc. (formatação parcial na célula não pode fazer o texto sumir)."""
+    if no.nodeType == no.TEXT_NODE:
+        return str(no.data)
+    nome = no.qname[1] if no.qname else ""
+    if nome == "s":  # <text:s text:c="N"/> = N espaços seguidos
+        return " " * int(no.getAttribute("c") or 1)
+    if nome == "tab":
+        return "\t"
+    if nome == "line-break":
+        return "\n"
+    return "".join(texto_do_no(filho) for filho in no.childNodes)
+
+
 def get_cell_value(cell):
     paragraphs = cell.getElementsByType(P)
     return "\n".join(
-        "".join(
-            str(node) if isinstance(node, str) else ""
-            for node in paragraph.childNodes
-        )
+        "".join(texto_do_no(n) for n in paragraph.childNodes)
         for paragraph in paragraphs
     )
 
@@ -41,15 +53,8 @@ def ods_to_csv(ods_file, sheet_name):
                     repeat = int(cell.getAttribute("numbercolumnsrepeated") or 1)
                     value = cell.getAttribute("value") or cell.getAttribute("stringvalue") or ""
 
-                    paragraphs = cell.getElementsByType(P)
-                    if paragraphs:
-                        value = "\n".join(
-                            "".join(
-                                str(n.data) if n.nodeType == n.TEXT_NODE else ""
-                                for n in p.childNodes
-                            )
-                            for p in paragraphs
-                        )
+                    if cell.getElementsByType(P):
+                        value = get_cell_value(cell)
 
                     values.extend([value] * repeat)
 
