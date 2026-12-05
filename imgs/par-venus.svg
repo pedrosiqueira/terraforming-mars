@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" width="360" height="200">
+  <defs>
+    <linearGradient id="vFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7f5c8" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+  </defs>
+  <g>
+    <path d="M18.0,178.0 A162,162 0 0,1 48.9,82.8 L100.7,120.4 A98,98 0 0,0 82.0,178.0 Z" fill="#e89c24" />
+    <path d="M48.9,82.8 A162,162 0 0,1 129.9,23.9 L149.7,84.8 A98,98 0 0,0 100.7,120.4 Z" fill="#f2c622" />
+    <path d="M129.9,23.9 A162,162 0 0,1 230.1,23.9 L210.3,84.8 A98,98 0 0,0 149.7,84.8 Z" fill="#e0df26" />
+    <path d="M230.1,23.9 A162,162 0 0,1 311.1,82.8 L259.3,120.4 A98,98 0 0,0 210.3,84.8 Z" fill="#88c92c" />
+    <path d="M311.1,82.8 A162,162 0 0,1 342.0,178.0 L278.0,178.0 A98,98 0 0,0 259.3,120.4 Z" fill="#2d943c" />
+  </g>
+  <path d="M18,178 A162,162 0 0,1 342,178 H278 A98,98 0 0,0 82,178 Z" fill="none" stroke="#141414" stroke-width="9" stroke-linejoin="round" />
+  <!-- V central -->
+  <polygon points="88,16 130,16 180,152 230,16 272,16 205,180 155,180" fill="url(#vFill)" stroke="#0d3d14" stroke-width="10" stroke-linejoin="round" />
+</svg>

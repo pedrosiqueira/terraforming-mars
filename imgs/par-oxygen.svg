@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="48%" stop-color="#d4dae0" />
+      <stop offset="100%" stop-color="#7c848c" />
+    </linearGradient>
+    <radialGradient id="yBg" cx="0.45" cy="0.4" r="0.65">
+      <stop offset="0%" stop-color="#ffffb8" />
+      <stop offset="100%" stop-color="#f7ea65" />
+    </radialGradient>
+    <radialGradient id="o2" cx="0.35" cy="0.32" r="0.7">
+      <stop offset="0%" stop-color="#ff5e4f" />
+      <stop offset="65%" stop-color="#eb261c" />
+      <stop offset="100%" stop-color="#a80e07" />
+    </radialGradient>
+  </defs>
+  <circle cx="100" cy="100" r="93" fill="url(#metal)" stroke="#2e3236" stroke-width="6" />
+  <circle cx="100" cy="100" r="76" fill="url(#yBg)" stroke="#70757a" stroke-width="3.5" />
+  <!-- Molécula O2 -->
+  <circle cx="82" cy="114" r="32" fill="url(#o2)" stroke="#7a0a05" stroke-width="3" />
+  <circle cx="118" cy="86" r="32" fill="url(#o2)" stroke="#7a0a05" stroke-width="3" />
+  <circle cx="72" cy="103" r="8" fill="#ffffff" opacity="0.28" />
+  <circle cx="108" cy="75" r="8" fill="#ffffff" opacity="0.28" />
+</svg>

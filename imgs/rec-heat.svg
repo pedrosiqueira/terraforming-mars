@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff8d70" />
+      <stop offset="100%" stop-color="#8c0e06" />
+    </linearGradient>
+    <linearGradient id="innerBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff5733" />
+      <stop offset="55%" stop-color="#e62817" />
+      <stop offset="100%" stop-color="#b81409" />
+    </linearGradient>
+    <linearGradient id="bolt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffb66" />
+      <stop offset="100%" stop-color="#ffdd00" />
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="188" height="188" fill="url(#rim)" stroke="#141414" stroke-width="12" />
+  <rect x="20" y="20" width="160" height="160" fill="url(#innerBg)" />
+    <g>
+      <path d="M53,32 L33,101 L53,108 L56,168 L76,94 L57,87 Z" fill="url(#bolt)" stroke="#d45500" stroke-width="1.6" stroke-linejoin="miter" />
+      <path d="M99,32 L79,101 L99,108 L102,168 L122,94 L103,87 Z" fill="url(#bolt)" stroke="#d45500" stroke-width="1.6" stroke-linejoin="miter" />
+      <path d="M145,32 L125,101 L145,108 L148,168 L168,94 L149,87 Z" fill="url(#bolt)" stroke="#d45500" stroke-width="1.6" stroke-linejoin="miter" />
+    </g>
+</svg>

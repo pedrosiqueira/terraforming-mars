@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <g fill="#111111">
+    <!-- Alas externas -->
+    <polygon points="10,124 31,105 31,184 10,184" />
+    <polygon points="190,124 169,105 169,184 190,184" />
+    <!-- Torres laterais com agulhas -->
+    <rect x="38" y="88" width="21" height="96" />
+    <polygon points="48.5,14 39,77 58,77" />
+    <rect x="141" y="88" width="21" height="96" />
+    <polygon points="151.5,14 142,77 161,77" />
+    <!-- Nave central com portal em arco -->
+    <path d="M100,32 L66,85 V184 H84 V147 A16,16 0 0,1 116,147 V184 H134 V85 Z" />
+  </g>
+</svg>

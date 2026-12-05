@@ -55,18 +55,18 @@ SEM_ICONE_OK = {"exp-standard"}
 # Usada só se a pasta imgs/ não existir ao lado do script.
 IMGS_CONHECIDAS = """
 imgs/exp-colonies.svg imgs/exp-corporate.svg imgs/exp-prelude.svg imgs/exp-prelude2.svg imgs/exp-promo.svg
-imgs/exp-turmoil.svg imgs/exp-venus.svg imgs/g-cathedral.png imgs/g-colony.png
-imgs/g-mars.png imgs/g-tr.png imgs/par-oxygen.png imgs/par-temperature.png
-imgs/par-venus.png imgs/prod-heat.png imgs/prod-megacredit.png imgs/prod-plant.png
-imgs/prod-power.png imgs/prod-steel.png imgs/prod-titanium.png imgs/rec-animal.png
-imgs/rec-asteroid.png imgs/rec-camp.png imgs/rec-card.png imgs/rec-fighter.png
-imgs/rec-floater.png imgs/rec-heat.png imgs/rec-hydroelectric.png imgs/rec-megacredit.png
-imgs/rec-microbe.png imgs/rec-plant.png imgs/rec-power.png imgs/rec-science.png
-imgs/rec-steel.png imgs/rec-titanium.png imgs/rec-wild.png imgs/tag-animal.png
-imgs/tag-building.png imgs/tag-city.png imgs/tag-earth.png imgs/tag-event.png
-imgs/tag-jovian.png imgs/tag-microbe.png imgs/tag-plant.png imgs/tag-power.png
-imgs/tag-science.png imgs/tag-space.png imgs/tag-venus.png imgs/tag-wild.png
-imgs/tile-city.svg imgs/tile-greenery.svg imgs/tile-ocean.svg imgs/tile-special.png
+imgs/exp-turmoil.svg imgs/exp-venus.svg imgs/g-cathedral.svg imgs/g-colony.svg
+imgs/g-mars.svg imgs/g-tr.svg imgs/par-oxygen.svg imgs/par-temperature.svg
+imgs/par-venus.svg imgs/prod-heat.svg imgs/prod-megacredit.svg imgs/prod-plant.svg
+imgs/prod-power.svg imgs/prod-steel.svg imgs/prod-titanium.svg imgs/rec-animal.svg
+imgs/rec-asteroid.svg imgs/rec-camp.svg imgs/rec-card.svg imgs/rec-fighter.svg
+imgs/rec-floater.svg imgs/rec-heat.svg imgs/rec-hydroelectric.svg imgs/rec-megacredit.svg
+imgs/rec-microbe.svg imgs/rec-plant.svg imgs/rec-power.svg imgs/rec-science.svg
+imgs/rec-steel.svg imgs/rec-titanium.svg imgs/rec-wild.svg imgs/tag-animal.svg
+imgs/tag-building.svg imgs/tag-city.svg imgs/tag-earth.svg imgs/tag-event.svg
+imgs/tag-jovian.svg imgs/tag-microbe.svg imgs/tag-plant.svg imgs/tag-power.svg
+imgs/tag-science.svg imgs/tag-space.svg imgs/tag-venus.svg imgs/tag-wild.svg
+imgs/tile-city.svg imgs/tile-greenery.svg imgs/tile-ocean.svg imgs/tile-special.svg
 imgs/banner/id.png
 """.split()
 

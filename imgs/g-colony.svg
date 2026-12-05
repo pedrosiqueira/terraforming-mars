@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 200" width="230" height="200">
+  <defs>
+    <linearGradient id="cMetal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#666666" />
+      <stop offset="55%" stop-color="#333333" />
+      <stop offset="100%" stop-color="#171717" />
+    </linearGradient>
+    <linearGradient id="cArch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d4d4d4" />
+      <stop offset="100%" stop-color="#787878" />
+    </linearGradient>
+  </defs>
+  <polygon points="115,12 220,190 10,190" fill="url(#cMetal)" stroke="#0d0d0d" stroke-width="10" stroke-linejoin="miter" />
+  <polygon points="115,28 205,180 25,180" fill="none" stroke="#8c8c8c" stroke-width="3" opacity="0.55" />
+  <!-- Entrada em domo -->
+  <path d="M68,166 A47,47 0 0,1 162,166 Z" fill="url(#cArch)" stroke="#111111" stroke-width="4" stroke-linejoin="round" />
+  <path d="M81,160 A34,34 0 0,1 149,160 Z" fill="#181818" />
+  <path d="M90,158 A25,25 0 0,1 140,158 Z" fill="#4f4f4f" />
+</svg>

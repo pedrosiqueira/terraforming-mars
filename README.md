@@ -43,7 +43,7 @@ start cartas.html        # abre as cartas no navegador
 
 **`imgs/`** (ícones e artes)
 
-- O nome do arquivo sem extensão é o nome usado na planilha (`tag-space` → `imgs/tag-space.png`).
+- O nome do arquivo sem extensão é o nome usado na planilha (`tag-space` → `imgs/tag-space.svg`).
 - Extensões aceitas: png, svg, jpg, jpeg, webp, gif.
 - `imgs/g-mars` é o fundo do vp e `imgs/rec-megacredit` é a moeda do custo.
 - `imgs/banner/`: a arte de cada carta. O nome `imgs/banner/id.png` é um **modelo** (placeholder): `id` deve ser trocado pelo id de cada carta, ou seja, a carta 001 usa `imgs/banner/001.png`, a 002 usa `imgs/banner/002.png`, a P42 usa `imgs/banner/P42.png` etc.

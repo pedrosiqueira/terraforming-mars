@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <radialGradient id="jShade" cx="0.36" cy="0.32" r="0.72">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18" />
+      <stop offset="68%" stop-color="#000000" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#2b1200" stop-opacity="0.55" />
+    </radialGradient>
+    <clipPath id="jClip">
+      <circle cx="100" cy="100" r="88" />
+    </clipPath>
+  </defs>
+  <circle cx="100" cy="100" r="93" fill="#a8682d" stroke="#141414" stroke-width="11" />
+  <g clip-path="url(#jClip)">
+    <rect x="8" y="8" width="184" height="184" fill="#f5e3c1" />
+    <!-- Faixas atmosféricas de Júpiter -->
+    <rect x="8" y="8" width="184" height="28" fill="#d9b27e" />
+    <path d="M8,44 Q100,36 192,44 V63 Q100,55 8,63 Z" fill="#e3a957" />
+    <path d="M8,71 Q100,65 192,71 V87 Q100,81 8,87 Z" fill="#fbf0d9" />
+    <path d="M8,87 Q100,81 192,87 V108 Q100,102 8,108 Z" fill="#c97d36" />
+    <path d="M8,118 Q100,112 192,118 V138 Q100,132 8,138 Z" fill="#e09a48" />
+    <path d="M8,148 Q100,142 192,148 V166 Q100,160 8,166 Z" fill="#bd722d" />
+    <rect x="8" y="168" width="184" height="24" fill="#91521e" />
+    <!-- Grande Mancha Vermelha -->
+    <ellipse cx="128" cy="127" rx="22" ry="10.5" fill="#cf5d25" stroke="#f7dbb2" stroke-width="3" />
+    <circle cx="100" cy="100" r="89" fill="url(#jShade)" />
+  </g>
+</svg>
