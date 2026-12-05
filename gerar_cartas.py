@@ -54,7 +54,7 @@ SEM_ICONE_OK = {"exp-standard"}
 
 # Usada só se a pasta imgs/ não existir ao lado do script.
 IMGS_CONHECIDAS = """
-imgs/exp-colonies.svg imgs/exp-corporate.svg imgs/exp-prelude.svg imgs/exp-promo.svg
+imgs/exp-colonies.svg imgs/exp-corporate.svg imgs/exp-prelude.svg imgs/exp-prelude2.svg imgs/exp-promo.svg
 imgs/exp-turmoil.svg imgs/exp-venus.svg imgs/g-cathedral.png imgs/g-colony.png
 imgs/g-mars.png imgs/g-tr.png imgs/par-oxygen.png imgs/par-temperature.png
 imgs/par-venus.png imgs/prod-heat.png imgs/prod-megacredit.png imgs/prod-plant.png
