@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <defs>
+    <linearGradient id="fMetal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#e3e7ec" />
+      <stop offset="100%" stop-color="#b8c0c9" />
+    </linearGradient>
+  </defs>
+  <polygon points="120,12 229,190 11,190" fill="url(#fMetal)" stroke="#181a1d" stroke-width="10" stroke-linejoin="miter" />
+  <polygon points="120,28 214,180 26,180" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.75" />
+  <!-- Seta preta para cima + barra base -->
+  <polygon points="120,62 67,138 92,132 88,154 152,154 148,132 173,138" fill="#1c1f24" stroke="#0a0a0a" stroke-width="2.5" stroke-linejoin="round" />
+  <rect x="86" y="162" width="68" height="10" rx="2" fill="#1c1f24" />
+</svg>

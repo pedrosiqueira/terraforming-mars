@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eceff2" />
+      <stop offset="55%" stop-color="#cbd0d6" />
+      <stop offset="100%" stop-color="#9ca3ab" />
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="93" fill="url(#bg)" stroke="#141414" stroke-width="11" />
+  <circle cx="100" cy="100" r="83" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.65" />
+  <!-- Símbolo universal de vazio / sem tag -->
+  <circle cx="100" cy="100" r="46" fill="none" stroke="#2c3138" stroke-width="14" />
+  <line x1="60" y1="148" x2="140" y2="52" stroke="#2c3138" stroke-width="14" stroke-linecap="round" />
+</svg>

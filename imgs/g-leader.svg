@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 200" width="168" height="200">
+  <defs>
+    <linearGradient id="delFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="65%" stop-color="#eef1f5" />
+      <stop offset="100%" stop-color="#cdd4dc" />
+    </linearGradient>
+    <linearGradient id="seat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3c4148" />
+      <stop offset="100%" stop-color="#14161a" />
+    </linearGradient>
+  </defs>
+  <path d="M8,186 V84 A76,76 0 0,1 160,84 V186 Q160,194 152,194 H16 Q8,194 8,186 Z" fill="url(#seat)" stroke="#0d0e10" stroke-width="6" />
+  <g transform="translate(21,22) scale(0.82)">
+    <g>
+      <!-- Cabeça -->
+      <path d="M77,12 C106,12 121,31 120,56 C119,82 99,112 77,112 C55,112 35,82 34,56 C33,31 48,12 77,12 Z" fill="url(#delFill)" stroke="#181a1d" stroke-width="6.5" stroke-linejoin="round" />
+      <!-- Ombros -->
+      <path d="M12,188 V152 C12,135 23,126 40,126 H114 C131,126 142,135 142,152 V188 Z" fill="url(#delFill)" stroke="#181a1d" stroke-width="6.5" stroke-linejoin="round" />
+    </g>
+  </g>
+</svg>

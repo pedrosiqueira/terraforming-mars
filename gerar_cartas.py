@@ -54,19 +54,25 @@ SEM_ICONE_OK = {"exp-standard"}
 
 # Usada só se a pasta imgs/ não existir ao lado do script.
 IMGS_CONHECIDAS = """
-imgs/exp-colonies.svg imgs/exp-corporate.svg imgs/exp-prelude.svg imgs/exp-prelude2.svg imgs/exp-promo.svg
-imgs/exp-turmoil.svg imgs/exp-venus.svg imgs/g-cathedral.svg imgs/g-colony.svg
-imgs/g-mars.svg imgs/g-tr.svg imgs/par-oxygen.svg imgs/par-temperature.svg
-imgs/par-venus.svg imgs/prod-heat.svg imgs/prod-megacredit.svg imgs/prod-plant.svg
-imgs/prod-power.svg imgs/prod-steel.svg imgs/prod-titanium.svg imgs/rec-animal.svg
-imgs/rec-asteroid.svg imgs/rec-camp.svg imgs/rec-card.svg imgs/rec-fighter.svg
-imgs/rec-floater.svg imgs/rec-heat.svg imgs/rec-hydroelectric.svg imgs/rec-megacredit.svg
-imgs/rec-microbe.svg imgs/rec-plant.svg imgs/rec-power.svg imgs/rec-science.svg
-imgs/rec-steel.svg imgs/rec-titanium.svg imgs/rec-wild.svg imgs/tag-animal.svg
-imgs/tag-building.svg imgs/tag-city.svg imgs/tag-earth.svg imgs/tag-event.svg
-imgs/tag-jovian.svg imgs/tag-microbe.svg imgs/tag-plant.svg imgs/tag-power.svg
-imgs/tag-science.svg imgs/tag-space.svg imgs/tag-venus.svg imgs/tag-wild.svg
-imgs/tile-city.svg imgs/tile-greenery.svg imgs/tile-ocean.svg imgs/tile-special.svg
+imgs/exp-automa.svg imgs/exp-colonies.svg imgs/exp-corporate.svg imgs/exp-prelude.svg
+imgs/exp-prelude2.svg imgs/exp-promo.svg imgs/exp-turmoil.svg imgs/exp-venus.svg
+imgs/g-asterisk.svg imgs/g-cathedral.svg imgs/g-chairman.svg imgs/g-colony.svg
+imgs/g-delegate.svg imgs/g-fleet.svg imgs/g-influence.svg imgs/g-leader.svg
+imgs/g-mars.svg imgs/g-nomads.svg imgs/g-party-greens.svg imgs/g-party-kelvinists.svg
+imgs/g-party-mars-first.svg imgs/g-party-reds.svg imgs/g-party-scientists.svg
+imgs/g-party-unity.svg imgs/g-tr.svg imgs/g-trade.svg imgs/par-oxygen.svg
+imgs/par-temperature.svg imgs/par-venus.svg imgs/prod-heat.svg imgs/prod-megacredit.svg
+imgs/prod-plant.svg imgs/prod-power.svg imgs/prod-steel.svg imgs/prod-titanium.svg
+imgs/rec-animal.svg imgs/rec-asteroid.svg imgs/rec-camp.svg imgs/rec-card.svg
+imgs/rec-director.svg imgs/rec-disease.svg imgs/rec-fighter.svg imgs/rec-floater.svg
+imgs/rec-graphene.svg imgs/rec-heat.svg imgs/rec-hydroelectric.svg imgs/rec-megacredit.svg
+imgs/rec-microbe.svg imgs/rec-plant.svg imgs/rec-power.svg imgs/rec-preservation.svg
+imgs/rec-science.svg imgs/rec-steel.svg imgs/rec-titanium.svg imgs/rec-wild.svg
+imgs/tag-animal.svg imgs/tag-building.svg imgs/tag-city.svg imgs/tag-earth.svg
+imgs/tag-event.svg imgs/tag-jovian.svg imgs/tag-microbe.svg imgs/tag-none.svg
+imgs/tag-plant.svg imgs/tag-power.svg imgs/tag-science.svg imgs/tag-space.svg
+imgs/tag-venus.svg imgs/tag-wild.svg imgs/tile-city.svg imgs/tile-empty.svg
+imgs/tile-greenery.svg imgs/tile-ocean.svg imgs/tile-special.svg
 imgs/banner/id.png
 """.split()
 

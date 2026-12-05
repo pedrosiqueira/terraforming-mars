@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 278 200" width="278" height="200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#55bd4c" />
+      <stop offset="55%" stop-color="#1d8a35" />
+      <stop offset="100%" stop-color="#0c4f1c" />
+    </linearGradient>
+    <clipPath id="pillClip">
+      <rect x="11" y="11" width="256" height="178" rx="89" />
+    </clipPath>
+  </defs>
+  <rect x="6" y="6" width="266" height="188" rx="94" fill="url(#bg)" stroke="#141414" stroke-width="10" />
+  <g fill="#ffffff" stroke="#0c3d16" stroke-width="3.5" stroke-linejoin="round">
+    <polygon points="139,30 100,72 117,72 139,49 161,72 178,72" />
+    <polygon points="139,62 93,110 112,110 139,82 166,110 185,110" />
+    <polygon points="139,94 84,148 106,148 139,115 172,148 194,148" />
+    <polygon points="139,124 125,148 139,174 153,148" />
+  </g>
+  <rect x="16" y="16" width="246" height="168" rx="84" fill="none" stroke="#98eb8f" stroke-width="3.5" opacity="0.55" />
+</svg>

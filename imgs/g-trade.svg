@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <defs>
+    <linearGradient id="tMetal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#666666" />
+      <stop offset="55%" stop-color="#303030" />
+      <stop offset="100%" stop-color="#141414" />
+    </linearGradient>
+    <linearGradient id="tArrow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#cfd4da" />
+    </linearGradient>
+  </defs>
+  <polygon points="120,12 229,190 11,190" fill="url(#tMetal)" stroke="#0d0d0d" stroke-width="10" stroke-linejoin="miter" />
+  <polygon points="120,28 214,180 26,180" fill="none" stroke="#969696" stroke-width="3" opacity="0.55" />
+  <!-- Seta branca para cima + barra base -->
+  <polygon points="120,62 67,138 92,132 88,154 152,154 148,132 173,138" fill="url(#tArrow)" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" />
+  <rect x="86" y="162" width="68" height="10" rx="2" fill="url(#tArrow)" stroke="#111111" stroke-width="2" />
+</svg>

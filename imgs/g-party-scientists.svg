@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 278 200" width="278" height="200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#d5dbe2" />
+      <stop offset="100%" stop-color="#8e96a0" />
+    </linearGradient>
+    <clipPath id="pillClip">
+      <rect x="11" y="11" width="256" height="178" rx="89" />
+    </clipPath>
+  </defs>
+  <rect x="6" y="6" width="266" height="188" rx="94" fill="url(#bg)" stroke="#141414" stroke-width="10" />
+  <g>
+    <!-- Frasco Erlenmeyer -->
+    <path d="M114,42 H164 M126,42 V86 L89,149 C85,156 90,164 98,164 H180 C188,164 193,156 189,149 L152,86 V42" fill="#f5f7fa" stroke="#141414" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- Líquido interno -->
+    <path d="M108,128 H170 L182,149 C184,153 181,156 177,156 H101 C97,156 94,153 96,149 Z" fill="#141414" />
+  </g>
+  <rect x="16" y="16" width="246" height="168" rx="84" fill="none" stroke="#ffffff" stroke-width="3.5" opacity="0.55" />
+</svg>

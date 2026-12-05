@@ -209,30 +209,3 @@ Reduzem sozinhos para caber, exceto o custo e as tags, que ficam sempre com 7,3 
 | requisites | fonte 3,7 mm e ícones de 5,6 mm |
 | vp | número em 7 mm (4,8 mm quando há ícones) |
 | id | fonte 1,9 mm |
-
-## #todo
-
-- imagens que faltam ser geradas:
-
-| Nome em `imgs/` (sem extensão) | Significado | Cartas que usam |
-| --- | --- | --- |
-| `exp-automa` | Expansão Automa (MarsBot solo) | `AC01`–`AC46`, `B01`–`B32` (78 cartas) |
-| `g-trade` | Ação de negociar com colônia (Trade) | `C07`, `C35`, `C44`, `C46`, `C47`, `P78`, `P90` |
-| `g-fleet` | Frota comercial (Trade Fleet) | `C36`, `C39`, `C40` |
-| `tag-none` | Símbolo de carta sem tag | `C04`, `K33` |
-| `g-delegate` | Delegado (também usado com `any-`) | `T02`, `T03`, `T07`, `T11`, `T16`, `P51`, `P60`, `P70`, `P72`, `P77`, `P83` |
-| `g-chairman` | Presidente (Chairman, também com `any-`) | `T02`, `T10`, `T16`, `P91` |
-| `g-leader` | Líder de partido (Party Leader) | `T16`, `X09`, `P47` |
-| `g-influence` | Influência | `T05`, `P51`, `P71`, `GE01`–`GE36` (39 cartas) |
-| `g-party-mars-first` | Partido Marte Primeiro (Mars First) | `T07`, `T08`, `P74` + 13 `GE*` (`GE01`, `GE09`, `GE16`, `GE17`, `GE19`, `GE21`, `GE23`, `GE24`, `GE29`, `GE32`, `GE33`, `GE34`, `GE36`) |
-| `g-party-scientists` | Partido Cientistas (Scientists) | `T05`, `T14`, `P85` + 11 `GE*` (`GE06`, `GE13`, `GE15`, `GE16`, `GE21`, `GE26`, `GE29`, `GE30`, `GE31`, `GE33`, `GE35`) |
-| `g-party-unity` | Partido Unidade (Unity) | `T03`, `T09`, `P70` + 12 `GE*` (`GE02`, `GE03`, `GE04`, `GE07`, `GE10`, `GE12`, `GE14`, `GE15`, `GE23`, `GE25`, `GE28`, `GE34`) |
-| `g-party-greens` | Partido Verdes (Greens) | `T06`, `T15`, `P82` + 11 `GE*` (`GE01`, `GE03`, `GE05`, `GE08`, `GE09`, `GE11`, `GE17`, `GE18`, `GE19`, `GE30`, `GE31`) |
-| `g-party-reds` | Partido Vermelhos (Reds) | `T04`, `T12`, `P80` + 11 `GE*` (`GE02`, `GE04`, `GE07`, `GE08`, `GE12`, `GE20`, `GE22`, `GE24`, `GE25`, `GE26`, `GE32`) |
-| `g-party-kelvinists` | Partido Kelvinistas (Kelvinists) | `T01`, `T13`, `P75` + 11 `GE*` (`GE05`, `GE10`, `GE11`, `GE13`, `GE18`, `GE20`, `GE22`, `GE27`, `GE28`, `GE35`, `GE36`) |
-| `tile-empty` | Área vazia do tabuleiro | `T12`, `X56`, `GE18` |
-| `rec-director` | Recurso de Diretor (Board of Directors) | `P45` |
-| `rec-graphene` | Recurso de Grafeno | `X52` |
-| `rec-disease` | Recurso de Doença (Disease) | `X69`, `K24` |
-| `rec-preservation` | Recurso de Preservação (Pristar) | `K30` |
-| `g-nomads` | Cubo dourado dos Nômades | `X59` |

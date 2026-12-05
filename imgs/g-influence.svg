@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 200" width="190" height="200">
+  <defs>
+    <linearGradient id="delFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="65%" stop-color="#eef1f5" />
+      <stop offset="100%" stop-color="#cdd4dc" />
+    </linearGradient>
+  </defs>
+  <polygon points="95.0,6.0 115.7,36.3 150.3,24.0 149.2,60.6 184.4,71.0 162.0,100.0 184.4,129.0 149.2,139.4 150.3,176.0 115.7,163.7 95.0,194.0 74.3,163.7 39.7,176.0 40.8,139.4 5.6,129.0 28.0,100.0 5.6,71.0 40.8,60.6 39.7,24.0 74.3,36.3" fill="#141414" />
+  <g transform="translate(47,36) scale(0.625)">
+    <g>
+      <!-- Cabeça -->
+      <path d="M77,12 C106,12 121,31 120,56 C119,82 99,112 77,112 C55,112 35,82 34,56 C33,31 48,12 77,12 Z" fill="url(#delFill)" stroke="#181a1d" stroke-width="6" stroke-linejoin="round" />
+      <!-- Ombros -->
+      <path d="M12,188 V152 C12,135 23,126 40,126 H114 C131,126 142,135 142,152 V188 Z" fill="url(#delFill)" stroke="#181a1d" stroke-width="6" stroke-linejoin="round" />
+    </g>
+  </g>
+</svg>

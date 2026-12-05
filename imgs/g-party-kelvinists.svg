@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 278 200" width="278" height="200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7a7570" />
+      <stop offset="55%" stop-color="#4a4642" />
+      <stop offset="100%" stop-color="#22201e" />
+    </linearGradient>
+    <clipPath id="pillClip">
+      <rect x="11" y="11" width="256" height="178" rx="89" />
+    </clipPath>
+    <radialGradient id="kRed" cx="0.4" cy="0.35" r="0.65">
+      <stop offset="0%" stop-color="#ff4838" />
+      <stop offset="100%" stop-color="#a80d05" />
+    </radialGradient>
+    <linearGradient id="kFlame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff96b" />
+      <stop offset="100%" stop-color="#ffbb00" />
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="266" height="188" rx="94" fill="url(#bg)" stroke="#141414" stroke-width="10" />
+  <g>
+    <circle cx="139" cy="100" r="59" fill="url(#kRed)" stroke="#1f0806" stroke-width="6" />
+    <path d="M136,56 C158,74 176,88 175,112 C174,132 158,144 139,144 C118,144 103,130 104,111 C105,96 114,87 120,79 C120,90 125,97 132,99 C128,85 128,68 136,56 Z" fill="url(#kFlame)" stroke="#7a1b00" stroke-width="3.5" stroke-linejoin="round" />
+    <path d="M139,94 C150,104 157,112 156,123 C155,132 148,137 139,137 C130,137 123,131 124,122 C124,115 128,111 132,107 C132,113 135,116 138,117 C136,110 136,101 139,94 Z" fill="#fffcd1" opacity="0.65" />
+  </g>
+  <rect x="16" y="16" width="246" height="168" rx="84" fill="none" stroke="#b5afa8" stroke-width="3.5" opacity="0.55" />
+</svg>

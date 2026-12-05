@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 278 200" width="278" height="200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c72c1c" />
+      <stop offset="55%" stop-color="#8c1108" />
+      <stop offset="100%" stop-color="#4d0502" />
+    </linearGradient>
+    <clipPath id="pillClip">
+      <rect x="11" y="11" width="256" height="178" rx="89" />
+    </clipPath>
+    <linearGradient id="flagY" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff447" />
+      <stop offset="100%" stop-color="#f0c200" />
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="266" height="188" rx="94" fill="url(#bg)" stroke="#141414" stroke-width="10" />
+  <g>
+    <!-- Bandeira amarela ondulada -->
+    <path d="M58,52 Q98,38 139,52 Q180,66 220,52 V146 Q180,160 139,146 Q98,132 58,146 Z" fill="url(#flagY)" stroke="#240402" stroke-width="6" stroke-linejoin="round" />
+    <!-- Símbolo Marte proibido -->
+    <circle cx="139" cy="100" r="32" fill="#a82414" stroke="#181210" stroke-width="8" />
+    <line x1="117" y1="122" x2="161" y2="78" stroke="#181210" stroke-width="8" stroke-linecap="round" />
+  </g>
+  <rect x="16" y="16" width="246" height="168" rx="84" fill="none" stroke="#f2786b" stroke-width="3.5" opacity="0.55" />
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <!-- Antena -->
+  <line x1="250" y1="68" x2="250" y2="128" stroke="#464d56" stroke-width="26" stroke-linecap="round" />
+  <circle cx="250" cy="64" r="30" fill="#b88214" />
+  <!-- Orelhas laterais -->
+  <rect x="66" y="218" width="44" height="104" rx="18" fill="#5d5438" />
+  <rect x="390" y="218" width="44" height="104" rx="18" fill="#5d5438" />
+  <!-- Cabeça geométrica MarsBot -->
+  <rect x="102" y="122" width="296" height="292" rx="58" fill="#464d56" stroke="#22262b" stroke-width="14" />
+  <!-- Visor e olhos -->
+  <rect x="148" y="198" width="204" height="86" rx="34" fill="#181b1f" />
+  <circle cx="204" cy="241" r="24" fill="#f5c443" />
+  <circle cx="296" cy="241" r="24" fill="#f5c443" />
+  <!-- Grade da boca -->
+  <rect x="176" y="326" width="148" height="28" rx="14" fill="#ffffff" />
+</svg>
