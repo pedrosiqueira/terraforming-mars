@@ -14,7 +14,7 @@
   const SUP_SOBE = 0.08;   // quanto o ícone pequeno passa da borda de cima do ícone (fração da altura do ícone)
   const SUP_SOBE_CAIXA = 0.04; // idem dentro da caixa azul de action/action2 (não pode passar da borda da caixa)
 
-  // Espaço inseparável (nbsp) em title, text e context: escreva ~ (ou &nbsp;) no cartas.csv.
+  // Espaço inseparável (nbsp) em title, text e context: escreva ~ (ou &nbsp;) na planilha.
   // Ex.: "Gasta 5~M₡" nunca quebra a linha entre o 5 e o M₡.
   const TERMO_NBSP = /~|&nbsp;/g;
   const nb = (s) => s.replace(TERMO_NBSP, ' ');

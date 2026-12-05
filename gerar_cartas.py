@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
-"""Lê cartas.csv (separado por tabulações) e gera dados.js para cartas.html.
+"""Lê a planilha "cartas" de terraforming-mars.ods e gera dados.js para cartas.html.
 
-Uso: python3 gerar_cartas.py [cartas.csv]
+Uso: py gerar_cartas.py [arquivo.ods] [nome da planilha]
+     (padrão: terraforming-mars.ods e a planilha "cartas")
 
-O dados.js tem duas constantes:
+Precisa do odfpy (pip install odfpy). A primeira linha da planilha é o
+cabeçalho (nomes das colunas); linhas sem id são ignoradas.
+
+O dados.js tem três constantes:
   CARTAS   – uma entrada por carta (só as colunas preenchidas)
   IMAGENS  – nome do arquivo sem extensão -> caminho em imgs/
              (ícones como "tag-space", "rec-megacredit", "g-mars"...)
@@ -11,14 +15,18 @@ O dados.js tem duas constantes:
              (imgs/banner/001.png é a arte da carta 001; "id" é só o
              nome-modelo e é ignorado)
 """
-import csv
 import json
 import re
 import sys
 from pathlib import Path
 
+from odf.opendocument import load
+from odf.table import Table, TableRow, TableCell, CoveredTableCell
+from odf.text import P
+
 AQUI = Path(__file__).resolve().parent
-ENTRADA = Path(sys.argv[1]) if len(sys.argv) > 1 else AQUI / "cartas.csv"
+ENTRADA = Path(sys.argv[1]) if len(sys.argv) > 1 else AQUI / "terraforming-mars.ods"
+PLANILHA = sys.argv[2] if len(sys.argv) > 2 else "cartas"
 PASTA_IMGS = AQUI / "imgs"
 SAIDA = AQUI / "dados.js"
 
@@ -76,14 +84,65 @@ def mapear_imagens():
     return mapa, banners
 
 
-def ler_cartas():
-    cartas = []
-    with open(ENTRADA, encoding="utf-8-sig", newline="") as f:
-        for linha in csv.DictReader(f, delimiter="\t"):
-            carta = {k.strip(): (v or "").strip() for k, v in linha.items() if k}
-            if not carta.get("id"):
+def texto_do_no(no):
+    """Texto de um nó do parágrafo, incluindo o que estiver dentro de <text:span>,
+    <text:a> etc. (formatação parcial na célula não pode fazer o texto sumir)."""
+    if no.nodeType == no.TEXT_NODE:
+        return str(no.data)
+    nome = no.qname[1] if no.qname else ""
+    if nome == "s":  # <text:s text:c="N"/> = N espaços seguidos
+        return " " * int(no.getAttribute("c") or 1)
+    if nome == "tab":
+        return "\t"
+    if nome == "line-break":
+        return "\n"
+    return "".join(texto_do_no(filho) for filho in no.childNodes)
+
+
+def valor_da_celula(celula):
+    """Texto exibido na célula (vários parágrafos viram linhas separadas por \\n)."""
+    paragrafos = celula.getElementsByType(P)
+    if paragrafos:
+        return "\n".join(
+            "".join(texto_do_no(n) for n in p.childNodes) for p in paragrafos
+        )
+    return celula.getAttribute("value") or celula.getAttribute("stringvalue") or ""
+
+
+def linhas_da_planilha():
+    """Cada linha da planilha como lista de textos (células repetidas expandidas)."""
+    if not ENTRADA.is_file():
+        sys.exit(f"Erro: arquivo {ENTRADA} não encontrado.")
+    doc = load(str(ENTRADA))
+    planilha = next(
+        (t for t in doc.spreadsheet.getElementsByType(Table) if t.getAttribute("name") == PLANILHA),
+        None,
+    )
+    if planilha is None:
+        sys.exit(f"Erro: planilha '{PLANILHA}' não encontrada em {ENTRADA.name}.")
+    celula_normal = TableCell().qname
+    celula_coberta = CoveredTableCell().qname
+    for linha in planilha.getElementsByType(TableRow):
+        valores = []
+        for celula in linha.childNodes:
+            if celula.qname not in (celula_normal, celula_coberta):
                 continue
-            cartas.append({k: v for k, v in carta.items() if v})
+            repetir = int(celula.getAttribute("numbercolumnsrepeated") or 1)
+            # célula escondida por uma mesclagem conta como coluna vazia
+            valor = valor_da_celula(celula) if celula.qname == celula_normal else ""
+            valores.extend([valor] * repetir)
+        yield valores
+
+
+def ler_cartas():
+    linhas = linhas_da_planilha()
+    cabecalho = [c.strip() for c in next(linhas, [])]
+    cartas = []
+    for valores in linhas:
+        carta = {k: v.strip() for k, v in zip(cabecalho, valores) if k}
+        if not carta.get("id"):
+            continue
+        cartas.append({k: v for k, v in carta.items() if v})
     return cartas
 
 
@@ -116,7 +175,7 @@ def main():
     com_arte = sum(1 for i in ids if i in banners)
     sem_carta = sorted(set(banners) - ids)
     if sem_carta:
-        print(f"Aviso: banners sem carta no CSV: {', '.join(sem_carta[:10])}{'…' if len(sem_carta) > 10 else ''}")
+        print(f"Aviso: banners sem carta na planilha: {', '.join(sem_carta[:10])}{'…' if len(sem_carta) > 10 else ''}")
 
     with open(SAIDA, "w", encoding="utf-8") as f:
         f.write("// Arquivo gerado por gerar_cartas.py — não edite à mão.\n")
