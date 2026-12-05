@@ -77,7 +77,7 @@ Medidas em mm (decimais com vírgula). Célula vazia = sem valor (ver regras b e
 | requisites | 9,75 | 2,45 | 21,9 | 7,3 | Retângulo com gradiente amarelo, em profundidade **abaixo** das divs. O conteúdo da coluna requisites (imagens e textos) fica centralizado nele. Ocupa o mesmo lugar de div12, div13 e div14. Nos requisitos, depois do número que acompanha par-oxygen ou par-venus escrever `%`, e depois do número de par-temperature escrever `°C` (ex.: `par-oxygen ≤ 5` vira `≤ 5%`). |
 | div12 | 9,75 | 2,45 | | 7,3 | Célula de 7,3 × 7,3, conteúdo centralizado. Coincide com o retângulo de requisites; não é usada pelos dados atuais. |
 | div13 | 17,05 | 2,45 | | 7,3 | Idem div12. |
-| div14 | 24,35 | 2,45 | | 7,3 | Idem div12. |
+| div14 | 24,35 | 2,45 | | 7,3 | Idem div12 (usada hoje em `C09`, que tem 4 tags e não tem `requisites`). |
 | div15 | 31,65 | 2,45 | | 7,3 | Célula de 7,3 × 7,3, conteúdo centralizado. As tags (`tag-*`) são preenchidas da direita para a esquerda na ordem das colunas: div17, depois div16, depois div15. O ícone da tag tem **sempre** 7,3 de altura (largura proporcional); nunca diminui para caber. |
 | div16 | 38,95 | 2,45 | | 7,3 | Idem div15. |
 | div17 | 46,25 | 2,45 | | 7,3 | Idem div15. |
@@ -151,19 +151,20 @@ Reduzem sozinhos para caber, exceto o custo e as tags, que ficam sempre com 7,3 
 
 | Nome em `imgs/` (sem extensão) | Significado | Cartas que usam |
 | --- | --- | --- |
-| `g-trade` | Ação de negociar com colônia (Trade) | `C07`, `C35`, `C44`, `C46`, `C47` |
+| `g-trade` | Ação de negociar com colônia (Trade) | `C07`, `C35`, `C44`, `C46`, `C47`, `P78`, `P90` |
 | `g-fleet` | Frota comercial (Trade Fleet) | `C36`, `C39`, `C40` |
 | `tag-none` | Símbolo de carta sem tag | `C04` |
-| `g-delegate` | Delegado (também usado com `any-`) | `T02`, `T03`, `T07`, `T11`, `T16` |
-| `g-chairman` | Presidente (Chairman, também com `any-`) | `T02`, `T10`, `T16` |
+| `g-delegate` | Delegado (também usado com `any-`) | `T02`, `T03`, `T07`, `T11`, `T16`, `P70`, `P72`, `P77`, `P83` |
+| `g-chairman` | Presidente (Chairman, também com `any-`) | `T02`, `T10`, `T16`, `P91` |
 | `g-leader` | Líder de partido (Party Leader) | `T16`, `X09` |
-| `g-influence` | Influência | `T05` |
-| `g-party-mars-first` | Partido Marte Primeiro (Mars First) | `T07`, `T08` |
-| `g-party-scientists` | Partido Cientistas (Scientists) | `T05`, `T14` |
-| `g-party-unity` | Partido Unidade (Unity) | `T03`, `T09` |
-| `g-party-greens` | Partido Verdes (Greens) | `T06`, `T15` |
-| `g-party-reds` | Partido Vermelhos (Reds) | `T04`, `T12` |
-| `g-party-kelvinists` | Partido Kelvinistas (Kelvinists) | `T01`, `T13` |
+| `g-influence` | Influência | `T05`, `P71` |
+| `g-party-mars-first` | Partido Marte Primeiro (Mars First) | `T07`, `T08`, `P74` |
+| `g-party-scientists` | Partido Cientistas (Scientists) | `T05`, `T14`, `P85` |
+| `g-party-unity` | Partido Unidade (Unity) | `T03`, `T09`, `P70` |
+| `g-party-greens` | Partido Verdes (Greens) | `T06`, `T15`, `P82` |
+| `g-party-reds` | Partido Vermelhos (Reds) | `T04`, `T12`, `P80` |
+| `g-party-kelvinists` | Partido Kelvinistas (Kelvinists) | `T01`, `T13`, `P75` |
 | `tile-empty` | Área vazia do tabuleiro | `T12`, `X56` |
 | `rec-graphene` | Recurso de Grafeno | `X52` |
+| `rec-disease` | Recurso de Doença (Disease) | `X69` |
 | `g-nomads` | Cubo dourado dos Nômades | `X59` |
