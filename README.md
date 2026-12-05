@@ -147,3 +147,23 @@ Reduzem sozinhos para caber, exceto o custo e as tags, que ficam sempre com 7,3 
 
 - verificar se a descrição bate com os elementos.
 - pedir para todas as cartas que possuem vênus ter também o ícone de expansão de vênus
+- imagens que faltam ser geradas:
+
+| Nome em `imgs/` (sem extensão) | Significado | Cartas que usam |
+| --- | --- | --- |
+| `g-trade` | Ação de negociar com colônia (Trade) | `C07`, `C35`, `C44`, `C46`, `C47` |
+| `g-fleet` | Frota comercial (Trade Fleet) | `C36`, `C39`, `C40` |
+| `tag-none` | Símbolo de carta sem tag | `C04` |
+| `g-delegate` | Delegado (também usado com `any-`) | `T02`, `T03`, `T07`, `T11`, `T16` |
+| `g-chairman` | Presidente (Chairman, também com `any-`) | `T02`, `T10`, `T16` |
+| `g-leader` | Líder de partido (Party Leader) | `T16`, `X09` |
+| `g-influence` | Influência | `T05` |
+| `g-party-mars-first` | Partido Marte Primeiro (Mars First) | `T07`, `T08` |
+| `g-party-scientists` | Partido Cientistas (Scientists) | `T05`, `T14` |
+| `g-party-unity` | Partido Unidade (Unity) | `T03`, `T09` |
+| `g-party-greens` | Partido Verdes (Greens) | `T06`, `T15` |
+| `g-party-reds` | Partido Vermelhos (Reds) | `T04`, `T12` |
+| `g-party-kelvinists` | Partido Kelvinistas (Kelvinists) | `T01`, `T13` |
+| `tile-empty` | Área vazia do tabuleiro | `T12`, `X56` |
+| `rec-graphene` | Recurso de Grafeno | `X52` |
+| `g-nomads` | Cubo dourado dos Nômades | `X59` |
