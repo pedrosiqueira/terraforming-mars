@@ -5,13 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cartas — Terraforming Mars</title>
   <link rel="stylesheet" href="cartas.css">
+  <style id="estilo-pagina"></style>
 </head>
 <body>
   <header class="barra">
     <h1>Cartas</h1>
+    <select id="categoria" aria-label="Categoria">
+      <optgroup label="Verticais — 56 × 87 mm (A4 deitado)">
+        <option value="projetos">Projetos</option>
+        <option value="eventos_globais">Eventos Globais</option>
+        <option value="automa_bonus">Automa Bônus</option>
+        <option value="verticais">Todas verticais</option>
+      </optgroup>
+      <optgroup label="Horizontais — 87 × 56 mm (A4 em pé)">
+        <option value="preludios">Prelúdios</option>
+        <option value="corporacoes">Corporações</option>
+        <option value="colonias">Colônias</option>
+        <option value="automa_corps">Automa Corporações</option>
+        <option value="horizontais">Todas horizontais</option>
+      </optgroup>
+    </select>
     <input id="busca" type="search" placeholder="Filtrar por id ou título">
     <label>Zoom <input id="zoom" type="range" min="1.1" max="4.5" step="0.1" value="1.1"></label>
     <button id="imprimir" type="button">Imprimir</button>
+    <span id="info-impressao" class="info-imp"></span>
   </header>
   <main id="cartas" class="grade"></main>
 

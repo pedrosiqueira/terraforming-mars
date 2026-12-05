@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Lê a planilha "cartas" de terraforming-mars.ods e gera dados.js para cartas.html.
+"""Lê as planilhas de terraforming-mars.ods e gera dados.js para cartas.html.
 
 Uso: py gerar_cartas.py [arquivo.ods] [nome da planilha]
-     (padrão: terraforming-mars.ods e a planilha "cartas")
+     (padrão: terraforming-mars.ods e todas as abas padrão presentes)
 
 Precisa do odfpy (pip install odfpy). A primeira linha da planilha é o
 cabeçalho (nomes das colunas); linhas sem id são ignoradas.
@@ -26,13 +26,29 @@ from odf.text import P
 
 AQUI = Path(__file__).resolve().parent
 ENTRADA = Path(sys.argv[1]) if len(sys.argv) > 1 else AQUI / "terraforming-mars.ods"
-PLANILHA = sys.argv[2] if len(sys.argv) > 2 else "cartas"
+PLANILHA = sys.argv[2] if len(sys.argv) > 2 else None
 PASTA_IMGS = AQUI / "imgs"
 SAIDA = AQUI / "dados.js"
 
+# (nome da aba no .ods, categoria em CARTAS, orientação)
+PLANILHAS_PADRAO = [
+    ("cartas", "projetos", "vertical"),
+    ("preludios", "preludios", "horizontal"),
+    ("corporacoes", "corporacoes", "horizontal"),
+    ("colonias", "colonias", "horizontal"),
+    ("eventos_globais", "eventos_globais", "vertical"),
+    ("automa_corps", "automa_corps", "horizontal"),
+    ("automa_bonus", "automa_bonus", "vertical"),
+]
+
 EXTENSOES = {".png", ".svg", ".jpg", ".jpeg", ".webp", ".gif"}
 ICONE = re.compile(r"^(?:superscript-)?(?:any-)?((?:rec|prod|tag|tile|par|g|exp)-[a-z0-9-]+)$")
-COLUNAS_SEM_TOKENS = {"id", "title", "cost", "text", "context"}
+COLUNAS_SEM_TOKENS = {
+    "id", "title", "title_en", "subtitle", "subtitle_en",
+    "cost", "type", "text", "text_en", "context", "context_en",
+    "setup", "setup_en", "phase", "phase_en",
+    "categoria", "orientacao",
+}
 # exp-standard não tem ícone de propósito (carta do jogo base)
 SEM_ICONE_OK = {"exp-standard"}
 
@@ -109,17 +125,8 @@ def valor_da_celula(celula):
     return celula.getAttribute("value") or celula.getAttribute("stringvalue") or ""
 
 
-def linhas_da_planilha():
-    """Cada linha da planilha como lista de textos (células repetidas expandidas)."""
-    if not ENTRADA.is_file():
-        sys.exit(f"Erro: arquivo {ENTRADA} não encontrado.")
-    doc = load(str(ENTRADA))
-    planilha = next(
-        (t for t in doc.spreadsheet.getElementsByType(Table) if t.getAttribute("name") == PLANILHA),
-        None,
-    )
-    if planilha is None:
-        sys.exit(f"Erro: planilha '{PLANILHA}' não encontrada em {ENTRADA.name}.")
+def linhas_da_tabela(planilha):
+    """Cada linha de uma tabela ODF como lista de textos (células repetidas expandidas)."""
     celula_normal = TableCell().qname
     celula_coberta = CoveredTableCell().qname
     for linha in planilha.getElementsByType(TableRow):
@@ -135,15 +142,35 @@ def linhas_da_planilha():
 
 
 def ler_cartas():
-    linhas = linhas_da_planilha()
-    cabecalho = [c.strip() for c in next(linhas, [])]
+    if not ENTRADA.is_file():
+        sys.exit(f"Erro: arquivo {ENTRADA} não encontrado.")
+    doc = load(str(ENTRADA))
+    tabelas = {t.getAttribute("name"): t for t in doc.spreadsheet.getElementsByType(Table)}
+    meta_por_aba = {aba: (cat, ori) for aba, cat, ori in PLANILHAS_PADRAO}
+
+    if PLANILHA is not None:
+        if PLANILHA not in tabelas:
+            sys.exit(f"Erro: planilha '{PLANILHA}' não encontrada em {ENTRADA.name}.")
+        cat, ori = meta_por_aba.get(PLANILHA, (PLANILHA, "vertical"))
+        alvos = [(PLANILHA, cat, ori)]
+    else:
+        alvos = [(aba, cat, ori) for aba, cat, ori in PLANILHAS_PADRAO if aba in tabelas]
+        if not alvos:
+            sys.exit(f"Erro: nenhuma planilha padrão encontrada em {ENTRADA.name}.")
+
     cartas = []
-    for valores in linhas:
-        carta = {k: v.strip() for k, v in zip(cabecalho, valores) if k}
-        if not carta.get("id"):
-            continue
-        cartas.append({k: v for k, v in carta.items() if v})
-    return cartas
+    for aba, categoria, orientacao in alvos:
+        linhas = linhas_da_tabela(tabelas[aba])
+        cabecalho = [c.strip() for c in next(linhas, [])]
+        for valores in linhas:
+            carta = {k: v.strip() for k, v in zip(cabecalho, valores) if k}
+            if not carta.get("id"):
+                continue
+            limpa = {k: v for k, v in carta.items() if v}
+            limpa["categoria"] = categoria
+            limpa["orientacao"] = orientacao
+            cartas.append(limpa)
+    return cartas, len(alvos)
 
 
 def tokens_de(valor):
@@ -162,14 +189,16 @@ def conferir_icones(cartas, imagens):
             for token in tokens_de(valor):
                 m = ICONE.match(token)
                 if m and m.group(1) not in imagens and m.group(1) not in SEM_ICONE_OK:
-                    faltando.setdefault(m.group(1), []).append(carta["id"])
+                    lista = faltando.setdefault(m.group(1), [])
+                    if carta["id"] not in lista:
+                        lista.append(carta["id"])
     for nome, ids in sorted(faltando.items()):
-        print(f"Aviso: sem imagem para '{nome}' (cartas {', '.join(ids[:6])}{'…' if len(ids) > 6 else ''})")
+        print(f"Aviso: sem imagem para '{nome}' ({len(ids)}x: {', '.join(ids[:6])}{'…' if len(ids) > 6 else ''})")
 
 
 def main():
     imagens, banners = mapear_imagens()
-    cartas = ler_cartas()
+    cartas, n_abas = ler_cartas()
     conferir_icones(cartas, imagens)
     ids = {c["id"] for c in cartas}
     com_arte = sum(1 for i in ids if i in banners)
@@ -187,7 +216,7 @@ def main():
         f.write("const IMAGENS = " + json.dumps(imagens, ensure_ascii=False, indent=2) + ";\n\n")
         f.write("const BANNERS = " + json.dumps(banners, ensure_ascii=False, indent=2) + ";\n")
 
-    print(f"{len(cartas)} cartas, {len(imagens)} imagens, {com_arte} artes em imgs/banner/ -> {SAIDA.name}")
+    print(f"{len(cartas)} cartas ({n_abas} aba{'s' if n_abas != 1 else ''}), {len(imagens)} imagens, {com_arte} artes em imgs/banner/ -> {SAIDA.name}")
 
 
 if __name__ == "__main__":

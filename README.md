@@ -16,13 +16,30 @@ start cartas.html        # abre as cartas no navegador
 
 **`terraforming-mars.ods`** (fonte única dos dados, editada no LibreOffice)
 
-- Planilha `cartas`, uma carta por linha. A primeira linha é o cabeçalho com os nomes das colunas.
-- A ordem das colunas não importa. Colunas com outros nomes são copiadas para `CARTAS`, mas ignoradas no desenho. Linhas sem `id` são ignoradas.
-- Vale o texto exibido na célula, mesmo com formatação parcial (negrito em parte do texto etc.). Quebra de linha dentro da célula vira `\n`. Espaços nas pontas são removidos.
-- Não existe mais `cartas.csv` nem `ods_to_csv.py`: o `gerar_cartas.py` lê o `.ods` direto (precisa do odfpy: `pip install odfpy`).
-- Colunas: `id`, `title`, `cost`, `vp`, `type`, `expansion`, `requisites`, `div17`, `div16`, `div15`, `div12`, `div13`, `div14`, `action`, `div71`, `div81`, `div91`, `text`, `context`. Também devem ser aceitas as colunas opcionais `action2`, `diva1` e `divb1`.
+- Sete planilhas (uma carta por linha; a primeira linha é o cabeçalho com os nomes das colunas):
+
+  | Aba no `.ods` | `categoria` | `orientacao` | Tamanho (mm) | Cartas |
+  | --- | --- | --- | --- | --- |
+  | `cartas` | `projetos` | `vertical` | 56 × 87 | 425 |
+  | `eventos_globais` | `eventos_globais` | `vertical` | 56 × 87 | 36 |
+  | `automa_bonus` | `automa_bonus` | `vertical` | 56 × 87 | 32 |
+  | `preludios` | `preludios` | `horizontal` | 87 × 56 | 71 |
+  | `corporacoes` | `corporacoes` | `horizontal` | 87 × 56 | 48 |
+  | `colonias` | `colonias` | `horizontal` | 87 × 56 | 11 |
+  | `automa_corps` | `automa_corps` | `horizontal` | 87 × 56 | 46 |
+
+- A ordem das colunas não importa. Colunas com outros nomes (como `title_en`, `text_en`, `context_en`) são copiadas para `CARTAS`, mas ignoradas no desenho (`title_en` também entra na busca). Linhas sem `id` são ignoradas.
+- Vale o texto exibido na célula, mesmo com formatação parcial (negrito em parte do texto etc.). Quebra de linha dentro da célula vira `\n` (em `automa_bonus` e `automa_corps`, `\n` gera quebra explícita de parágrafo na carta). Espaços nas pontas são removidos.
+- Colunas de `cartas` (projetos): `id`, `title`, `cost`, `vp`, `type`, `expansion`, `requisites`, `div17`, `div16`, `div15`, `div12`, `div13`, `div14`, `action`, `div71`, `div81`, `div91`, `text`, `context`, mais as opcionais `action2`, `diva1` e `divb1`.
+- Colunas extras das demais abas:
+  - `preludios`: mesmas colunas de efeitos/tags (`div17`–`div15`, `action`, `action2`, `div71`–`diva1`, `vp`, `text`, `context`).
+  - `corporacoes`: idem `preludios` + `cost` (M₡ inicial).
+  - `colonias`: `build`, `colony`, `trade`, `track` (7 passos separados por `|`), `context`.
+  - `eventos_globais`: `subtitle`, `party_top`, `party_bottom`, `div71`, `div81`, `text`, `context`.
+  - `automa_corps`: `draft`, `div17`–`div12` (até 6 tags iniciais), `setup`, `text`, `phase` (prefixo em maiúsculas antes de `:` vira cabeçalho da caixa, ex.: `ANTES DA FASE DE AÇÃO:` ou `INÍCIO DA RODADA:`).
+  - `automa_bonus`: `div17` (selo de tabuleiro `T`, `H`, `E`, `UP`, `TC`, `VB`, `MA` ou ícone `exp-*`), `text`, `context` (nota de uso em itálico).
 - Coluna vazia = o elemento não existe na carta.
-- O `id` é texto (ex.: `001`, `P42`).
+- O `id` é texto único entre todas as 7 abas (ex.: `001`, `P01`, `K01`, `COL01`, `GE01`, `AC01`, `B01`). Note que as corporações Automa usam prefixo `AC` para não colidir com as cartas de projeto de Colônias (`C01`–`C49`).
 
 **`imgs/`** (ícones e artes)
 
@@ -38,11 +55,11 @@ start cartas.html        # abre as cartas no navegador
 
 | Arquivo | Função |
 | --- | --- |
-| `gerar_cartas.py` | Lê a planilha `cartas` do `terraforming-mars.ods` e `imgs/` e escreve `dados.js` com as constantes `CARTAS`, `IMAGENS` e `BANNERS` (`BANNERS` liga o id da carta ao arquivo de `imgs/banner/`). |
+| `gerar_cartas.py` | Lê todas as abas padrão presentes em `terraforming-mars.ods` (e `imgs/`) e escreve `dados.js` com `CARTAS` (incluindo `categoria` e `orientacao`), `IMAGENS` e `BANNERS` (`BANNERS` liga o id da carta ao arquivo de `imgs/banner/`). |
 | `dados.js` | Gerado pelo script. Não editar à mão. |
-| `cartas.html`, `cartas.css`, `cartas.js` | Montam as cartas no navegador. |
+| `cartas.html`, `cartas.css`, `cartas.js` | Montam as cartas no navegador (com seletor de categoria/orientação). |
 
-Sempre que o `.ods` ou as imagens mudarem, rodar `py gerar_cartas.py` (opcional: `py gerar_cartas.py outro.ods "outra planilha"`; o padrão é `terraforming-mars.ods` e a planilha `cartas`).
+Sempre que o `.ods` ou as imagens mudarem, rodar `py gerar_cartas.py` (opcional: `py gerar_cartas.py outro.ods "outra planilha"` para gerar só uma aba específica).
 
 ### 2. Regras gerais
 
@@ -54,11 +71,12 @@ Sempre que o `.ods` ou as imagens mudarem, rodar `py gerar_cartas.py` (opcional:
 - **f)** Texto de `div71`, `div81`, `div91`, `diva1` e `divb1`: monoespaçado e em negrito; número com `+` (e o sinal `+` sozinho) em verde; número com `-` (e o sinal `-` sozinho) em vermelho. A mesma coloração vale em `action` e `action2`. Nas demais células e em `requisites` os sinais não são coloridos.
 - **g)** Sem `vp`: não desenhar a imagem g-mars nem o texto do vp. Sem `requisites`: não desenhar o retângulo.
 - **h)** **Fundo transparente:** a página e as cartas não têm cor de fundo (pensando na impressão). Só têm preenchimento: gradientes de `title` e de `requisites`, cinza do `id`, a imagem g-mars e as imagens dos ícones. As bordas outer border e inner border são apenas linhas, com cantos arredondados.
-- **i)** **Impressão:** A4 **deitado** (paisagem), 10 cartas por página (5 colunas × 2 linhas), cada carta com 56 × 87 mm reais (1 mm do esquema = 1 mm no papel).
-  - As cartas ficam **coladas** umas nas outras, sem espaço entre elas, para recortar menos com tesoura.
-  - O conjunto de 5 × 2 cartas (280 × 174 mm) fica **centralizado** na horizontal e na vertical da página, dando a maior margem possível de cada lado: (297−280)/2 = 8,5 mm nas laterais e (210−174)/2 = 18 mm em cima e embaixo (`@page margin: 18mm 8.5mm`).
+- **i)** **Impressão (10 cartas por página, coladas sem espaço entre si, 1 mm do esquema = 1 mm no papel):**
+  - **Verticais (56 × 87 mm):** A4 **deitado** (`landscape`, 297 × 210 mm), 5 colunas × 2 linhas = 280 × 174 mm, margens `18mm 8.5mm` (18 mm em cima/embaixo, 8,5 mm nas laterais).
+  - **Horizontais (87 × 56 mm):** A4 **em pé** (`portrait`, 210 × 297 mm), 2 colunas × 5 linhas = 174 × 280 mm, margens `8.5mm 18mm` (8,5 mm em cima/embaixo, 18 mm nas laterais), sem rotacionar.
+  - Ao trocar a categoria no seletor de `cartas.html`, o `@page` (`#estilo-pagina`) e a grade de impressão (`.grade.print-h`) alternam automaticamente entre os dois modos (também aceita `?cat=<categoria>` na URL).
   - Na janela de impressão do navegador: escala 100% e sem cabeçalhos e rodapés.
-  - Na tela, a página tem um zoom e um filtro por id ou título.
+  - Na tela, a página tem seletor de categoria, filtro por `id`, `title` ou `title_en`, zoom e indicador do modo de impressão.
 - **j)** **Espaço inseparável (nbsp):** em qualquer coluna de texto (`title`, `text`, `context`, `requisites`, `div*`, `action*`, `vp`), o termo `~` (til) é trocado por um espaço inseparável (U+00A0), que nunca quebra a linha. Também vale o termo `&nbsp;`. O til e o `&nbsp;` não aparecem na carta. Dois usos:
   1. Em `text`, `context` e `title`, juntar palavras, ex.: `Gasta 5~M₡` nunca separa o 5 do M₡.
   2. Nas linhas `div71` a `divb1` (fonte monoespaçada), alinhar ícones entre linhas: o `~` vale exatamente 1 caractere de largura, então `+3 prod-megacredit` na linha de cima e `~- prod-power` na de baixo deixam os dois ícones alinhados.
@@ -95,11 +113,60 @@ Medidas em mm (decimais com vírgula). Célula vazia = sem valor (ver regras b e
 | vp | 38,95 | 69,95 | | 14,6 | Imagem g-mars com o conteúdo da coluna vp centralizado por cima (número, ou ícones e frações como `1/rec-animal`). Texto preto em negrito com contorno dourado (cor `#d9a21b`), não branco. Largura proporcional à imagem. |
 | expansion | 49,9 | 69,95 | 3,65 | 3,65 | Em profundidade **acima** do vp. É o local da primeira imagem; se houver mais de uma, empilha para cima (cada uma 3,65 × 3,65). `exp-standard` não tem imagem e não desenha nada. |
 | context | 2,45 | 84,55 | | | x,y = canto inferior **esquerdo**. Texto em itálico, alinhado à esquerda (recuo de 0,5 mm para não encostar no canto arredondado), com borda superior. Ancorado na última linha e cresce para cima nas linhas livres (nunca sobe acima da parte de baixo da última linha div ocupada). Largura: até o vp (x 38,95) quando há vp; quando não há, até o fim da borda interna, descontada a largura do id. A fonte diminui até caber. |
-| id | 53,55 | 84,55 | | | x,y = canto inferior **direito**. Em profundidade **acima** do vp. Fonte pequena, monoespaçada, fundo cinza; o canto inferior direito do fundo é arredondado (raio 1,5 mm) para acompanhar a inner border. |
+| `id` | 53,55 | 84,55 | | | x,y = canto inferior **direito**. Em profundidade **acima** do vp. Fonte pequena, monoespaçada, fundo cinza; o canto inferior direito do fundo é arredondado (raio 1,5 mm) para acompanhar a inner border. |
+
+#### 3.1 Cores por `type`
+
+Usadas na `inner border` (`--cor-tipo`) e no gradiente do `title` (topo → base):
+
+| `type` | Borda (`--cor-tipo`) | Gradiente do `title` |
+| --- | --- | --- |
+| `type-automated` | `#2b7c2f` | `#6cc451` → `#2b7c2f` |
+| `type-activa` | `#1b5ea8` | `#58a6e8` → `#1b5ea8` |
+| `type-event` | `#a52020` | `#e8624f` → `#a52020` |
+| `type-prelude` | `#b83c7a` | `#e06ca3` → `#b83c7a` |
+| `type-corporation` | `#b88214` | `#e6b84c` → `#b88214` |
+| `type-colony` | `#5b3a6b` | `#8a63a0` → `#5b3a6b` |
+| `type-global-event` | `#1d5a64` | `#459aa8` → `#1d5a64` |
+| `type-automa-corp` | `#5d5438` | `#9a8b5c` → `#5d5438` |
+| `type-automa-bonus` | `#464d56` | `#808a96` → `#464d56` |
+
+#### 3.2 Variações verticais (`56 × 87 mm`)
+
+- **Eventos Globais (`eventos_globais`, `GE01`–`GE36`):**
+  - Faixa 1 (`y = 2,45`, `a = 7,3`): `party_top` à esquerda (`x = 2,45`, `7,3 × 7,3`, borda fina na cor do tipo) e `subtitle` à direita (`x = 9,75`, `l = 43,8`, itálico/seminegrito, fundo transparente com linha inferior).
+  - Faixa 2 (`y = 9,75`, `a = 7,3`): `title` à esquerda (`x = 2,45`, `l = 43,8`) e `party_bottom` à direita (`x = 46,25`, `7,3 × 7,3`).
+  - Demais elementos (`image`, `div71`/`div81`, `text`, `expansion`, `context`, `id`) seguem exatamente a tabela vertical.
+- **Bônus Automa (`automa_bonus`, `B01`–`B32`):**
+  - Faixa 1 (`y = 2,45`, `a = 7,3`): `title` (`l = 51,1`, ou `43,8` quando `div17` está preenchido) + selo opcional `div17` (`x = 46,25`, `7,3 × 7,3`: ícone de expansão `exp-*` ou círculo vazado com sigla `T`, `H`, `E`, `UP`, `TC`, `VB`, `MA`).
+  - Faixas 2–5 (`y = 9,75`, `a = 29,2`): `image` (quando presente em `imgs/banner/`).
+  - Faixas 6–11 (`y = 38,95` até `84,55`): `text` respeitando `\n` como quebra de parágrafo (listas com `- ` em vez de `•`), `context` (nota de uso em itálico), `expansion` e `id`.
+
+#### 3.3 Cartas horizontais (`87 × 56 mm`, 7 faixas de `7,3 mm`)
+
+- `outer border`: `0, 0, 87, 56` (borda preta `0,25 mm`, raio `3 mm`).
+- `inner border`: `2,45, 2,45, 82,1, 51,1` (exatamente `7 × 7,3 mm` de altura; borda `0,3 mm`, raio `1,5 mm`).
+- **Prelúdios (`preludios`) e Corporações (`corporacoes`):**
+  - Faixa 1 (`y = 2,45`, `a = 7,3`): `cost` opcional (M₡ inicial em `corporacoes`, `x = 2,45`, `7,3 × 7,3`), tags `div17`..`div12` da direita para a esquerda (`x = 77,25; 69,95; 62,65; 55,35; 48,05; 40,75`, fixas em `7,3 × 7,3`), e `title` ocupando o espaço restante entre `cost` (ou `2,45`) e a tag mais à esquerda (ou `84,55`).
+  - Faixas 2–7 (`y = 9,75` até `53,55`, `a = 43,8`): **2 colunas**:
+    - Esquerda (`x = 2,45`, `l = 29,2` = `4 × 7,3`): `image`, com altura limitada acima de `context`.
+    - Direita (`x = 31,65`, `l = 52,9`): `action`/`action2` (caixa azul, empurra só a coluna direita), `div71`..`diva1`, e `text` fluindo ao lado dos divs e contornando `vp`, `expansion`, `id` e `context`.
+  - `vp`: `x = 69,95, y = 38,95, a = 14,6`. `expansion`: `x = 80,9, y = 38,95`, empilhando para cima (`3,65 × 3,65`). `id`: canto inferior direito (`84,55, 53,55`). `context`: ancorado no canto inferior esquerdo (`2,45, 53,55`), largura até `vp` (ou até `id`).
+- **Tiles de Colônia (`colonias`, `COL01`–`COL11`):**
+  - Faixa 1 (`y = 2,45`): `title` (`x = 2,45, l = 82,1`).
+  - Faixas 2–4 (`y = 9,75`, `a = 21,9`): esquerda `image` (`29,2 × 21,9`); direita (`x = 31,65, l = 52,9`) três linhas de `7,3 mm`: `COLÔNIA` (`build`), `BÔNUS` (`colony`) e `RENDA` (`trade`).
+  - Faixas 5–6 (`y = 31,65`, `a = 14,6`): trilha de **7 colunas** (`x = 3,45, y = 32,05, l = 80,1, a = 13,8`, fundo transparente); linha superior com 3 espaços tracejados de colônia contendo `build` + 4 casas vazias; linha inferior com os 7 passos de `track` separados por `|`.
+  - Faixa 7 (`y = 46,25`): `context` à esquerda; `id` no canto inferior direito e ícones de `expansion` (`3,65 × 3,65`) alinhados horizontalmente à esquerda do `id`.
+- **Corporações Automa (`automa_corps`, `AC01`–`AC46`):**
+  - Faixa 1 (`y = 2,45`): `title` + tags iniciais `div17`..`div12` (suporta até 6 tags, como `AC32 Polyphemos`).
+  - Faixas 2–7 (`y = 9,75` até `53,55`): **2 colunas**, caixas com fundo transparente e borda `0,3 mm` arredondada (`1,3 mm`), fonte autoajustada com `\n`:
+    - Esquerda (`x = 2,95, l = 28,2`): `image` opcional + caixa `PREPARAÇÃO` (borda verde `#2b7c2f`).
+    - Direita (`x = 32,15, l = 51,9`): faixa opcional `PRIORIDADE DE DRAFT` (`draft`, `a = 6,5`, borda `#7a6230`), caixa `EFEITO` (`text`, borda azul `#1b5ea8`) e caixa opcional de fase (`phase`, borda `#167a72`; cabeçalho extraído do prefixo em maiúsculas antes de `:`, ex.: `ANTES DA FASE DE AÇÃO` ou `INÍCIO DA RODADA`). Quando existem `text` e `phase`, a altura é repartida proporcionalmente (entre 32% e 68%).
+    - `id` no canto inferior direito e `expansion` (`3,65 × 3,65`) alinhada horizontalmente à esquerda do `id`, abaixo das caixas da coluna direita.
 
 ### 4. Gramática dos tokens
 
-Vale para as colunas `requisites`, `div*`, `action*`, `vp` e `expansion`.
+Vale para as colunas `requisites`, `div*`, `action*`, `vp`, `expansion`, `build`, `colony`, `trade`, `track`, `party_top`, `party_bottom` e `draft` (em `track`, `|` separa as 7 casas da trilha em vez de virar *ou*).
 
 - Os tokens são separados por espaço. Exceção: `/` e `*` funcionam como separadores mesmo sem espaço (`1/rec-animal` = `1`, `/`, `rec-animal`; `*1/tile-ocean` = `*`, `1`, `/`, `tile-ocean`).
 - **Nome de ícone** = prefixo + nome, vira a imagem de mesmo nome em `imgs/`. Prefixos:
@@ -145,26 +212,27 @@ Reduzem sozinhos para caber, exceto o custo e as tags, que ficam sempre com 7,3 
 
 ## #todo
 
-- verificar se a descrição bate com os elementos.
-- pedir para todas as cartas que possuem vênus ter também o ícone de expansão de vênus
 - imagens que faltam ser geradas:
 
 | Nome em `imgs/` (sem extensão) | Significado | Cartas que usam |
 | --- | --- | --- |
+| `exp-automa` | Expansão Automa (MarsBot solo) | `AC01`–`AC46`, `B01`–`B32` (78 cartas) |
 | `g-trade` | Ação de negociar com colônia (Trade) | `C07`, `C35`, `C44`, `C46`, `C47`, `P78`, `P90` |
 | `g-fleet` | Frota comercial (Trade Fleet) | `C36`, `C39`, `C40` |
-| `tag-none` | Símbolo de carta sem tag | `C04` |
-| `g-delegate` | Delegado (também usado com `any-`) | `T02`, `T03`, `T07`, `T11`, `T16`, `P70`, `P72`, `P77`, `P83` |
+| `tag-none` | Símbolo de carta sem tag | `C04`, `K33` |
+| `g-delegate` | Delegado (também usado com `any-`) | `T02`, `T03`, `T07`, `T11`, `T16`, `P51`, `P60`, `P70`, `P72`, `P77`, `P83` |
 | `g-chairman` | Presidente (Chairman, também com `any-`) | `T02`, `T10`, `T16`, `P91` |
-| `g-leader` | Líder de partido (Party Leader) | `T16`, `X09` |
-| `g-influence` | Influência | `T05`, `P71` |
-| `g-party-mars-first` | Partido Marte Primeiro (Mars First) | `T07`, `T08`, `P74` |
-| `g-party-scientists` | Partido Cientistas (Scientists) | `T05`, `T14`, `P85` |
-| `g-party-unity` | Partido Unidade (Unity) | `T03`, `T09`, `P70` |
-| `g-party-greens` | Partido Verdes (Greens) | `T06`, `T15`, `P82` |
-| `g-party-reds` | Partido Vermelhos (Reds) | `T04`, `T12`, `P80` |
-| `g-party-kelvinists` | Partido Kelvinistas (Kelvinists) | `T01`, `T13`, `P75` |
-| `tile-empty` | Área vazia do tabuleiro | `T12`, `X56` |
+| `g-leader` | Líder de partido (Party Leader) | `T16`, `X09`, `P47` |
+| `g-influence` | Influência | `T05`, `P51`, `P71`, `GE01`–`GE36` (39 cartas) |
+| `g-party-mars-first` | Partido Marte Primeiro (Mars First) | `T07`, `T08`, `P74` + 13 `GE*` (`GE01`, `GE09`, `GE16`, `GE17`, `GE19`, `GE21`, `GE23`, `GE24`, `GE29`, `GE32`, `GE33`, `GE34`, `GE36`) |
+| `g-party-scientists` | Partido Cientistas (Scientists) | `T05`, `T14`, `P85` + 11 `GE*` (`GE06`, `GE13`, `GE15`, `GE16`, `GE21`, `GE26`, `GE29`, `GE30`, `GE31`, `GE33`, `GE35`) |
+| `g-party-unity` | Partido Unidade (Unity) | `T03`, `T09`, `P70` + 12 `GE*` (`GE02`, `GE03`, `GE04`, `GE07`, `GE10`, `GE12`, `GE14`, `GE15`, `GE23`, `GE25`, `GE28`, `GE34`) |
+| `g-party-greens` | Partido Verdes (Greens) | `T06`, `T15`, `P82` + 11 `GE*` (`GE01`, `GE03`, `GE05`, `GE08`, `GE09`, `GE11`, `GE17`, `GE18`, `GE19`, `GE30`, `GE31`) |
+| `g-party-reds` | Partido Vermelhos (Reds) | `T04`, `T12`, `P80` + 11 `GE*` (`GE02`, `GE04`, `GE07`, `GE08`, `GE12`, `GE20`, `GE22`, `GE24`, `GE25`, `GE26`, `GE32`) |
+| `g-party-kelvinists` | Partido Kelvinistas (Kelvinists) | `T01`, `T13`, `P75` + 11 `GE*` (`GE05`, `GE10`, `GE11`, `GE13`, `GE18`, `GE20`, `GE22`, `GE27`, `GE28`, `GE35`, `GE36`) |
+| `tile-empty` | Área vazia do tabuleiro | `T12`, `X56`, `GE18` |
+| `rec-director` | Recurso de Diretor (Board of Directors) | `P45` |
 | `rec-graphene` | Recurso de Grafeno | `X52` |
-| `rec-disease` | Recurso de Doença (Disease) | `X69` |
+| `rec-disease` | Recurso de Doença (Disease) | `X69`, `K24` |
+| `rec-preservation` | Recurso de Preservação (Pristar) | `K30` |
 | `g-nomads` | Cubo dourado dos Nômades | `X59` |
