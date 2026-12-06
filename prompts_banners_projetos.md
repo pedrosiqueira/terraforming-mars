@@ -243,33 +243,33 @@ Responda apenas "Entendido" e aguarde o primeiro prompt.
 | `182` | Baluartes Corporativos | Era Corp. | Não | Plano médio em contra-plongée | Torre-fortaleza corporativa (~72% alt.) | Antigo (`182.png`) |
 | `183` | Queima de Biomassa | Base | Não | Close-up industrial frontal-oblíquo | Fornalha em chamas (~65% alt.) e toras | Antigo (`183.png`) |
 | `184` | Gado | Base | Não (fauna real) | Plano médio-curto em campo aberto | Duas vacas reais (~60% alt.) em pasto de domo | Antigo (`184.png`) |
-| `185` | Conferência do Olimpo | Era Corp. | Sim (3) | Plano médio em sala panorâmica | 3 cientistas furry (~62% alt.) e mesa oval | Antigo (`185.png`) |
-| `186` | Trajes Antirradiação | Era Corp. | Sim (1) | Plano médio-curto (cintura p/ cima) | Gata estilosa em traje (~80% alt.) | Antigo (`186.png`) |
-| `187` | Bombeio de aquífero | Base | Não | Plano médio em ângulo baixo | Estação de bombeio (~60% alt.) + jato d'água | Antigo (`187.png`) |
-| `188` | Inundação | Base | Não | Close-up dinâmico diagonal | Onda gigante (~70% larg.) contra paredão | Antigo (`188.png`) |
-| `189` | Economia de Energia | Base | Não | Plano médio-curto frontal | Central reguladora (~60% alt.) + cabos verdes | Antigo (`189.png`) |
-| `190` | Captura de Calor Local | Base | Não | Close-up inclinado junto ao solo | Fissura termal (~55% larg.) + flora verde | Antigo (`190.png`) |
-| `191` | Extração de Permafrost | Base | Não | Plano médio-curto em corte | Feixe térmico + paredão de gelo (~65% alt.) | Antigo (`191.png`) |
-| `192` | Concurso de Invenções | Era Corp. | Sim (2) | Plano médio-curto (cintura p/ cima) | 2 cientistas (~65% alt.) + protótipo azul | Antigo (`192.png`) |
-| `193` | Plantação | Base | Não | Plano médio-próximo elevado | Árvores robustas (~62% alt.) + irrigador | Antigo (`193.png`) |
-| `194` | Infraestrutura de Energia | Era Corp. | Não | Plano médio em ângulo baixo | Subestação (~68% alt.) + arcos amarelos | Antigo (`194.png`) |
-| `195` | Trabalhadores Contratados | Era Corp. | Sim (2) | Plano médio-curto (cintura p/ cima) | 2 operários (~65% alt.) + caixa de carga | Antigo (`195.png`) |
-| `196` | Observatório Lagrange | Era Corp. | Não | Plano médio diagonal no espaço | Telescópio espacial (~68% larg.) + espelho | Antigo (`196.png`) |
-| `197` | Terraformação de Ganímedes | Era Corp. | Não | Plano orbital próximo (dois astros) | Ganímedes (~60% alt.) diante de Júpiter | Antigo (`197.png`) |
-| `198` | Ônibus de Imigrantes | Base | Não | Plano médio dinâmico em 3/4 | Nave de passageiros (~72% larg.) em voo | Antigo (`198.png`) |
-| `199` | Área Restrita | Era Corp. | Sim (1) | Plano médio-curto (cintura p/ cima) | Texugo vigia (~60% alt.) + portão laser | Antigo (`199.png`) |
-| `200` | Cidade dos Imigrantes | Base | Sim (2) | Plano médio-curto (cintura p/ cima) | 2 imigrantes (~62% alt.) dentro do domo | Antigo (`200.png`) |
+| `185` | Conferência do Olimpo | Era Corp. | Sim (3) | Plano médio em sala panorâmica | 3 cientistas furry (~62% alt.) e mesa oval | **Pronta** (`185.webp`) |
+| `186` | Trajes Antirradiação | Era Corp. | Sim (1) | Plano médio-curto (cintura p/ cima) | Gata estilosa em traje (~80% alt.) | **Pronta** (`186.webp`) |
+| `187` | Bombeio de aquífero | Base | Não | Plano médio em ângulo baixo | Estação de bombeio (~60% alt.) + jato d'água | **Pronta** (`187.webp`) |
+| `188` | Inundação | Base | Não | Close-up dinâmico diagonal | Onda gigante (~70% larg.) contra paredão | **Pronta** (`188.webp`) |
+| `189` | Economia de Energia | Base | Não | Plano médio-curto frontal | Central reguladora (~60% alt.) + cabos verdes | **Pronta** (`189.webp`) |
+| `190` | Captura de Calor Local | Base | Não | Close-up inclinado junto ao solo | Fissura termal (~55% larg.) + flora verde | **Pronta** (`190.webp`) |
+| `191` | Extração de Permafrost | Base | Não | Plano médio-curto em corte | Feixe térmico + paredão de gelo (~65% alt.) | **Pronta** (`191.webp`) |
+| `192` | Concurso de Invenções | Era Corp. | Sim (2) | Plano médio-curto (cintura p/ cima) | 2 cientistas (~65% alt.) + protótipo azul | **Pronta** (`192.webp`) |
+| `193` | Plantação | Base | Não | Plano médio-próximo elevado | Árvores robustas (~62% alt.) + irrigador | **Pronta** (`193.webp`) |
+| `194` | Infraestrutura de Energia | Era Corp. | Não | Plano médio em ângulo baixo | Subestação (~68% alt.) + arcos amarelos | **Pronta** (`194.webp`) |
+| `195` | Trabalhadores Contratados | Era Corp. | Sim (2) | Plano médio-curto (cintura p/ cima) | 2 operários (~65% alt.) + caixa de carga | **Pronta** (`195.webp`) |
+| `196` | Observatório Lagrange | Era Corp. | Não | Plano médio diagonal no espaço | Telescópio espacial (~68% larg.) + espelho | **Pronta** (`196.webp`) |
+| `197` | Terraformação de Ganímedes | Era Corp. | Não | Plano orbital próximo (dois astros) | Ganímedes (~60% alt.) diante de Júpiter | **Pronta** (`197.webp`) |
+| `198` | Ônibus de Imigrantes | Base | Não | Plano médio dinâmico em 3/4 | Nave de passageiros (~72% larg.) em voo | **Pronta** (`198.webp`) |
+| `199` | Área Restrita | Era Corp. | Sim (1) | Plano médio-curto (cintura p/ cima) | Texugo vigia (~60% alt.) + portão laser | **Pronta** (`199.webp`) |
+| `200` | Cidade dos Imigrantes | Base | Sim (2) | Plano médio-curto (cintura p/ cima) | 2 imigrantes (~62% alt.) dentro do domo | **Pronta** (`200.webp`) |
 | `201` | Extração de Energia | Era Corp. | Sim (1) | Plano médio-curto em contra-plongée | Guaxinim + torre de energia (~68% alt.) | Antigo (`201.png`) |
-| `202` | Detonações Subterrâneas | Base | Não | Corte transversal médio-curto | Câmara térmica subterrânea (~65% alt.) | Antigo (`202.png`) |
-| `203` | Soletta | Base | Não | Plano médio orbital em diagonal | Espelho orbital (~62% larg.) + feixe | Antigo (`203.png`) |
-| `204` | Demonstração de Tecnologia | Era Corp. | Não | Plano médio-curto inclinado | Foguete experimental + sonda (~65% alt.) | Antigo (`204.png`) |
-| `205` | Fábrica Química | Base | Não | Plano médio-curto em perspectiva | Reatores químicos esféricos (~62% alt.) | Antigo (`205.png`) |
-| `206` | Design Especial | Base | Sim (1) | Plano médio-curto em estúdio | Panda-vermelho + holograma 3D (~65% alt.) | Antigo (`206.png`) |
+| `202` | Detonações Subterrâneas | Base | Não | Corte transversal médio-curto | Câmara térmica subterrânea (~65% alt.) | **Pronta** (`202.webp`) |
+| `203` | Soletta | Base | Não | Plano médio orbital em diagonal | Espelho orbital (~62% larg.) + feixe | **Pronta** (`203.webp`) |
+| `204` | Demonstração de Tecnologia | Era Corp. | Não | Plano médio-curto inclinado | Foguete experimental + sonda (~65% alt.) | **Pronta** (`204.webp`) |
+| `205` | Fábrica Química | Base | Não | Plano médio-curto em perspectiva | Reatores químicos esféricos (~62% alt.) | **Pronta** (`205.webp`) |
+| `206` | Design Especial | Base | Sim (1) | Plano médio-curto em estúdio | Panda-vermelho + holograma 3D (~65% alt.) | **Pronta** (`206.webp`) |
 | `207` | Laboratório Médico | Era Corp. | Sim (1) | Plano médio-curto clínico | Coruja médica + cápsula bio (~68% alt.) | Antigo (`207.png`) |
 | `208` | Central de IA | Era Corp. | Não | Plano médio simétrico (contra-plongée) | Núcleo monolítico de IA (~72% alt.) | Antigo (`208.png`) |
-| `209` | Asteroide Pequeno | Promo | Não | Plano médio-curto em picado | Cratera recém-aberta + meteorito (~65%) | Antigo (`209.png`) |
+| `209` | Asteroide Pequeno | Promo | Não | Plano médio-curto em picado | Cratera recém-aberta + meteorito (~65%) | **Pronta** (`209.webp`) |
 | `210` | Robôs Autorreplicantes | Promo | Não | Plano médio-curto robótico | Robô montando cópia idêntica (~68%) | Antigo (`210.png`) |
-| `211` | Algas da Neve | Promo | Não | Macro estilizado em diagonal | Algas carmesim dentro do gelo (~70%) | Sem banner |
+| `211` | Algas da Neve | Promo | Não | Macro estilizado em diagonal | Algas carmesim dentro do gelo (~70%) | **Pronta** (`211.webp`) |
 | `212` | Pinguins | Promo | Não (fauna real) | Plano médio-curto ao nível do gelo | Três pinguins em bloco de gelo (~65%) | Sem banner |
 | `213` | Cartógrafos Aéreos | Vênus | Sim (1) | Plano médio-curto em aeróstato | Lontra com traje (~64% alt.) em Vênus | Sem banner |
 | `214` | Torneio Aeroesportivo | Vênus | Não | Close-up dinâmico inclinado | Duas aeronaves cruzando aro (~68%) | Sem banner |
