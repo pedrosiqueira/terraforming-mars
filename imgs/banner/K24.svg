@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <!-- Campo interno branco-pérola clínico -->
+    <radialGradient id="k24-field" cx="0.46" cy="0.38" r="0.68">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="68%" stop-color="#e3f2f5" />
+      <stop offset="100%" stop-color="#bfd9e0" />
+    </radialGradient>
+    <!-- Anel de pulso menta-turquesa saturado (contraste em papel branco) -->
+    <linearGradient id="k24-mint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5ff2d9" />
+      <stop offset="50%" stop-color="#19b8a3" />
+      <stop offset="100%" stop-color="#0d7a73" />
+    </linearGradient>
+    <!-- Cruz médica carmesim-coral -->
+    <linearGradient id="k24-red" x1="0.15" y1="0.1" x2="0.85" y2="0.9">
+      <stop offset="0%" stop-color="#ff6975" />
+      <stop offset="48%" stop-color="#e02438" />
+      <stop offset="100%" stop-color="#9c1124" />
+    </linearGradient>
+    <!-- Vírus roxo-escuro -->
+    <radialGradient id="k24-virus" cx="0.35" cy="0.35" r="0.7">
+      <stop offset="0%" stop-color="#8b42b5" />
+      <stop offset="100%" stop-color="#381054" />
+    </radialGradient>
+    <!-- Flanco esquerdo: arco de pulso + vírus se estilhaçando + faíscas turquesa -->
+    <g id="k24-flank-l">
+      <!-- Arco protetor menta-turquesa com contorno escuro nítido -->
+      <path d="M58,50 A92,92 0 0,0 58,190 L69,180 A78,78 0 0,1 69,60 Z" fill="url(#k24-mint)" stroke="#0c2229" stroke-width="3.6" stroke-linejoin="round" />
+      <!-- Brilho central do pulso -->
+      <path d="M61,59 A85,85 0 0,0 61,181" fill="none" stroke="#ccfff7" stroke-width="2.4" stroke-linecap="round" opacity="0.85" />
+      <!-- Pequeno anel de impacto no ponto de neutralização -->
+      <path d="M40,98 C33,108 33,132 40,142" fill="none" stroke="#0c2229" stroke-width="6.4" stroke-linecap="round" />
+      <path d="M40,98 C33,108 33,132 40,142" fill="none" stroke="#4ef2d6" stroke-width="3" stroke-linecap="round" />
+
+      <!-- Vírus roxo-escuro pontiagudo sendo partido ao meio -->
+      <g stroke="#1b0729" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round">
+        <!-- Fragmento principal externo -->
+        <path d="M31,112 L27,106 M26,119 L20,118 M27,127 L22,132 M33,130 L31,136" stroke="#1b0729" stroke-width="3.4" />
+        <path d="M31,112 L27,106 M26,119 L20,118 M27,127 L22,132 M33,130 L31,136" stroke="#6f2d96" stroke-width="1.6" />
+        <path d="M37,110 A10,10 0 1,0 37,130 L32,124 L37,119 L32,114 Z" fill="url(#k24-virus)" />
+        <!-- Fragmentozinhos se soltando -->
+        <polygon points="39,105 44,108 40,112" fill="#622487" stroke-width="1.6" />
+        <polygon points="38,131 44,132 41,137" fill="#4f1870" stroke-width="1.6" />
+      </g>
+
+      <!-- Faíscas/estrelas turquesa de cura (com contorno escuro) -->
+      <g fill="#42f0d5" stroke="#0c2229" stroke-width="1.9" stroke-linejoin="round">
+        <polygon points="33,84 35.8,91.2 43,94 35.8,96.8 33,104 30.2,96.8 23,94 30.2,91.2" />
+        <polygon points="33,138 35.4,143.6 41,146 35.4,148.4 33,154 30.6,148.4 25,146 30.6,143.6" />
+        <rect x="21" y="102" width="5.5" height="5.5" transform="rotate(45 23.7 104.7)" />
+      </g>
+    </g>
+  </defs>
+
+  <!-- Flancos simétricos de pulso menta e vírus neutralizados -->
+  <use href="#k24-flank-l" />
+  <use href="#k24-flank-l" transform="translate(240,0) scale(-1,1)" />
+
+  <!-- Escudo hexagonal médico branco-pérola e prata escovada -->
+  <!-- Campo interno -->
+  <polygon points="120,27 192,69 192,171 120,213 48,171 48,69" fill="url(#k24-field)" />
+  <!-- Filete clínico interno menta-turquesa -->
+  <polygon points="120,52 169,81 169,159 120,188 71,159 71,81" fill="none" stroke="#1ec7b0" stroke-width="3" stroke-linejoin="round" opacity="0.85" />
+
+  <!-- 6 facetas chanfradas da moldura prata-pérola (saturação suficiente para papel branco) -->
+  <g stroke="#0c2229" stroke-width="2.2" stroke-linejoin="round">
+    <polygon points="120,27 48,69 65,79 120,46" fill="#f2f9fa" />
+    <polygon points="120,27 192,69 175,79 120,46" fill="#c7dde3" />
+    <polygon points="192,69 192,171 175,161 175,79" fill="#92b2bd" />
+    <polygon points="192,171 120,213 120,194 175,161" fill="#698b96" />
+    <polygon points="120,213 48,171 65,161 120,194" fill="#85a6b0" />
+    <polygon points="48,171 48,69 65,79 65,161" fill="#d8eaef" />
+  </g>
+  <!-- Brilhos especulares metálicos na moldura -->
+  <path d="M56,158 V74 L118,37" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" opacity="0.9" />
+  <polygon points="180,104 190,111 190,124 180,117" fill="#e6f5f7" opacity="0.65" />
+  <!-- Contornos externo e interno fortes -->
+  <polygon points="120,27 192,69 192,171 120,213 48,171 48,69" fill="none" stroke="#0c2229" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="120,46 175,79 175,161 120,194 65,161 65,79" fill="none" stroke="#0c2229" stroke-width="3.6" stroke-linejoin="round" />
+
+  <!-- Pequenos acentos menta no topo e na base da moldura -->
+  <polygon points="120,32 127,36.5 120,41 113,36.5" fill="#2ee0c5" stroke="#0c2229" stroke-width="1.8" />
+  <polygon points="120,199 127,203.5 120,208 113,203.5" fill="#2ee0c5" stroke="#0c2229" stroke-width="1.8" />
+
+  <!-- Cruz médica futurista carmesim-coral chanfrada -->
+  <g stroke="#29070e" stroke-linejoin="round">
+    <!-- Sombra suave projetada sobre o escudo -->
+    <path d="M107,74 H133 L137,78 V105 H164 L168,109 V135 L164,139 H137 V166 L133,170 H107 L103,166 V139 H76 L72,135 V109 L76,105 H103 V78 Z" fill="#89a8b2" opacity="0.38" stroke="none" transform="translate(0,4)" />
+    <!-- Corpo base da cruz -->
+    <path d="M107,73 H133 L137,77 V103 H163 L167,107 V133 L163,137 H137 V163 L133,167 H107 L103,163 V137 H77 L73,133 V107 L77,103 H103 V77 Z" fill="url(#k24-red)" stroke-width="4.2" />
+    <!-- Facetas claras (topo e esquerda) -->
+    <polygon points="107,73 133,73 128,82 112,82" fill="#ff8f98" stroke-width="1.4" />
+    <polygon points="103,77 107,73 112,82 112,112 103,103" fill="#ff737e" stroke-width="1.4" />
+    <polygon points="77,103 103,103 112,112 82,112" fill="#ff8f98" stroke-width="1.4" />
+    <polygon points="73,107 77,103 82,112 82,128 73,133" fill="#ff737e" stroke-width="1.4" />
+    <polygon points="137,103 163,103 158,112 128,112" fill="#ff7d87" stroke-width="1.4" />
+    <!-- Facetas escuras (base e direita) -->
+    <polygon points="133,73 137,77 137,103 128,112 128,82" fill="#b81629" stroke-width="1.4" />
+    <polygon points="163,103 167,107 167,133 158,128 158,112" fill="#9c1021" stroke-width="1.4" />
+    <polygon points="167,133 163,137 137,137 128,128 158,128" fill="#820c1b" stroke-width="1.4" />
+    <polygon points="137,137 137,163 133,167 128,158 128,128" fill="#9c1021" stroke-width="1.4" />
+    <polygon points="133,167 107,167 112,158 128,158" fill="#750a18" stroke-width="1.4" />
+    <polygon points="73,133 77,137 103,137 112,128 82,128" fill="#a81326" stroke-width="1.4" />
+    <polygon points="103,137 103,163 107,167 112,158 112,128" fill="#c91d32" stroke-width="1.4" />
+    <!-- Centro em relevo e linha de pulso branca -->
+    <polygon points="112,112 128,112 128,128 112,128" fill="#e8273c" stroke-width="1.4" />
+    <path d="M84,120 H108 L113,112 L119,129 L125,115 L130,120 H156" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" />
+    <!-- Contorno externo final nítido da cruz -->
+    <path d="M107,73 H133 L137,77 V103 H163 L167,107 V133 L163,137 H137 V163 L133,167 H107 L103,163 V137 H77 L73,133 V107 L77,103 H103 V77 Z" fill="none" stroke="#29070e" stroke-width="4" />
+  </g>
+</svg>

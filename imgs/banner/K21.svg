@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <!-- Céu crepuscular interno do halo de Vênus -->
+    <linearGradient id="k21-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#290f3b" />
+      <stop offset="42%" stop-color="#6b2369" />
+      <stop offset="76%" stop-color="#c9537e" />
+      <stop offset="100%" stop-color="#f5ae67" />
+    </linearGradient>
+    <!-- Brilho radial suave atrás da estrela -->
+    <radialGradient id="k21-glow" cx="0.5" cy="0.48" r="0.52">
+      <stop offset="0%" stop-color="#fff8c9" stop-opacity="0.92" />
+      <stop offset="38%" stop-color="#ffcf75" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#c9537e" stop-opacity="0" />
+    </radialGradient>
+    <!-- Ouro-rosa / champanhe das aletas e moldura -->
+    <linearGradient id="k21-gold-hi" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff8d1" />
+      <stop offset="50%" stop-color="#f7c865" />
+      <stop offset="100%" stop-color="#d48935" />
+    </linearGradient>
+    <linearGradient id="k21-gold-mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5bf62" />
+      <stop offset="100%" stop-color="#b86624" />
+    </linearGradient>
+    <linearGradient id="k21-gold-dk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c97932" />
+      <stop offset="100%" stop-color="#873e1a" />
+    </linearGradient>
+    <!-- Nuvens dourado-âmbar de Vênus -->
+    <linearGradient id="k21-venus-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff4bd" />
+      <stop offset="32%" stop-color="#f7be5c" />
+      <stop offset="70%" stop-color="#d97a3a" />
+      <stop offset="100%" stop-color="#9c422c" />
+    </linearGradient>
+    <linearGradient id="k21-venus-band1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d4723d" />
+      <stop offset="50%" stop-color="#f5b156" />
+      <stop offset="100%" stop-color="#c96534" />
+    </linearGradient>
+    <linearGradient id="k21-venus-band2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9e3d32" />
+      <stop offset="50%" stop-color="#cf6a3c" />
+      <stop offset="100%" stop-color="#8f342d" />
+    </linearGradient>
+    <!-- Recorte interno do arco-diamante -->
+    <clipPath id="k21-arch-in">
+      <path d="M120,46 C149,64 166,81 174,102 C166,125 148,145 120,164 C92,145 74,125 66,102 C74,81 91,64 120,46 Z" />
+    </clipPath>
+    <!-- Recorte da calota de nuvens de Vênus -->
+    <clipPath id="k21-venus-clip">
+      <path d="M27,183 Q120,136 213,183 Q175,216 120,218 Q65,216 27,183 Z" />
+    </clipPath>
+  </defs>
+
+  <!-- Aletas rose-gold laterais (esquerda e espelho direita) -->
+  <g id="k21-fin-l" stroke="#1f0c24" stroke-linejoin="round">
+    <path d="M23,102 L48,88 L56,102 L48,116 Z" fill="url(#k21-gold-hi)" stroke-width="3.6" />
+    <polygon points="23,102 48,102 48,116" fill="url(#k21-gold-dk)" stroke-width="1.8" />
+    <path d="M35,84 L60,72 L55,86 Z" fill="#f7c865" stroke-width="3" />
+    <path d="M35,120 L60,132 L55,118 Z" fill="#c97932" stroke-width="3" />
+  </g>
+  <use href="#k21-fin-l" transform="translate(240,0) scale(-1,1)" />
+
+  <!-- Campo crepuscular interno do arco-diamante -->
+  <path d="M120,28 C158,50 182,74 192,102 C182,132 158,158 120,180 C82,158 58,132 48,102 C58,74 82,50 120,28 Z" fill="url(#k21-sky)" />
+  <g clip-path="url(#k21-arch-in)">
+    <circle cx="120" cy="100" r="62" fill="url(#k21-glow)" />
+    <!-- Faixas sutis de aurora -->
+    <path d="M58,130 Q120,115 182,130 L182,168 L58,168 Z" fill="#eb8175" opacity="0.45" />
+    <path d="M62,144 Q120,130 178,144 L178,168 L62,168 Z" fill="#ffd178" opacity="0.65" />
+    <!-- Estrelinhas de 4 pontas no céu superior -->
+    <polygon points="90,74 92,79 97,81 92,83 90,88 88,83 83,81 88,79" fill="#fff8d6" />
+    <polygon points="150,74 152,79 157,81 152,83 150,88 148,83 143,81 148,79" fill="#fff8d6" />
+    <circle cx="101" cy="63" r="2" fill="#ffe8a8" />
+    <circle cx="139" cy="63" r="2" fill="#ffe8a8" />
+  </g>
+
+  <!-- Moldura do arco-diamante dourado chanfrado em 4 facetas -->
+  <g stroke="#1f0c24" stroke-width="2.2" stroke-linejoin="round">
+    <!-- Superior esquerda -->
+    <path d="M120,28 C82,50 58,74 48,102 L66,102 C74,81 91,64 120,46 Z" fill="#fff4bd" />
+    <!-- Superior direita -->
+    <path d="M120,28 C158,50 182,74 192,102 L174,102 C166,81 149,64 120,46 Z" fill="url(#k21-gold-hi)" />
+    <!-- Inferior esquerda -->
+    <path d="M48,102 C58,132 82,158 120,180 L120,164 C92,145 74,125 66,102 Z" fill="url(#k21-gold-mid)" />
+    <!-- Inferior direita -->
+    <path d="M192,102 C182,132 158,158 120,180 L120,164 C148,145 166,125 174,102 Z" fill="url(#k21-gold-dk)" />
+  </g>
+  <!-- Reflexo especular da moldura -->
+  <path d="M58,97 C67,73 87,54 117,37" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" opacity="0.8" />
+  <path d="M124,37 C153,54 173,73 182,97" fill="none" stroke="#fff7cf" stroke-width="1.8" stroke-linecap="round" opacity="0.6" />
+  <!-- Contornos externo e interno do arco-diamante -->
+  <path d="M120,28 C158,50 182,74 192,102 C182,132 158,158 120,180 C82,158 58,132 48,102 C58,74 82,50 120,28 Z" fill="none" stroke="#1f0c24" stroke-width="4.8" stroke-linejoin="round" />
+  <path d="M120,46 C149,64 166,81 174,102 C166,125 148,145 120,164 C92,145 74,125 66,102 C74,81 91,64 120,46 Z" fill="none" stroke="#1f0c24" stroke-width="3.4" stroke-linejoin="round" />
+
+  <!-- Calota curva de nuvens luminosas de Vênus na base -->
+  <g clip-path="url(#k21-venus-clip)">
+    <path d="M24,183 Q120,134 216,183 L216,224 L24,224 Z" fill="url(#k21-venus-rim)" />
+    <!-- Faixas atmosféricas onduladas -->
+    <path d="M24,191 Q76,162 124,174 T216,189 L216,224 L24,224 Z" fill="url(#k21-venus-band1)" stroke="#5c2124" stroke-width="2" />
+    <path d="M24,202 Q84,179 132,190 T216,200 L216,224 L24,224 Z" fill="url(#k21-venus-band2)" stroke="#471620" stroke-width="2" />
+    <!-- Espirais/brilhos de nuvens altas -->
+    <path d="M52,175 Q120,147 188,175" fill="none" stroke="#fffbe0" stroke-width="4.2" stroke-linecap="round" opacity="0.88" />
+    <path d="M74,181 Q116,168 158,179" fill="none" stroke="#ffe79e" stroke-width="2.2" stroke-linecap="round" opacity="0.72" />
+    <path d="M90,196 Q128,187 166,195" fill="none" stroke="#f5a66c" stroke-width="2" stroke-linecap="round" opacity="0.6" />
+  </g>
+  <!-- Contorno nítido e friso rose-gold da calota de Vênus -->
+  <path d="M27,183 Q120,136 213,183 Q175,216 120,218 Q65,216 27,183 Z" fill="none" stroke="#1f0c24" stroke-width="4.6" stroke-linejoin="round" />
+  <path d="M40,189 Q120,214 200,189" fill="none" stroke="#f2ba5c" stroke-width="2.2" stroke-linecap="round" opacity="0.7" />
+
+  <!-- Estrela da manhã de 8 pontas facetada (centrada em 120, 102) -->
+  <g transform="translate(120,102)" stroke="#1f0c24" stroke-linejoin="round">
+    <!-- Contorno escuro unificado das 8 pontas para destaque total em papel branco -->
+    <polygon points="0,-79 11,-17 42,-42 17,-11 76,0 17,11 42,42 11,17 0,68 -11,17 -42,42 -17,11 -76,0 -17,-11 -42,-42 -11,-17" fill="#1f0c24" stroke="#1f0c24" stroke-width="7.2" />
+
+    <!-- 4 pontas diagonais (facetas ouro-rosa e champanhe) -->
+    <g stroke-width="1.6">
+      <!-- Sup-esq -->
+      <polygon points="0,0 -42,-42 -8,-17" fill="#fff3b5" />
+      <polygon points="0,0 -42,-42 -17,-8" fill="#e69e3a" />
+      <!-- Sup-dir -->
+      <polygon points="0,0 42,-42 8,-17" fill="#ffe180" />
+      <polygon points="0,0 42,-42 17,-8" fill="#c9742a" />
+      <!-- Inf-dir -->
+      <polygon points="0,0 42,42 17,8" fill="#e09434" />
+      <polygon points="0,0 42,42 8,17" fill="#a85620" />
+      <!-- Inf-esq -->
+      <polygon points="0,0 -42,42 -17,8" fill="#f7c55c" />
+      <polygon points="0,0 -42,42 -8,17" fill="#bf6c26" />
+    </g>
+
+    <!-- 4 pontas cardeais principais (branco-pérola e ouro-pálido) -->
+    <g stroke-width="1.8">
+      <!-- Norte (rompe o topo do halo) -->
+      <polygon points="0,0 0,-79 -12,-14" fill="#ffffff" />
+      <polygon points="0,0 0,-79 12,-14" fill="#ffd966" />
+      <!-- Sul (desce até a borda de Vênus) -->
+      <polygon points="0,0 0,68 -12,14" fill="#fff5c4" />
+      <polygon points="0,0 0,68 12,14" fill="#e39c2b" />
+      <!-- Oeste -->
+      <polygon points="0,0 -76,0 -14,-12" fill="#ffffff" />
+      <polygon points="0,0 -76,0 -14,12" fill="#f5c249" />
+      <!-- Leste -->
+      <polygon points="0,0 76,0 14,-12" fill="#fff5c4" />
+      <polygon points="0,0 76,0 14,12" fill="#d98924" />
+    </g>
+
+    <!-- Núcleo octogonal radiante -->
+    <circle cx="0" cy="0" r="11.5" fill="#f5b942" stroke-width="2.4" />
+    <circle cx="0" cy="0" r="6.8" fill="#ffffff" stroke="none" />
+  </g>
+</svg>

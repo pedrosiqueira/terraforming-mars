@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <!-- Rocha carvão-prata da lua Phobos -->
+    <radialGradient id="k26-phobos" cx="0.35" cy="0.3" r="0.74">
+      <stop offset="0%" stop-color="#c2cdd9" />
+      <stop offset="42%" stop-color="#7c8899" />
+      <stop offset="78%" stop-color="#434d5c" />
+      <stop offset="100%" stop-color="#222636" />
+    </radialGradient>
+    <!-- Interior profundo da cratera Stickney -->
+    <radialGradient id="k26-stickney" cx="0.62" cy="0.6" r="0.65">
+      <stop offset="0%" stop-color="#5a6475" />
+      <stop offset="60%" stop-color="#282f3d" />
+      <stop offset="100%" stop-color="#141821" />
+    </radialGradient>
+    <!-- Titânio escovado do anel orbital -->
+    <linearGradient id="k26-ti-hi" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9cb0c4" />
+      <stop offset="28%" stop-color="#f2f7fc" />
+      <stop offset="58%" stop-color="#b8cadb" />
+      <stop offset="85%" stop-color="#e3eef7" />
+      <stop offset="100%" stop-color="#778a9e" />
+    </linearGradient>
+    <linearGradient id="k26-ti-lo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5a6c80" />
+      <stop offset="45%" stop-color="#c2d2e3" />
+      <stop offset="100%" stop-color="#475669" />
+    </linearGradient>
+    <!-- Asas-divisas prateadas -->
+    <linearGradient id="k26-wing-t" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f6fc" />
+      <stop offset="55%" stop-color="#b3c4d6" />
+      <stop offset="100%" stop-color="#73869c" />
+    </linearGradient>
+    <linearGradient id="k26-wing-b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7b8ea3" />
+      <stop offset="100%" stop-color="#3c4959" />
+    </linearGradient>
+
+    <!-- Anel orbital de doca seca (tripla faixa de titânio, horizontal antes da rotação) -->
+    <g id="k26-ring">
+      <!-- Contorno escuro unificado -->
+      <path fill-rule="evenodd" d="M20,100 A100,32 0 1,0 220,100 A100,32 0 1,0 20,100 Z M42,100 A78,20 0 1,1 198,100 A78,20 0 1,1 42,100 Z" fill="#0d1118" stroke="#0d1118" stroke-width="7.4" stroke-linejoin="round" />
+      <!-- Faixa externa de titânio claro -->
+      <path fill-rule="evenodd" d="M20,100 A100,32 0 1,0 220,100 A100,32 0 1,0 20,100 Z M29,100 A91,27.5 0 1,1 211,100 A91,27.5 0 1,1 29,100 Z" fill="url(#k26-ti-hi)" stroke="#0d1118" stroke-width="1.6" />
+      <!-- Faixa central escura índigo-aço (trilho das luzes-farol) -->
+      <path fill-rule="evenodd" d="M29,100 A91,27.5 0 1,0 211,100 A91,27.5 0 1,0 29,100 Z M36,100 A84,23.5 0 1,1 204,100 A84,23.5 0 1,1 36,100 Z" fill="#232a42" stroke="#0d1118" stroke-width="1.4" />
+      <!-- Faixa interna de titânio médio -->
+      <path fill-rule="evenodd" d="M36,100 A84,23.5 0 1,0 204,100 A84,23.5 0 1,0 36,100 Z M42,100 A78,20 0 1,1 198,100 A78,20 0 1,1 42,100 Z" fill="url(#k26-ti-lo)" stroke="#0d1118" stroke-width="1.6" />
+      <!-- Brilho especular na borda -->
+      <ellipse cx="120" cy="100" rx="95.5" ry="29.8" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0.65" />
+      <!-- Luzes-farol azul-ciano na metade frontal do trilho -->
+      <g fill="#3be8ff" stroke="#0b1f2e" stroke-width="1.2">
+        <ellipse cx="38" cy="112" rx="4.2" ry="2.2" />
+        <ellipse cx="62" cy="120" rx="4.8" ry="2.4" />
+        <ellipse cx="90" cy="124.5" rx="5.2" ry="2.4" />
+        <ellipse cx="120" cy="125.6" rx="5.6" ry="2.5" />
+        <ellipse cx="150" cy="124.5" rx="5.2" ry="2.4" />
+        <ellipse cx="178" cy="120" rx="4.8" ry="2.4" />
+        <ellipse cx="202" cy="112" rx="4.2" ry="2.2" />
+      </g>
+      <!-- Pórticos/grampos laterais de doca seca -->
+      <rect x="17" y="94" width="26" height="12" rx="2.5" fill="#d9e6f2" stroke="#0d1118" stroke-width="2.8" />
+      <rect x="24" y="97.5" width="12" height="5" rx="1" fill="#2edeff" stroke="none" />
+      <rect x="197" y="94" width="26" height="12" rx="2.5" fill="#b3c4d6" stroke="#0d1118" stroke-width="2.8" />
+      <rect x="204" y="97.5" width="12" height="5" rx="1" fill="#2edeff" stroke="none" />
+    </g>
+
+    <!-- Recortes para entrelaçamento perfeito (atrás e na frente de Phobos) -->
+    <clipPath id="k26-ring-back">
+      <rect x="0" y="0" width="240" height="101" />
+    </clipPath>
+    <clipPath id="k26-ring-front">
+      <rect x="0" y="99" width="240" height="141" />
+    </clipPath>
+    <!-- Recorte da silhueta de Phobos -->
+    <clipPath id="k26-phobos-clip">
+      <path d="M62,92 C60,67 84,48 117,46 C148,44 176,58 181,82 C186,105 173,131 146,143 C118,154 83,150 69,130 C61,119 63,106 62,92 Z" />
+    </clipPath>
+    <!-- Metade esquerda das divisas-asa inferiores -->
+    <g id="k26-wing-l" stroke="#0d1118" stroke-linejoin="round">
+      <!-- Asa superior -->
+      <polygon points="34,148 120,183 120,198 46,168" fill="url(#k26-wing-t)" stroke-width="3.6" />
+      <polygon points="41,158 120,190 120,198 46,168" fill="url(#k26-wing-b)" stroke="none" />
+      <polygon points="34,148 120,183 120,198 46,168" fill="none" stroke-width="3.6" />
+      <line x1="42" y1="154" x2="115" y2="184" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.8" />
+      <!-- Asa inferior -->
+      <polygon points="56,178 120,204 120,218 68,196" fill="url(#k26-wing-t)" stroke-width="3.4" />
+      <polygon points="62,187 120,211 120,218 68,196" fill="url(#k26-wing-b)" stroke="none" />
+      <polygon points="56,178 120,204 120,218 68,196" fill="none" stroke-width="3.4" />
+    </g>
+  </defs>
+
+  <!-- Divisas-asa prateadas simétricas na base -->
+  <use href="#k26-wing-l" />
+  <use href="#k26-wing-l" transform="translate(240,0) scale(-1,1)" />
+  <!-- Losango central azul-gelo unindo as divisas -->
+  <polygon points="120,179 131,191 120,203 109,191" fill="#32dcff" stroke="#0d1118" stroke-width="2.8" stroke-linejoin="round" />
+  <polygon points="120,183 125,191 120,196 115,191" fill="#d9ffff" stroke="none" />
+
+  <!-- Metade traseira do anel orbital de titânio (inclinado -24°) -->
+  <g transform="rotate(-24 120 100)" clip-path="url(#k26-ring-back)">
+    <use href="#k26-ring" />
+  </g>
+
+  <!-- Lua Phobos (silhueta irregular "batata" com cratera Stickney) -->
+  <g>
+    <path d="M62,92 C60,67 84,48 117,46 C148,44 176,58 181,82 C186,105 173,131 146,143 C118,154 83,150 69,130 C61,119 63,106 62,92 Z" fill="url(#k26-phobos)" />
+    <g clip-path="url(#k26-phobos-clip)">
+      <!-- Sombreamento frio violeta-índigo na borda inferior direita -->
+      <path d="M74,142 C116,144 158,125 176,82 L192,158 L64,158 Z" fill="#1e2038" opacity="0.58" />
+      <!-- Sulcos/estrias características irradiando de Stickney -->
+      <g fill="none" stroke="#2c3442" stroke-width="2" stroke-linecap="round" opacity="0.65">
+        <path d="M114,76 Q142,68 172,72" />
+        <path d="M118,88 Q148,84 178,94" />
+        <path d="M112,102 Q138,108 166,126" />
+        <path d="M98,108 Q112,126 128,146" />
+      </g>
+      <!-- Reflexo iluminado na borda superior esquerda -->
+      <path d="M69,86 C71,66 93,53 126,51" fill="none" stroke="#e6eef7" stroke-width="4" stroke-linecap="round" opacity="0.7" />
+      <!-- Cratera Stickney proeminente -->
+      <g transform="rotate(-14 96 86)">
+        <ellipse cx="96" cy="86" rx="22" ry="17" fill="#a8b5c4" stroke="#181d26" stroke-width="2.4" />
+        <ellipse cx="94" cy="87" rx="18" ry="13.5" fill="url(#k26-stickney)" stroke="#0d1118" stroke-width="2.6" />
+        <!-- Subcratera interna -->
+        <ellipse cx="89" cy="90" rx="6.5" ry="4.8" fill="#131720" opacity="0.75" />
+        <path d="M84,76 A16,11 0 0,1 108,80" fill="none" stroke="#dce6f0" stroke-width="2" stroke-linecap="round" opacity="0.72" />
+      </g>
+      <!-- Crateras secundárias -->
+      <ellipse cx="144" cy="70" rx="10" ry="7.5" fill="#465061" stroke="#181d26" stroke-width="2.2" transform="rotate(15 144 70)" />
+      <path d="M137,67 A8,5 0 0,1 151,70" fill="none" stroke="#bcc8d6" stroke-width="1.5" opacity="0.7" />
+      <circle cx="158" cy="96" r="8" fill="#2e3545" stroke="#141821" stroke-width="2.1" />
+      <circle cx="128" cy="128" r="9.5" fill="#292f3d" stroke="#141821" stroke-width="2.2" />
+      <circle cx="88" cy="126" r="6.2" fill="#3a4252" stroke="#141821" stroke-width="1.9" />
+      <circle cx="124" cy="61" r="4.8" fill="#596475" stroke="#1c222e" stroke-width="1.7" />
+    </g>
+    <!-- Contorno externo nítido de Phobos -->
+    <path d="M62,92 C60,67 84,48 117,46 C148,44 176,58 181,82 C186,105 173,131 146,143 C118,154 83,150 69,130 C61,119 63,106 62,92 Z" fill="none" stroke="#0d1118" stroke-width="4.8" stroke-linejoin="round" />
+  </g>
+
+  <!-- Metade frontal do anel orbital de titânio (cruza na frente de Phobos) -->
+  <g transform="rotate(-24 120 100)" clip-path="url(#k26-ring-front)">
+    <use href="#k26-ring" />
+  </g>
+</svg>

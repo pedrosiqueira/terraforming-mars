@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <!-- Campo interno obsidiana-esmeralda com leve nuance ameixa -->
+    <radialGradient id="k35-bg" cx="0.5" cy="0.45" r="0.68">
+      <stop offset="0%" stop-color="#1e4f3e" />
+      <stop offset="52%" stop-color="#0f2922" />
+      <stop offset="100%" stop-color="#1c0f24" />
+    </radialGradient>
+    <!-- Ouro antigo austero -->
+    <linearGradient id="k35-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff4c4" />
+      <stop offset="48%" stop-color="#deb045" />
+      <stop offset="100%" stop-color="#8f5f12" />
+    </linearGradient>
+    <!-- Esmeralda sombria das divisas internas -->
+    <linearGradient id="k35-emerald" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#297a5c" />
+      <stop offset="100%" stop-color="#0b2b20" />
+    </linearGradient>
+    <!-- Pilar-divisa (chevron) apontando para o centro (repetido 7x em 51.4286° ao redor de 120,124.5) -->
+    <g id="k35-spoke" stroke="#0c1210" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Ponta externa em estrela no vértice do heptágono -->
+      <polygon points="120,23.5 129,37.5 120,46.5 111,37.5" fill="url(#k35-gold)" stroke-width="3.2" />
+      <polygon points="120,23.5 111,37.5 120,39.5" fill="#fff8d6" stroke-width="1.3" />
+      <!-- Braço-pilar esmeralda escuro entrelaçado -->
+      <polygon points="120,51 135,66 130,85 120,97 110,85 105,66" fill="url(#k35-emerald)" stroke-width="2.6" />
+      <!-- Divisa dourada chanfrada apontando para o núcleo prismático -->
+      <polygon points="120,56 130.5,67 120,95.5 109.5,67" fill="url(#k35-gold)" stroke-width="2.2" />
+      <polygon points="120,56 109.5,67 120,95.5" fill="#fff0b8" stroke-width="1.4" />
+      <polygon points="120,56 130.5,67 120,95.5" fill="#b88322" stroke-width="1.4" />
+      <!-- Filete marfim-champanhe de luz -->
+      <line x1="120" y1="60" x2="120" y2="90" stroke="#fffceb" stroke-width="1.4" opacity="0.82" />
+    </g>
+    <!-- Barra lateral de travamento entre pilares (desenhada antes dos pilares para simetria perfeita) -->
+    <polygon id="k35-bar" points="128,70 158,81 153,90 125,80" fill="#c7952e" stroke="#0c1210" stroke-width="2.2" stroke-linejoin="round" />
+    <!-- Joia discreta centrada no meio de cada lado da moldura -->
+    <polygon id="k35-pip" points="120,45.8 123.8,49.7 120,53.6 116.2,49.7" fill="#faf2d4" stroke="#0c1210" stroke-width="1.6" stroke-linejoin="round" />
+  </defs>
+
+  <!-- Campo interno escuro do selo heptagonal -->
+  <polygon points="120.0,33.5 191.1,67.8 208.7,144.7 159.5,206.5 80.5,206.5 31.3,144.7 48.9,67.8" fill="url(#k35-bg)" stroke="#0c1210" stroke-width="5" stroke-linejoin="round" />
+
+  <!-- Moldura heptagonal dourada chanfrada em 7 facetas (iluminação superior esquerda) -->
+  <g stroke="#0c1210" stroke-width="2.2" stroke-linejoin="round">
+    <polygon points="120.0,33.5 191.1,67.8 178.6,77.7 120.0,49.5" fill="#f0c860" />
+    <polygon points="191.1,67.8 208.7,144.7 193.1,141.2 178.6,77.7" fill="#d19d34" />
+    <polygon points="208.7,144.7 159.5,206.5 152.5,192.1 193.1,141.2" fill="#a6731a" />
+    <polygon points="159.5,206.5 80.5,206.5 87.5,192.1 152.5,192.1" fill="#82540e" />
+    <polygon points="80.5,206.5 31.3,144.7 46.9,141.2 87.5,192.1" fill="#b88422" />
+    <polygon points="31.3,144.7 48.9,67.8 61.4,77.7 46.9,141.2" fill="#e8bf54" />
+    <polygon points="48.9,67.8 120.0,33.5 120.0,49.5 61.4,77.7" fill="#fff2b8" />
+  </g>
+  <!-- Contornos externo e interno do heptágono -->
+  <polygon points="120.0,33.5 191.1,67.8 208.7,144.7 159.5,206.5 80.5,206.5 31.3,144.7 48.9,67.8" fill="none" stroke="#0c1210" stroke-width="4.6" stroke-linejoin="round" />
+  <polygon points="120.0,49.5 178.6,77.7 193.1,141.2 152.5,192.1 87.5,192.1 46.9,141.2 61.4,77.7" fill="none" stroke="#0c1210" stroke-width="3.2" stroke-linejoin="round" />
+
+  <!-- Sete pinos marfim-champanhe centrados nos lados da moldura -->
+  <use href="#k35-pip" transform="rotate(25.7143 120 124.5)" />
+  <use href="#k35-pip" transform="rotate(77.1429 120 124.5)" />
+  <use href="#k35-pip" transform="rotate(128.5714 120 124.5)" />
+  <use href="#k35-pip" transform="rotate(180 120 124.5)" />
+  <use href="#k35-pip" transform="rotate(231.4286 120 124.5)" />
+  <use href="#k35-pip" transform="rotate(282.8571 120 124.5)" />
+  <use href="#k35-pip" transform="rotate(334.2857 120 124.5)" />
+
+  <!-- Malha heptagonal dourada de travamento (sob os 7 pilares, sem emendas) -->
+  <circle cx="120" cy="124.5" r="46" fill="none" stroke="#1e5c45" stroke-width="3" opacity="0.55" />
+  <use href="#k35-bar" />
+  <use href="#k35-bar" transform="rotate(51.4286 120 124.5)" />
+  <use href="#k35-bar" transform="rotate(102.8571 120 124.5)" />
+  <use href="#k35-bar" transform="rotate(154.2857 120 124.5)" />
+  <use href="#k35-bar" transform="rotate(205.7143 120 124.5)" />
+  <use href="#k35-bar" transform="rotate(257.1429 120 124.5)" />
+  <use href="#k35-bar" transform="rotate(308.5714 120 124.5)" />
+
+  <!-- Sete pilares-divisas entrelaçados (simetria rotacional exata de 360/7°) -->
+  <use href="#k35-spoke" />
+  <use href="#k35-spoke" transform="rotate(51.4286 120 124.5)" />
+  <use href="#k35-spoke" transform="rotate(102.8571 120 124.5)" />
+  <use href="#k35-spoke" transform="rotate(154.2857 120 124.5)" />
+  <use href="#k35-spoke" transform="rotate(205.7143 120 124.5)" />
+  <use href="#k35-spoke" transform="rotate(257.1429 120 124.5)" />
+  <use href="#k35-spoke" transform="rotate(308.5714 120 124.5)" />
+
+  <!-- Núcleo central: prisma-diamante geométrico estritamente abstrato (7 facetas angulares) -->
+  <g stroke="#0c1210" stroke-linejoin="round">
+    <!-- Base heptagonal escura de alto contraste -->
+    <polygon points="120.0,93.5 144.2,105.1 150.2,131.4 133.5,152.4 106.5,152.4 89.8,131.4 95.8,105.1" fill="#0c1210" stroke-width="5.6" />
+    <!-- Coroa externa facetada em ouro-champanhe pálido -->
+    <polygon points="120.0,93.5 144.2,105.1 133.0,114.2 120.0,108.0" fill="#f7e2a0" stroke-width="1.5" />
+    <polygon points="144.2,105.1 150.2,131.4 136.2,128.2 133.0,114.2" fill="#e0b550" stroke-width="1.5" />
+    <polygon points="150.2,131.4 133.5,152.4 127.2,139.5 136.2,128.2" fill="#b88121" stroke-width="1.5" />
+    <polygon points="133.5,152.4 106.5,152.4 112.8,139.5 127.2,139.5" fill="#8f5d10" stroke-width="1.5" />
+    <polygon points="106.5,152.4 89.8,131.4 103.8,128.2 112.8,139.5" fill="#c99530" stroke-width="1.5" />
+    <polygon points="89.8,131.4 95.8,105.1 107.0,114.2 103.8,128.2" fill="#f2d685" stroke-width="1.5" />
+    <polygon points="95.8,105.1 120.0,93.5 120.0,108.0 107.0,114.2" fill="#fff9db" stroke-width="1.5" />
+
+    <!-- Pirâmide interna de cristal carmesim-âmbar geométrico (arestas retas ao ápice 120,124.5) -->
+    <polygon points="120.0,108.0 133.0,114.2 120.0,124.5" fill="#ffbe55" stroke-width="1.4" />
+    <polygon points="133.0,114.2 136.2,128.2 120.0,124.5" fill="#e85b28" stroke-width="1.4" />
+    <polygon points="136.2,128.2 127.2,139.5 120.0,124.5" fill="#b31d2c" stroke-width="1.4" />
+    <polygon points="127.2,139.5 112.8,139.5 120.0,124.5" fill="#851120" stroke-width="1.4" />
+    <polygon points="112.8,139.5 103.8,128.2 120.0,124.5" fill="#cf2d35" stroke-width="1.4" />
+    <polygon points="103.8,128.2 107.0,114.2 120.0,124.5" fill="#ff8438" stroke-width="1.4" />
+    <polygon points="107.0,114.2 120.0,108.0 120.0,124.5" fill="#fff0ad" stroke-width="1.4" />
+
+    <!-- Reflexos vetoriais nítidos nas arestas do prisma -->
+    <line x1="120.0" y1="95.5" x2="120.0" y2="123.5" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" opacity="0.88" />
+    <line x1="97.5" y1="106.5" x2="119.0" y2="124.0" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" opacity="0.72" />
+  </g>
+</svg>

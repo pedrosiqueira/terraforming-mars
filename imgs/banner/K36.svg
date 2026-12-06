@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <!-- Vidro espelhado azul-celeste da torre -->
+    <linearGradient id="k36-glass-l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d4f4ff" />
+      <stop offset="48%" stop-color="#56b8f2" />
+      <stop offset="100%" stop-color="#1e6ab0" />
+    </linearGradient>
+    <linearGradient id="k36-glass-r" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#69c2f5" />
+      <stop offset="55%" stop-color="#216bb0" />
+      <stop offset="100%" stop-color="#113869" />
+    </linearGradient>
+    <!-- Titânio prata-branco -->
+    <linearGradient id="k36-titan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="48%" stop-color="#d2e0ed" />
+      <stop offset="100%" stop-color="#7c93ad" />
+    </linearGradient>
+    <!-- Ouro champanhe das nervuras estruturais e farol -->
+    <linearGradient id="k36-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff8cc" />
+      <stop offset="48%" stop-color="#edc04c" />
+      <stop offset="100%" stop-color="#9e6d14" />
+    </linearGradient>
+    <!-- Nuvens creme iluminadas pelo sol (com base fria para contraste no papel branco) -->
+    <linearGradient id="k36-cloud" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffef5" />
+      <stop offset="62%" stop-color="#e3eef7" />
+      <stop offset="100%" stop-color="#b0c7de" />
+    </linearGradient>
+    <!-- Lado esquerdo da rede orbital hexagonal (espelhado à direita) -->
+    <g id="k36-net-l" stroke="#101829" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Arco orbital fino e ligações metálicas -->
+      <path d="M120,66 C88,68 62,84 44,112" fill="none" stroke="#101829" stroke-width="5.2" />
+      <path d="M120,66 C88,68 62,84 44,112" fill="none" stroke="#f0c85a" stroke-width="2.2" />
+      <line x1="74" y1="77" x2="108" y2="96" stroke="#101829" stroke-width="4.4" />
+      <line x1="74" y1="77" x2="108" y2="96" stroke="#c7dcf0" stroke-width="1.8" />
+      <line x1="46" y1="112" x2="88" y2="128" stroke="#101829" stroke-width="4.4" />
+      <line x1="46" y1="112" x2="88" y2="128" stroke="#5dbaf0" stroke-width="1.8" />
+      <line x1="74" y1="77" x2="46" y2="112" stroke="#101829" stroke-width="4.2" />
+      <line x1="74" y1="77" x2="46" y2="112" stroke="#f0c85a" stroke-width="1.6" />
+      <!-- Nó orbital hexagonal superior -->
+      <polygon points="74,66 83.5,71.5 83.5,82.5 74,88 64.5,82.5 64.5,71.5" fill="url(#k36-gold)" stroke-width="2.8" />
+      <polygon points="74,71 79.2,74 79.2,80 74,83 68.8,80 68.8,74" fill="#5ec4f7" stroke-width="1.6" />
+      <!-- Nó orbital hexagonal médio externo -->
+      <polygon points="44,100 54.5,106 54.5,118 44,124 33.5,118 33.5,106" fill="url(#k36-titan)" stroke-width="3" />
+      <polygon points="44,106 49.2,109 49.2,115 44,118 38.8,115 38.8,109" fill="#f2c44d" stroke-width="1.6" />
+      <!-- Nó orbital pequeno de ligação -->
+      <polygon points="90,54 96.5,57.8 96.5,65.2 90,69 83.5,65.2 83.5,57.8" fill="url(#k36-titan)" stroke-width="2.4" />
+      <circle cx="90" cy="61.5" r="2.2" fill="#ffe98a" stroke="none" />
+    </g>
+    <!-- Nuvens estilizadas de altitude à esquerda (espelhadas à direita) -->
+    <g id="k36-cloud-back-l" stroke="#1b2c47" stroke-width="2.8" stroke-linejoin="round">
+      <path d="M40,152 C32,152 28,144 35,139 C36,130 47,127 54,132 C61,123 76,125 81,134 C89,134 96,141 96,152 Z" fill="url(#k36-cloud)" />
+      <path d="M40,141 C45,134 55,133 61,135" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" opacity="0.85" />
+    </g>
+    <g id="k36-cloud-front-l" stroke="#1b2c47" stroke-width="2.6" stroke-linejoin="round">
+      <path d="M68,125 C61,125 58,119 64,115 C66,108 75,106 81,110 C87,104 98,107 101,114 C107,115 110,120 107,125 Z" fill="url(#k36-cloud)" />
+      <path d="M68,116 C72,111 79,110 84,112" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" opacity="0.85" />
+    </g>
+  </defs>
+
+  <!-- Rede orbital hexagonal simétrica (atrás da agulha e nuvens) -->
+  <use href="#k36-net-l" />
+  <use href="#k36-net-l" transform="translate(240,0) scale(-1,1)" />
+
+  <!-- Nuvens de altitude traseiras -->
+  <use href="#k36-cloud-back-l" />
+  <use href="#k36-cloud-back-l" transform="translate(240,0) scale(-1,1)" />
+
+  <!-- Base/fundação hexagonal monumental em ouro e titânio -->
+  <g stroke="#101829" stroke-linejoin="round">
+    <!-- Plataforma hexagonal inferior (sólida e chanfrada) -->
+    <polygon points="40,192 78,172 162,172 200,192 166,216 74,216" fill="url(#k36-titan)" stroke-width="4.4" />
+    <!-- Facetas chanfradas da base -->
+    <polygon points="40,192 74,216 84,202 58,188" fill="#8ea4bd" stroke-width="2.2" />
+    <polygon points="200,192 166,216 156,202 182,188" fill="#546982" stroke-width="2.2" />
+    <polygon points="74,216 166,216 156,202 84,202" fill="#3a4e66" stroke-width="2.2" />
+    <!-- Cinturão dourado hexagonal superior -->
+    <polygon points="56,184 86,166 154,166 184,184 156,200 84,200" fill="url(#k36-gold)" stroke-width="3.6" />
+    <polygon points="56,184 86,166 120,166 120,178 74,186" fill="#fff5be" stroke-width="1.6" />
+    <polygon points="184,184 154,166 120,166 120,178 166,186" fill="#c99326" stroke-width="1.6" />
+    <!-- Contrafortes diagonais laterais -->
+    <polygon points="64,179 98,144 105,154 80,185" fill="url(#k36-titan)" stroke-width="3" />
+    <polygon points="176,179 142,144 135,154 160,185" fill="#7c93ad" stroke-width="3" />
+    <!-- Átrio de vidro azul na fundação -->
+    <polygon points="94,186 146,186 140,202 100,202" fill="#18548f" stroke-width="2.4" />
+    <polygon points="103,188 120,188 120,200 106,200" fill="#63c7fa" stroke-width="1.2" />
+    <polygon points="120,188 137,188 134,200 120,200" fill="#2c84cc" stroke-width="1.2" />
+    <!-- Friso de luz na aresta frontal -->
+    <line x1="86" y1="201" x2="154" y2="201" stroke="#fff3b3" stroke-width="2" opacity="0.72" />
+  </g>
+
+  <!-- Arranha-céu agulha supertall (2 km) com recuos arquitetônicos -->
+  <g stroke="#101829" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Corpo principal da torre (silhueta unificada com contorno grosso) -->
+    <path d="M84,184 L94,142 L99,138 L104,104 L108,100 L113,60 L117,34 L123,34 L127,60 L132,100 L136,104 L141,138 L146,142 L156,184 Z" fill="url(#k36-glass-l)" stroke-width="4.4" />
+    <!-- Metade direita sombreada em vidro azul profundo -->
+    <polygon points="120,34 123,34 127,60 132,100 136,104 141,138 146,142 156,184 120,184" fill="url(#k36-glass-r)" stroke-width="1.8" />
+
+    <!-- Reflexos diagonais de vidro espelhado -->
+    <polygon points="101,136 120,122 120,132 99,146" fill="#ffffff" stroke="none" opacity="0.58" />
+    <polygon points="94,162 120,144 120,152 92,170" fill="#d9f6ff" stroke="none" opacity="0.48" />
+    <polygon points="109,98 120,89 120,96 108,105" fill="#ffffff" stroke="none" opacity="0.62" />
+    <polygon points="120,122 138,136 139,143 120,130" fill="#8ad8ff" stroke="none" opacity="0.28" />
+
+    <!-- Aletas laterais de titânio prata-branco -->
+    <polygon points="84,184 94,142 103,142 97,184" fill="#ffffff" stroke-width="2.2" />
+    <polygon points="156,184 146,142 137,142 143,184" fill="#9fb4cc" stroke-width="2.2" />
+    <polygon points="99,138 104,104 111,104 107,138" fill="#edf4fa" stroke-width="2" />
+    <polygon points="141,138 136,104 129,104 133,138" fill="#859bb5" stroke-width="2" />
+
+    <!-- Anéis/nervuras estruturais horizontais em ouro champanhe -->
+    <polygon points="93,140 147,140 145,146 95,146" fill="url(#k36-gold)" stroke-width="2.2" />
+    <polygon points="102,101 138,101 136,107 104,107" fill="url(#k36-gold)" stroke-width="2.2" />
+    <polygon points="110,61 130,61 129,66 111,66" fill="url(#k36-gold)" stroke-width="2" />
+
+    <!-- Espinha central dourada chanfrada que sobe até a antena -->
+    <polygon points="120,30 124,62 125.5,184 114.5,184 116,62" fill="url(#k36-gold)" stroke-width="2.4" />
+    <line x1="118.4" y1="40" x2="118.4" y2="181" stroke="#fffce0" stroke-width="2" opacity="0.88" />
+    <!-- Abertura vertical luminosa no núcleo inferior -->
+    <polygon points="120,152 123,157 123,182 117,182 117,157" fill="#c9f4ff" stroke-width="1.6" />
+  </g>
+
+  <!-- Nuvens frontais cruzando suavemente os flancos médios da agulha -->
+  <use href="#k36-cloud-front-l" />
+  <use href="#k36-cloud-front-l" transform="translate(240,0) scale(-1,1)" />
+
+  <!-- Farol/antena dourada radiante no ápice da torre -->
+  <g stroke="#101829" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Raios diagonais menores -->
+    <polygon points="120,34 133,22 125,34 133,46 120,34 107,46 115,34 107,22" fill="#f5c445" stroke-width="2.2" />
+    <!-- Estrela principal de 4 pontas -->
+    <polygon points="120,18 126,29 138,34 126,39 120,50 114,39 102,34 114,29" fill="url(#k36-gold)" stroke-width="3" />
+    <!-- Núcleo branco-dourado incandescente -->
+    <polygon points="120,25 124,32 129,34 124,36 120,43 116,36 111,34 116,32" fill="#ffffff" stroke="none" />
+  </g>
+</svg>

@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <radialGradient id="k44-earth" cx="0.3" cy="0.28" r="0.78">
+      <stop offset="0%" stop-color="#69cfff" />
+      <stop offset="46%" stop-color="#1e80d6" />
+      <stop offset="86%" stop-color="#0d4b94" />
+      <stop offset="100%" stop-color="#082e61" />
+    </radialGradient>
+    <radialGradient id="k44-mars" cx="0.38" cy="0.28" r="0.78">
+      <stop offset="0%" stop-color="#ffaa73" />
+      <stop offset="46%" stop-color="#e35c29" />
+      <stop offset="84%" stop-color="#ab3415" />
+      <stop offset="100%" stop-color="#731d08" />
+    </radialGradient>
+    <linearGradient id="k44-leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="52%" stop-color="#e1eef7" />
+      <stop offset="100%" stop-color="#a9c5db" />
+    </linearGradient>
+    <linearGradient id="k44-leaf-warm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffef7" />
+      <stop offset="56%" stop-color="#e8ecf2" />
+      <stop offset="100%" stop-color="#b3c7d9" />
+    </linearGradient>
+    <linearGradient id="k44-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff4b8" />
+      <stop offset="48%" stop-color="#ebb438" />
+      <stop offset="100%" stop-color="#a6690e" />
+    </linearGradient>
+    <clipPath id="k44-globe-clip">
+      <circle cx="120" cy="106" r="56.5" />
+    </clipPath>
+    <clipPath id="k44-mars-half">
+      <path d="M133,44 C112,80 112,132 103,170 H188 V44 Z" />
+    </clipPath>
+  </defs>
+
+  <!-- Coroas de louros de oliveira simétricas (tom marfim/azul-gelo + contorno azul-marinho escuro) -->
+  <g id="k44-laurel-l" stroke="#0c1d38" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Caule curvo principal (prolongado até o cruzamento central) -->
+    <path d="M132,193 C84,200 39,165 37,111 C36,78 52,49 77,33" fill="none" stroke="#0c1d38" stroke-width="8.2" />
+    <path d="M132,193 C84,200 39,165 37,111 C36,78 52,49 77,33" fill="none" stroke="#d9e8f5" stroke-width="3.2" />
+
+    <!-- Folha da ponta superior -->
+    <path d="M76,34 C81,22 93,19 98,24 C95,33 85,37 76,34 Z" fill="url(#k44-leaf)" stroke-width="2.6" />
+
+    <!-- Pares de folhas descendo do topo até a base (externa e interna) -->
+    <!-- Par 1 (topo) -->
+    <path d="M63,45 C52,36 53,23 61,20 C68,26 68,38 63,45 Z" fill="url(#k44-leaf)" stroke-width="2.6" />
+    <path d="M64,46 C73,37 86,39 90,46 C82,53 71,52 64,46 Z" fill="url(#k44-leaf-warm)" stroke-width="2.6" />
+    <!-- Par 2 -->
+    <path d="M49,64 C35,58 32,44 39,38 C49,43 52,55 49,64 Z" fill="url(#k44-leaf)" stroke-width="2.7" />
+    <path d="M51,65 C60,55 73,56 77,63 C70,71 58,71 51,65 Z" fill="url(#k44-leaf-warm)" stroke-width="2.7" />
+    <!-- Par 3 -->
+    <path d="M40,88 C24,84 20,70 26,62 C37,65 42,78 40,88 Z" fill="url(#k44-leaf)" stroke-width="2.7" />
+    <path d="M42,89 C50,77 63,76 68,84 C61,93 50,95 42,89 Z" fill="url(#k44-leaf-warm)" stroke-width="2.7" />
+    <!-- Par 4 (meio) -->
+    <path d="M37,114 C21,113 16,99 21,91 C32,92 38,104 37,114 Z" fill="url(#k44-leaf)" stroke-width="2.8" />
+    <path d="M39,114 C46,102 59,100 65,107 C59,117 48,119 39,114 Z" fill="url(#k44-leaf-warm)" stroke-width="2.8" />
+    <!-- Par 5 -->
+    <path d="M42,140 C26,143 19,130 23,121 C34,121 42,130 42,140 Z" fill="url(#k44-leaf)" stroke-width="2.8" />
+    <path d="M44,139 C49,126 62,123 68,129 C64,139 53,143 44,139 Z" fill="url(#k44-leaf-warm)" stroke-width="2.8" />
+    <!-- Par 6 -->
+    <path d="M55,164 C39,170 30,160 33,150 C44,148 53,155 55,164 Z" fill="url(#k44-leaf)" stroke-width="2.8" />
+    <path d="M57,162 C60,149 71,144 78,149 C76,160 66,165 57,162 Z" fill="url(#k44-leaf-warm)" stroke-width="2.8" />
+    <!-- Par 7 -->
+    <path d="M75,182 C62,193 50,187 51,176 C61,171 72,175 75,182 Z" fill="url(#k44-leaf)" stroke-width="2.8" />
+    <path d="M77,181 C78,167 88,161 95,165 C95,176 86,182 77,181 Z" fill="url(#k44-leaf-warm)" stroke-width="2.8" />
+    <!-- Par 8 (base) -->
+    <path d="M99,192 C89,205 76,204 74,194 C83,186 94,187 99,192 Z" fill="url(#k44-leaf)" stroke-width="2.7" />
+    <path d="M101,190 C100,178 107,171 114,174 C115,184 109,190 101,190 Z" fill="url(#k44-leaf-warm)" stroke-width="2.7" />
+
+    <!-- Nervuras sutis azul-aço nas folhas principais -->
+    <g fill="none" stroke="#6285a8" stroke-width="1.2" opacity="0.72">
+      <path d="M38,85 L27,67 M35,110 L23,96 M40,136 L26,126 M52,160 L37,154 M72,179 L56,179" />
+      <path d="M44,87 L62,84 M42,112 L60,108 M47,137 L63,131 M60,160 L74,152" />
+    </g>
+    <!-- Pequenas azeitonas/bagas douradas diplomáticas -->
+    <circle cx="57" cy="54" r="3.4" fill="url(#k44-gold)" stroke-width="1.7" />
+    <circle cx="38" cy="101" r="3.6" fill="url(#k44-gold)" stroke-width="1.7" />
+    <circle cx="48" cy="151" r="3.6" fill="url(#k44-gold)" stroke-width="1.7" />
+    <circle cx="87" cy="187" r="3.5" fill="url(#k44-gold)" stroke-width="1.7" />
+  </g>
+  <use href="#k44-laurel-l" transform="translate(240,0) scale(-1,1)" />
+
+  <!-- Broche / laço dourado no cruzamento dos ramos -->
+  <g stroke="#0c1d38" stroke-linejoin="round">
+    <path d="M106,193 L98,212 L112,207 L119,215 L120,200 Z" fill="#c78518" stroke-width="2.8" />
+    <path d="M134,193 L142,212 L128,207 L121,215 L120,200 Z" fill="#a86c0e" stroke-width="2.8" />
+    <rect x="109" y="185" width="22" height="16" rx="5" fill="url(#k44-gold)" stroke-width="3.2" />
+    <polygon points="120,188.5 124.5,193 120,197.5 115.5,193" fill="#fff8d6" stroke-width="1.4" />
+  </g>
+
+  <!-- Anel dourado fino ao redor do globo -->
+  <circle cx="120" cy="106" r="61.5" fill="url(#k44-gold)" stroke="#0c1d38" stroke-width="4.4" />
+  <path d="M72,72 A58,58 0 0,1 160,64" fill="none" stroke="#fffbe0" stroke-width="2.2" stroke-linecap="round" opacity="0.82" />
+
+  <!-- Globo bipartido: Terra (esquerda) e Marte (direita) -->
+  <circle cx="120" cy="106" r="56.5" fill="url(#k44-earth)" />
+  <g clip-path="url(#k44-globe-clip)">
+    <!-- Continentes estilizados da Terra (metade esquerda) -->
+    <g fill="#26b872" stroke="#0a4f36" stroke-width="1.6" stroke-linejoin="round">
+      <path d="M68,75 L84,67 L99,73 L103,85 L92,94 L83,91 L76,99 L66,92 Z" />
+      <path d="M84,104 L98,107 L105,120 L97,139 L87,145 L80,130 L78,114 Z" />
+      <path d="M104,60 L118,58 L120,69 L109,72 Z" />
+    </g>
+    <!-- Brilho esmeralda suave nos continentes -->
+    <path d="M72,76 L85,70 L95,75" fill="none" stroke="#8ff5b8" stroke-width="2" stroke-linecap="round" opacity="0.65" />
+    <path d="M86,108 L96,111 L100,121" fill="none" stroke="#8ff5b8" stroke-width="1.8" stroke-linecap="round" opacity="0.6" />
+
+    <!-- Metade direita: Marte terracota-laranja -->
+    <g clip-path="url(#k44-mars-half)">
+      <circle cx="120" cy="106" r="56.5" fill="url(#k44-mars)" />
+      <!-- Crateras e planaltos marcianos sutis -->
+      <ellipse cx="148" cy="84" rx="11" ry="8" transform="rotate(-18 148 84)" fill="#a83315" stroke="#6b1d09" stroke-width="1.6" />
+      <path d="M140,88 A10,7 0 0,0 156,82" fill="none" stroke="#ffbd8c" stroke-width="1.6" stroke-linecap="round" opacity="0.65" />
+      <ellipse cx="155" cy="126" rx="9" ry="6.5" transform="rotate(20 155 126)" fill="#8f2910" stroke="#5c1707" stroke-width="1.5" />
+      <ellipse cx="131" cy="138" rx="6.5" ry="5" fill="#9c2e12" stroke="#631907" stroke-width="1.4" />
+      <circle cx="136" cy="104" r="4.4" fill="#b33918" opacity="0.72" />
+    </g>
+
+    <!-- Calota polar norte sutil unindo os dois mundos -->
+    <path d="M97,50 H143 L136,58 L124,56 L114,59 L103,56 Z" fill="#f5fbff" opacity="0.88" />
+
+    <!-- Grade diplomática de paralelos e meridianos (sem letras) -->
+    <g fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.5">
+      <line x1="62" y1="106" x2="178" y2="106" />
+      <path d="M68,82 Q120,92 172,82" />
+      <path d="M68,130 Q120,120 172,130" />
+      <path d="M100,50 C78,84 78,128 100,162" />
+      <path d="M140,50 C162,84 162,128 140,162" />
+    </g>
+
+    <!-- Meridiano curvo luminoso de transição Terra / Marte -->
+    <path d="M133,44 C112,80 112,132 103,170" fill="none" stroke="#0c1d38" stroke-width="6.4" />
+    <path d="M133,44 C112,80 112,132 103,170" fill="none" stroke="#ffe98a" stroke-width="3.2" />
+    <path d="M133,44 C112,80 112,132 103,170" fill="none" stroke="#ffffff" stroke-width="1.3" opacity="0.9" />
+
+    <!-- Sombra suave de esfera e reflexo especular -->
+    <path d="M164,62 A56,56 0 0,1 74,150 A68,66 0 0,0 164,62 Z" fill="#071226" opacity="0.22" />
+    <path d="M74,94 A48,48 0 0,1 104,61" fill="none" stroke="#ffffff" stroke-width="4.4" stroke-linecap="round" opacity="0.6" />
+  </g>
+  <circle cx="120" cy="106" r="56.5" fill="none" stroke="#0c1d38" stroke-width="3.6" />
+
+  <!-- Pequena estrela-guia dourada de 4 pontas no topo -->
+  <polygon points="120,18 123.5,27.5 133,31 123.5,34.5 120,44 116.5,34.5 107,31 116.5,27.5" fill="url(#k44-gold)" stroke="#0c1d38" stroke-width="2.4" stroke-linejoin="round" />
+  <circle cx="120" cy="31" r="2.2" fill="#ffffff" />
+</svg>

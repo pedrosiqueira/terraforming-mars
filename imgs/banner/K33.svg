@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <!-- Interior azul-marinho carvão do retículo -->
+    <radialGradient id="k33-navy" cx="0.4" cy="0.35" r="0.72">
+      <stop offset="0%" stop-color="#2a4366" />
+      <stop offset="65%" stop-color="#17273d" />
+      <stop offset="100%" stop-color="#0d1726" />
+    </radialGradient>
+    <!-- Anel de bússola em latão dourado -->
+    <linearGradient id="k33-brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff2a6" />
+      <stop offset="48%" stop-color="#e3a629" />
+      <stop offset="100%" stop-color="#965e0b" />
+    </linearGradient>
+    <!-- Laranja utilitário de segurança -->
+    <linearGradient id="k33-orange" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffa940" />
+      <stop offset="45%" stop-color="#ff5e0e" />
+      <stop offset="100%" stop-color="#b83400" />
+    </linearGradient>
+    <!-- Branco puro e prata-frio da seta -->
+    <linearGradient id="k33-white-l" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e3ebf5" />
+    </linearGradient>
+    <linearGradient id="k33-white-r" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#cbd6e4" />
+      <stop offset="100%" stop-color="#98a8bd" />
+    </linearGradient>
+    <!-- Aço cinza da caixa de suprimentos -->
+    <linearGradient id="k33-steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#cfd9e6" />
+      <stop offset="55%" stop-color="#8799b0" />
+      <stop offset="100%" stop-color="#4e6078" />
+    </linearGradient>
+    <!-- Marcação cardinal da bússola (rotacionada 4x) -->
+    <polygon id="k33-tick" points="120,30 128,44 120,56 112,44" fill="url(#k33-brass)" stroke="#0d1522" stroke-width="3" stroke-linejoin="round" />
+  </defs>
+
+  <!-- Disco interno azul-marinho da bússola -->
+  <circle cx="120" cy="120" r="68" fill="url(#k33-navy)" />
+  <!-- Linhas sutis de mira e graus internos -->
+  <g stroke="#5076a6" opacity="0.45" fill="none">
+    <circle cx="120" cy="120" r="48" stroke-width="1.6" stroke-dasharray="7 6" />
+    <line x1="64" y1="120" x2="176" y2="120" stroke-width="1.4" />
+    <line x1="120" y1="64" x2="120" y2="176" stroke-width="1.4" />
+    <line x1="81" y1="81" x2="159" y2="159" stroke-width="1.2" />
+  </g>
+
+  <!-- Anel circular de retículo de latão dourado chanfrado -->
+  <circle cx="120" cy="120" r="71" fill="none" stroke="#0d1522" stroke-width="21" />
+  <circle cx="120" cy="120" r="71" fill="none" stroke="url(#k33-brass)" stroke-width="12.6" />
+  <circle cx="120" cy="120" r="73.2" fill="none" stroke="#fff7c9" stroke-width="2.1" opacity="0.78" />
+  <circle cx="120" cy="120" r="66.8" fill="none" stroke="#6e4205" stroke-width="1.8" opacity="0.65" />
+
+  <!-- Quatro pontas cardinais e quatro traços intercardinais -->
+  <use href="#k33-tick" />
+  <use href="#k33-tick" transform="rotate(90 120 120)" />
+  <use href="#k33-tick" transform="rotate(180 120 120)" />
+  <use href="#k33-tick" transform="rotate(270 120 120)" />
+  <g stroke="#0d1522" stroke-width="2.8" stroke-linecap="round">
+    <line x1="74" y1="74" x2="82" y2="82" />
+    <line x1="166" y1="166" x2="158" y2="158" />
+    <line x1="166" y1="74" x2="158" y2="82" />
+  </g>
+
+  <!-- Conjunto da seta alada, caixa de carga e rastros (simétrico no eixo, inclinado +44° para cima-direita) -->
+  <g transform="translate(120,120) rotate(44)" stroke="#0d1522" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Rastros de velocidade atrás da cauda -->
+    <polygon points="-24,80 -14,72 -14,104 -24,111" fill="url(#k33-orange)" stroke-width="3" />
+    <polygon points="24,80 14,72 14,104 24,111" fill="url(#k33-orange)" stroke-width="3" />
+    <polygon points="-6,86 6,86 6,118 0,124 -6,118" fill="url(#k33-brass)" stroke-width="3" />
+
+    <!-- Caixa de suprimentos de aço chanfrada aninhada atrás das aletas -->
+    <g transform="translate(0,48)">
+      <polygon points="-22,-18 22,-18 28,-12 28,14 22,20 -22,20 -28,14 -28,-12" fill="url(#k33-steel)" stroke-width="3.6" />
+      <!-- Cantoneiras escuras reforçadas -->
+      <polygon points="-22,-18 -13,-18 -28,-3 -28,-12" fill="#46576e" stroke-width="1.8" />
+      <polygon points="22,-18 13,-18 28,-3 28,-12" fill="#46576e" stroke-width="1.8" />
+      <polygon points="-22,20 -13,20 -28,5 -28,14" fill="#3a4a5e" stroke-width="1.8" />
+      <polygon points="22,20 13,20 28,5 28,14" fill="#3a4a5e" stroke-width="1.8" />
+      <!-- Faixa laranja logística e travessa central -->
+      <rect x="-25" y="-4" width="50" height="9" fill="url(#k33-orange)" stroke-width="2" />
+      <line x1="-17" y1="-14" x2="17" y2="-14" stroke="#eef5fc" stroke-width="1.8" opacity="0.7" />
+      <!-- Rebites -->
+      <circle cx="-17" cy="-10" r="2" fill="#2c3a4d" stroke="none" />
+      <circle cx="17" cy="-10" r="2" fill="#2c3a4d" stroke="none" />
+      <circle cx="-17" cy="11" r="2" fill="#2c3a4d" stroke="none" />
+      <circle cx="17" cy="11" r="2" fill="#2c3a4d" stroke="none" />
+    </g>
+
+    <!-- Empenagem traseira (aletas de cauda laranja-branco) -->
+    <polygon points="0,36 -40,68 -40,84 -10,66 0,72 10,66 40,84 40,68" fill="url(#k33-orange)" stroke-width="3.8" />
+    <polygon points="-10,66 -40,84 -40,76 -10,56" fill="#c23900" stroke-width="1.6" />
+    <polygon points="10,66 40,84 40,76 10,56" fill="#9e2d00" stroke-width="1.6" />
+
+    <!-- Asas frontais enflechadas laranja de segurança -->
+    <polygon points="0,-46 -62,18 -54,32 -14,6 14,6 54,32 62,18" fill="url(#k33-orange)" stroke-width="4.2" />
+    <!-- Facetas claras/escuras nas asas -->
+    <polygon points="0,-46 -62,18 -46,16 -10,-16" fill="#ffb347" stroke-width="1.6" />
+    <polygon points="0,-46 62,18 46,16 10,-16" fill="#d94904" stroke-width="1.6" />
+    <!-- Frisos brancos aerodinâmicos nas asas -->
+    <polygon points="-24,-6 -52,20 -46,24 -18,2" fill="#ffffff" stroke-width="2" />
+    <polygon points="24,-6 52,20 46,24 18,2" fill="#dce5f0" stroke-width="2" />
+
+    <!-- Haste e ponta de lança futurista em branco puro chanfrado -->
+    <path d="M0,-122 L32,-48 L15,-48 L15,62 L0,76 L-15,62 L-15,-48 L-32,-48 Z" fill="url(#k33-white-l)" stroke-width="4.4" />
+    <!-- Metade direita sombreada em prata-azulado para volume nítido no papel branco -->
+    <polygon points="0,-122 32,-48 15,-48 15,62 0,76" fill="url(#k33-white-r)" stroke-width="2" />
+    <!-- Chanfros internos da ponta de lança -->
+    <polygon points="0,-122 -14,-56 0,-46" fill="#ffffff" stroke-width="1.6" />
+    <polygon points="0,-122 14,-56 0,-46" fill="#b7c6d9" stroke-width="1.6" />
+    <!-- Núcleo energético laranja-ouro na espinha da seta -->
+    <polygon points="0,-36 7,-22 7,34 0,46 -7,34 -7,-22" fill="url(#k33-orange)" stroke-width="2.4" />
+    <line x1="-2.2" y1="-26" x2="-2.2" y2="31" stroke="#ffe194" stroke-width="2.2" opacity="0.85" />
+    <!-- Aresta especular branca na ponta -->
+    <line x1="-2" y1="-112" x2="-2" y2="-52" stroke="#ffffff" stroke-width="2.2" opacity="0.9" />
+    <!-- Contorno externo unificado sobre a ponta de lança -->
+    <path d="M0,-122 L32,-48 L15,-48 L15,62 L0,76 L-15,62 L-15,-48 L-32,-48 Z" fill="none" stroke="#0d1522" stroke-width="4.4" />
+  </g>
+</svg>

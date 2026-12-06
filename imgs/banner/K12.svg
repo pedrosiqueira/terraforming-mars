@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="k12-gear" x1="0.15" y1="0.05" x2="0.85" y2="0.95">
+      <stop offset="0%" stop-color="#9aa7b5" />
+      <stop offset="32%" stop-color="#616e7d" />
+      <stop offset="72%" stop-color="#3c4552" />
+      <stop offset="100%" stop-color="#222830" />
+    </linearGradient>
+    <radialGradient id="k12-hole" cx="0.5" cy="0.65" r="0.65">
+      <stop offset="0%" stop-color="#b5440b" />
+      <stop offset="48%" stop-color="#4d2111" />
+      <stop offset="100%" stop-color="#1c1f26" />
+    </radialGradient>
+    <linearGradient id="k12-steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#586370" />
+      <stop offset="28%" stop-color="#9aa6b3" />
+      <stop offset="50%" stop-color="#c3cdd6" />
+      <stop offset="72%" stop-color="#7c8794" />
+      <stop offset="100%" stop-color="#424b57" />
+    </linearGradient>
+    <linearGradient id="k12-steel-dk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6d7885" />
+      <stop offset="100%" stop-color="#2e3540" />
+    </linearGradient>
+    <linearGradient id="k12-bronze" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6e4118" />
+      <stop offset="45%" stop-color="#c47e39" />
+      <stop offset="100%" stop-color="#5c3512" />
+    </linearGradient>
+    <linearGradient id="k12-furnace" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff2a6" />
+      <stop offset="42%" stop-color="#ff9914" />
+      <stop offset="100%" stop-color="#cc3b06" />
+    </linearGradient>
+    <linearGradient id="k12-bolt" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#ffffc2" />
+      <stop offset="35%" stop-color="#ffe629" />
+      <stop offset="78%" stop-color="#f7b000" />
+      <stop offset="100%" stop-color="#d67800" />
+    </linearGradient>
+    <g id="k12-tooth">
+      <polygon points="-13,-72 -9,-95 9,-95 13,-72" fill="#5e6b7a" stroke="#121418" stroke-width="3.6" stroke-linejoin="round" />
+      <polygon points="-9,-95 0,-95 -1,-76 -11,-76" fill="#9aa7b5" />
+      <polygon points="0,-95 9,-95 11,-76 -1,-76" fill="#3a434f" />
+    </g>
+  </defs>
+
+  <!-- Engrenagem chanfrada de aço escuro ao fundo (12 dentes) -->
+  <g transform="translate(120,121)">
+    <use href="#k12-tooth" transform="rotate(15)" />
+    <use href="#k12-tooth" transform="rotate(45)" />
+    <use href="#k12-tooth" transform="rotate(75)" />
+    <use href="#k12-tooth" transform="rotate(105)" />
+    <use href="#k12-tooth" transform="rotate(135)" />
+    <use href="#k12-tooth" transform="rotate(165)" />
+    <use href="#k12-tooth" transform="rotate(195)" />
+    <use href="#k12-tooth" transform="rotate(225)" />
+    <use href="#k12-tooth" transform="rotate(255)" />
+    <use href="#k12-tooth" transform="rotate(285)" />
+    <use href="#k12-tooth" transform="rotate(315)" />
+    <use href="#k12-tooth" transform="rotate(345)" />
+    <!-- Aro principal da engrenagem -->
+    <circle cx="0" cy="0" r="79" fill="url(#k12-gear)" stroke="#121418" stroke-width="4.6" />
+    <circle cx="0" cy="0" r="69" fill="none" stroke="#c7d2de" stroke-width="2.2" opacity="0.45" />
+    <circle cx="0" cy="0" r="65" fill="none" stroke="#1d222a" stroke-width="3" />
+    <!-- Cavidade interna com brasa quente da fundição -->
+    <circle cx="0" cy="0" r="59" fill="url(#k12-hole)" stroke="#121418" stroke-width="4" />
+    <!-- Rebites visíveis no arco superior da engrenagem -->
+    <g fill="#252c36" stroke="#c3cdd6" stroke-width="1">
+      <circle cx="-69" cy="-21" r="2.6" />
+      <circle cx="-55" cy="-47" r="2.6" />
+      <circle cx="-32" cy="-65" r="2.6" />
+      <circle cx="32" cy="-65" r="2.6" />
+      <circle cx="55" cy="-47" r="2.6" />
+      <circle cx="69" cy="-21" r="2.6" />
+    </g>
+  </g>
+
+  <!-- Chaminés gêmeas de alto-forno (prolongadas atrás da cidadela) -->
+  <g id="k12-chimney-l" stroke="#121418" stroke-linejoin="round">
+    <!-- Brilho alaranjado na boca da chaminé -->
+    <path d="M69,56 Q79,40 89,56 Z" fill="url(#k12-furnace)" stroke-width="2.6" />
+    <!-- Corpo maciço da chaminé -->
+    <polygon points="67,132 71,59 89,59 93,132" fill="url(#k12-steel-dk)" stroke-width="3.6" />
+    <polygon points="72,128 75,61 81,61 80,128" fill="#a2aebc" stroke="none" opacity="0.65" />
+    <!-- Faixa de bronze intermediária -->
+    <rect x="69" y="81" width="22" height="9" fill="url(#k12-bronze)" stroke-width="2.4" />
+    <!-- Colar blindado no topo -->
+    <rect x="66" y="54" width="27" height="10" rx="1.5" fill="url(#k12-steel)" stroke-width="3.2" />
+    <line x1="69" y1="57" x2="88" y2="57" stroke="#e4ebf2" stroke-width="1.6" stroke-linecap="round" opacity="0.7" />
+  </g>
+  <use href="#k12-chimney-l" transform="translate(240,0) scale(-1,1)" />
+
+  <!-- Cidadela industrial blindada escalonada -->
+  <g stroke="#121418" stroke-linejoin="round">
+    <!-- Nível superior blindado -->
+    <polygon points="62,138 71,100 169,100 178,138" fill="url(#k12-steel)" stroke-width="4.2" />
+    <line x1="74" y1="104" x2="166" y2="104" stroke="#e6edf5" stroke-width="2.2" opacity="0.7" />
+    <!-- Nível intermediário largo -->
+    <polygon points="44,178 52,128 188,128 196,178" fill="url(#k12-steel-dk)" stroke-width="4.4" />
+    <!-- Contrafortes diagonais laterais -->
+    <polygon points="44,178 52,128 65,128 59,178" fill="#8b97a6" stroke-width="2.8" />
+    <polygon points="196,178 188,128 175,128 181,178" fill="#3a434f" stroke-width="2.8" />
+    <!-- Friso de bronze no topo do bastião médio -->
+    <polygon points="50,128 190,128 188,137 52,137" fill="url(#k12-bronze)" stroke-width="2.8" />
+
+    <!-- Grelhas luminosas de alto-forno (esquerda e direita) -->
+    <g id="k12-vents-l">
+      <rect x="64" y="143" width="33" height="27" rx="2" fill="#1d1410" stroke="#121418" stroke-width="2.8" />
+      <rect x="67.5" y="146.5" width="26" height="5.5" fill="url(#k12-furnace)" stroke-width="1.4" />
+      <rect x="67.5" y="154" width="26" height="5.5" fill="url(#k12-furnace)" stroke-width="1.4" />
+      <rect x="67.5" y="161.5" width="26" height="5" fill="url(#k12-furnace)" stroke-width="1.4" />
+      <!-- Janela de calor superior -->
+      <polygon points="73,110 95,110 95,121 71,121" fill="url(#k12-furnace)" stroke-width="2.4" />
+    </g>
+    <use href="#k12-vents-l" transform="translate(240,0) scale(-1,1)" />
+
+    <!-- Base / pedestal blindado inferior -->
+    <polygon points="34,205 42,175 198,175 206,205" fill="url(#k12-steel)" stroke-width="4.8" />
+    <polygon points="36,197 204,197 206,205 34,205" fill="#2c333d" stroke-width="2.6" />
+    <rect x="44" y="175" width="152" height="7" fill="url(#k12-bronze)" stroke-width="2.4" />
+    <!-- Aberturas de escória na base -->
+    <polygon points="56,186 89,186 87,196 53,196" fill="url(#k12-furnace)" stroke-width="2.2" />
+    <polygon points="184,186 151,186 153,196 187,196" fill="url(#k12-furnace)" stroke-width="2.2" />
+    <!-- Placa blindada central da base -->
+    <polygon points="97,175 143,175 147,205 93,205" fill="#46505e" stroke-width="3.2" />
+  </g>
+
+  <!-- Torre-pilão central e raio elétrico amarelo-vivo -->
+  <g stroke="#121418" stroke-linejoin="round">
+    <!-- Moldura/canal blindado do pilão central -->
+    <polygon points="101,196 104,76 112,48 128,48 136,76 139,196" fill="#20252e" stroke-width="4.2" />
+    <!-- Aletas isoladoras de bronze nas laterais do pilão -->
+    <g fill="url(#k12-bronze)" stroke-width="2.6">
+      <polygon points="94,86 105,83 105,94 94,91" />
+      <polygon points="146,86 135,83 135,94 146,91" />
+      <polygon points="95,107 104,104 104,115 95,112" />
+      <polygon points="145,107 136,104 136,115 145,112" />
+      <polygon points="98,66 108,64 108,73 98,71" />
+      <polygon points="142,66 132,64 132,73 142,71" />
+    </g>
+    <!-- Borda metálica interna do reator -->
+    <rect x="108" y="80" width="24" height="106" fill="#17120e" stroke="#6d7885" stroke-width="1.8" />
+    <!-- Raio elétrico vertical amarelo-vivo (rompendo o topo) -->
+    <polygon points="127,20 102,113 119,113 108,196 141,96 123,96" fill="url(#k12-bolt)" stroke="#121418" stroke-width="4.2" stroke-linejoin="round" />
+    <!-- Faceta iluminada interna do raio -->
+    <polygon points="124,33 108,108 121,108 119,96 124,62" fill="#ffffdb" stroke="none" opacity="0.88" />
+    <polygon points="122,102 134,102 114,174" fill="#ffffc7" stroke="none" opacity="0.55" />
+    <!-- Núcleo luminoso na base do pilão -->
+    <circle cx="120" cy="197" r="6" fill="#ffe629" stroke="#121418" stroke-width="2.6" />
+    <circle cx="120" cy="197" r="2.4" fill="#ffffff" stroke="none" />
+  </g>
+</svg>

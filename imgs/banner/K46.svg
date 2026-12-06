@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="k46-brass" x1="0.12" y1="0" x2="0.88" y2="1">
+      <stop offset="0%" stop-color="#fff4b8" />
+      <stop offset="36%" stop-color="#f0b83a" />
+      <stop offset="74%" stop-color="#ba7818" />
+      <stop offset="100%" stop-color="#7d4a08" />
+    </linearGradient>
+    <linearGradient id="k46-ivory-ring" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="52%" stop-color="#f2ecdc" />
+      <stop offset="100%" stop-color="#cfc5ae" />
+    </linearGradient>
+    <linearGradient id="k46-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#172052" />
+      <stop offset="38%" stop-color="#145c73" />
+      <stop offset="68%" stop-color="#eb9c24" />
+      <stop offset="100%" stop-color="#ffe880" />
+    </linearGradient>
+    <linearGradient id="k46-mtn-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#196175" />
+      <stop offset="55%" stop-color="#0d3b4a" />
+      <stop offset="100%" stop-color="#06202b" />
+    </linearGradient>
+    <linearGradient id="k46-mtn-bronze" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5bb45" />
+      <stop offset="55%" stop-color="#bd761e" />
+      <stop offset="100%" stop-color="#75410c" />
+    </linearGradient>
+    <clipPath id="k46-coin-in">
+      <circle cx="120" cy="120" r="70" />
+    </clipPath>
+  </defs>
+
+  <!-- Medalhão circular: aro externo em latão-ouro -->
+  <circle cx="120" cy="120" r="91" fill="url(#k46-brass)" stroke="#121733" stroke-width="5" />
+  <path d="M46,74 A86,86 0 0,1 174,52" fill="none" stroke="#fffce0" stroke-width="2.4" stroke-linecap="round" opacity="0.82" />
+
+  <!-- Aro intermediário em marfim-branco reluzente -->
+  <circle cx="120" cy="120" r="81.5" fill="url(#k46-ivory-ring)" stroke="#121733" stroke-width="2.8" />
+  <circle cx="120" cy="120" r="73" fill="url(#k46-brass)" stroke="#121733" stroke-width="2.4" />
+
+  <!-- Interior do medalhão (recortado) -->
+  <g clip-path="url(#k46-coin-in)">
+    <!-- Céu degradê índigo-silício, petróleo e âmbar ensolarado -->
+    <rect x="48" y="48" width="144" height="144" fill="url(#k46-sky)" />
+
+    <!-- Halo solar suave e raios sutis no centro do vale -->
+    <circle cx="120" cy="110" r="44" fill="#fff099" opacity="0.28" />
+    <circle cx="120" cy="96" r="24" fill="#fff9cc" opacity="0.34" />
+    <g fill="#ffe87a" opacity="0.22">
+      <polygon points="120,122 104,48 114,48" />
+      <polygon points="120,122 126,48 136,48" />
+      <polygon points="120,122 72,56 84,50" />
+      <polygon points="120,122 156,50 168,56" />
+    </g>
+
+    <!-- Cristas distantes de bronze quente formando o vale secundário -->
+    <g stroke="#291b0c" stroke-width="2" stroke-linejoin="round">
+      <polygon points="46,120 96,104 120,148 144,104 194,120 194,166 46,166" fill="#9c5a18" />
+      <polygon points="96,104 120,148 112,150 86,118" fill="#e69e35" stroke="none" opacity="0.7" />
+      <polygon points="144,104 120,148 128,150 154,118" fill="#d98e27" stroke="none" opacity="0.6" />
+    </g>
+
+    <!-- Duas encostas simétricas facetadas formando um nítido vale em V -->
+    <g id="k46-slope-l" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Corpo principal da montanha esquerda -->
+      <polygon points="44,112 75,84 120,164 120,196 44,196" fill="url(#k46-mtn-dark)" stroke="#0d1729" stroke-width="3.2" />
+      <!-- Faceta interna ensolarada em bronze-ouro voltada para o vale -->
+      <polygon points="75,84 120,164 108,166 68,116" fill="url(#k46-mtn-bronze)" stroke="#0d1729" stroke-width="1.8" />
+      <!-- Faceta média de sombra azul-petróleo -->
+      <polygon points="44,112 75,84 68,116 58,150 44,158" fill="#175c70" stroke="#0d1729" stroke-width="1.6" />
+      <!-- Faceta inferior profunda -->
+      <polygon points="58,150 68,116 108,166 120,196 44,196" fill="#082430" stroke="#0d1729" stroke-width="1.6" />
+      <!-- Brilho fino na aresta do vale em V -->
+      <line x1="76" y1="86" x2="119" y2="162" stroke="#fff3b0" stroke-width="2.2" opacity="0.88" />
+
+      <!-- Trilhas de circuito esmeralda-menta e douradas subindo a encosta -->
+      <g fill="none" stroke-width="2.4">
+        <path d="M54,182 L68,168 V148 L79,137" stroke="#28f2a8" />
+        <path d="M72,188 L84,176 L84,160 L96,148" stroke="#ffd84d" />
+        <path d="M48,144 L61,131 V114 L71,104" stroke="#28f2a8" stroke-width="2" />
+        <path d="M90,190 L102,178 V167" stroke="#28f2a8" stroke-width="2" />
+      </g>
+      <!-- Nós luminosos do circuito -->
+      <circle cx="79" cy="137" r="3.4" fill="#6bffca" stroke="#06202b" stroke-width="1.4" />
+      <circle cx="96" cy="148" r="3.4" fill="#ffe878" stroke="#06202b" stroke-width="1.4" />
+      <circle cx="71" cy="104" r="2.9" fill="#6bffca" stroke="#06202b" stroke-width="1.3" />
+      <circle cx="102" cy="167" r="2.8" fill="#6bffca" stroke="#06202b" stroke-width="1.3" />
+      <circle cx="68" cy="168" r="2.4" fill="#28f2a8" stroke="none" />
+    </g>
+    <use href="#k46-slope-l" transform="translate(240,0) scale(-1,1)" />
+
+    <!-- Vértice inferior luminoso do vale em V -->
+    <polygon points="120,156 125,165 120,174 115,165" fill="#ffd94a" stroke="#0d1729" stroke-width="1.8" />
+    <line x1="120" y1="174" x2="120" y2="192" stroke="#ffd94a" stroke-width="2.6" />
+
+    <!-- Estrela brilhante ascendente branco-dourada no vão do vale -->
+    <g stroke="#121733" stroke-linejoin="round">
+      <!-- Raios diagonais menores -->
+      <polygon points="103,69 120,82 137,69 124,86 137,103 120,90 103,103 116,86" fill="#ffd447" stroke-width="2.2" />
+      <!-- Estrela principal de 4 pontas (contorno externo) -->
+      <polygon points="120,54 127.5,78.5 152,86 127.5,93.5 120,118 112.5,93.5 88,86 112.5,78.5" fill="#fffdf0" stroke-width="3" />
+      <!-- Facetas douradas alternadas para efeito lapidado -->
+      <polygon points="120,54 127.5,78.5 120,86" fill="#f5bc31" stroke="none" />
+      <polygon points="152,86 127.5,93.5 120,86" fill="#e6a01c" stroke="none" />
+      <polygon points="120,118 112.5,93.5 120,86" fill="#f5bc31" stroke="none" />
+      <polygon points="88,86 112.5,78.5 120,86" fill="#ffeb99" stroke="none" />
+      <!-- Núcleo puro -->
+      <polygon points="120,76 126,86 120,96 114,86" fill="#ffffff" stroke="none" opacity="0.92" />
+      <!-- Contorno limpo por cima das facetas -->
+      <polygon points="120,54 127.5,78.5 152,86 127.5,93.5 120,118 112.5,93.5 88,86 112.5,78.5" fill="none" stroke="#121733" stroke-width="2.8" />
+    </g>
+  </g>
+
+  <!-- Contorno interno final do medalhão -->
+  <circle cx="120" cy="120" r="70" fill="none" stroke="#121733" stroke-width="3.6" />
+
+  <!-- Fechos ornamentais dourados nos 4 pontos cardeais do anel -->
+  <g stroke="#121733" stroke-linejoin="round">
+    <!-- Topo (coroa em chevron) -->
+    <polygon points="120,21 131,32 126,48 114,48 109,32" fill="url(#k46-brass)" stroke-width="3" />
+    <polygon points="120,27 125,35 120,42 115,35" fill="#fff7cc" stroke-width="1.5" />
+    <!-- Base (ponta em V) -->
+    <polygon points="114,192 126,192 130,207 120,218 110,207" fill="url(#k46-brass)" stroke-width="3" />
+    <polygon points="120,198 124.5,205 120,212 115.5,205" fill="#28f2a8" stroke-width="1.5" />
+    <!-- Laterais esquerda e direita -->
+    <polygon points="24,120 35,112 48,116 48,124 35,128" fill="url(#k46-brass)" stroke-width="2.8" />
+    <polygon points="216,120 205,112 192,116 192,124 205,128" fill="url(#k46-brass)" stroke-width="2.8" />
+    <!-- Pequenos pontos dourados nos quadrantes do aro marfim -->
+    <circle cx="65.5" cy="65.5" r="2.8" fill="#d4921e" stroke-width="1.4" />
+    <circle cx="174.5" cy="65.5" r="2.8" fill="#d4921e" stroke-width="1.4" />
+    <circle cx="65.5" cy="174.5" r="2.8" fill="#d4921e" stroke-width="1.4" />
+    <circle cx="174.5" cy="174.5" r="2.8" fill="#d4921e" stroke-width="1.4" />
+  </g>
+</svg>

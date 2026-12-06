@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="k41-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9c2412" />
+      <stop offset="48%" stop-color="#db5021" />
+      <stop offset="82%" stop-color="#f79b42" />
+      <stop offset="100%" stop-color="#ffd078" />
+    </linearGradient>
+    <linearGradient id="k41-ring" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#fff4b3" />
+      <stop offset="38%" stop-color="#f2ba38" />
+      <stop offset="76%" stop-color="#c47c14" />
+      <stop offset="100%" stop-color="#8f5108" />
+    </linearGradient>
+    <radialGradient id="k41-dome" cx="0.34" cy="0.28" r="0.72">
+      <stop offset="0%" stop-color="#effcff" />
+      <stop offset="38%" stop-color="#7ce0fa" />
+      <stop offset="78%" stop-color="#2296cf" />
+      <stop offset="100%" stop-color="#0e5b8c" />
+    </radialGradient>
+    <linearGradient id="k41-ivory" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fffdf5" />
+      <stop offset="55%" stop-color="#f2e8d5" />
+      <stop offset="100%" stop-color="#c9b89c" />
+    </linearGradient>
+    <linearGradient id="k41-ribbon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b87110" />
+      <stop offset="26%" stop-color="#f5c140" />
+      <stop offset="50%" stop-color="#fff0a6" />
+      <stop offset="74%" stop-color="#f5c140" />
+      <stop offset="100%" stop-color="#b87110" />
+    </linearGradient>
+    <linearGradient id="k41-ribbon-tail" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e3a427" />
+      <stop offset="100%" stop-color="#9e5c0a" />
+    </linearGradient>
+    <clipPath id="k41-shield-in">
+      <circle cx="120" cy="106" r="69.5" />
+    </clipPath>
+  </defs>
+
+  <!-- Pontas traseiras da faixa cívica dourada (sem texto) -->
+  <g id="k41-tail-l" stroke="#241008" stroke-linejoin="round">
+    <path d="M58,154 L20,164 L31,179 L21,195 L63,183 Z" fill="url(#k41-ribbon-tail)" stroke-width="3.8" />
+    <path d="M58,155 L48,187 L68,181 Z" fill="#6e3b05" stroke-width="2.6" />
+  </g>
+  <use href="#k41-tail-l" transform="translate(240,0) scale(-1,1)" />
+
+  <!-- Anel circular dourado externo do escudo -->
+  <circle cx="120" cy="106" r="82" fill="url(#k41-ring)" stroke="#241008" stroke-width="5" />
+  <!-- Brilho chanfrado superior esquerdo do anel -->
+  <path d="M51,72 A76,76 0 0,1 168,45" fill="none" stroke="#fffbe0" stroke-width="2.6" stroke-linecap="round" opacity="0.78" />
+  <circle cx="120" cy="106" r="75.5" fill="none" stroke="#854b07" stroke-width="1.4" opacity="0.55" />
+
+  <!-- Interior do escudo circular -->
+  <g clip-path="url(#k41-shield-in)">
+    <!-- Céu marciano quente -->
+    <rect x="46" y="32" width="148" height="148" fill="url(#k41-sky)" />
+    <!-- Halo solar discreto atrás da cúpula -->
+    <circle cx="120" cy="98" r="42" fill="#ffe899" opacity="0.28" />
+
+    <!-- Três vulcões escalonados de Tharsis Montes ao fundo -->
+    <g stroke="#3d1208" stroke-width="2" stroke-linejoin="round">
+      <!-- Vulcão esquerdo -->
+      <polygon points="44,126 67,90 77,90 83,96 90,96 108,126" fill="#9c3217" />
+      <polygon points="67,90 74,90 66,105 56,126 44,126" fill="#c74a24" stroke="none" opacity="0.55" />
+      <!-- Vulcão direito -->
+      <polygon points="132,126 150,96 157,96 163,90 173,90 196,126" fill="#8f2b12" />
+      <polygon points="163,90 170,90 158,112 146,126 132,126" fill="#ba421e" stroke="none" opacity="0.45" />
+      <!-- Vulcão central (mais alto) -->
+      <polygon points="78,124 108,71 132,71 162,124" fill="#7a220e" />
+      <polygon points="108,71 120,71 112,92 94,124 78,124" fill="#a83619" stroke="none" opacity="0.65" />
+      <!-- Degraus de terraço sutis -->
+      <line x1="99" y1="87" x2="141" y2="87" stroke="#f29b57" stroke-width="1.5" opacity="0.5" />
+      <line x1="61" y1="101" x2="86" y2="101" stroke="#f5a562" stroke-width="1.3" opacity="0.45" />
+      <line x1="154" y1="101" x2="179" y2="101" stroke="#f5a562" stroke-width="1.3" opacity="0.45" />
+    </g>
+
+    <!-- Platô marciano na base -->
+    <rect x="44" y="142" width="152" height="38" fill="#75230e" stroke="#241008" stroke-width="2.6" />
+    <path d="M46,154 Q120,145 194,154 V178 H46 Z" fill="#521608" opacity="0.65" />
+
+    <!-- Torres escalonadas da colônia (esquerda e espelho direita) -->
+    <g id="k41-towers-l" stroke="#241008" stroke-linejoin="round">
+      <!-- Torre externa baixa -->
+      <path d="M54,148 V116 L59,112 V104 H67 V112 L72,116 V148 Z" fill="url(#k41-ivory)" stroke-width="2.4" />
+      <rect x="65" y="114" width="6" height="33" fill="#c7b699" stroke="none" />
+      <rect x="58" y="119" width="4.5" height="6" fill="#49c4eb" stroke-width="1.2" />
+      <rect x="58" y="129" width="4.5" height="6" fill="#49c4eb" stroke-width="1.2" />
+      <!-- Torre média alta -->
+      <path d="M71,150 V101 L76,97 V88 H84 V97 L89,101 V150 Z" fill="url(#k41-ivory)" stroke-width="2.6" />
+      <rect x="82" y="100" width="6" height="49" fill="#c7b699" stroke="none" />
+      <line x1="80" y1="88" x2="80" y2="80" stroke="#241008" stroke-width="2.2" stroke-linecap="round" />
+      <rect x="75" y="104" width="4.8" height="7" fill="#49c4eb" stroke-width="1.2" />
+      <rect x="75" y="115" width="4.8" height="7" fill="#49c4eb" stroke-width="1.2" />
+      <rect x="75" y="126" width="4.8" height="7" fill="#49c4eb" stroke-width="1.2" />
+      <!-- Pequena cúpula auxiliar -->
+      <path d="M87,125 A10,10 0 0,1 103,125 Z" fill="url(#k41-dome)" stroke-width="2" />
+      <rect x="86" y="125" width="18" height="26" fill="#f0e5d1" stroke-width="2.2" />
+    </g>
+    <use href="#k41-towers-l" transform="translate(240,0) scale(-1,1)" />
+
+    <!-- Capitólio marciano central com grande cúpula de vidro -->
+    <g stroke="#241008" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Pináculo dourado -->
+      <line x1="120" y1="68" x2="120" y2="50" stroke-width="3" />
+      <circle cx="120" cy="54" r="3.4" fill="#ffe878" stroke-width="2" />
+      <path d="M113,72 L120,64 L127,72 Z" fill="#f2ba38" stroke-width="2.2" />
+      <!-- Grande cúpula azul-celeste -->
+      <path d="M93,108 C93,82 105,69 120,69 C135,69 147,82 147,108 Z" fill="url(#k41-dome)" stroke-width="3.2" />
+      <!-- Nervuras verticais da cúpula -->
+      <path d="M120,70 V107 M107,74 C102,84 100,96 100,107 M133,74 C138,84 140,96 140,107" fill="none" stroke="#fff6d6" stroke-width="1.7" opacity="0.88" />
+      <!-- Reflexo de vidro -->
+      <path d="M99,98 C100,87 104,79 111,74" fill="none" stroke="#ffffff" stroke-width="3.4" opacity="0.72" />
+      <!-- Tambor / colar dourado sob a cúpula -->
+      <rect x="90" y="106" width="60" height="8" rx="1.5" fill="#f2ba38" stroke-width="2.6" />
+      <line x1="93" y1="109" x2="147" y2="109" stroke="#fff6c4" stroke-width="1.6" opacity="0.85" />
+      <!-- Pórtico cívico marfim com colunata -->
+      <rect x="88" y="114" width="64" height="36" fill="url(#k41-ivory)" stroke-width="3" />
+      <!-- Colunas e vãos azuis escuros -->
+      <rect x="95" y="119" width="7" height="22" rx="3.5" fill="#18597d" stroke-width="1.6" />
+      <rect x="106" y="119" width="7" height="22" rx="3.5" fill="#18597d" stroke-width="1.6" />
+      <rect x="127" y="119" width="7" height="22" rx="3.5" fill="#18597d" stroke-width="1.6" />
+      <rect x="138" y="119" width="7" height="22" rx="3.5" fill="#18597d" stroke-width="1.6" />
+      <!-- Arco monumental central -->
+      <path d="M115,150 V126 A5,5 0 0,1 125,126 V150 Z" fill="#f5bf3b" stroke-width="2.2" />
+      <path d="M117.5,149 V127 A2.5,2.5 0 0,1 122.5,127 V149 Z" fill="#103d59" stroke="none" />
+      <!-- Escadaria / base cívica escalonada -->
+      <rect x="76" y="147" width="88" height="7" fill="#f5ecdc" stroke-width="2.4" />
+      <rect x="64" y="154" width="112" height="8" fill="#e0d2b8" stroke-width="2.4" />
+    </g>
+  </g>
+
+  <!-- Contorno interno nítido do anel do escudo -->
+  <circle cx="120" cy="106" r="69.5" fill="none" stroke="#241008" stroke-width="3.8" />
+  <!-- Rebites ornamentais dourados no anel superior -->
+  <g fill="#fff2b0" stroke="#241008" stroke-width="1.8">
+    <circle cx="120" cy="30.2" r="3.4" />
+    <circle cx="44.2" cy="106" r="3.2" />
+    <circle cx="195.8" cy="106" r="3.2" />
+  </g>
+
+  <!-- Faixa cívica dourada frontal (totalmente SEM texto) -->
+  <g stroke="#241008" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M48,151 C74,173 98,181 120,181 C142,181 166,173 192,151 L197,178 C168,200 144,209 120,209 C96,209 72,200 43,178 Z" fill="url(#k41-ribbon)" stroke-width="4.4" />
+    <!-- Frisos ornamentais internos paralelos às bordas -->
+    <path d="M51,160 C76,179 99,187 120,187 C141,187 164,179 189,160" fill="none" stroke="#fffbe0" stroke-width="2" opacity="0.82" />
+    <path d="M47,172 C73,193 97,202 120,202 C143,202 167,193 193,172" fill="none" stroke="#854b07" stroke-width="2" opacity="0.7" />
+    <!-- Adorno geométrico central (losango + pontos, zero letras) -->
+    <polygon points="120,188 128,195 120,202 112,195" fill="#fff4bd" stroke-width="2" />
+    <circle cx="101" cy="193.5" r="2.6" fill="#fff4bd" stroke-width="1.6" />
+    <circle cx="139" cy="193.5" r="2.6" fill="#fff4bd" stroke-width="1.6" />
+  </g>
+</svg>

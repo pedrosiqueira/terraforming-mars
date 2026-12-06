@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="k17-frame" x1="0.15" y1="0.05" x2="0.85" y2="0.95">
+      <stop offset="0%" stop-color="#fff8d6" />
+      <stop offset="32%" stop-color="#f2c45e" />
+      <stop offset="70%" stop-color="#cf8e28" />
+      <stop offset="100%" stop-color="#8c560d" />
+    </linearGradient>
+    <linearGradient id="k17-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8644f" />
+      <stop offset="46%" stop-color="#ffa35e" />
+      <stop offset="82%" stop-color="#ffda8f" />
+      <stop offset="100%" stop-color="#fff1bd" />
+    </linearGradient>
+    <radialGradient id="k17-sun" cx="0.5" cy="0.45" r="0.55">
+      <stop offset="0%" stop-color="#fffef0" />
+      <stop offset="58%" stop-color="#ffe066" />
+      <stop offset="100%" stop-color="#ff992e" />
+    </radialGradient>
+    <linearGradient id="k17-sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#19d4cf" />
+      <stop offset="36%" stop-color="#109ac4" />
+      <stop offset="72%" stop-color="#0b6299" />
+      <stop offset="100%" stop-color="#073961" />
+    </linearGradient>
+    <linearGradient id="k17-sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7ad77" />
+      <stop offset="52%" stop-color="#d96e3b" />
+      <stop offset="100%" stop-color="#963c1b" />
+    </linearGradient>
+    <radialGradient id="k17-dome" cx="0.34" cy="0.28" r="0.72">
+      <stop offset="0%" stop-color="#e3ffff" />
+      <stop offset="36%" stop-color="#45ede4" />
+      <stop offset="78%" stop-color="#0ca6b0" />
+      <stop offset="100%" stop-color="#075d6e" />
+    </radialGradient>
+    <linearGradient id="k17-ivory" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="62%" stop-color="#f5efe2" />
+      <stop offset="100%" stop-color="#cfc5b4" />
+    </linearGradient>
+    <clipPath id="k17-win-in">
+      <path d="M48,108 A72,72 0 1,1 192,108 L192,142 C192,175 161,200 120,200 C79,200 48,175 48,142 Z" />
+    </clipPath>
+  </defs>
+
+  <!-- Aletas decorativas laterais Art Déco (esquerda + espelho) -->
+  <g id="k17-fin-l" stroke="#0d2a33" stroke-linejoin="round">
+    <polygon points="20,126 42,126 42,138 24,138" fill="#f7ce6d" stroke-width="3.2" />
+    <polygon points="24,142 42,142 42,152 29,152" fill="#23c9c4" stroke-width="3" />
+    <line x1="23" y1="129.5" x2="37" y2="129.5" stroke="#fffbe0" stroke-width="1.5" stroke-linecap="round" opacity="0.8" />
+  </g>
+  <use href="#k17-fin-l" transform="translate(240,0) scale(-1,1)" />
+
+  <!-- Moldura externa dourada em arco de janela costeira -->
+  <path d="M34,108 A86,86 0 1,1 206,108 L206,143 C206,184 169,215 120,215 C71,215 34,184 34,143 Z" fill="url(#k17-frame)" stroke="#0d2a33" stroke-width="5" stroke-linejoin="round" />
+  <!-- Brilho chanfrado superior da moldura -->
+  <path d="M41,105 A79,79 0 0,1 168,45" fill="none" stroke="#fffce6" stroke-width="3.6" stroke-linecap="round" opacity="0.8" />
+  <!-- Friso interno turquesa-petróleo -->
+  <path d="M43,108 A77,77 0 1,1 197,108 L197,142 C197,178 164,205 120,205 C76,205 43,178 43,142 Z" fill="#178c9c" stroke="#0d2a33" stroke-width="3" stroke-linejoin="round" />
+
+  <!-- Paisagem costeira recortada no interior da janela -->
+  <g clip-path="url(#k17-win-in)">
+    <!-- Céu tropical de pôr do sol marciano -->
+    <rect x="44" y="32" width="152" height="106" fill="url(#k17-sky)" />
+
+    <!-- Faixas suaves de nuvens pêssego -->
+    <path d="M44,68 C68,62 88,62 112,68 C132,73 158,66 196,61 L196,74 C162,79 130,82 104,78 C78,74 60,75 44,78 Z" fill="#ffd299" opacity="0.6" />
+    <path d="M44,92 C64,89 82,91 100,88 C118,85 130,89 146,89 L146,97 C124,99 98,96 78,99 C64,101 52,100 44,100 Z" fill="#ffedc2" opacity="0.65" />
+
+    <!-- Sol dourado descendo no horizonte à esquerda -->
+    <circle cx="80" cy="111" r="22.5" fill="url(#k17-sun)" stroke="#b34a1c" stroke-width="1.6" />
+    <rect x="55" y="116" width="50" height="2.4" fill="#ffb86b" opacity="0.65" />
+    <rect x="55" y="122" width="50" height="3.2" fill="#ffa159" opacity="0.7" />
+
+    <!-- Promontório distante à esquerda no horizonte -->
+    <path d="M44,132 L54,124 L69,129 L75,134 L44,134 Z" fill="#b85332" stroke="#0d2a33" stroke-width="1.8" stroke-linejoin="round" />
+
+    <!-- Oceano marciano azul-turquesa em camadas -->
+    <rect x="44" y="132" width="152" height="72" fill="url(#k17-sea)" />
+    <line x1="44" y1="132" x2="196" y2="132" stroke="#0d2a33" stroke-width="2.2" />
+
+    <!-- Ondas escalonadas turquesa e azul-safira -->
+    <path d="M44,149 Q70,144 96,150 T148,149 T196,151 L196,204 L44,204 Z" fill="#0f8ab8" stroke="#0a466b" stroke-width="1.8" />
+    <path d="M44,165 Q74,159 104,166 T164,164 T196,166 L196,204 L44,204 Z" fill="#0b6196" stroke="#073252" stroke-width="2" />
+    <path d="M44,181 Q78,175 112,182 T174,180 T196,183 L196,204 L44,204 Z" fill="#073e69" stroke="#052138" stroke-width="2" />
+
+    <!-- Reflexo dourado cintilante do pôr do sol sobre a água -->
+    <g fill="#ffe885" stroke="#c76810" stroke-width="0.9">
+      <rect x="65" y="135" width="30" height="4" rx="2" fill="#fff7bd" />
+      <rect x="62" y="142" width="38" height="4.2" rx="2.1" />
+      <rect x="59" y="151" width="46" height="4.8" rx="2.4" fill="#ffd75e" />
+      <rect x="64" y="159" width="38" height="4" rx="2" fill="#fff2ad" />
+      <rect x="56" y="168" width="56" height="5.2" rx="2.6" fill="#ffc842" />
+      <rect x="61" y="177" width="48" height="4.4" rx="2.2" fill="#ffe680" />
+      <rect x="58" y="186" width="60" height="5.4" rx="2.7" fill="#ffb833" />
+    </g>
+    <!-- Cristas claras das ondas -->
+    <g fill="none" stroke="#9efcff" stroke-width="2.1" stroke-linecap="round" opacity="0.72">
+      <path d="M126,158 Q144,154 162,158" />
+      <path d="M142,172 Q162,168 182,173" />
+      <path d="M128,187 Q150,183 170,188" />
+      <path d="M112,166 Q126,163 138,166" />
+    </g>
+
+    <!-- Espuma branca da arrebentação ao redor do cabo -->
+    <path d="M90,141 C106,155 154,158 196,152 L196,144 C154,150 112,147 94,136 Z" fill="#e8ffff" stroke="#0d6e82" stroke-width="1.6" />
+
+    <!-- Cabo arenoso terracota marciano (em arco) -->
+    <path d="M94,136 C112,124 152,118 196,120 L196,147 C154,152 114,149 94,136 Z" fill="url(#k17-sand)" stroke="#0d2a33" stroke-width="3" stroke-linejoin="round" />
+    <path d="M100,136 C122,143 158,145 194,141" fill="none" stroke="#ffc694" stroke-width="2" stroke-linecap="round" opacity="0.7" />
+
+    <!-- Pavilhão de hotel modernista em terraços marfim-branco -->
+    <g stroke="#0d2a33" stroke-linejoin="round">
+      <!-- Torre / 3º terraço superior -->
+      <rect x="142" y="76" width="34" height="19" rx="2" fill="url(#k17-ivory)" stroke-width="2.6" />
+      <path d="M137,76 Q159,68 182,76 L180,81 H139 Z" fill="#ffffff" stroke-width="2.4" />
+      <rect x="146" y="83" width="26" height="6.5" rx="1.5" fill="#1ac9c9" stroke-width="1.6" />
+      <!-- 2º terraço intermediário -->
+      <rect x="128" y="94" width="56" height="17" rx="2" fill="url(#k17-ivory)" stroke-width="2.6" />
+      <rect x="123" y="92" width="66" height="5.5" rx="2" fill="#ffffff" stroke-width="2.2" />
+      <rect x="133" y="100.5" width="46" height="6.5" rx="1.5" fill="#18b5bf" stroke-width="1.6" />
+      <line x1="148" y1="100.5" x2="148" y2="107" stroke="#0d2a33" stroke-width="1.4" />
+      <line x1="164" y1="100.5" x2="164" y2="107" stroke="#0d2a33" stroke-width="1.4" />
+      <!-- 1º terraço amplo na base -->
+      <rect x="116" y="110" width="76" height="19" rx="2" fill="url(#k17-ivory)" stroke-width="2.8" />
+      <rect x="111" y="108" width="85" height="6" rx="2.5" fill="#ffffff" stroke-width="2.2" />
+      <rect x="122" y="117" width="60" height="7" rx="1.5" fill="#159aa8" stroke-width="1.6" />
+      <!-- Antena/pináculo sutil no telhado -->
+      <line x1="159" y1="71" x2="159" y2="59" stroke="#0d2a33" stroke-width="2.6" stroke-linecap="round" />
+      <circle cx="159" cy="58" r="2.8" fill="#ffe680" stroke-width="1.6" />
+    </g>
+
+    <!-- Cúpulas gêmeas de vidro turquesa luminoso sobre o cabo -->
+    <g stroke="#0d2a33" stroke-linejoin="round">
+      <!-- Cúpula direita (média) -->
+      <path d="M148,136 A17,17 0 0,1 182,136 Z" fill="url(#k17-dome)" stroke-width="2.8" />
+      <path d="M165,119 C160,124 159,130 159,136 M165,119 C170,124 171,130 171,136" fill="none" stroke="#cffffd" stroke-width="1.4" opacity="0.7" />
+      <path d="M153,131 A12,12 0 0,1 163,122" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" opacity="0.85" />
+      <rect x="146" y="135" width="38" height="4.8" rx="2" fill="#fffdf7" stroke-width="2.2" />
+
+      <!-- Cúpula esquerda (principal, em primeiro plano) -->
+      <path d="M105,137 A21,20 0 0,1 147,137 Z" fill="url(#k17-dome)" stroke-width="3" />
+      <path d="M126,117 C119,123 118,130 118,137 M126,117 C133,123 134,130 134,137" fill="none" stroke="#cffffd" stroke-width="1.5" opacity="0.72" />
+      <path d="M111,131 A15,15 0 0,1 124,121" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+      <rect x="102" y="135.5" width="48" height="5.5" rx="2.5" fill="#fffdf7" stroke-width="2.4" />
+    </g>
+
+    <!-- Brilho sutil de vidro na borda superior esquerda da janela -->
+    <path d="M56,102 A64,64 0 0,1 102,47" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.35" />
+  </g>
+
+  <!-- Contorno interno nítido da janela sobre o recorte -->
+  <path d="M48,108 A72,72 0 1,1 192,108 L192,142 C192,175 161,200 120,200 C79,200 48,175 48,142 Z" fill="none" stroke="#0d2a33" stroke-width="3.8" stroke-linejoin="round" />
+
+  <!-- Gema / estrela-sol decorativa na base do arco -->
+  <g stroke="#0d2a33" stroke-linejoin="round">
+    <polygon points="120,197 132,208 120,220 108,208" fill="#45ede4" stroke-width="3.2" />
+    <polygon points="120,201 127,208 120,215 113,208" fill="#fff7bd" stroke="none" opacity="0.85" />
+  </g>
+</svg>

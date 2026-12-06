@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="k16-cres-hi" x1="0.1" y1="0.1" x2="0.9" y2="0.9">
+      <stop offset="0%" stop-color="#f0f7ff" />
+      <stop offset="45%" stop-color="#99c7ff" />
+      <stop offset="100%" stop-color="#427ad6" />
+    </linearGradient>
+    <linearGradient id="k16-cres-lo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3a6bc4" />
+      <stop offset="55%" stop-color="#1d3c85" />
+      <stop offset="100%" stop-color="#102154" />
+    </linearGradient>
+    <linearGradient id="k16-tail-out" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1153a8" />
+      <stop offset="48%" stop-color="#1db8ed" />
+      <stop offset="100%" stop-color="#a8fcff" />
+    </linearGradient>
+    <linearGradient id="k16-tail-in" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3cd8ff" />
+      <stop offset="55%" stop-color="#bdfaff" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+    <radialGradient id="k16-comet" cx="0.4" cy="0.38" r="0.62">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="35%" stop-color="#b5fdff" />
+      <stop offset="72%" stop-color="#22c7f2" />
+      <stop offset="100%" stop-color="#0b69b5" />
+    </radialGradient>
+    <linearGradient id="k16-rock" x1="0.15" y1="0.1" x2="0.85" y2="0.95">
+      <stop offset="0%" stop-color="#6b7e96" />
+      <stop offset="50%" stop-color="#3c4b61" />
+      <stop offset="100%" stop-color="#1d2636" />
+    </linearGradient>
+    <linearGradient id="k16-frost" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2feff" />
+      <stop offset="100%" stop-color="#69e1fa" />
+    </linearGradient>
+  </defs>
+
+  <!-- Arco orbital superior secundário (fecha o circuito de estilingue) -->
+  <path d="M64,52 C110,20 176,30 202,86 C210,104 211,126 204,146 L193,142 C198,125 196,105 188,89 C166,44 112,35 72,62 Z" fill="url(#k16-cres-lo)" stroke="#090e24" stroke-width="3.6" stroke-linejoin="round" />
+  <path d="M72,53 C114,27 170,36 194,86" fill="none" stroke="#9ec9ff" stroke-width="2" stroke-linecap="round" opacity="0.72" />
+
+  <!-- Crescente orbital cristalino principal (estilingue gravitacional) -->
+  <g stroke="#090e24" stroke-linejoin="round">
+    <!-- Corpo sombreado interno safira-índigo -->
+    <path d="M52,66 C14,116 26,184 82,208 C134,230 198,200 214,136 C188,184 134,199 89,180 C47,162 36,112 63,74 Z" fill="url(#k16-cres-lo)" stroke-width="4.4" />
+    <!-- Faceta externa iluminada prata-azul -->
+    <path d="M52,66 C14,116 26,184 82,208 C134,230 198,200 214,136 C192,188 135,212 85,194 C38,176 26,119 57,70 Z" fill="url(#k16-cres-hi)" stroke-width="2.4" />
+    <!-- Linha de vinco chanfrado e brilho especular -->
+    <path d="M40,94 C26,134 42,179 84,199 C125,218 176,204 202,163" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" opacity="0.78" />
+    <!-- Ponta de seta orbital à direita -->
+    <polygon points="216,120 202,143 213,142 221,150" fill="#a8d1ff" stroke-width="2.8" />
+  </g>
+
+  <!-- Cauda principal e núcleo do cometa gelo-ciano cruzando em diagonal -->
+  <g stroke="#090e24" stroke-linejoin="round">
+    <!-- Jatos laterais de íons e gelo -->
+    <path d="M150,72 L48,144 L86,129 L24,187 L106,144 L76,178 L166,102 Z" fill="url(#k16-tail-out)" stroke-width="4" />
+    <!-- Cauda interna luminosa ciano-branco -->
+    <path d="M156,77 L66,154 L108,136 L58,172 L162,96 Z" fill="url(#k16-tail-in)" stroke="none" />
+    <!-- Feixe central branco-gelo -->
+    <polygon points="161,80 62,165 166,89" fill="#ffffff" stroke="none" opacity="0.92" />
+    <!-- Linhas de velocidade nítidas -->
+    <line x1="126" y1="101" x2="72" y2="138" stroke="#e0feff" stroke-width="1.8" stroke-linecap="round" opacity="0.85" />
+    <line x1="138" y1="110" x2="94" y2="148" stroke="#9ef7ff" stroke-width="1.8" stroke-linecap="round" opacity="0.8" />
+  </g>
+
+  <!-- Estilhaços cristalinos de gelo na esteira do cometa -->
+  <g stroke="#090e24" stroke-width="2.2" stroke-linejoin="round">
+    <polygon points="50,126 62,118 57,131" fill="url(#k16-frost)" />
+    <polygon points="84,104 97,94 92,109 82,111" fill="#c7fdff" />
+    <polygon points="34,158 49,149 42,165" fill="#70ebff" />
+    <polygon points="94,173 108,162 103,178 92,180" fill="url(#k16-frost)" />
+    <polygon points="122,147 134,138 130,151" fill="#e8ffff" />
+    <polygon points="62,188 76,180 69,194" fill="#8ef2ff" />
+  </g>
+
+  <!-- Cabeça/núcleo incandescente do cometa (em destaque) -->
+  <g stroke="#090e24" stroke-linejoin="round">
+    <!-- Aura cristalina facetada -->
+    <polygon points="162,48 173,68 194,76 173,88 164,109 151,89 131,80 151,69" fill="#32d5f7" stroke-width="3.6" />
+    <!-- Esfera central gelo-ciano -->
+    <circle cx="162" cy="79" r="20.5" fill="url(#k16-comet)" stroke-width="3.6" />
+    <!-- Diamante de gelo interno -->
+    <polygon points="162,65 174,79 162,93 150,79" fill="#e8ffff" stroke="#0c5c9e" stroke-width="1.6" />
+    <polygon points="162,65 174,79 162,79" fill="#ffffff" stroke="none" />
+    <!-- Brilho estelar agudo -->
+    <polygon points="162,53 165.4,75.6 188,79 165.4,82.4 162,105 158.6,82.4 136,79 158.6,75.6" fill="#ffffff" stroke="none" opacity="0.95" />
+  </g>
+
+  <!-- Asteroide superior esquerdo (ardósia escura com crosta de gelo) -->
+  <g stroke="#090e24" stroke-linejoin="round">
+    <polygon points="34,58 48,38 74,39 87,59 77,81 51,86 32,74" fill="url(#k16-rock)" stroke-width="4" />
+    <!-- Facetas sombreadas -->
+    <polygon points="77,81 51,86 32,74 53,69 72,66" fill="#1e2738" stroke="none" />
+    <polygon points="87,59 77,81 72,66 74,49" fill="#2b374c" stroke="none" />
+    <!-- Crosta glacial iluminada voltada ao topo/cometa -->
+    <polygon points="34,58 48,38 74,39 81,50 64,53 47,61" fill="url(#k16-frost)" stroke-width="2" />
+    <polygon points="48,38 66,39 59,49 41,51" fill="#ffffff" stroke="none" opacity="0.72" />
+    <!-- Arestas e crateras -->
+    <path d="M51,85 L54,67 L74,64 L85,59" fill="none" stroke="#0f1526" stroke-width="1.8" />
+    <ellipse cx="62" cy="74" rx="5.5" ry="3.2" transform="rotate(-12 62 74)" fill="#182030" stroke="#5c718c" stroke-width="1.1" />
+    <circle cx="43" cy="68" r="2.8" fill="#182030" stroke="#5c718c" stroke-width="1" />
+    <!-- Contorno externo limpo -->
+    <polygon points="34,58 48,38 74,39 87,59 77,81 51,86 32,74" fill="none" stroke="#090e24" stroke-width="4" />
+  </g>
+
+  <!-- Asteroide inferior direito (ardósia escura com crosta de gelo) -->
+  <g stroke="#090e24" stroke-linejoin="round">
+    <polygon points="154,167 169,147 195,151 208,171 197,194 171,196 155,184" fill="url(#k16-rock)" stroke-width="4" />
+    <!-- Facetas sombreadas -->
+    <polygon points="197,194 171,196 155,184 176,178 195,176" fill="#1c2536" stroke="none" />
+    <polygon points="208,171 197,194 191,176 196,158" fill="#2a364a" stroke="none" />
+    <!-- Crosta de gelo voltada para o cometa -->
+    <polygon points="154,167 169,147 195,151 183,163 166,170" fill="url(#k16-frost)" stroke-width="2" />
+    <polygon points="169,147 186,150 176,158 162,160" fill="#ffffff" stroke="none" opacity="0.72" />
+    <!-- Arestas e crateras -->
+    <path d="M171,195 L176,176 L195,172 L206,171" fill="none" stroke="#0f1526" stroke-width="1.8" />
+    <circle cx="187" cy="183" r="4.2" fill="#161d2c" stroke="#5c718c" stroke-width="1.1" />
+    <circle cx="168" cy="179" r="2.6" fill="#161d2c" stroke="#5c718c" stroke-width="1" />
+    <!-- Contorno externo limpo -->
+    <polygon points="154,167 169,147 195,151 208,171 197,194 171,196 155,184" fill="none" stroke="#090e24" stroke-width="4" />
+  </g>
+
+  <!-- Pequenas estrelas / partículas brilhantes externas -->
+  <g fill="#e8feff" stroke="#090e24" stroke-width="1.8" stroke-linejoin="round">
+    <polygon points="122,22 124.6,29.4 132,32 124.6,34.6 122,42 119.4,34.6 112,32 119.4,29.4" />
+    <polygon points="206,46 208,51 213,53 208,55 206,60 204,55 199,53 204,51" />
+  </g>
+</svg>

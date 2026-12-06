@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <radialGradient id="k43-void" cx="0.5" cy="0.5" r="0.6">
+      <stop offset="0%" stop-color="#351b73" />
+      <stop offset="62%" stop-color="#190d42" />
+      <stop offset="100%" stop-color="#0d0626" />
+    </radialGradient>
+    <linearGradient id="k43-chrome" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="30%" stop-color="#c9d7e8" />
+      <stop offset="65%" stop-color="#7c90ad" />
+      <stop offset="100%" stop-color="#455570" />
+    </linearGradient>
+    <linearGradient id="k43-pole" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6e809e" />
+      <stop offset="35%" stop-color="#f2f7ff" />
+      <stop offset="70%" stop-color="#b6c6db" />
+      <stop offset="100%" stop-color="#4c5c78" />
+    </linearGradient>
+    <linearGradient id="k43-cube-top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c4fcff" />
+      <stop offset="50%" stop-color="#2ee6ff" />
+      <stop offset="100%" stop-color="#0b8ec4" />
+    </linearGradient>
+    <linearGradient id="k43-cube-l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9e63ff" />
+      <stop offset="55%" stop-color="#642be0" />
+      <stop offset="100%" stop-color="#38108f" />
+    </linearGradient>
+    <linearGradient id="k43-cube-r" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff69cf" />
+      <stop offset="55%" stop-color="#df1e9c" />
+      <stop offset="100%" stop-color="#8c0a62" />
+    </linearGradient>
+  </defs>
+
+  <!-- Linhas concêntricas de fluxo magnético (dupla camada para forte contraste em papel branco) -->
+  <g id="k43-flux-l" fill="none" stroke-linecap="round">
+    <!-- Laço externo ciano -->
+    <path d="M116,44 C56,28 21,67 21,120 C21,173 56,212 116,196" stroke="#110926" stroke-width="9.4" />
+    <path d="M116,44 C56,28 21,67 21,120 C21,173 56,212 116,196" stroke="#0ccce8" stroke-width="4.4" />
+    <path d="M114,44 C57,30 23,68 23,120 C23,172 57,210 114,196" stroke="#b8f9ff" stroke-width="1.3" opacity="0.85" />
+    <!-- Laço médio magenta-plasma -->
+    <path d="M116,51 C69,43 40,76 40,120 C40,164 69,197 116,189" stroke="#110926" stroke-width="8.8" />
+    <path d="M116,51 C69,43 40,76 40,120 C40,164 69,197 116,189" stroke="#eb219e" stroke-width="4" />
+    <path d="M114,51 C70,45 42,77 42,120 C42,163 70,195 114,189" stroke="#ffc2e8" stroke-width="1.2" opacity="0.85" />
+    <!-- Laço interno violeta-elétrico -->
+    <path d="M116,58 C82,56 57,84 57,120 C57,156 82,184 116,182" stroke="#110926" stroke-width="8" />
+    <path d="M116,58 C82,56 57,84 57,120 C57,156 82,184 116,182" stroke="#7d47ff" stroke-width="3.6" />
+
+    <!-- Nós de energia brilhantes cravados sobre os laços -->
+    <g stroke="#110926" stroke-width="2.4">
+      <circle cx="29" cy="79.7" r="5.4" fill="#3bf0ff" />
+      <circle cx="29" cy="79.7" r="1.8" fill="#ffffff" stroke="none" />
+      <circle cx="29" cy="160.3" r="5.4" fill="#3bf0ff" />
+      <circle cx="29" cy="160.3" r="1.8" fill="#ffffff" stroke="none" />
+      <circle cx="40" cy="120" r="6" fill="#ff4dc2" />
+      <circle cx="40" cy="120" r="2" fill="#ffffff" stroke="none" />
+      <circle cx="60.4" cy="66" r="4.8" fill="#a57aff" />
+      <circle cx="60.4" cy="66" r="1.6" fill="#ffffff" stroke="none" />
+      <circle cx="60.4" cy="174" r="4.8" fill="#a57aff" />
+      <circle cx="60.4" cy="174" r="1.6" fill="#ffffff" stroke="none" />
+    </g>
+  </g>
+  <use href="#k43-flux-l" transform="translate(240,0) scale(-1,1)" />
+
+  <!-- Campo de contenção escuro no interior do anel toroidal -->
+  <circle cx="120" cy="120" r="59" fill="url(#k43-void)" />
+
+  <!-- Raios/feixes sutis de levitação quântica no interior -->
+  <g stroke-linecap="round">
+    <line x1="120" y1="68" x2="120" y2="85" stroke="#2ee6ff" stroke-width="3" opacity="0.85" />
+    <line x1="120" y1="155" x2="120" y2="172" stroke="#ff42bd" stroke-width="3" opacity="0.85" />
+    <line x1="68" y1="120" x2="86" y2="120" stroke="#9966ff" stroke-width="2.6" opacity="0.78" />
+    <line x1="154" y1="120" x2="172" y2="120" stroke="#9966ff" stroke-width="2.6" opacity="0.78" />
+    <!-- Anel de energia fino interno -->
+    <circle cx="120" cy="120" r="41" fill="none" stroke="#6f42f5" stroke-width="1.8" stroke-dasharray="6 5" opacity="0.7" />
+  </g>
+
+  <!-- Anel de contenção toroidal cromado -->
+  <path d="M120,56 A64,64 0 1,0 120.01,56 Z M120,72 A48,48 0 1,1 119.99,72 Z" fill="url(#k43-chrome)" fill-rule="evenodd" stroke="#110926" stroke-width="4.4" stroke-linejoin="round" />
+  <!-- Ranhura chanfrada e reflexo especular no anel -->
+  <circle cx="120" cy="120" r="56" fill="none" stroke="#2f3b52" stroke-width="2.2" opacity="0.65" />
+  <path d="M68,94 A58,58 0 0,1 146,68" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" opacity="0.85" />
+  <path d="M172,146 A58,58 0 0,1 94,172" fill="none" stroke="#a6c4e0" stroke-width="1.8" stroke-linecap="round" opacity="0.5" />
+
+  <!-- Braçadeiras laterais Leste/Oeste -->
+  <g id="k43-clamp-l" stroke="#110926" stroke-linejoin="round">
+    <polygon points="50,108 74,111 74,129 50,132" fill="url(#k43-pole)" stroke-width="3.2" />
+    <rect x="57" y="114.5" width="10" height="11" rx="2" fill="#8b4dff" stroke-width="2" />
+    <line x1="62" y1="116.5" x2="62" y2="123.5" stroke="#d8c7ff" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+  <use href="#k43-clamp-l" transform="translate(240,0) scale(-1,1)" />
+
+  <!-- Polos magnéticos Norte e Sul robustos -->
+  <g stroke="#110926" stroke-linejoin="round">
+    <!-- Polo Norte (ciano) -->
+    <polygon points="99,40 107,23 133,23 141,40 137,70 103,70" fill="url(#k43-pole)" stroke-width="4" />
+    <rect x="103" y="42" width="34" height="10" rx="2" fill="#1cdfff" stroke-width="2.4" />
+    <line x1="108" y1="47" x2="132" y2="47" stroke="#e3fdff" stroke-width="2" stroke-linecap="round" />
+    <polygon points="109,23 131,23 128,31 112,31" fill="#ffffff" stroke-width="1.8" />
+    <polygon points="108,70 132,70 127,76 113,76" fill="#2ee6ff" stroke-width="2" />
+
+    <!-- Polo Sul (magenta) -->
+    <polygon points="99,200 107,217 133,217 141,200 137,170 103,170" fill="url(#k43-pole)" stroke-width="4" />
+    <rect x="103" y="188" width="34" height="10" rx="2" fill="#f024a5" stroke-width="2.4" />
+    <line x1="108" y1="193" x2="132" y2="193" stroke="#ffd4ef" stroke-width="2" stroke-linecap="round" />
+    <polygon points="109,217 131,217 128,209 112,209" fill="#92a4bf" stroke-width="1.8" />
+    <polygon points="108,170 132,170 127,164 113,164" fill="#ff4dc2" stroke-width="2" />
+  </g>
+
+  <!-- Núcleo cúbico quântico isométrico flutuante -->
+  <g stroke="#110926" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Halo luminoso discreto -->
+    <polygon points="120,82 153,101 153,139 120,158 87,139 87,101" fill="#7c4dff" stroke="none" opacity="0.28" />
+    <!-- Face superior (ciano) -->
+    <polygon points="120,86 149,103 120,120 91,103" fill="url(#k43-cube-top)" stroke-width="3.2" />
+    <!-- Face esquerda (violeta) -->
+    <polygon points="91,103 120,120 120,154 91,137" fill="url(#k43-cube-l)" stroke-width="3.2" />
+    <!-- Face direita (magenta) -->
+    <polygon points="149,103 120,120 120,154 149,137" fill="url(#k43-cube-r)" stroke-width="3.2" />
+
+    <!-- Sub-facetas de circuito quântico em cada face -->
+    <polygon points="120,94 137,103 120,112 103,103" fill="#e0fdff" stroke="#0c6082" stroke-width="1.6" />
+    <polygon points="98,113 113,122 113,142 98,133" fill="none" stroke="#cbb0ff" stroke-width="1.7" />
+    <line x1="105.5" y1="118" x2="105.5" y2="137" stroke="#42f0ff" stroke-width="1.8" />
+    <polygon points="142,113 127,122 127,142 142,133" fill="none" stroke="#ffc4eb" stroke-width="1.7" />
+    <line x1="134.5" y1="118" x2="134.5" y2="137" stroke="#fff0a6" stroke-width="1.8" />
+
+    <!-- Arestas especulares internas e núcleo central -->
+    <path d="M93,104 L120,120 L147,104 M120,120 V151" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.88" />
+    <circle cx="120" cy="120" r="4.6" fill="#ffffff" stroke="#110926" stroke-width="2" />
+  </g>
+</svg>

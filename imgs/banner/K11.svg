@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <radialGradient id="k11-bg" cx="0.5" cy="0.62" r="0.68">
+      <stop offset="0%" stop-color="#14696b" />
+      <stop offset="52%" stop-color="#0a3b40" />
+      <stop offset="100%" stop-color="#051c21" />
+    </radialGradient>
+    <radialGradient id="k11-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#7affd4" stop-opacity="0.45" />
+      <stop offset="55%" stop-color="#1bd1c5" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#0a3b40" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="k11-cell-cyan" cx="0.34" cy="0.3" r="0.7">
+      <stop offset="0%" stop-color="#e3ffff" />
+      <stop offset="38%" stop-color="#4ff7ef" />
+      <stop offset="78%" stop-color="#0eb8bd" />
+      <stop offset="100%" stop-color="#066a75" />
+    </radialGradient>
+    <radialGradient id="k11-cell-lime" cx="0.34" cy="0.3" r="0.7">
+      <stop offset="0%" stop-color="#f7ffbd" />
+      <stop offset="40%" stop-color="#b8f739" />
+      <stop offset="80%" stop-color="#5ec211" />
+      <stop offset="100%" stop-color="#277007" />
+    </radialGradient>
+    <linearGradient id="k11-fern" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#a8ff75" />
+      <stop offset="48%" stop-color="#28d456" />
+      <stop offset="100%" stop-color="#0b7a30" />
+    </linearGradient>
+    <linearGradient id="k11-rock-lit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e6b73" />
+      <stop offset="100%" stop-color="#23373d" />
+    </linearGradient>
+    <linearGradient id="k11-rock-dk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#283d45" />
+      <stop offset="100%" stop-color="#101d24" />
+    </linearGradient>
+    <linearGradient id="k11-clamp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#598d8f" />
+      <stop offset="30%" stop-color="#e0f5f2" />
+      <stop offset="68%" stop-color="#9ad1cc" />
+      <stop offset="100%" stop-color="#3c6e70" />
+    </linearGradient>
+    <clipPath id="k11-hex-in">
+      <polygon points="82,55 158,55 195,120 158,185 82,185 45,120" />
+    </clipPath>
+  </defs>
+
+  <!-- Travas metálicas superior e inferior da cápsula incubadora -->
+  <g stroke="#061d1f" stroke-width="3.8" stroke-linejoin="round">
+    <!-- Trava superior (prolongada sob a moldura) -->
+    <polygon points="88,46 95,24 145,24 152,46" fill="url(#k11-clamp)" />
+    <rect x="106" y="29.5" width="28" height="6.5" rx="2.5" fill="#4ff7ef" stroke-width="2" />
+    <!-- Trava inferior (prolongada sob a moldura) -->
+    <polygon points="88,194 95,216 145,216 152,194" fill="url(#k11-clamp)" />
+    <rect x="106" y="204" width="28" height="6.5" rx="2.5" fill="#b8f739" stroke-width="2" />
+  </g>
+
+  <!-- Campo interno bio-petróleo da cápsula hexagonal -->
+  <polygon points="73,39 167,39 214,120 167,201 73,201 26,120" fill="url(#k11-bg)" />
+
+  <!-- Conteúdo biológico recortado no interior hexagonal -->
+  <g clip-path="url(#k11-hex-in)">
+    <!-- Halo bioluminescente interno e anel sutil de placa de Petri -->
+    <circle cx="120" cy="138" r="64" fill="url(#k11-glow)" />
+    <circle cx="120" cy="120" r="56" fill="none" stroke="#5ff5ec" stroke-width="2" opacity="0.22" />
+    <circle cx="120" cy="120" r="46" fill="none" stroke="#b8f739" stroke-width="1.4" stroke-dasharray="6 7" opacity="0.2" />
+
+    <!-- Brotos gêmeos de samambaia esmeralda (esquerdo + espelho direito) -->
+    <g id="k11-fern-left" stroke="#042914" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Folíolos externos (do maior ao menor) -->
+      <path d="M111,126 C95,127 81,119 72,107 C87,108 100,113 111,122 Z" fill="url(#k11-fern)" stroke-width="2.6" />
+      <path d="M104,111 C88,108 77,97 73,83 C87,88 98,96 105,107 Z" fill="url(#k11-fern)" stroke-width="2.6" />
+      <path d="M102,94 C91,86 86,74 88,63 C98,71 104,81 105,91 Z" fill="url(#k11-fern)" stroke-width="2.5" />
+      <!-- Folíolos internos -->
+      <path d="M112,118 C113,107 109,97 103,91 C111,93 116,101 117,113 Z" fill="#4be66e" stroke-width="2.2" />
+      <path d="M105,101 C107,91 106,82 102,75 C110,80 112,89 110,99 Z" fill="#63f27b" stroke-width="2.1" />
+      <!-- Haste curva com ponta em espiral (báculo) -->
+      <path d="M118,142 C116,120 107,104 103,86 C100,72 91,66 83,70 C76,74 76,84 83,86 C89,88 92,82 88,78" fill="none" stroke="#042914" stroke-width="7.2" />
+      <path d="M118,142 C116,120 107,104 103,86 C100,72 91,66 83,70 C76,74 76,84 83,86 C89,88 92,82 88,78" fill="none" stroke="#28d456" stroke-width="3.8" />
+      <path d="M116,134 C114,117 107,102 103,86 C100,74 92,69 86,71" fill="none" stroke="#c6ff8c" stroke-width="1.6" opacity="0.82" />
+      <!-- Brilho nos folíolos -->
+      <path d="M79,111 C89,113 98,116 105,121" fill="none" stroke="#c4ff94" stroke-width="1.4" opacity="0.7" />
+      <path d="M78,89 C87,93 95,99 100,106" fill="none" stroke="#c4ff94" stroke-width="1.4" opacity="0.7" />
+    </g>
+    <use href="#k11-fern-left" transform="translate(240,0) scale(-1,1)" />
+
+    <!-- Broto central luminoso -->
+    <g stroke="#042914" stroke-linejoin="round">
+      <path d="M120,132 C111,118 111,99 120,84 C129,99 129,118 120,132 Z" fill="url(#k11-cell-lime)" stroke-width="2.6" />
+      <line x1="120" y1="124" x2="120" y2="92" stroke="#f7ffcc" stroke-width="1.8" stroke-linecap="round" opacity="0.85" />
+    </g>
+
+    <!-- Cristais minerais escuros na base (em decomposição pelos micróbios) -->
+    <g stroke="#06161a" stroke-width="2.6" stroke-linejoin="round">
+      <!-- Cristais laterais esquerdos -->
+      <polygon points="58,188 64,151 82,163 86,188" fill="url(#k11-rock-lit)" />
+      <polygon points="64,151 74,142 92,158 82,163" fill="#5e7f87" />
+      <polygon points="82,163 92,158 96,188 86,188" fill="url(#k11-rock-dk)" />
+      <!-- Cristais laterais direitos -->
+      <polygon points="182,188 176,151 158,163 154,188" fill="url(#k11-rock-dk)" />
+      <polygon points="176,151 166,142 148,158 158,163" fill="#4f6d75" />
+      <polygon points="158,163 148,158 144,188 154,188" fill="url(#k11-rock-lit)" />
+      <!-- Bloco mineral central facetado -->
+      <polygon points="88,188 100,156 120,148 120,188" fill="url(#k11-rock-lit)" />
+      <polygon points="152,188 140,156 120,148 120,188" fill="url(#k11-rock-dk)" />
+      <polygon points="103,188 111,165 129,165 137,188" fill="#17282e" />
+      <!-- Fissuras bioluminescentes dissolvendo o minério -->
+      <path d="M74,145 L82,163 L85,180 M166,145 L158,163 L155,180" fill="none" stroke="#4ff7ef" stroke-width="2.1" stroke-linecap="round" opacity="0.9" />
+      <path d="M100,157 L111,165 L107,182 M140,157 L129,165 L133,182" fill="none" stroke="#c8ff4d" stroke-width="2.2" stroke-linecap="round" opacity="0.95" />
+    </g>
+
+    <!-- Esferas celulares microbianas bioluminescentes -->
+    <g stroke="#042426" stroke-linejoin="round">
+      <!-- Células médias laterais (verde-limão) -->
+      <circle cx="94" cy="148" r="11.5" fill="url(#k11-cell-lime)" stroke-width="2.8" />
+      <circle cx="95" cy="149" r="5" fill="#1dd9d0" stroke="#084f4c" stroke-width="1.3" />
+      <circle cx="90" cy="143.5" r="2.6" fill="#ffffff" stroke="none" opacity="0.9" />
+
+      <circle cx="146" cy="148" r="11.5" fill="url(#k11-cell-lime)" stroke-width="2.8" />
+      <circle cx="145" cy="149" r="5" fill="#1dd9d0" stroke="#084f4c" stroke-width="1.3" />
+      <circle cx="142" cy="143.5" r="2.6" fill="#ffffff" stroke="none" opacity="0.9" />
+
+      <!-- Célula heroína central (ciano-água) -->
+      <circle cx="120" cy="138" r="15" fill="url(#k11-cell-cyan)" stroke-width="3.2" />
+      <circle cx="120" cy="139" r="6.8" fill="#c8ff45" stroke="#1e5e07" stroke-width="1.5" />
+      <circle cx="114.5" cy="132.5" r="3.4" fill="#ffffff" stroke="none" opacity="0.92" />
+
+      <!-- Células menores e esporos ascendentes -->
+      <circle cx="77" cy="135" r="6.2" fill="url(#k11-cell-cyan)" stroke-width="2.2" />
+      <circle cx="75.2" cy="133.2" r="1.6" fill="#ffffff" stroke="none" opacity="0.9" />
+      <circle cx="163" cy="135" r="6.2" fill="url(#k11-cell-cyan)" stroke-width="2.2" />
+      <circle cx="161.2" cy="133.2" r="1.6" fill="#ffffff" stroke="none" opacity="0.9" />
+
+      <circle cx="109" cy="161" r="5.4" fill="url(#k11-cell-cyan)" stroke-width="2" />
+      <circle cx="131" cy="161" r="5.4" fill="url(#k11-cell-cyan)" stroke-width="2" />
+
+      <circle cx="66" cy="116" r="3.6" fill="#b8f739" stroke-width="1.5" />
+      <circle cx="174" cy="116" r="3.6" fill="#b8f739" stroke-width="1.5" />
+      <circle cx="120" cy="69" r="4.2" fill="#7afff7" stroke-width="1.6" />
+      <circle cx="107" cy="65" r="2.5" fill="#d4ff66" stroke="none" opacity="0.9" />
+      <circle cx="133" cy="65" r="2.5" fill="#d4ff66" stroke="none" opacity="0.9" />
+    </g>
+
+    <!-- Reflexo especular do vidro da cápsula -->
+    <path d="M55,116 L86,62 L126,62" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.34" />
+    <path d="M59,126 L67,140" fill="none" stroke="#c7fffc" stroke-width="3" stroke-linecap="round" opacity="0.28" />
+  </g>
+
+  <!-- Moldura hexagonal chanfrada em prata-turquesa escovada (6 facetas) -->
+  <g stroke="#061d1f" stroke-width="2.4" stroke-linejoin="round">
+    <polygon points="73,39 167,39 158,55 82,55" fill="#eefaf7" />
+    <polygon points="167,39 214,120 195,120 158,55" fill="#a2d4cf" />
+    <polygon points="214,120 167,201 158,185 195,120" fill="#4f8c8b" />
+    <polygon points="167,201 73,201 82,185 158,185" fill="#2e5e61" />
+    <polygon points="73,201 26,120 45,120 82,185" fill="#6ca8a5" />
+    <polygon points="26,120 73,39 82,55 45,120" fill="#d5f0ec" />
+  </g>
+  <!-- Brilhos metálicos nas facetas da moldura -->
+  <path d="M36,118 L77,47 L160,47" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.82" />
+  <polygon points="179,68 188,83 175,86 168,72" fill="#f0fffd" opacity="0.72" />
+  <polygon points="56,162 65,176 74,169 65,155" fill="#c9f5f0" opacity="0.48" />
+  <!-- Rebites laterais nos vértices horizontais -->
+  <circle cx="35.5" cy="120" r="3.4" fill="#4ff7ef" stroke="#061d1f" stroke-width="1.8" />
+  <circle cx="204.5" cy="120" r="3.4" fill="#4ff7ef" stroke="#061d1f" stroke-width="1.8" />
+
+  <!-- Contornos externo e interno nítidos do hexágono -->
+  <polygon points="73,39 167,39 214,120 167,201 73,201 26,120" fill="none" stroke="#061d1f" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="82,55 158,55 195,120 158,185 82,185 45,120" fill="none" stroke="#061d1f" stroke-width="3.8" stroke-linejoin="round" />
+</svg>

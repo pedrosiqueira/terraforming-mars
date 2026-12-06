@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="k42-steel-l" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d4e5f5" />
+      <stop offset="48%" stop-color="#6c90ba" />
+      <stop offset="100%" stop-color="#2c4970" />
+    </linearGradient>
+    <linearGradient id="k42-steel-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3c5d8a" />
+      <stop offset="100%" stop-color="#192a4a" />
+    </linearGradient>
+    <linearGradient id="k42-coil" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#eef7ff" />
+      <stop offset="50%" stop-color="#9ec0e0" />
+      <stop offset="100%" stop-color="#4e7099" />
+    </linearGradient>
+    <linearGradient id="k42-cap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c5eff" />
+      <stop offset="50%" stop-color="#1ce0ff" />
+      <stop offset="100%" stop-color="#5842e3" />
+    </linearGradient>
+    <linearGradient id="k42-bolt-hi" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="35%" stop-color="#fff470" />
+      <stop offset="100%" stop-color="#ffbf12" />
+    </linearGradient>
+    <linearGradient id="k42-bolt-lo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffd22b" />
+      <stop offset="100%" stop-color="#e38200" />
+    </linearGradient>
+    <linearGradient id="k42-core" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#271d5c" />
+      <stop offset="55%" stop-color="#143a78" />
+      <stop offset="100%" stop-color="#1d2459" />
+    </linearGradient>
+  </defs>
+
+  <!-- Travessa superior de capacitor (liga os dois pilones) -->
+  <g stroke="#0e1429" stroke-linejoin="round">
+    <!-- Corpo chanfrado externo da travessa -->
+    <polygon points="44,54 64,42 176,42 196,54 190,82 50,82" fill="url(#k42-steel-dark)" stroke-width="4.6" />
+    <!-- Faceta superior iluminada -->
+    <polygon points="44,54 64,42 176,42 196,54 184,59 56,59" fill="#c2d8f0" stroke-width="2.4" />
+    <!-- Tubo luminoso do capacitor (zero letras ou runas) -->
+    <rect x="64" y="61" width="112" height="14" rx="4" fill="url(#k42-cap)" stroke-width="3" />
+    <line x1="70" y1="67.5" x2="170" y2="67.5" stroke="#e8fdff" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+    <!-- Anéis de retenção da barra -->
+    <rect x="86" y="57" width="8" height="22" rx="1.5" fill="#dbe9f7" stroke-width="2.2" />
+    <rect x="146" y="57" width="8" height="22" rx="1.5" fill="#dbe9f7" stroke-width="2.2" />
+  </g>
+
+  <!-- Campo energético angular sutil dentro do vão do portal (dá contraste ao raio) -->
+  <polygon points="78,82 162,82 166,192 74,192" fill="url(#k42-core)" stroke="#0e1429" stroke-width="3.6" />
+  <!-- Base/soleira metálica angular conectando os pilones -->
+  <polygon points="62,188 178,188 186,204 54,204" fill="#2c486e" stroke="#0e1429" stroke-width="4" stroke-linejoin="round" />
+  <polygon points="74,188 166,188 160,196 80,196" fill="#1dd8ff" stroke="#0e1429" stroke-width="2.2" stroke-linejoin="round" />
+
+  <!-- Pilone esquerdo de bobina de Tesla + espelho direito -->
+  <g id="k42-pylon-l" stroke="#0e1429" stroke-linejoin="round">
+    <!-- Base maciça chanfrada -->
+    <polygon points="24,208 32,182 82,182 84,208" fill="url(#k42-steel-l)" stroke-width="4.4" />
+    <polygon points="24,208 32,182 44,182 38,208" fill="#dbeafa" stroke-width="1.8" />
+    <polygon points="68,182 82,182 84,208 70,208" fill="#1e3354" stroke-width="1.8" />
+    <!-- Coluna monolítica inclinada -->
+    <polygon points="34,182 41,52 78,52 82,182" fill="url(#k42-steel-l)" stroke-width="4.4" />
+    <!-- Faceta lateral externa clara -->
+    <polygon points="34,182 41,52 52,52 47,182" fill="#d9e9f7" stroke-width="1.8" />
+    <!-- Faceta lateral interna escura -->
+    <polygon points="66,52 78,52 82,182 69,182" fill="#1c3152" stroke-width="1.8" />
+    <!-- Canal vertical de energia ciano-violeta -->
+    <rect x="54.5" y="72" width="7.5" height="100" rx="2" fill="url(#k42-cap)" stroke-width="2" />
+    <line x1="58.2" y1="76" x2="58.2" y2="168" stroke="#e0fcff" stroke-width="1.8" stroke-linecap="round" />
+    <!-- Três anéis isoladores de bobina de Tesla -->
+    <polygon points="27,94 87,94 84,107 30,107" fill="url(#k42-coil)" stroke-width="3.2" />
+    <line x1="33" y1="98.2" x2="72" y2="98.2" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.85" />
+    <polygon points="25,123 88,123 85,136 28,136" fill="url(#k42-coil)" stroke-width="3.2" />
+    <line x1="31" y1="127.2" x2="73" y2="127.2" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.85" />
+    <polygon points="23,152 89,152 86,165 26,165" fill="url(#k42-coil)" stroke-width="3.2" />
+    <line x1="29" y1="156.2" x2="74" y2="156.2" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.85" />
+    <!-- Coroa / terminal superior do pilone -->
+    <polygon points="33,54 44,32 74,32 82,54" fill="url(#k42-coil)" stroke-width="4" />
+    <polygon points="44,32 58,32 52,54 33,54" fill="#eef7ff" stroke-width="1.8" />
+    <!-- Esfera emissora no topo -->
+    <polygon points="49,32 59,21 69,32" fill="#2ee8ff" stroke-width="2.8" />
+  </g>
+  <use href="#k42-pylon-l" transform="translate(240,0) scale(-1,1)" />
+
+  <!-- Arcos elétricos ciano saltando das bobinas para o raio central -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M85,101 L97,94 L103,104 L115,96" stroke="#0e1429" stroke-width="5.6" />
+    <path d="M85,101 L97,94 L103,104 L115,96" stroke="#22e4ff" stroke-width="2.6" />
+    <path d="M155,101 L143,109 L137,98 L126,105" stroke="#0e1429" stroke-width="5.6" />
+    <path d="M155,101 L143,109 L137,98 L126,105" stroke="#22e4ff" stroke-width="2.6" />
+    <path d="M86,158 L98,150 L104,160 L114,154" stroke="#0e1429" stroke-width="5.4" />
+    <path d="M86,158 L98,150 L104,160 L114,154" stroke="#22e4ff" stroke-width="2.4" />
+    <path d="M154,130 L141,123 L135,134 L126,129" stroke="#0e1429" stroke-width="5.4" />
+    <path d="M154,130 L141,123 L135,134 L126,129" stroke="#7c6eff" stroke-width="2.6" />
+    <path d="M154,130 L141,123 L135,134 L126,129" stroke="#bffbff" stroke-width="1.1" />
+  </g>
+
+  <!-- Relâmpago vertical flamejante no centro (com contorno escuro nítido para papel branco) -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- Borda externa escura + aura ciano sutil -->
+    <polygon points="129,24 92,107 116,107 95,155 114,155 104,216 151,134 127,134 148,87 126,87" fill="#1de2ff" stroke="#0e1429" stroke-width="10.2" />
+    <polygon points="129,24 92,107 116,107 95,155 114,155 104,216 151,134 127,134 148,87 126,87" fill="none" stroke="#29ebff" stroke-width="4" />
+    <!-- Corpo amarelo-ouro facetado do raio -->
+    <polygon points="129,24 92,107 116,107 95,155 114,155 104,216 151,134 127,134 148,87 126,87" fill="url(#k42-bolt-hi)" stroke="#0e1429" stroke-width="3.6" />
+    <!-- Faceta sombreada direita dourado-âmbar -->
+    <polygon points="129,24 126,87 148,87 127,134 151,134 104,216 123,144 114,144 128,97 115,97" fill="url(#k42-bolt-lo)" opacity="0.72" />
+    <!-- Núcleo especular branco-amarelo -->
+    <path d="M123,43 L103,101 H122 L106,149 H121 L113,193" fill="none" stroke="#ffffff" stroke-width="3.4" opacity="0.92" />
+  </g>
+
+  <!-- Faíscas externas de impacto com contorno escuro -->
+  <g fill="#38ecff" stroke="#0e1429" stroke-width="2" stroke-linejoin="round">
+    <polygon points="103,28 106,34 112,37 106,40 103,46 100,40 94,37 100,34" />
+    <polygon points="138,196 140.5,201 146,203.5 140.5,206 138,211 135.5,206 130,203.5 135.5,201" fill="#ffe84a" />
+  </g>
+</svg>

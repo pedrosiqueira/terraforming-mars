@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <!-- Esfera base ocre-dourada de Saturno -->
+    <radialGradient id="k34-saturn" cx="0.34" cy="0.28" r="0.74">
+      <stop offset="0%" stop-color="#fff4cc" />
+      <stop offset="40%" stop-color="#e8b861" />
+      <stop offset="78%" stop-color="#b8732a" />
+      <stop offset="100%" stop-color="#693611" />
+    </radialGradient>
+    <!-- Sombra esférica (terminador índigo-âmbar) -->
+    <radialGradient id="k34-shade" cx="0.28" cy="0.26" r="0.76">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="52%" stop-color="#2b1730" stop-opacity="0" />
+      <stop offset="84%" stop-color="#1d122e" stop-opacity="0.48" />
+      <stop offset="100%" stop-color="#110a21" stop-opacity="0.78" />
+    </radialGradient>
+    <!-- Anel metálico dourado e creme-prata -->
+    <linearGradient id="k34-ring-a" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#e3f1fc" />
+      <stop offset="32%" stop-color="#fff7db" />
+      <stop offset="68%" stop-color="#c4d6e8" />
+      <stop offset="100%" stop-color="#87a1bd" />
+    </linearGradient>
+    <linearGradient id="k34-ring-b" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#fff0a8" />
+      <stop offset="42%" stop-color="#f0be4d" />
+      <stop offset="78%" stop-color="#cf8d27" />
+      <stop offset="100%" stop-color="#9c6112" />
+    </linearGradient>
+    <!-- Cromo angular das aletas polares -->
+    <linearGradient id="k34-chrome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f7fc" />
+      <stop offset="48%" stop-color="#a8bcd4" />
+      <stop offset="100%" stop-color="#4e627d" />
+    </linearGradient>
+    <!-- Luas geladas (ciano e âmbar) -->
+    <radialGradient id="k34-moon-ice" cx="0.32" cy="0.3" r="0.72">
+      <stop offset="0%" stop-color="#ebfeff" />
+      <stop offset="45%" stop-color="#5ad6f5" />
+      <stop offset="85%" stop-color="#1882b5" />
+      <stop offset="100%" stop-color="#0d4a70" />
+    </radialGradient>
+    <radialGradient id="k34-moon-amber" cx="0.32" cy="0.3" r="0.72">
+      <stop offset="0%" stop-color="#fff5c4" />
+      <stop offset="45%" stop-color="#f2a93b" />
+      <stop offset="85%" stop-color="#b86014" />
+      <stop offset="100%" stop-color="#6e3107" />
+    </radialGradient>
+    <!-- Recorte circular do planeta -->
+    <clipPath id="k34-planet-clip">
+      <circle cx="120" cy="120" r="50" />
+    </clipPath>
+    <!-- Recorte da metade frontal dos anéis (no sistema rotacionado do anel) -->
+    <clipPath id="k34-ring-front">
+      <rect x="0" y="120" width="240" height="120" />
+    </clipPath>
+    <!-- Conjunto reutilizável dos anéis concêntricos de Saturno (perspectiva elíptica exata) -->
+    <g id="k34-rings" fill-rule="evenodd">
+      <!-- Borda externa e interna índigo-escura para alto contraste em papel branco -->
+      <path d="M18,120 A102,38 0 1,0 222,120 A102,38 0 1,0 18,120 Z M53,120 A67,20 0 1,0 187,120 A67,20 0 1,0 53,120 Z" fill="#141024" />
+      <!-- Anel A externo (prata-gelo e creme) -->
+      <path d="M22.5,120 A97.5,34.4 0 1,0 217.5,120 A97.5,34.4 0 1,0 22.5,120 Z M32,120 A88,30.2 0 1,0 208,120 A88,30.2 0 1,0 32,120 Z" fill="url(#k34-ring-a)" />
+      <ellipse cx="120" cy="120" rx="95.4" ry="33.4" fill="none" stroke="#ffffff" stroke-width="1.3" opacity="0.82" />
+      <!-- Divisão de Cassini (fenda índigo-escura visível em toda a órbita) -->
+      <path d="M32,120 A88,30.2 0 1,0 208,120 A88,30.2 0 1,0 32,120 Z M35.5,120 A84.5,28.5 0 1,0 204.5,120 A84.5,28.5 0 1,0 35.5,120 Z" fill="#1b1433" />
+      <!-- Anel B central (ouro metálico luminoso) -->
+      <path d="M35.5,120 A84.5,28.5 0 1,0 204.5,120 A84.5,28.5 0 1,0 35.5,120 Z M45.5,120 A74.5,24.1 0 1,0 194.5,120 A74.5,24.1 0 1,0 45.5,120 Z" fill="url(#k34-ring-b)" />
+      <ellipse cx="120" cy="120" rx="81.6" ry="27.2" fill="none" stroke="#fff7cf" stroke-width="1.5" opacity="0.82" />
+      <!-- Anel C interno (âmbar-cobre) -->
+      <path d="M45.5,120 A74.5,24.1 0 1,0 194.5,120 A74.5,24.1 0 1,0 45.5,120 Z M49.5,120 A70.5,22.2 0 1,0 190.5,120 A70.5,22.2 0 1,0 49.5,120 Z" fill="#9e561b" />
+    </g>
+    <!-- Suporte/aleta polar cromada superior (espelhada 180° para o polo inferior) -->
+    <g id="k34-bracket" stroke="#141024" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Arco angular principal -->
+      <path d="M74,56 L92,38 L148,38 L166,56 L154,60 L142,49 L98,49 L86,60 Z" fill="url(#k34-chrome)" stroke-width="3.6" />
+      <!-- Faceta superior brilhante -->
+      <polygon points="92,38 148,38 142,44 98,44" fill="#ffffff" stroke-width="1.4" />
+      <!-- Sombra lateral direita -->
+      <polygon points="148,38 166,56 154,60 142,49" fill="#637896" stroke-width="1.6" />
+      <!-- Crista/antena polar central dourada -->
+      <polygon points="120,21 130,36 125,47 115,47 110,36" fill="#f0bd48" stroke-width="3.2" />
+      <polygon points="120,21 110,36 120,38" fill="#fff5c2" stroke-width="1.4" />
+      <circle cx="120" cy="39" r="3" fill="#271947" stroke="#141024" stroke-width="1.4" />
+      <!-- Pequenos pinos de mineração laterais -->
+      <polygon points="74,56 67,50 75,44 82,48" fill="#e6b038" stroke-width="2.4" />
+      <polygon points="166,56 173,50 165,44 158,48" fill="#c78820" stroke-width="2.4" />
+    </g>
+  </defs>
+
+  <!-- Aletas cromadas enquadrando os polos superior e inferior (alinhadas ao eixo inclinado) -->
+  <g transform="rotate(-24 120 120)">
+    <use href="#k34-bracket" />
+    <use href="#k34-bracket" transform="rotate(180 120 120)" />
+  </g>
+
+  <!-- Metade traseira dos anéis concêntricos (desenho completo antes da esfera para zero frestas) -->
+  <g transform="rotate(-24 120 120)">
+    <use href="#k34-rings" />
+  </g>
+
+  <!-- Esfera de Saturno com faixas atmosféricas ricas -->
+  <circle cx="120" cy="120" r="50" fill="url(#k34-saturn)" />
+  <g clip-path="url(#k34-planet-clip)">
+    <g transform="rotate(-24 120 120)">
+      <!-- Calota polar norte -->
+      <rect x="56" y="60" width="128" height="16" fill="#9e6227" opacity="0.65" />
+      <!-- Faixa creme-dourada alta -->
+      <path d="M56,78 Q120,86 184,78 L184,91 Q120,99 56,91 Z" fill="#fff0bd" opacity="0.88" />
+      <!-- Cinturão temperado cobre-âmbar -->
+      <path d="M56,91 Q120,99 184,91 L184,104 Q120,112 56,104 Z" fill="#c77126" opacity="0.82" />
+      <!-- Zona equatorial creme brilhante -->
+      <path d="M56,104 Q120,112 184,104 L184,119 Q120,127 56,119 Z" fill="#ffefc2" opacity="0.92" />
+      <!-- Faixa fina dourada -->
+      <path d="M56,119 Q120,127 184,119 L184,127 Q120,135 56,127 Z" fill="#d98c2b" opacity="0.85" />
+      <!-- Sombra dos anéis projetada sobre a atmosfera -->
+      <path d="M56,129 Q120,141 184,129 L184,142 Q120,154 56,142 Z" fill="#21122e" opacity="0.52" />
+      <!-- Cinturão sul ocre-cobre -->
+      <path d="M56,142 Q120,152 184,142 L184,155 Q120,165 56,155 Z" fill="#b8601e" opacity="0.85" />
+      <!-- Faixa creme sul -->
+      <path d="M56,155 Q120,164 184,155 L184,164 Q120,173 56,164 Z" fill="#f5d284" opacity="0.72" />
+      <!-- Calota polar sul escura -->
+      <rect x="56" y="162" width="128" height="22" fill="#5e2b11" opacity="0.75" />
+    </g>
+    <!-- Sombreamento esférico 3D e reflexo solar -->
+    <circle cx="120" cy="120" r="50" fill="url(#k34-shade)" />
+    <ellipse cx="98" cy="96" rx="17" ry="10" transform="rotate(-34 98 96)" fill="#ffffff" opacity="0.34" />
+  </g>
+  <!-- Contorno externo nítido da esfera -->
+  <circle cx="120" cy="120" r="50" fill="none" stroke="#141024" stroke-width="4.6" />
+
+  <!-- Metade frontal dos anéis passando por cima da esfera -->
+  <g transform="rotate(-24 120 120)">
+    <g clip-path="url(#k34-ring-front)">
+      <use href="#k34-rings" />
+    </g>
+  </g>
+
+  <!-- Duas luas geladas brilhantes (ciano-claro e âmbar quente) -->
+  <g transform="translate(46,72)">
+    <circle r="13.5" fill="url(#k34-moon-ice)" stroke="#141024" stroke-width="3.6" />
+    <ellipse cx="-4" cy="-4.5" rx="4.5" ry="2.8" transform="rotate(-28 -4 -4.5)" fill="#ffffff" opacity="0.82" />
+    <circle cx="4.5" cy="3.5" r="2.6" fill="#0f5e8a" opacity="0.48" />
+  </g>
+  <g transform="translate(192,169)">
+    <circle r="11.5" fill="url(#k34-moon-amber)" stroke="#141024" stroke-width="3.4" />
+    <ellipse cx="-3.4" cy="-3.8" rx="3.8" ry="2.4" transform="rotate(-28 -3.4 -3.8)" fill="#fffbe0" opacity="0.82" />
+    <path d="M-8,4 A10.5,10.5 0 0,0 9,3 A9,7.5 0 0,1 -8,4 Z" fill="#6b2e07" opacity="0.45" />
+  </g>
+</svg>

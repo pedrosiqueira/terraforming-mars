@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <!-- Base do ciclone Grande Mancha Vermelha (bordô e terracota) -->
+    <radialGradient id="k38-storm" cx="0.5" cy="0.5" r="0.56">
+      <stop offset="0%" stop-color="#380808" />
+      <stop offset="32%" stop-color="#7a1b12" />
+      <stop offset="68%" stop-color="#c94718" />
+      <stop offset="100%" stop-color="#5e120e" />
+    </radialGradient>
+    <!-- Faixas espirais creme-ocre do vórtice -->
+    <linearGradient id="k38-swirl-cream" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff4cf" />
+      <stop offset="55%" stop-color="#f2c072" />
+      <stop offset="100%" stop-color="#d47a2a" />
+    </linearGradient>
+    <linearGradient id="k38-swirl-rust" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff9442" />
+      <stop offset="55%" stop-color="#de5018" />
+      <stop offset="100%" stop-color="#871c10" />
+    </linearGradient>
+    <!-- Raios elétricos ciano-gelo -->
+    <linearGradient id="k38-bolt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ebffff" />
+      <stop offset="48%" stop-color="#38e3ff" />
+      <stop offset="100%" stop-color="#0b8db8" />
+    </linearGradient>
+    <!-- Blindagem azul-titânio da nave coletora -->
+    <linearGradient id="k38-hull-l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b8d0e8" />
+      <stop offset="48%" stop-color="#5479a1" />
+      <stop offset="100%" stop-color="#284261" />
+    </linearGradient>
+    <linearGradient id="k38-hull-r" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6b8fb5" />
+      <stop offset="52%" stop-color="#314f73" />
+      <stop offset="100%" stop-color="#17273d" />
+    </linearGradient>
+    <!-- Visor do cockpit -->
+    <linearGradient id="k38-visor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e3ffff" />
+      <stop offset="45%" stop-color="#3ae0ff" />
+      <stop offset="100%" stop-color="#0d6994" />
+    </linearGradient>
+    <!-- Recorte circular do vórtice joviano -->
+    <clipPath id="k38-vortex-clip">
+      <circle cx="120" cy="120" r="72" />
+    </clipPath>
+    <!-- Braço espiral do vórtice (repetido em 180°) -->
+    <g id="k38-spiral-arm" stroke="#300a08" stroke-width="2.2" stroke-linejoin="round">
+      <path d="M52,98 C62,56 108,38 152,52 C180,62 194,88 188,116 C181,90 160,72 132,68 C99,64 74,80 68,108 Z" fill="url(#k38-swirl-cream)" />
+      <path d="M68,108 C76,78 106,62 138,68 C164,73 178,94 172,118 C164,98 146,85 124,84 C102,83 86,96 84,116 Z" fill="url(#k38-swirl-rust)" />
+      <path d="M84,116 C88,96 108,84 129,88 C147,91 157,106 151,123 C144,109 133,102 119,102 C106,102 97,111 98,123 Z" fill="#ffd996" />
+    </g>
+    <!-- Raio elétrico esquerdo (espelhado à direita) -->
+    <g id="k38-bolt-l" stroke="#101b29" stroke-linejoin="round" stroke-linecap="round">
+      <polygon points="56,34 26,88 46,88 22,140 42,140 24,198 62,130 43,130 68,78 48,78" fill="url(#k38-bolt)" stroke-width="3.8" />
+      <polyline points="50,47 34,84 54,84 32,136 49,136 33,179" fill="none" stroke="#ffffff" stroke-width="2.1" opacity="0.88" />
+    </g>
+    <!-- Asa delta blindada esquerda (estilo Arwing, espelhada à direita) -->
+    <g id="k38-wing-l" stroke="#180a0d" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Asa principal enflechada -->
+      <polygon points="103,144 34,88 45,76 109,94" fill="url(#k38-hull-l)" stroke-width="4" />
+      <!-- Faceta superior brilhante e bordo de ataque -->
+      <polygon points="103,144 34,88 42,84 106,120" fill="#d0e3f5" stroke-width="1.8" />
+      <!-- Faixa energética ciano na asa -->
+      <polygon points="94,116 51,84 59,80 99,102" fill="#3de3ff" stroke-width="1.8" />
+      <!-- Estabilizador vertical traseiro angulado (difusor) -->
+      <polygon points="104,96 76,34 90,34 113,80" fill="#43658a" stroke-width="3.6" />
+      <polygon points="104,96 76,34 83,34 108,85" fill="#9ebad6" stroke-width="1.5" />
+      <!-- Entrada de turbina e anel difusor ciano -->
+      <polygon points="106,102 90,94 90,74 108,78" fill="#1b2f4a" stroke-width="2.8" />
+      <polygon points="103,95 94,91 94,79 104,82" fill="#4de8ff" stroke-width="1.6" />
+      <!-- Jato de propulsão traseiro -->
+      <polygon points="108,74 102,48 114,68" fill="#4de8ff" stroke-width="2.4" />
+      <polygon points="109,70 105,55 112,67" fill="#ffffff" stroke="none" />
+    </g>
+  </defs>
+
+  <!-- Ciclone estilizado da Grande Mancha Vermelha -->
+  <circle cx="120" cy="120" r="72" fill="url(#k38-storm)" />
+  <g clip-path="url(#k38-vortex-clip)">
+    <!-- Faixas espirais girando em sentido anti-horário -->
+    <use href="#k38-spiral-arm" />
+    <use href="#k38-spiral-arm" transform="rotate(180 120 120)" />
+    <!-- Olho profundo do furacão -->
+    <circle cx="120" cy="120" r="20" fill="#2e0606" stroke="#ff9d4a" stroke-width="2.4" />
+    <circle cx="120" cy="120" r="11" fill="#170303" />
+    <!-- Sombreamento sutil na borda do disco do vórtice -->
+    <circle cx="120" cy="120" r="70" fill="none" stroke="#3b0908" stroke-width="7" opacity="0.55" />
+  </g>
+  <!-- Aro externo nítido do vórtice -->
+  <circle cx="120" cy="120" r="72" fill="none" stroke="#1c0909" stroke-width="4.8" />
+  <circle cx="120" cy="120" r="68.5" fill="none" stroke="#ffd894" stroke-width="1.8" opacity="0.45" />
+
+  <!-- Dois raios elétricos ciano brilhantes flanqueando simetricamente -->
+  <use href="#k38-bolt-l" />
+  <use href="#k38-bolt-l" transform="translate(240,0) scale(-1,1)" />
+
+  <!-- Nave coletora storm-skimmer blindada mergulhando pelo olho do ciclone -->
+  <!-- Asas delta e estabilizadores simétricos -->
+  <use href="#k38-wing-l" />
+  <use href="#k38-wing-l" transform="translate(240,0) scale(-1,1)" />
+
+  <!-- Fuselagem central facetada (nariz mergulhando para baixo em 120,210) -->
+  <g stroke="#180a0d" stroke-linejoin="round" stroke-linecap="round">
+    <polygon points="120,210 100,136 105,74 120,62 135,74 140,136" fill="url(#k38-hull-l)" stroke-width="4.4" />
+    <!-- Metade direita sombreada para volume metálico agudo -->
+    <polygon points="120,210 120,62 135,74 140,136" fill="url(#k38-hull-r)" stroke-width="1.8" />
+    <!-- Placas de blindagem no nariz -->
+    <polygon points="120,210 107,156 120,164" fill="#d9ebfa" stroke-width="1.6" />
+    <polygon points="120,210 133,156 120,164" fill="#3a5c85" stroke-width="1.6" />
+    <!-- Faixa laranja-ouro industrial de identificação no bico -->
+    <polygon points="107,156 120,164 133,156 131,147 120,154 109,147" fill="#f58a27" stroke-width="2" />
+    <!-- Cockpit facetado em ciano-elétrico -->
+    <polygon points="120,145 109,122 112,102 120,96 128,102 131,122" fill="url(#k38-visor)" stroke-width="2.6" />
+    <polygon points="120,145 109,122 112,102 120,96" fill="#9ef6ff" stroke-width="1.2" opacity="0.55" />
+    <line x1="115" y1="106" x2="114" y2="127" stroke="#ffffff" stroke-width="2.2" opacity="0.88" />
+    <!-- Núcleo reator dorsal traseiro -->
+    <polygon points="120,70 126,80 120,90 114,80" fill="#ffd966" stroke-width="2" />
+    <!-- Brilho na espinha central do nariz -->
+    <line x1="118.6" y1="166" x2="119.4" y2="201" stroke="#ffffff" stroke-width="1.8" opacity="0.88" />
+    <!-- Contorno externo unificado sobre a fuselagem -->
+    <polygon points="120,210 100,136 105,74 120,62 135,74 140,136" fill="none" stroke="#180a0d" stroke-width="4.4" />
+  </g>
+</svg>

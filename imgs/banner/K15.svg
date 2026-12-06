@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="k15-ti-hi" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5f9ff" />
+      <stop offset="52%" stop-color="#c2d4ed" />
+      <stop offset="100%" stop-color="#7c96bd" />
+    </linearGradient>
+    <linearGradient id="k15-ti-lo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6c87b0" />
+      <stop offset="100%" stop-color="#31466b" />
+    </linearGradient>
+    <linearGradient id="k15-ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="35%" stop-color="#b8d9ff" />
+      <stop offset="70%" stop-color="#5a94d6" />
+      <stop offset="100%" stop-color="#d6ecff" />
+    </linearGradient>
+    <linearGradient id="k15-crys-tl" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#f0ffff" />
+      <stop offset="55%" stop-color="#87f7ff" />
+      <stop offset="100%" stop-color="#29c9f0" />
+    </linearGradient>
+    <linearGradient id="k15-crys-tr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a8fcff" />
+      <stop offset="55%" stop-color="#22bce8" />
+      <stop offset="100%" stop-color="#0d7ec2" />
+    </linearGradient>
+    <linearGradient id="k15-crys-bl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#21b2e0" />
+      <stop offset="100%" stop-color="#0b559e" />
+    </linearGradient>
+    <linearGradient id="k15-crys-br" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0e6cb5" />
+      <stop offset="100%" stop-color="#062c66" />
+    </linearGradient>
+    <radialGradient id="k15-node" cx="0.34" cy="0.3" r="0.7">
+      <stop offset="0%" stop-color="#f2fffc" />
+      <stop offset="45%" stop-color="#5ffae0" />
+      <stop offset="100%" stop-color="#0a8ca6" />
+    </radialGradient>
+
+    <!-- Anel elíptico padrão com contorno azul-cobalto escuro nítido -->
+    <g id="k15-orbit-base">
+      <ellipse cx="120" cy="120" rx="74" ry="26" fill="none" stroke="#081430" stroke-width="13.2" />
+      <ellipse cx="120" cy="120" rx="74" ry="26" fill="none" stroke="url(#k15-ring)" stroke-width="6.8" />
+      <ellipse cx="120" cy="120" rx="74" ry="26" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.88" />
+    </g>
+
+    <!-- Recortes para entrelaçamento exato nos 6 cruzamentos externos -->
+    <clipPath id="k15-cross-v-over">
+      <circle cx="97.8" cy="81.5" r="15" />
+      <circle cx="142.2" cy="81.5" r="15" />
+    </clipPath>
+    <clipPath id="k15-cross-a-over">
+      <circle cx="164.4" cy="120" r="15" />
+    </clipPath>
+  </defs>
+
+  <!-- Colchetes paquímetro de titânio (esquerda + espelho direita) -->
+  <g id="k15-bracket-l" stroke="#081430" stroke-linejoin="round">
+    <!-- Corpo chanfrado externo -->
+    <polygon points="18,120 44,50 66,42 69,53 54,59 33,120 54,181 69,187 66,198 44,190" fill="url(#k15-ti-hi)" stroke-width="4" />
+    <!-- Faceta sombreada inferior -->
+    <polygon points="18,120 33,120 54,181 69,187 66,198 44,190" fill="url(#k15-ti-lo)" stroke-width="2" />
+    <!-- Aresta iluminada superior -->
+    <path d="M23,117 L47,54 L63,48" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.88" />
+    <!-- Bicos de precisão e marcas menta-ciano -->
+    <polygon points="22,120 34,113 34,127" fill="#4ff7de" stroke-width="2.2" />
+    <line x1="40" y1="86" x2="48" y2="89" stroke="#081430" stroke-width="2.2" stroke-linecap="round" />
+    <line x1="36" y1="98" x2="43" y2="100" stroke="#081430" stroke-width="2" stroke-linecap="round" />
+    <line x1="40" y1="154" x2="48" y2="151" stroke="#081430" stroke-width="2.2" stroke-linecap="round" />
+    <line x1="36" y1="142" x2="43" y2="140" stroke="#081430" stroke-width="2" stroke-linecap="round" />
+    <!-- Contorno unificado nítido -->
+    <polygon points="18,120 44,50 66,42 69,53 54,59 33,120 54,181 69,187 66,198 44,190" fill="none" stroke="#081430" stroke-width="4" />
+  </g>
+  <use href="#k15-bracket-l" transform="translate(240,0) scale(-1,1)" />
+
+  <!-- Três órbitas atômicas elípticas brancas/prateadas entrelaçadas -->
+  <use href="#k15-orbit-base" transform="rotate(90 120 120)" />
+  <use href="#k15-orbit-base" transform="rotate(30 120 120)" />
+  <use href="#k15-orbit-base" transform="rotate(-30 120 120)" />
+  <!-- Sobreposições de trama (por cima/por baixo) -->
+  <g clip-path="url(#k15-cross-v-over)">
+    <use href="#k15-orbit-base" transform="rotate(90 120 120)" />
+  </g>
+  <g clip-path="url(#k15-cross-a-over)">
+    <use href="#k15-orbit-base" transform="rotate(30 120 120)" />
+  </g>
+
+  <!-- Nós / elétrons menta-ciano nos vértices orbitais simétricos -->
+  <g stroke="#081430" stroke-width="2.8">
+    <circle cx="120" cy="46" r="6.8" fill="url(#k15-node)" />
+    <circle cx="55.9" cy="157" r="6.8" fill="url(#k15-node)" />
+    <circle cx="184.1" cy="157" r="6.8" fill="url(#k15-node)" />
+  </g>
+  <g fill="#ffffff" opacity="0.92">
+    <circle cx="117.8" cy="43.8" r="1.9" />
+    <circle cx="53.7" cy="154.8" r="1.9" />
+    <circle cx="181.9" cy="154.8" r="1.9" />
+  </g>
+
+  <!-- Retículo técnico azul-safira discreto sob o cristal -->
+  <circle cx="120" cy="120" r="34" fill="#0d2c6b" stroke="#081430" stroke-width="3.2" />
+  <circle cx="120" cy="120" r="28" fill="none" stroke="#5ceeff" stroke-width="1.4" opacity="0.45" />
+
+  <!-- Núcleo geométrico: octaedro de cristal gelo-ciano lapidado -->
+  <g stroke="#081430" stroke-linejoin="round">
+    <!-- Contorno externo reforçado -->
+    <polygon points="120,69 156,120 120,171 84,120" fill="#081430" stroke-width="8" />
+    <!-- Facetas externas (4 quadrantes do octaedro) -->
+    <polygon points="120,69 84,120 104,127" fill="url(#k15-crys-tl)" stroke-width="1.8" />
+    <polygon points="120,69 104,127 136,127" fill="#b8fdff" stroke-width="1.8" />
+    <polygon points="120,69 136,127 156,120" fill="url(#k15-crys-tr)" stroke-width="1.8" />
+
+    <polygon points="120,171 84,120 104,127" fill="url(#k15-crys-bl)" stroke-width="1.8" />
+    <polygon points="120,171 104,127 136,127" fill="#1793d6" stroke-width="1.8" />
+    <polygon points="120,171 136,127 156,120" fill="url(#k15-crys-br)" stroke-width="1.8" />
+
+    <!-- Sub-faceta central para profundidade de lapidação -->
+    <polygon points="120,86 108,125 120,152 132,125" fill="#70f5ff" opacity="0.42" stroke="none" />
+    <polygon points="120,69 104,127 120,127" fill="#e8ffff" opacity="0.65" stroke="none" />
+    <!-- Arestas brilhantes e estrela especular -->
+    <path d="M87,120 L104,127 L136,127 L153,120" fill="none" stroke="#e8ffff" stroke-width="2" opacity="0.9" />
+    <line x1="120" y1="73" x2="105" y2="125" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.88" />
+    <polygon points="120,113 122.4,124.6 134,127 122.4,129.4 120,141 117.6,129.4 106,127 117.6,124.6" fill="#ffffff" stroke="none" opacity="0.96" />
+    <!-- Contorno externo limpo -->
+    <polygon points="120,69 156,120 120,171 84,120" fill="none" stroke="#081430" stroke-width="3.8" />
+  </g>
+
+  <!-- Pequenos marcadores técnicos superior e inferior -->
+  <g fill="#7ef7ff" stroke="#081430" stroke-width="2" stroke-linejoin="round">
+    <polygon points="120,21 124.5,31 115.5,31" />
+    <polygon points="120,219 124.5,209 115.5,209" />
+  </g>
+</svg>

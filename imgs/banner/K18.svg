@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <radialGradient id="k18-bg" cx="0.5" cy="0.5" r="0.65">
+      <stop offset="0%" stop-color="#1b5463" />
+      <stop offset="56%" stop-color="#0e303b" />
+      <stop offset="100%" stop-color="#071820" />
+    </radialGradient>
+    <radialGradient id="k18-forge-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffb833" stop-opacity="0.5" />
+      <stop offset="55%" stop-color="#ff6b0a" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#0e303b" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="k18-arm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="58%" stop-color="#e3ebf0" />
+      <stop offset="100%" stop-color="#a5b5c0" />
+    </linearGradient>
+    <linearGradient id="k18-orange" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffaa2b" />
+      <stop offset="52%" stop-color="#f25f0c" />
+      <stop offset="100%" stop-color="#ad3300" />
+    </linearGradient>
+    <linearGradient id="k18-cube-top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffce0" />
+      <stop offset="55%" stop-color="#ffd954" />
+      <stop offset="100%" stop-color="#ffa81c" />
+    </linearGradient>
+    <linearGradient id="k18-cube-l" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffa81c" />
+      <stop offset="100%" stop-color="#d94e04" />
+    </linearGradient>
+    <linearGradient id="k18-cube-r" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d64a04" />
+      <stop offset="100%" stop-color="#801e00" />
+    </linearGradient>
+    <clipPath id="k18-hex-in">
+      <polygon points="120,47 183,84 183,156 120,193 57,156 57,84" />
+    </clipPath>
+  </defs>
+
+  <!-- Flanges estabilizadores laterais das bases robóticas -->
+  <g stroke="#0f1920" stroke-width="3.6" stroke-linejoin="round">
+    <polygon points="21,105 42,98 42,142 21,135" fill="#9eb0bd" />
+    <rect x="25" y="113" width="11" height="14" fill="url(#k18-orange)" stroke-width="2" />
+    <polygon points="219,105 198,98 198,142 219,135" fill="#637685" />
+    <rect x="204" y="113" width="11" height="14" fill="url(#k18-orange)" stroke-width="2" />
+  </g>
+
+  <!-- Campo interno azul-petróleo industrial -->
+  <polygon points="120,24 203,72 203,168 120,216 37,168 37,72" fill="url(#k18-bg)" />
+
+  <!-- Interior do hexágono: grade técnica, braços robóticos e cubo forjado -->
+  <g clip-path="url(#k18-hex-in)">
+    <!-- Halo quente de forja atrás do cubo -->
+    <circle cx="120" cy="120" r="56" fill="url(#k18-forge-glow)" />
+    <!-- Grade técnica isométrica sutil -->
+    <g stroke="#5bc6db" stroke-width="1.2" opacity="0.2">
+      <line x1="120" y1="45" x2="120" y2="195" />
+      <line x1="54" y1="82" x2="186" y2="158" />
+      <line x1="186" y1="82" x2="54" y2="158" />
+      <circle cx="120" cy="120" r="44" fill="none" stroke-dasharray="5 5" />
+    </g>
+
+    <!-- Guias de alinhamento óptico superior e inferior -->
+    <g stroke="#0f1920" stroke-width="2" stroke-linejoin="round">
+      <polygon points="113,46 127,46 123,71 117,71" fill="#8fa2b0" />
+      <polygon points="117,71 123,71 120,83" fill="#ff9f1c" stroke-width="1.6" />
+      <polygon points="113,194 127,194 123,169 117,169" fill="#657987" />
+      <polygon points="117,169 123,169 120,157" fill="#ff9f1c" stroke-width="1.6" />
+    </g>
+
+    <!-- Dois braços robóticos articulados sincronizados (esquerdo + espelho) -->
+    <g id="k18-arm-l" stroke="#0f1920" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Pistão hidráulico traseiro -->
+      <line x1="67" y1="138" x2="86" y2="98" stroke="#455663" stroke-width="5.5" />
+      <line x1="67" y1="138" x2="86" y2="98" stroke="#c9d6de" stroke-width="2.2" />
+
+      <!-- Base/pedestal ancorada na treliça esquerda -->
+      <polygon points="48,116 68,120 68,154 48,162" fill="#4f616e" stroke-width="3" />
+      <rect x="53" y="128" width="11" height="16" fill="url(#k18-orange)" stroke-width="1.8" />
+
+      <!-- Segmento inferior (ombro -> cotovelo) -->
+      <polygon points="56,136 67,85 83,89 72,140" fill="url(#k18-arm)" stroke-width="3.2" />
+      <!-- Faixa laranja de segurança -->
+      <polygon points="61,113 77,117 75,127 59,123" fill="url(#k18-orange)" stroke-width="1.8" />
+
+      <!-- Antebraço (cotovelo -> punho) -->
+      <polygon points="73,83 102,110 92,124 64,96" fill="url(#k18-arm)" stroke-width="3.2" />
+      <!-- Faixa laranja dupla -->
+      <polygon points="82,92 89,98 80,111 73,104" fill="url(#k18-orange)" stroke-width="1.6" />
+
+      <!-- Garras / pinças de precisão abraçando o cubo -->
+      <path d="M90,111 L96,97 L107,99 L105,105 L99,104 L96,113 Z" fill="#526470" stroke-width="2.4" />
+      <path d="M90,127 L96,143 L107,141 L105,135 L99,136 L96,125 Z" fill="#3c4c57" stroke-width="2.4" />
+
+      <!-- Junta do ombro -->
+      <circle cx="64" cy="137" r="9" fill="#394854" stroke-width="2.8" />
+      <circle cx="64" cy="137" r="4.5" fill="#d9e3eb" stroke-width="1.4" />
+
+      <!-- Junta do cotovelo (servo laranja) -->
+      <circle cx="75" cy="89" r="9.5" fill="#2d3942" stroke-width="2.8" />
+      <circle cx="75" cy="89" r="5.6" fill="url(#k18-orange)" stroke-width="1.6" />
+      <circle cx="75" cy="89" r="2.2" fill="#ffffff" stroke="none" />
+
+      <!-- Junta do punho -->
+      <circle cx="93" cy="119" r="6.8" fill="#394854" stroke-width="2.6" />
+      <circle cx="93" cy="119" r="3" fill="#ffad2e" stroke="none" />
+    </g>
+    <use href="#k18-arm-l" transform="translate(240,0) scale(-1,1)" />
+
+    <!-- Cubo de componente forjado dourado-laranja brilhante no centro -->
+    <g stroke="#0f1920" stroke-linejoin="round">
+      <!-- Contorno reforçado -->
+      <polygon points="120,93 144,107 144,133 120,147 96,133 96,107" fill="#0f1920" stroke-width="6.5" />
+      <!-- Face superior -->
+      <polygon points="120,93 144,107 120,121 96,107" fill="url(#k18-cube-top)" stroke-width="2.2" />
+      <!-- Face esquerda -->
+      <polygon points="96,107 120,121 120,147 96,133" fill="url(#k18-cube-l)" stroke-width="2.2" />
+      <!-- Face direita -->
+      <polygon points="144,107 144,133 120,147 120,121" fill="url(#k18-cube-r)" stroke-width="2.2" />
+      <!-- Rebaixos usinados de precisão nas 3 faces -->
+      <polygon points="120,99 134,107 120,115 106,107" fill="#fffbe6" stroke="#c96e08" stroke-width="1.3" />
+      <polygon points="101,114 115,122 115,139 101,131" fill="#ffb830" stroke="#7d2500" stroke-width="1.3" opacity="0.7" />
+      <polygon points="139,114 139,131 125,139 125,122" fill="#9c2c00" stroke="#4d1200" stroke-width="1.3" opacity="0.75" />
+      <!-- Arestas luminosas internas -->
+      <path d="M98,107 L120,120 L142,107 M120,120 V144" fill="none" stroke="#fff7c2" stroke-width="2" stroke-linecap="round" opacity="0.88" />
+    </g>
+
+    <!-- Faíscas de travamento nas garras -->
+    <g fill="#fff8c4" stroke="none">
+      <polygon points="103,86 105,92 111,94 105,96 103,102 101,96 95,94 101,92" />
+      <polygon points="137,138 139,144 145,146 139,148 137,154 135,148 129,146 135,144" />
+    </g>
+  </g>
+
+  <!-- Hexágono isométrico de placas de treliça prateadas intertravadas -->
+  <g stroke="#0f1920" stroke-width="2.4" stroke-linejoin="round">
+    <!-- 6 placas metálicas chanfradas em meia-esquadria escalonada -->
+    <polygon points="120,24 37,72 57,84 120,47" fill="#f0f5f7" />
+    <polygon points="120,24 203,72 183,84 120,47" fill="#d3dee6" />
+    <polygon points="203,72 203,168 183,156 183,84" fill="#8ea1b0" />
+    <polygon points="203,168 120,216 120,193 183,156" fill="#526573" />
+    <polygon points="120,216 37,168 57,156 120,193" fill="#6f8391" />
+    <polygon points="37,168 37,72 57,84 57,156" fill="#b7c6d1" />
+  </g>
+
+  <!-- Ranhuras de treliça usinada nas 6 placas -->
+  <g fill="#162933" stroke="#0f1920" stroke-width="1.6" stroke-linejoin="round">
+    <polygon points="62,67 98,46 103,51 67,72" />
+    <polygon points="178,67 142,46 137,51 173,72" />
+    <rect x="44" y="100" width="6.5" height="40" rx="1.5" />
+    <rect x="189.5" y="100" width="6.5" height="40" rx="1.5" />
+    <polygon points="62,173 98,194 103,189 67,168" />
+    <polygon points="178,173 142,194 137,189 173,168" />
+  </g>
+
+  <!-- Travas laranja de intertravamento no topo e na base -->
+  <g stroke="#0f1920" stroke-width="2.4" stroke-linejoin="round">
+    <polygon points="109,30 120,24 131,30 126,44 120,47 114,44" fill="url(#k18-orange)" />
+    <polygon points="109,210 120,216 131,210 126,196 120,193 114,196" fill="url(#k18-orange)" />
+    <!-- Parafusos sextavados nos 4 cantos laterais -->
+    <circle cx="47" cy="78" r="4" fill="#d9e3eb" stroke-width="2" />
+    <circle cx="193" cy="78" r="4" fill="#9fb1bf" stroke-width="2" />
+    <circle cx="47" cy="162" r="4" fill="#9fb1bf" stroke-width="2" />
+    <circle cx="193" cy="162" r="4" fill="#637685" stroke-width="2" />
+  </g>
+
+  <!-- Brilhos especulares nas bordas metálicas -->
+  <path d="M44,154 L44,77 L111,38" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.72" />
+  <polygon points="154,44 166,51 159,62 148,56" fill="#ffffff" opacity="0.58" />
+
+  <!-- Contornos externo e interno nítidos -->
+  <polygon points="120,24 203,72 203,168 120,216 37,168 37,72" fill="none" stroke="#0f1920" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="120,47 183,84 183,156 120,193 57,156 57,84" fill="none" stroke="#0f1920" stroke-width="3.8" stroke-linejoin="round" />
+</svg>

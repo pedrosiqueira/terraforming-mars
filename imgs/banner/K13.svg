@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <radialGradient id="k13-sun" cx="0.46" cy="0.44" r="0.56">
+      <stop offset="0%" stop-color="#fffef2" />
+      <stop offset="34%" stop-color="#fff28a" />
+      <stop offset="68%" stop-color="#ffa91c" />
+      <stop offset="100%" stop-color="#db4400" />
+    </radialGradient>
+    <linearGradient id="k13-sail-lit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff9c7" />
+      <stop offset="48%" stop-color="#ffd047" />
+      <stop offset="100%" stop-color="#e38d14" />
+    </linearGradient>
+    <linearGradient id="k13-sail-cop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e37927" />
+      <stop offset="55%" stop-color="#b54410" />
+      <stop offset="100%" stop-color="#752008" />
+    </linearGradient>
+    <linearGradient id="k13-beam-out" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff9d14" />
+      <stop offset="55%" stop-color="#ffbf24" />
+      <stop offset="100%" stop-color="#ff6600" />
+    </linearGradient>
+    <linearGradient id="k13-beam-mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffad1" />
+      <stop offset="55%" stop-color="#ffe759" />
+      <stop offset="100%" stop-color="#fff4ad" />
+    </linearGradient>
+    <linearGradient id="k13-ring" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9e2a2b" />
+      <stop offset="50%" stop-color="#5e141c" />
+      <stop offset="100%" stop-color="#36090f" />
+    </linearGradient>
+    <linearGradient id="k13-mars" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6e1918" />
+      <stop offset="35%" stop-color="#c4451d" />
+      <stop offset="50%" stop-color="#ff9924" />
+      <stop offset="65%" stop-color="#c4451d" />
+      <stop offset="100%" stop-color="#6e1918" />
+    </linearGradient>
+    <linearGradient id="k13-corona" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe65c" />
+      <stop offset="100%" stop-color="#e04f00" />
+    </linearGradient>
+  </defs>
+
+  <!-- Horizonte marciano aquecido na base (ancora visual do feixe) -->
+  <g stroke="#290b0e" stroke-linejoin="round">
+    <path d="M58,214 Q120,192 182,214 Q120,206 58,214 Z" fill="url(#k13-mars)" stroke-width="3.8" />
+    <!-- Halo quente no ponto de foco -->
+    <ellipse cx="120" cy="205" rx="22" ry="6.5" fill="#ff8400" stroke="#290b0e" stroke-width="2.8" />
+  </g>
+
+  <!-- Feixe solar focado descendo em cone até o horizonte (com contorno escuro) -->
+  <g stroke="#290b0e" stroke-linejoin="round">
+    <!-- Invólucro âmbar-laranja saturado -->
+    <polygon points="94,126 146,126 128,205 112,205" fill="url(#k13-beam-out)" stroke-width="4" />
+    <!-- Faixa interna amarelo-ouro -->
+    <polygon points="103,128 137,128 124,205 116,205" fill="url(#k13-beam-mid)" stroke="none" />
+    <!-- Núcleo branco-dourado incandescente -->
+    <polygon points="112,128 128,128 121.5,205 118.5,205" fill="#fffef5" stroke="none" />
+    <!-- Brilho de impacto no horizonte -->
+    <ellipse cx="120" cy="205" rx="12" ry="4" fill="#fff8bd" stroke="none" />
+    <polygon points="102,205 120,199 138,205 120,209" fill="#fffef2" stroke="none" opacity="0.88" />
+  </g>
+
+  <!-- Raios secundários da coroa e aleta coletora superior -->
+  <g transform="translate(120,99)" stroke="#290b0e" stroke-width="3" stroke-linejoin="round">
+    <polygon points="-9,-44 0,-80 9,-44" fill="url(#k13-sail-lit)" />
+    <polygon points="0,-44 0,-80 9,-44" fill="url(#k13-sail-cop)" stroke-width="1.6" />
+    <polygon points="-6.5,-44 0,-67 6.5,-44" fill="url(#k13-corona)" transform="rotate(-90)" />
+    <polygon points="-6.5,-44 0,-67 6.5,-44" fill="url(#k13-corona)" transform="rotate(90)" />
+    <polygon points="-5.5,-44 0,-64 5.5,-44" fill="url(#k13-corona)" transform="rotate(-22)" />
+    <polygon points="-5.5,-44 0,-64 5.5,-44" fill="url(#k13-corona)" transform="rotate(22)" />
+    <polygon points="-5.5,-44 0,-65 5.5,-44" fill="url(#k13-corona)" transform="rotate(-148)" />
+    <polygon points="-5.5,-44 0,-65 5.5,-44" fill="url(#k13-corona)" transform="rotate(148)" />
+  </g>
+
+  <!-- Quatro pétalas/velas solares em losango chanfrado (esquerda + espelho) -->
+  <g id="k13-sails-left" stroke="#290b0e" stroke-linejoin="round">
+    <!-- Vela superior esquerda -->
+    <g>
+      <!-- Braço estrutural borgonha-bronze -->
+      <polygon points="88,82 70,63 79,54 96,74" fill="#5e161d" stroke-width="3.2" />
+      <!-- Contorno unificado da vela (losango 4 pontas) -->
+      <polygon points="87,71 71,44 29,24 44,63" fill="#290b0e" stroke-width="6.4" />
+      <!-- Faceta superior iluminada (ouro) -->
+      <polygon points="29,24 71,44 87,71" fill="url(#k13-sail-lit)" stroke-width="2" />
+      <!-- Faceta inferior cobreada -->
+      <polygon points="29,24 44,63 87,71" fill="url(#k13-sail-cop)" stroke-width="2" />
+      <line x1="36" y1="30" x2="80" y2="66" stroke="#fffce6" stroke-width="2.2" stroke-linecap="round" opacity="0.88" />
+      <!-- Detalhe de painel -->
+      <line x1="52" y1="43" x2="60" y2="39" stroke="#290b0e" stroke-width="1.6" />
+      <line x1="65" y1="54" x2="73" y2="49" stroke="#290b0e" stroke-width="1.6" />
+    </g>
+
+    <!-- Vela inferior esquerda (aberta em leque largo) -->
+    <g>
+      <!-- Braço estrutural -->
+      <polygon points="82,110 61,123 67,134 89,120" fill="#5e161d" stroke-width="3.2" />
+      <!-- Contorno unificado (losango 4 pontas) -->
+      <polygon points="84,119 50,116 21,152 60,162" fill="#290b0e" stroke-width="6.4" />
+      <!-- Faceta superior dourada -->
+      <polygon points="21,152 50,116 84,119" fill="url(#k13-sail-lit)" stroke-width="2" />
+      <!-- Faceta inferior cobre polido -->
+      <polygon points="21,152 60,162 84,119" fill="url(#k13-sail-cop)" stroke-width="2" />
+      <line x1="29" y1="147" x2="77" y2="122" stroke="#fffce6" stroke-width="2.2" stroke-linecap="round" opacity="0.85" />
+      <line x1="47" y1="138" x2="49" y2="125" stroke="#290b0e" stroke-width="1.6" />
+      <line x1="63" y1="129" x2="66" y2="119" stroke="#290b0e" stroke-width="1.6" />
+    </g>
+  </g>
+  <use href="#k13-sails-left" transform="translate(240,0) scale(-1,1)" />
+
+  <!-- Anel orbital estrutural borgonha-dourado ao redor do sol -->
+  <g stroke="#290b0e" stroke-linejoin="round">
+    <circle cx="120" cy="99" r="47" fill="url(#k13-ring)" stroke-width="4.8" />
+    <!-- Aro chanfrado dourado interno -->
+    <circle cx="120" cy="99" r="39.5" fill="#f5b82e" stroke-width="3" />
+    <!-- 4 grampos metálicos nas diagonais -->
+    <g transform="translate(120,99)" fill="#ffd866" stroke-width="2.2">
+      <rect x="-5" y="-50" width="10" height="12" rx="1.5" transform="rotate(-48)" />
+      <rect x="-5" y="-50" width="10" height="12" rx="1.5" transform="rotate(48)" />
+      <rect x="-5" y="-50" width="10" height="12" rx="1.5" transform="rotate(-128)" />
+      <rect x="-5" y="-50" width="10" height="12" rx="1.5" transform="rotate(128)" />
+    </g>
+    <!-- Bocal focalizador inferior sobre a saída do feixe -->
+    <polygon points="99,135 141,135 135,146 105,146" fill="url(#k13-sail-lit)" stroke-width="3.2" />
+    <line x1="104" y1="139" x2="136" y2="139" stroke="#fffbe0" stroke-width="1.8" opacity="0.85" />
+  </g>
+
+  <!-- Núcleo solar incandescente central -->
+  <circle cx="120" cy="99" r="33.5" fill="url(#k13-sun)" stroke="#290b0e" stroke-width="3.8" />
+  <!-- Anéis internos de luminosidade -->
+  <circle cx="120" cy="99" r="24" fill="#ffe96b" opacity="0.55" />
+  <circle cx="120" cy="99" r="15.5" fill="#fffde6" opacity="0.92" />
+  <!-- Brilho em estrela de 4 pontas -->
+  <polygon points="120,73 123.8,95.2 146,99 123.8,102.8 120,125 116.2,102.8 94,99 116.2,95.2" fill="#ffffff" opacity="0.95" />
+  <polygon points="120,83 122,97 136,99 122,101 120,115 118,101 104,99 118,97" fill="#ffffff" transform="rotate(45 120 99)" opacity="0.65" />
+</svg>

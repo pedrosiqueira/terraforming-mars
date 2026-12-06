@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <!-- Gradientes da seta esmeralda-limão -->
+    <linearGradient id="k31-green-hi" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c2ff6b" />
+      <stop offset="50%" stop-color="#35d452" />
+      <stop offset="100%" stop-color="#149635" />
+    </linearGradient>
+    <linearGradient id="k31-green-lo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22b344" />
+      <stop offset="100%" stop-color="#0a5e22" />
+    </linearGradient>
+    <!-- Gradientes do alumínio reciclado escovado -->
+    <linearGradient id="k31-silver-hi" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2faf7" />
+      <stop offset="55%" stop-color="#c2d4ce" />
+      <stop offset="100%" stop-color="#87a199" />
+    </linearGradient>
+    <linearGradient id="k31-silver-lo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9cb3ac" />
+      <stop offset="100%" stop-color="#58706a" />
+    </linearGradient>
+    <!-- Núcleo musgo-petróleo escuro -->
+    <radialGradient id="k31-core" cx="0.38" cy="0.32" r="0.72">
+      <stop offset="0%" stop-color="#216b52" />
+      <stop offset="65%" stop-color="#103d2e" />
+      <stop offset="100%" stop-color="#082119" />
+    </radialGradient>
+    <!-- Folha brotando em verde-lima vibrante -->
+    <linearGradient id="k31-leaf" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1cb53e" />
+      <stop offset="55%" stop-color="#7ef745" />
+      <stop offset="100%" stop-color="#d4ff78" />
+    </linearGradient>
+    <!-- Seta dobrada base (lado inferior, aponta para a esquerda; centro em 120,125) -->
+    <g id="k31-arrow" stroke="#091c12" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Dobra de cauda em alumínio escovado (contorna o canto chanfrado inferior direito) -->
+      <polygon points="209.2,133.5 217.0,147.0 187.5,198.0 150.0,198.0 144.0,172.0 165.6,172.0 186.7,146.5" fill="url(#k31-silver-hi)" stroke-width="4.4" />
+      <!-- Faceta chanfrada inferior/interna da dobra metálica -->
+      <polygon points="198.0,140.0 200.3,144.0 176.6,185.0 147.0,185.0 144.0,172.0 165.6,172.0 186.7,146.5" fill="url(#k31-silver-lo)" stroke-width="1.8" />
+      <!-- Vincos de meia-esquadria no canto metálico -->
+      <line x1="217.0" y1="147.0" x2="186.7" y2="146.5" stroke="#091c12" stroke-width="2" />
+      <line x1="187.5" y1="198.0" x2="165.6" y2="172.0" stroke="#091c12" stroke-width="2" />
+      <!-- Brilho especular na aresta externa da cauda prateada -->
+      <line x1="211.0" y1="148.5" x2="186.5" y2="191.0" stroke="#ffffff" stroke-width="2.4" opacity="0.82" />
+      <!-- Sombra de sobreposição onde o verde emerge sobre a dobra prateada -->
+      <polygon points="154.0,196.0 146.0,174.0 161.0,174.0 166.0,196.0" fill="#173028" stroke="none" opacity="0.38" />
+
+      <!-- Corpo e ponta da seta em verde-esmeralda chanfrado -->
+      <polygon points="154.0,198.0 116.0,198.0 116.0,209.0 78.0,185.0 116.0,161.0 116.0,172.0 146.0,172.0" fill="url(#k31-green-hi)" stroke-width="4.4" />
+      <!-- Faceta inferior mais escura (volume chanfrado) -->
+      <polygon points="154.0,198.0 116.0,198.0 116.0,209.0 78.0,185.0 150.0,185.0" fill="url(#k31-green-lo)" stroke-width="1.8" />
+      <!-- Chanfro de ponta brilhante -->
+      <polygon points="78.0,185.0 116.0,161.0 116.0,172.0 110.0,185.0" fill="#a8ff61" stroke-width="1.6" />
+      <!-- Aresta central especular -->
+      <line x1="87.0" y1="185.0" x2="147.0" y2="185.0" stroke="#e3ffbd" stroke-width="2" opacity="0.78" />
+      <!-- Contorno externo unificado sobre os chanfros -->
+      <polygon points="154.0,198.0 116.0,198.0 116.0,209.0 78.0,185.0 116.0,161.0 116.0,172.0 146.0,172.0" fill="none" stroke="#091c12" stroke-width="4.4" />
+    </g>
+  </defs>
+
+  <!-- Fundo compacto circular musgo-petróleo para alto contraste do ícone central -->
+  <circle cx="120" cy="125" r="37" fill="url(#k31-core)" stroke="#091c12" stroke-width="4.2" />
+  <circle cx="120" cy="125" r="31.5" fill="none" stroke="#3aa87d" stroke-width="1.5" opacity="0.55" />
+
+  <!-- Ciclo triangular fechado: 3 setas idênticas rotacionadas em 120° -->
+  <use href="#k31-arrow" />
+  <use href="#k31-arrow" transform="rotate(120 120 125)" />
+  <use href="#k31-arrow" transform="rotate(240 120 125)" />
+
+  <!-- Ícone central: meia-engrenagem industrial fundida à folha viva -->
+  <g stroke="#091c12" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Metade esquerda: engrenagem petróleo-prata com 4 dentes chanfrados -->
+    <path d="M120,101 L115,101 L113,106.5 L108,108.5 L102.5,105 L97.5,110 L101,115.5 L99,120.5 L93.5,122.5 L93.5,129.5 L99,131.5 L101,136.5 L97.5,142 L102.5,147 L108,143.5 L113,145.5 L115,151 L120,151 Z" fill="url(#k31-silver-hi)" stroke-width="2.8" />
+    <!-- Aro interno petróleo da meia-engrenagem -->
+    <path d="M120,111 A15,15 0 0,0 120,141 Z" fill="#185c47" stroke-width="2" />
+    <path d="M120,117.5 A8.5,8.5 0 0,0 120,134.5 Z" fill="#092119" stroke-width="1.8" />
+    <!-- Brilho sutil na face superior da engrenagem -->
+    <path d="M116,105 A21,21 0 0,0 99.5,122" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0.75" />
+
+    <!-- Metade direita: folha verde-lima brotando da junção -->
+    <path d="M118.5,145 C135,146 147,132 146,105 C127,108 117.5,120 118.5,145 Z" fill="url(#k31-leaf)" stroke-width="2.8" />
+    <!-- Nervura central e reflexo da folha -->
+    <path d="M120,142 C128,131 136,120 142.5,109.5" fill="none" stroke="#0c541f" stroke-width="2.2" />
+    <path d="M127,132 L126.5,123 M133,124 L140,124.5" fill="none" stroke="#0c541f" stroke-width="1.6" />
+    <path d="M123,125 C126,117 132,112 139,109" fill="none" stroke="#f0ffbf" stroke-width="1.6" opacity="0.82" />
+
+    <!-- Eixo de fusão no centro -->
+    <circle cx="119.5" cy="126" r="4.2" fill="#e6ffad" stroke-width="2" />
+
+    <!-- Micro-bolhas biológicas flutuantes -->
+    <circle cx="127" cy="103" r="3.4" fill="#c9ff66" stroke-width="1.8" />
+    <circle cx="136.5" cy="143" r="2.8" fill="#8cf57a" stroke-width="1.6" />
+    <circle cx="145" cy="135" r="2.1" fill="#e8ffd1" stroke-width="1.4" />
+  </g>
+</svg>

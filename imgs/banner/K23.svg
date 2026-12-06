@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <!-- Pluma de fogo dos propulsores -->
+    <linearGradient id="k23-flame" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#fff8b8" />
+      <stop offset="35%" stop-color="#ffae19" />
+      <stop offset="78%" stop-color="#e34d08" />
+      <stop offset="100%" stop-color="#9e1c00" />
+    </linearGradient>
+    <!-- Casco prata gunmetal -->
+    <linearGradient id="k23-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8f0f7" />
+      <stop offset="48%" stop-color="#9fb3c7" />
+      <stop offset="100%" stop-color="#536578" />
+    </linearGradient>
+    <!-- Blindagem azul-aço real -->
+    <linearGradient id="k23-blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5c92d6" />
+      <stop offset="55%" stop-color="#2b5999" />
+      <stop offset="100%" stop-color="#17335c" />
+    </linearGradient>
+    <!-- Ciano elétrico do trator magnético -->
+    <linearGradient id="k23-cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b8ffff" />
+      <stop offset="45%" stop-color="#22dcf0" />
+      <stop offset="100%" stop-color="#0b86a8" />
+    </linearGradient>
+    <!-- Campo escuro interno do hexágono trator -->
+    <radialGradient id="k23-field" cx="0.5" cy="0.5" r="0.62">
+      <stop offset="0%" stop-color="#164259" />
+      <stop offset="70%" stop-color="#0e2538" />
+      <stop offset="100%" stop-color="#091521" />
+    </radialGradient>
+    <!-- Asteroide bronze-marrom -->
+    <radialGradient id="k23-rock" cx="0.34" cy="0.3" r="0.72">
+      <stop offset="0%" stop-color="#d9a168" />
+      <stop offset="52%" stop-color="#9c5e2e" />
+      <stop offset="100%" stop-color="#592e11" />
+    </radialGradient>
+    <!-- Metade esquerda do rebocador orbital (espelhada) -->
+    <g id="k23-ship-l" stroke="#10151c" stroke-linejoin="round">
+      <!-- Pluma do propulsor -->
+      <path d="M77,55 C74,40 83,28 91,20 C97,29 104,39 102,55 Z" fill="url(#k23-flame)" stroke-width="3.2" />
+      <path d="M82,53 C81,42 86,34 91,27 C95,34 98,42 97,53 Z" fill="#fff5b0" stroke="none" opacity="0.92" />
+      <!-- Bocal do propulsor -->
+      <polygon points="78,51 101,51 104,64 75,64" fill="#4f6070" stroke-width="3.2" />
+      <line x1="81" y1="56" x2="98" y2="56" stroke="#c8d8e6" stroke-width="2" />
+      <!-- Braço / asa lateral de carga -->
+      <path d="M76,65 L40,79 L29,98 L36,125 L54,137 L67,128 L61,105 L82,99 Z" fill="url(#k23-metal)" stroke-width="3.8" />
+      <!-- Placa azul-aço sobre a asa -->
+      <polygon points="73,71 45,82 38,97 44,116 58,101 76,94" fill="url(#k23-blue)" stroke-width="2.4" />
+      <!-- Faixa de alerta industrial âmbar -->
+      <polygon points="39,112 52,122 57,114 43,104" fill="#f5a623" stroke-width="1.8" />
+      <!-- Garra / emissor magnético na ponta do braço -->
+      <polygon points="48,131 64,122 72,135 58,144" fill="#3a4a59" stroke-width="2.8" />
+      <polygon points="56,138 69,130 74,137 62,144" fill="#2ee8fa" stroke-width="1.8" />
+      <!-- Flanco do casco central -->
+      <polygon points="120,56 97,56 76,65 73,103 94,115 120,115" fill="url(#k23-blue)" stroke-width="3.8" />
+      <!-- Chapa metálica superior do casco -->
+      <polygon points="120,62 103,62 88,72 86,98 103,108 120,108" fill="url(#k23-metal)" stroke-width="2.4" />
+      <!-- Nervura de brilho -->
+      <line x1="47" y1="84" x2="70" y2="75" stroke="#a6cdf5" stroke-width="2" stroke-linecap="round" opacity="0.7" />
+    </g>
+  </defs>
+
+  <!-- Feixes tratores ciano ligando o rebocador ao hexágono magnético (com contorno escuro) -->
+  <g stroke="#081f2b" stroke-width="2.6" stroke-linejoin="round">
+    <polygon points="62,137 73,131 82,143 68,149" fill="url(#k23-cyan)" />
+    <polygon points="178,137 167,131 158,143 172,149" fill="url(#k23-cyan)" />
+    <polygon points="103,110 137,110 132,124 108,124" fill="url(#k23-cyan)" />
+  </g>
+
+  <!-- Moldura hexagonal magnética ciano contendo o asteroide -->
+  <polygon points="120,115 174,141 174,193 120,219 66,193 66,141" fill="url(#k23-field)" />
+  <!-- Linhas energéticas radiais sutis dentro do campo -->
+  <g stroke="#29e3f5" stroke-width="1.8" opacity="0.55" stroke-linecap="round">
+    <line x1="120" y1="125" x2="120" y2="140" />
+    <line x1="164" y1="146" x2="148" y2="154" />
+    <line x1="164" y1="188" x2="148" y2="180" />
+    <line x1="120" y1="209" x2="120" y2="195" />
+    <line x1="76" y1="188" x2="92" y2="180" />
+    <line x1="76" y1="146" x2="92" y2="154" />
+  </g>
+
+  <!-- Asteroide bronze-marrom rochoso capturado -->
+  <g stroke="#1c0d04" stroke-linejoin="round">
+    <polygon points="106,137 132,135 151,149 156,170 144,191 121,197 96,191 84,172 88,150" fill="url(#k23-rock)" stroke-width="3.8" />
+    <!-- Facetas de sombra e luz da rocha -->
+    <polygon points="106,137 132,135 123,152 98,153" fill="#e6b37a" stroke-width="1.4" opacity="0.7" />
+    <polygon points="151,149 156,170 144,191 121,197 132,174 139,158" fill="#4f260c" stroke="none" opacity="0.55" />
+    <polygon points="84,172 96,191 121,197 110,178 95,172" fill="#6e3816" stroke="none" opacity="0.5" />
+    <!-- Crateras -->
+    <ellipse cx="107" cy="161" rx="8.5" ry="6.5" fill="#633313" stroke-width="2" />
+    <path d="M101,158 A7,5 0 0,1 113,158" fill="none" stroke="#e6b077" stroke-width="1.4" opacity="0.7" />
+    <circle cx="133" cy="167" r="6.8" fill="#4d240b" stroke-width="2" />
+    <circle cx="119" cy="182" r="4.6" fill="#592b0e" stroke-width="1.8" />
+    <circle cx="129" cy="148" r="3.4" fill="#6e3a17" stroke-width="1.5" />
+    <!-- Veios de minério brilhante -->
+    <polygon points="94,173 99,169 102,175" fill="#ffd973" stroke-width="1.2" />
+    <polygon points="140,154 146,152 145,158" fill="#ffd973" stroke-width="1.2" />
+  </g>
+
+  <!-- Barras da moldura hexagonal ciano (contorno escuro externo e interno) -->
+  <path fill-rule="evenodd" d="M120,113 L176,140 L176,193 L120,219 L64,193 L64,140 Z M120,124 L166,146 L166,187 L120,208 L74,187 L74,146 Z" fill="url(#k23-cyan)" stroke="#081f2b" stroke-width="3.8" stroke-linejoin="round" />
+  <!-- Brilho interno da linha energética ciano -->
+  <polygon points="120,118.5 171,143 171,190 120,213.5 69,190 69,143" fill="none" stroke="#e3ffff" stroke-width="2" stroke-linejoin="round" opacity="0.88" />
+
+  <!-- 6 nós/pinças metálicas nos vértices do hexágono -->
+  <g fill="#a9bdd1" stroke="#10151c" stroke-width="2.4" stroke-linejoin="round">
+    <rect x="113" y="109" width="14" height="11" rx="2" />
+    <rect x="113" y="209" width="14" height="11" rx="2" />
+    <polygon points="60,136 73,136 73,149 60,147" />
+    <polygon points="180,136 167,136 167,149 180,147" />
+    <polygon points="60,187 73,185 73,198 60,198" />
+    <polygon points="180,187 167,185 167,198 180,198" />
+  </g>
+
+  <!-- Rebocador cargueiro simétrico (esquerda + espelho direita) -->
+  <use href="#k23-ship-l" />
+  <use href="#k23-ship-l" transform="translate(240,0) scale(-1,1)" />
+
+  <!-- Ponte central e visor ciano (unifica a linha de simetria da nave) -->
+  <g stroke="#10151c" stroke-linejoin="round">
+    <polygon points="120,62 134,74 131,106 120,115 109,106 106,74" fill="#d9e6f2" stroke-width="3" />
+    <polygon points="120,62 134,74 131,106 120,115" fill="#9fb5c9" stroke="none" />
+    <polygon points="120,62 134,74 131,106 120,115 109,106 106,74" fill="none" stroke-width="2.8" />
+    <!-- Visor iluminado da ponte -->
+    <polygon points="111,83 129,83 126,95 114,95" fill="url(#k23-cyan)" stroke-width="2.4" />
+    <line x1="114" y1="86.5" x2="125" y2="86.5" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
+    <!-- Detalhe superior do núcleo -->
+    <rect x="115" y="69" width="10" height="8" rx="1.5" fill="#2b5999" stroke-width="2" />
+    <!-- Seta de acoplamento frontal -->
+    <polygon points="113,101 127,101 120,110" fill="#ffae19" stroke-width="1.8" />
+  </g>
+</svg>

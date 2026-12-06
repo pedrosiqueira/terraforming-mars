@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <!-- Campo interno azul-marinho abissal -->
+    <radialGradient id="k29-navy" cx="0.5" cy="0.42" r="0.68">
+      <stop offset="0%" stop-color="#214c7d" />
+      <stop offset="62%" stop-color="#0f2747" />
+      <stop offset="100%" stop-color="#061224" />
+    </radialGradient>
+    <!-- Prata-cromo polido -->
+    <linearGradient id="k29-chrome" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="48%" stop-color="#d4e4f2" />
+      <stop offset="52%" stop-color="#8ba3bd" />
+      <stop offset="100%" stop-color="#58708a" />
+    </linearGradient>
+    <!-- Latão / ouro antigo -->
+    <linearGradient id="k29-brass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff0a6" />
+      <stop offset="50%" stop-color="#e3a92b" />
+      <stop offset="100%" stop-color="#96610c" />
+    </linearGradient>
+    <!-- Ondas de maré espuma-ciano saturadas (contraste em papel branco) -->
+    <linearGradient id="k29-wave" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b8ffff" />
+      <stop offset="32%" stop-color="#2ad6e0" />
+      <stop offset="72%" stop-color="#0d8aa3" />
+      <stop offset="100%" stop-color="#084c66" />
+    </linearGradient>
+    <!-- Barras de asa táticas (esquerda, espelhada) -->
+    <g id="k29-wing-l" stroke="#07101c" stroke-linejoin="round">
+      <!-- Lâmina superior -->
+      <polygon points="19,82 64,82 64,95 27,95" fill="#e6f0fa" stroke-width="3.6" />
+      <polygon points="23,89 64,89 64,95 27,95" fill="#8ca3bd" stroke="none" />
+      <polygon points="19,82 64,82 64,95 27,95" fill="none" stroke-width="3.6" />
+      <!-- Lâmina central (com friso dourado) -->
+      <polygon points="26,102 64,102 64,115 34,115" fill="url(#k29-brass)" stroke-width="3.4" />
+      <!-- Lâmina inferior -->
+      <polygon points="34,122 64,122 64,134 42,134" fill="#c7d8e8" stroke-width="3.4" />
+      <polygon points="38,128 64,128 64,134 42,134" fill="#7189a3" stroke="none" />
+      <polygon points="34,122 64,122 64,134 42,134" fill="none" stroke-width="3.4" />
+    </g>
+    <!-- Onda de maré enrolada esquerda (espelhada) -->
+    <g id="k29-wave-l" stroke="#07101c" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M122,188 C94,193 66,184 52,167 C45,158 45,149 52,145 C58,142 63,146 61,152 C56,149 52,153 56,158 C65,168 84,173 108,172 C88,166 76,154 71,139 C54,133 34,142 30,159 C25,181 49,205 90,209 C104,210 114,208 122,205 Z" fill="url(#k29-wave)" stroke-width="3.8" />
+      <!-- Crista de espuma clara -->
+      <path d="M36,161 C38,148 51,140 64,142 C53,146 47,153 50,162 C59,179 84,190 116,192" fill="none" stroke="#e0ffff" stroke-width="2.8" opacity="0.9" />
+      <path d="M44,179 C58,195 82,203 114,202" fill="none" stroke="#06394f" stroke-width="2.4" opacity="0.65" />
+      <!-- Gotas de espuma -->
+      <circle cx="30" cy="139" r="3.6" fill="#47ebef" stroke-width="2" />
+      <circle cx="43" cy="131" r="2.7" fill="#a8ffff" stroke-width="1.8" />
+    </g>
+  </defs>
+
+  <!-- Barras de asa táticas simétricas -->
+  <use href="#k29-wing-l" />
+  <use href="#k29-wing-l" transform="translate(240,0) scale(-1,1)" />
+
+  <!-- Escudo hexagonal de segurança azul-marinho -->
+  <polygon points="120,40 183,74 183,148 120,188 57,148 57,74" fill="url(#k29-navy)" />
+  <!-- Filete interno tático ciano -->
+  <polygon points="120,61 164,85 164,137 120,166 76,137 76,85" fill="none" stroke="#2bd6e6" stroke-width="2" opacity="0.48" />
+  <!-- 6 facetas chanfradas da moldura latão-ouro antigo -->
+  <g stroke="#07101c" stroke-width="2.2" stroke-linejoin="round">
+    <polygon points="120,40 57,74 71,82 120,56" fill="#fff2b2" />
+    <polygon points="120,40 183,74 169,82 120,56" fill="#ebb538" />
+    <polygon points="183,74 183,148 169,140 169,82" fill="#c78a1a" />
+    <polygon points="183,148 120,188 120,171 169,140" fill="#8f5c0a" />
+    <polygon points="120,188 57,148 71,140 120,171" fill="#b37714" />
+    <polygon points="57,148 57,74 71,82 71,140" fill="#f2c755" />
+  </g>
+  <!-- Brilho especular na moldura -->
+  <path d="M64,136 V79 L118,49" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" opacity="0.78" />
+  <!-- Contornos externo e interno do escudo -->
+  <polygon points="120,40 183,74 183,148 120,188 57,148 57,74" fill="none" stroke="#07101c" stroke-width="4.8" stroke-linejoin="round" />
+  <polygon points="120,56 169,82 169,140 120,171 71,140 71,82" fill="none" stroke="#07101c" stroke-width="3.6" stroke-linejoin="round" />
+
+  <!-- Ondas de maré espuma-ciano simétricas na base -->
+  <use href="#k29-wave-l" />
+  <use href="#k29-wave-l" transform="translate(240,0) scale(-1,1)" />
+
+  <!-- Tridente futurista prata-cromo e ouro (alto e afiado, rompe o topo) -->
+  <g stroke="#07101c" stroke-linejoin="round">
+    <!-- Contorno unificado grosso do tridente inteiro -->
+    <g fill="#07101c" stroke="#07101c" stroke-width="7.4">
+      <!-- Haste -->
+      <rect x="114.5" y="48" width="11" height="154" />
+      <!-- Pomo base -->
+      <polygon points="120,218 129,201 120,194 111,201" />
+      <!-- Ponta central -->
+      <polygon points="120,19 132,46 125,43 125,54 115,54 115,43 108,46" />
+      <!-- Arco / dentes laterais -->
+      <path d="M120,113 L91,103 L84,56 L77,60 L87,32 L98,55 L92,54 L99,94 L120,101 L141,94 L148,54 L142,55 L153,32 L163,60 L156,56 L149,103 Z" />
+    </g>
+
+    <!-- Haste metálica prata-cromo -->
+    <rect x="114.5" y="48" width="11" height="154" fill="url(#k29-chrome)" stroke-width="2.2" />
+
+    <!-- Dente esquerdo e direito em prata-cromo -->
+    <path d="M120,113 L91,103 L84,56 L77,60 L87,32 L98,55 L92,54 L99,94 L120,101 Z" fill="#e6f0fa" stroke-width="2" />
+    <path d="M120,113 L149,103 L156,56 L163,60 L153,32 L142,55 L148,54 L141,94 L120,101 Z" fill="#9eb4cc" stroke-width="2" />
+    <!-- Sombra interna nos dentes laterais -->
+    <polygon points="87,32 98,55 92,54 88,45" fill="#8ca3bd" stroke="none" />
+    <polygon points="153,32 142,55 148,54 152,45" fill="#5e758f" stroke="none" />
+
+    <!-- Ponta central em lança facetada -->
+    <polygon points="120,19 108,46 115,43 115,54 120,54" fill="#ffffff" stroke-width="1.6" />
+    <polygon points="120,19 132,46 125,43 125,54 120,54" fill="#8ca3bd" stroke-width="1.6" />
+
+    <!-- Travessa / guarda dourada chanfrada no encontro dos 3 dentes -->
+    <polygon points="103,95 137,95 132,115 120,121 108,115" fill="url(#k29-brass)" stroke-width="2.8" />
+    <polygon points="120,99 126,106 120,113 114,106" fill="#47ebef" stroke-width="1.8" />
+
+    <!-- Anéis dourados na haste -->
+    <rect x="111.5" y="138" width="17" height="7" rx="1.5" fill="url(#k29-brass)" stroke-width="2.2" />
+    <rect x="111.5" y="176" width="17" height="8" rx="1.5" fill="url(#k29-brass)" stroke-width="2.2" />
+
+    <!-- Pomo dourado na base sobre a junção das ondas -->
+    <polygon points="120,218 129,201 120,193 111,201" fill="url(#k29-brass)" stroke-width="2.6" />
+    <polygon points="120,218 111,201 120,193" fill="#fff0a8" stroke="none" opacity="0.55" />
+    <polygon points="120,218 129,201 120,193 111,201" fill="none" stroke-width="2.4" />
+  </g>
+</svg>

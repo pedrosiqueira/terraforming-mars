@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <!-- Céu âmbar quente sobre Nirgal Vallis -->
+    <linearGradient id="k22-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c45c27" />
+      <stop offset="52%" stop-color="#eb9c49" />
+      <stop offset="100%" stop-color="#ffe7a6" />
+    </linearGradient>
+    <!-- Rio turquesa -->
+    <linearGradient id="k22-river" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9efaff" />
+      <stop offset="45%" stop-color="#2ac7de" />
+      <stop offset="100%" stop-color="#0f7c99" />
+    </linearGradient>
+    <!-- Ouro quente do anel de união -->
+    <linearGradient id="k22-ring" x1="0.15" y1="0.08" x2="0.85" y2="0.92">
+      <stop offset="0%" stop-color="#fff4bd" />
+      <stop offset="35%" stop-color="#f2bd44" />
+      <stop offset="72%" stop-color="#cc861d" />
+      <stop offset="100%" stop-color="#8f550d" />
+    </linearGradient>
+    <!-- Creme-ouro do aqueduto -->
+    <linearGradient id="k22-bridge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff8db" />
+      <stop offset="60%" stop-color="#edd18e" />
+      <stop offset="100%" stop-color="#bd8f42" />
+    </linearGradient>
+    <!-- Plantações verde-prado -->
+    <linearGradient id="k22-crop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8cf24e" />
+      <stop offset="100%" stop-color="#229e38" />
+    </linearGradient>
+    <!-- Recorte interno do medalhão -->
+    <clipPath id="k22-inner">
+      <circle cx="120" cy="120" r="76" />
+    </clipPath>
+    <!-- Paredes em terraços do lado esquerdo (espelhado para direita) -->
+    <g id="k22-canyon-l" stroke="#241208" stroke-linejoin="round">
+      <!-- Mesa distante alta -->
+      <path d="M36,78 L72,82 L88,97 L110,104 L110,130 L36,130 Z" fill="#b85a26" stroke-width="2.4" />
+      <path d="M36,78 L72,82 L82,91 L36,88 Z" fill="#e08c45" stroke-width="1.8" />
+      <!-- Terraço superior plantado -->
+      <path d="M36,96 L78,100 L106,112 L106,144 L36,144 Z" fill="#c96b2e" stroke-width="2.5" />
+      <polygon points="36,96 78,100 104,111 94,114 68,105 36,102" fill="url(#k22-crop)" stroke="#13330a" stroke-width="1.8" />
+      <!-- Terraço médio plantado -->
+      <path d="M36,118 L76,123 L100,137 L96,172 L36,172 Z" fill="#a64d1d" stroke-width="2.6" />
+      <polygon points="36,118 76,123 100,136 86,140 64,130 36,126" fill="url(#k22-crop)" stroke="#13330a" stroke-width="1.9" />
+      <!-- Terraço frontal plantado -->
+      <path d="M36,146 L72,152 L93,172 L96,204 L36,204 Z" fill="#7d3512" stroke-width="2.8" />
+      <polygon points="36,146 72,152 93,170 76,175 58,162 36,158" fill="url(#k22-crop)" stroke="#13330a" stroke-width="2" />
+      <!-- Sulcos sutis de cultivo e estrias de rocha -->
+      <line x1="45" y1="154" x2="72" y2="162" stroke="#c8ff8c" stroke-width="1.5" opacity="0.7" />
+      <line x1="48" y1="125" x2="77" y2="132" stroke="#c8ff8c" stroke-width="1.4" opacity="0.65" />
+      <path d="M52,170 L56,192 M68,176 L72,196" stroke="#4f1e08" stroke-width="1.8" stroke-linecap="round" opacity="0.7" />
+    </g>
+  </defs>
+
+  <!-- Cena interna de Nirgal Vallis -->
+  <g clip-path="url(#k22-inner)">
+    <!-- Céu e sol marciano no horizonte -->
+    <rect x="40" y="40" width="160" height="80" fill="url(#k22-sky)" />
+    <circle cx="120" cy="100" r="22" fill="#fff7cc" opacity="0.9" />
+    <circle cx="120" cy="100" r="14" fill="#ffffff" opacity="0.7" />
+
+    <!-- Leito do cânion / fundo do vale -->
+    <rect x="40" y="102" width="160" height="100" fill="#8f4118" />
+
+    <!-- Rio turquesa sinuoso descendo pelo centro -->
+    <path d="M114,104 C122,114 106,124 114,136 C124,150 96,164 88,200 L152,200 C142,166 136,152 128,136 C122,124 130,114 126,104 Z" fill="url(#k22-river)" stroke="#0d3b4a" stroke-width="2.6" stroke-linejoin="round" />
+    <!-- Brilhos d'água no rio -->
+    <path d="M118,116 H125 M112,146 H126 M106,162 H128 M100,178 H134 M110,188 H128" stroke="#d9ffff" stroke-width="2.4" stroke-linecap="round" opacity="0.82" />
+
+    <!-- Paredes do cânion em terraços (esquerda e direita simétricas) -->
+    <use href="#k22-canyon-l" />
+    <use href="#k22-canyon-l" transform="translate(240,0) scale(-1,1)" />
+
+    <!-- Ponte-aqueduto em arco creme e dourado cruzando o vale -->
+    <g stroke="#241208" stroke-linejoin="round">
+      <!-- Sombra de profundidade sob os arcos -->
+      <path d="M40,122 H200 V139 H190 A9,12 0 0,0 172,139 H161 A11,15 0 0,0 139,139 H132 A12,18 0 0,0 108,139 H101 A11,15 0 0,0 79,139 H68 A9,12 0 0,0 50,139 H40 Z" fill="#876128" transform="translate(0,2.5)" stroke="none" />
+      <!-- Corpo principal da ponte com 5 arcos -->
+      <path d="M40,112 Q120,104 200,112 V144 H191 V133 A9,11 0 0,0 173,133 V146 H162 V134 A11,14 0 0,0 140,134 V152 H134 V136 A14,19 0 0,0 106,136 V152 H100 V134 A11,14 0 0,0 78,134 V146 H67 V133 A9,11 0 0,0 49,133 V144 H40 Z" fill="url(#k22-bridge)" stroke-width="2.6" />
+      <!-- Canal de água turquesa no topo do aqueduto -->
+      <path d="M42,110 Q120,102 198,110" fill="none" stroke="#3be2f5" stroke-width="2.6" />
+      <!-- Friso dourado do parapeito -->
+      <path d="M40,115 Q120,107 200,115" fill="none" stroke="#c9851e" stroke-width="2.8" />
+      <path d="M40,112 Q120,104 200,112" fill="none" stroke="#241208" stroke-width="2.4" />
+      <!-- Pedra-chave dourada central -->
+      <polygon points="116,113 124,113 122,120 118,120" fill="#f5be3d" stroke-width="1.5" />
+    </g>
+  </g>
+
+  <!-- Anel circular dourado segmentado de união -->
+  <!-- Base com contorno externo grosso -->
+  <path fill-rule="evenodd" d="M120,25 A95,95 0 1,0 120,215 A95,95 0 1,0 120,25 Z M120,45 A75,75 0 1,1 120,195 A75,75 0 1,1 120,45 Z" fill="url(#k22-ring)" stroke="#241208" stroke-width="5" stroke-linejoin="round" />
+  <!-- Chanfro interno de brilho e sombra -->
+  <circle cx="120" cy="120" r="85" fill="none" stroke="#854b09" stroke-width="1.6" opacity="0.55" />
+  <path d="M46,84 A82,82 0 0,1 182,68" fill="none" stroke="#fffbe0" stroke-width="5" stroke-linecap="round" opacity="0.72" />
+  <path d="M68,184 A82,82 0 0,0 184,166" fill="none" stroke="#6e3c05" stroke-width="4" stroke-linecap="round" opacity="0.45" />
+  <!-- Contorno interno nítido -->
+  <circle cx="120" cy="120" r="75" fill="none" stroke="#241208" stroke-width="3.8" />
+
+  <!-- Juntas diagonais dividindo o anel em 8 segmentos -->
+  <g stroke="#241208" stroke-width="3.6" stroke-linecap="round">
+    <line x1="67" y1="67" x2="53" y2="53" />
+    <line x1="173" y1="67" x2="187" y2="53" />
+    <line x1="173" y1="173" x2="187" y2="187" />
+    <line x1="67" y1="173" x2="53" y2="187" />
+  </g>
+  <!-- 4 fechos/elos cardeais de coalizão em creme-ouro e verde-sálvia -->
+  <g id="k22-clasp" stroke="#241208" stroke-linejoin="round">
+    <rect x="110" y="20" width="20" height="29" rx="4" fill="#fff3c4" stroke-width="3.4" />
+    <rect x="114.5" y="26" width="11" height="17" rx="2" fill="#2eb840" stroke-width="1.8" />
+    <line x1="117" y1="29" x2="117" y2="40" stroke="#9eff8a" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <use href="#k22-clasp" transform="rotate(90 120 120)" />
+  <use href="#k22-clasp" transform="rotate(180 120 120)" />
+  <use href="#k22-clasp" transform="rotate(270 120 120)" />
+</svg>

@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <!-- Lua crescente prata-giz saturada para contraste em papel branco -->
+    <linearGradient id="k27-moon" x1="0.2" y1="0.1" x2="0.8" y2="0.95">
+      <stop offset="0%" stop-color="#f2f7fc" />
+      <stop offset="45%" stop-color="#c3d2e3" />
+      <stop offset="82%" stop-color="#879ab0" />
+      <stop offset="100%" stop-color="#5d7087" />
+    </linearGradient>
+    <!-- Oceano da Terra -->
+    <radialGradient id="k27-earth" cx="0.34" cy="0.3" r="0.72">
+      <stop offset="0%" stop-color="#5cc2ff" />
+      <stop offset="52%" stop-color="#1566c9" />
+      <stop offset="100%" stop-color="#092c6b" />
+    </radialGradient>
+    <!-- Bainha ciano do feixe de lançamento -->
+    <linearGradient id="k27-beam-c" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#0b83a8" />
+      <stop offset="45%" stop-color="#29dcf2" />
+      <stop offset="100%" stop-color="#8cf7ff" />
+    </linearGradient>
+    <!-- Núcleo dourado do feixe de lançamento -->
+    <linearGradient id="k27-beam-g" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#e38b12" />
+      <stop offset="48%" stop-color="#ffd24d" />
+      <stop offset="100%" stop-color="#fffbe0" />
+    </linearGradient>
+    <!-- Recorte da Lua crescente -->
+    <clipPath id="k27-moon-clip">
+      <path d="M44,88 A85,85 0 1,0 196,88 A76,76 0 0,1 44,88 Z" />
+    </clipPath>
+    <!-- Recorte do globo da Terra -->
+    <clipPath id="k27-earth-clip">
+      <circle cx="63" cy="52" r="24" />
+    </clipPath>
+  </defs>
+
+  <!-- Globo da Terra (canto superior esquerdo) -->
+  <g>
+    <circle cx="63" cy="52" r="24" fill="url(#k27-earth)" />
+    <g clip-path="url(#k27-earth-clip)">
+      <!-- Continentes esmeralda -->
+      <path d="M43,39 C51,34 60,36 62,43 C58,48 53,51 54,57 C59,61 61,69 55,75 L41,69 Z" fill="#3cd45c" stroke="#0d5221" stroke-width="1.4" />
+      <path d="M68,32 C78,32 86,39 87,49 C80,53 74,52 71,47 C67,43 65,37 68,32 Z" fill="#2eb84c" stroke="#0d5221" stroke-width="1.4" />
+      <path d="M72,56 C79,54 85,59 84,68 C78,73 71,71 69,64 Z" fill="#239e3f" stroke="#0d5221" stroke-width="1.3" />
+      <!-- Faixas de nuvens brancas -->
+      <path d="M44,47 Q57,43 72,49" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.82" />
+      <path d="M56,64 Q70,61 81,66" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" opacity="0.72" />
+      <!-- Sombra noturna sutil no canto inferior direito -->
+      <path d="M44,72 C62,74 81,61 85,38 L92,80 L40,80 Z" fill="#061738" opacity="0.38" />
+      <!-- Brilho atmosférico -->
+      <path d="M44,44 A21,21 0 0,1 67,31" fill="none" stroke="#c7f2ff" stroke-width="2.4" stroke-linecap="round" opacity="0.75" />
+    </g>
+    <circle cx="63" cy="52" r="24" fill="none" stroke="#0b1424" stroke-width="3.8" />
+  </g>
+
+  <!-- Estrelas de equilíbrio no canto superior direito (com contorno escuro) -->
+  <g stroke="#0b1424" stroke-width="2" stroke-linejoin="round">
+    <polygon points="175,49 178.4,57.6 187,61 178.4,64.4 175,73 171.6,64.4 163,61 171.6,57.6" fill="#ffe680" />
+    <polygon points="155,32 157,37 162,39 157,41 155,46 153,41 148,39 153,37" fill="#7cf2ff" stroke-width="1.7" />
+    <circle cx="187" cy="41" r="3" fill="#ffe680" stroke-width="1.6" />
+  </g>
+
+  <!-- Feixe vertical de trajetória (seta ouro-pálido e ciano com contorno escuro forte) -->
+  <g stroke="#0b1424" stroke-linejoin="round">
+    <!-- Bainha externa ciano com ponta de seta -->
+    <polygon points="120,21 144,52 131,49 134,116 106,116 109,49 96,52" fill="url(#k27-beam-c)" stroke-width="3.8" />
+    <!-- Núcleo dourado afiado -->
+    <polygon points="120,28 134,47 126,45 127,114 113,114 114,45 106,47" fill="url(#k27-beam-g)" stroke-width="2" />
+    <!-- Raio central branco-pálido -->
+    <polygon points="120,34 124,112 116,112" fill="#ffffff" stroke="none" opacity="0.92" />
+    <!-- Anéis de onda de choque horizontais ao longo da trajetória -->
+    <ellipse cx="120" cy="88" rx="22" ry="5.5" fill="none" stroke="#0b1424" stroke-width="5.6" />
+    <ellipse cx="120" cy="88" rx="22" ry="5.5" fill="none" stroke="#5cf0ff" stroke-width="2.4" />
+    <ellipse cx="120" cy="69" rx="16" ry="4" fill="none" stroke="#0b1424" stroke-width="4.8" />
+    <ellipse cx="120" cy="69" rx="16" ry="4" fill="none" stroke="#ffe169" stroke-width="2" />
+  </g>
+
+  <!-- Torre-espiral de lançamento triangular de titânio (prolongada na base atrás da Lua) -->
+  <g stroke="#0b1424" stroke-linejoin="round">
+    <!-- Aletas estabilizadoras laterais -->
+    <polygon points="103,144 82,158 84,174 106,172" fill="#9fb2c7" stroke-width="3.2" />
+    <polygon points="137,144 158,158 156,174 134,172" fill="#687c94" stroke-width="3.2" />
+    <!-- Corpo triangular principal -->
+    <polygon points="120,94 146,174 94,174" fill="#0b1424" stroke="#0b1424" stroke-width="7.2" />
+    <polygon points="120,94 94,174 120,174" fill="#e6eff7" stroke-width="2" />
+    <polygon points="120,94 146,174 120,174" fill="#7c91a8" stroke-width="2" />
+    <!-- Trilho/condutor energético vertical central -->
+    <polygon points="120,99 125.5,168 114.5,168" fill="#1ed6f0" stroke-width="1.8" />
+    <line x1="120" y1="104" x2="120" y2="165" stroke="#fff9cc" stroke-width="2.4" stroke-linecap="round" />
+    <!-- Anéis estruturais horizontais da torre -->
+    <path d="M107,138 H133 M101,154 H139" stroke="#0b1424" stroke-width="3" stroke-linecap="round" />
+    <path d="M108,136.5 H132 M102,152.5 H138" stroke="#f7c84d" stroke-width="1.4" stroke-linecap="round" />
+    <!-- Ponta emissor dourada -->
+    <polygon points="120,88 125,99 115,99" fill="#ffd447" stroke-width="2" />
+  </g>
+
+  <!-- Lua crescente prata-lunar com crateras de basalto -->
+  <g>
+    <path d="M44,88 A85,85 0 1,0 196,88 A76,76 0 0,1 44,88 Z" fill="url(#k27-moon)" />
+    <g clip-path="url(#k27-moon-clip)">
+      <!-- Sombra de terminador na borda inferior direita -->
+      <path d="M62,196 C118,208 175,180 202,102 L216,220 L48,220 Z" fill="#46576e" opacity="0.5" />
+      <!-- Brilho suave na curva interna (iluminada pelo lançamento) -->
+      <path d="M46,96 A74,74 0 0,0 194,96" fill="none" stroke="#ffffff" stroke-width="5.5" opacity="0.72" />
+      <!-- Crateras lunares de basalto -->
+      <g stroke="#293545" stroke-width="2">
+        <ellipse cx="86" cy="180" rx="13" ry="9.5" fill="#6b7e94" transform="rotate(18 86 180)" />
+        <path d="M77,175 A11,7 0 0,1 96,178" fill="none" stroke="#dce7f2" stroke-width="1.6" opacity="0.78" />
+
+        <ellipse cx="148" cy="182" rx="11" ry="8" fill="#4f6075" transform="rotate(-16 148 182)" />
+        <path d="M140,180 A9,6 0 0,1 155,176" fill="none" stroke="#b5c6d9" stroke-width="1.4" opacity="0.7" />
+
+        <circle cx="119" cy="193" r="8.5" fill="#5b6d82" />
+        <path d="M113,189 A7,7 0 0,1 125,189" fill="none" stroke="#cedbe8" stroke-width="1.4" opacity="0.75" />
+
+        <ellipse cx="60" cy="153" rx="8" ry="6" fill="#75889e" transform="rotate(42 60 153)" />
+        <ellipse cx="177" cy="154" rx="7.5" ry="5.5" fill="#47576b" transform="rotate(-40 177 154)" />
+        <circle cx="102" cy="198" r="4.5" fill="#4c5d73" />
+        <circle cx="135" cy="171" r="4.2" fill="#778ba3" />
+        <circle cx="48" cy="126" r="4" fill="#8296ad" />
+      </g>
+    </g>
+    <!-- Contorno externo nítido da Lua crescente -->
+    <path d="M44,88 A85,85 0 1,0 196,88 A76,76 0 0,1 44,88 Z" fill="none" stroke="#0b1424" stroke-width="4.6" stroke-linejoin="round" />
+  </g>
+
+  <!-- Plataforma/colar de ancoragem da torre sobre a curva interna da Lua -->
+  <path d="M90,157 Q120,169 150,157 L148,167 Q120,178 92,167 Z" fill="#c7d6e6" stroke="#0b1424" stroke-width="3" stroke-linejoin="round" />
+  <path d="M104,164 Q120,170 136,164" fill="none" stroke="#29dcf2" stroke-width="2.6" stroke-linecap="round" />
+</svg>

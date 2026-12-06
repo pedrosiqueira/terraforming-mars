@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="k48-ray-gold" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#e39412" />
+      <stop offset="55%" stop-color="#ffd242" />
+      <stop offset="100%" stop-color="#fff4a8" />
+    </linearGradient>
+    <linearGradient id="k48-ray-coral" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#d43f15" />
+      <stop offset="55%" stop-color="#ff7a3b" />
+      <stop offset="100%" stop-color="#ffd17a" />
+    </linearGradient>
+    <linearGradient id="k48-gold-l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff8cc" />
+      <stop offset="48%" stop-color="#f7c43b" />
+      <stop offset="100%" stop-color="#c98012" />
+    </linearGradient>
+    <linearGradient id="k48-gold-r" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2b82e" />
+      <stop offset="55%" stop-color="#cc8210" />
+      <stop offset="100%" stop-color="#8c4e06" />
+    </linearGradient>
+    <linearGradient id="k48-gold-h" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a8640b" />
+      <stop offset="32%" stop-color="#f7c640" />
+      <stop offset="50%" stop-color="#fff4b8" />
+      <stop offset="68%" stop-color="#f7c640" />
+      <stop offset="100%" stop-color="#a8640b" />
+    </linearGradient>
+    <linearGradient id="k48-azure" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#47b8ff" />
+      <stop offset="48%" stop-color="#1462c9" />
+      <stop offset="100%" stop-color="#092d6e" />
+    </linearGradient>
+    <radialGradient id="k48-node" cx="0.34" cy="0.3" r="0.72">
+      <stop offset="0%" stop-color="#fffce0" />
+      <stop offset="48%" stop-color="#ffca3a" />
+      <stop offset="100%" stop-color="#c4740a" />
+    </radialGradient>
+  </defs>
+
+  <!-- Raios em chevron de vitória irradiando da estrela (contorno escuro para papel branco) -->
+  <g transform="translate(120,76)" stroke="#0f1a36" stroke-width="2.8" stroke-linejoin="round">
+    <polygon points="0,-36 -10,-48 0,-57 10,-48" fill="url(#k48-ray-gold)" transform="rotate(0)" />
+    <polygon points="0,-32 -8,-53 0,-64 8,-53" fill="url(#k48-ray-coral)" transform="rotate(-27)" />
+    <polygon points="0,-32 -8,-53 0,-64 8,-53" fill="url(#k48-ray-coral)" transform="rotate(27)" />
+    <polygon points="0,-34 -10,-68 0,-80 10,-68" fill="url(#k48-ray-gold)" transform="rotate(-53)" />
+    <polygon points="0,-34 -10,-68 0,-80 10,-68" fill="url(#k48-ray-gold)" transform="rotate(53)" />
+    <polygon points="0,-34 -8,-68 0,-79 8,-68" fill="url(#k48-ray-coral)" transform="rotate(-78)" />
+    <polygon points="0,-34 -8,-68 0,-79 8,-68" fill="url(#k48-ray-coral)" transform="rotate(78)" />
+  </g>
+
+  <!-- Halo semicircular de nós dourados (apoiadores do financiamento coletivo) -->
+  <g>
+    <!-- Arco conector em dupla camada -->
+    <path d="M39,154 A85,85 0 0,0 201,154" fill="none" stroke="#0f1a36" stroke-width="7.8" stroke-linecap="round" />
+    <path d="M39,154 A85,85 0 0,0 201,154" fill="none" stroke="#f5be35" stroke-width="3.2" stroke-linecap="round" />
+    <!-- 9 nós luminosos simétricos -->
+    <g stroke="#0f1a36" stroke-width="2.5">
+      <circle cx="39.2" cy="154.3" r="5.3" fill="url(#k48-node)" />
+      <circle cx="51.2" cy="178" r="5.8" fill="#ff8942" />
+      <circle cx="70" cy="196.8" r="6.2" fill="url(#k48-node)" />
+      <circle cx="93.7" cy="208.8" r="6.5" fill="#ff8942" />
+      <circle cx="120" cy="213" r="7.4" fill="url(#k48-node)" />
+      <circle cx="146.3" cy="208.8" r="6.5" fill="#ff8942" />
+      <circle cx="170" cy="196.8" r="6.2" fill="url(#k48-node)" />
+      <circle cx="188.8" cy="178" r="5.8" fill="#ff8942" />
+      <circle cx="200.8" cy="154.3" r="5.3" fill="url(#k48-node)" />
+    </g>
+    <!-- Pontos de brilho nos nós -->
+    <g fill="#ffffff" opacity="0.9">
+      <circle cx="37.6" cy="152.7" r="1.6" />
+      <circle cx="49.5" cy="176.3" r="1.7" />
+      <circle cx="68.2" cy="195" r="1.9" />
+      <circle cx="91.8" cy="206.9" r="2" />
+      <circle cx="117.8" cy="210.8" r="2.3" />
+      <circle cx="144.4" cy="206.9" r="2" />
+      <circle cx="168.2" cy="195" r="1.9" />
+      <circle cx="187.1" cy="176.3" r="1.7" />
+      <circle cx="199.2" cy="152.7" r="1.6" />
+    </g>
+  </g>
+
+  <!-- Asas / alças aerodinâmicas do troféu (esquerda e espelho direita) -->
+  <g id="k48-wing-l" stroke="#0f1a36" stroke-linejoin="round">
+    <!-- Asa superior dourada -->
+    <path d="M36,96 L83,106 L88,125 L48,116 Z" fill="url(#k48-gold-l)" stroke-width="3.8" />
+    <path d="M44,109 L86,118 L88,125 L48,116 Z" fill="#b8710c" stroke="none" />
+    <line x1="42" y1="101" x2="77" y2="109" stroke="#fffbe0" stroke-width="2" stroke-linecap="round" opacity="0.85" />
+    <!-- Asa inferior curvada em chevron -->
+    <path d="M48,121 L92,130 L98,147 L63,139 Z" fill="url(#k48-gold-l)" stroke-width="3.6" />
+    <path d="M56,133 L95,141 L98,147 L63,139 Z" fill="#a86208" stroke="none" />
+    <!-- Alça de ligação inferior -->
+    <path d="M68,143 C74,158 88,167 109,170 L109,161 C93,158 83,152 79,142 Z" fill="url(#k48-ray-coral)" stroke-width="3" />
+  </g>
+  <use href="#k48-wing-l" transform="translate(240,0) scale(-1,1)" />
+
+  <!-- Corpo do troféu futurista / medalha de inovação -->
+  <g stroke="#0f1a36" stroke-linejoin="round">
+    <!-- Pedestal escalonado na base -->
+    <polygon points="84,193 93,179 147,179 156,193" fill="url(#k48-gold-h)" stroke-width="4" />
+    <rect x="97" y="183.5" width="46" height="5.5" rx="1.5" fill="url(#k48-azure)" stroke-width="1.8" />
+    <polygon points="97,179 104,170 136,170 143,179" fill="url(#k48-gold-h)" stroke-width="3.2" />
+
+    <!-- Haste central facetada (prolongada sob o cálice) -->
+    <polygon points="109,153 120,153 120,172 106,172" fill="url(#k48-gold-l)" stroke-width="3.2" />
+    <polygon points="120,153 131,153 134,172 120,172" fill="url(#k48-gold-r)" stroke-width="3.2" />
+
+    <!-- Cálice / escudo em V bipartido em ouro metálico -->
+    <polygon points="75,99 120,99 120,164 89,144" fill="url(#k48-gold-l)" stroke-width="4.2" />
+    <polygon points="120,99 165,99 151,144 120,164" fill="url(#k48-gold-r)" stroke-width="4.2" />
+    <line x1="81" y1="104" x2="94" y2="140" stroke="#fffbe0" stroke-width="2.4" stroke-linecap="round" opacity="0.82" />
+
+    <!-- Núcleo em escudo azul-azure real com chevron coral-ouro -->
+    <polygon points="88,107 152,107 141,138 120,152 99,138" fill="url(#k48-azure)" stroke-width="3.2" />
+    <!-- Brilho diagonal no vidro azul-azure -->
+    <polygon points="93,109 113,109 98,132" fill="#99dcff" stroke="none" opacity="0.38" />
+    <!-- Chevron de vitória interno -->
+    <polygon points="97,120 120,136 143,120 140,129 120,144 100,129" fill="#ffcf40" stroke-width="2" />
+    <polygon points="106,114 120,124 134,114 131.5,120.5 120,129 108.5,120.5" fill="#ff783b" stroke-width="1.7" />
+  </g>
+
+  <!-- Estrela de cinco pontas brilhante lapidada no topo (marfim-branco e ouro) -->
+  <g stroke="#0f1a36" stroke-linejoin="round">
+    <!-- Contorno unificado grosso -->
+    <polygon points="120,33 130,60.2 159,61.3 136.2,79.3 144.1,107.2 120,91 95.9,107.2 103.8,79.3 81,61.3 110,60.2" fill="#0f1a36" stroke="#0f1a36" stroke-width="8.4" />
+    <!-- 10 facetas alternadas (marfim luminoso / ouro troféu) -->
+    <polygon points="120,74 120,33 110,60.2" fill="#fffef5" stroke-width="1.2" />
+    <polygon points="120,74 120,33 130,60.2" fill="#f5bc2e" stroke-width="1.2" />
+    <polygon points="120,74 159,61.3 130,60.2" fill="#fff7cc" stroke-width="1.2" />
+    <polygon points="120,74 159,61.3 136.2,79.3" fill="#d98c12" stroke-width="1.2" />
+    <polygon points="120,74 144.1,107.2 136.2,79.3" fill="#ffd95c" stroke-width="1.2" />
+    <polygon points="120,74 144.1,107.2 120,91" fill="#b86d0a" stroke-width="1.2" />
+    <polygon points="120,74 95.9,107.2 120,91" fill="#f7c43b" stroke-width="1.2" />
+    <polygon points="120,74 95.9,107.2 103.8,79.3" fill="#d18410" stroke-width="1.2" />
+    <polygon points="120,74 81,61.3 103.8,79.3" fill="#ffea94" stroke-width="1.2" />
+    <polygon points="120,74 81,61.3 110,60.2" fill="#fffef2" stroke-width="1.2" />
+    <!-- Estrela de reflexo central -->
+    <polygon points="120,63 122.4,71.6 131,74 122.4,76.4 120,85 117.6,76.4 109,74 117.6,71.6" fill="#ffffff" stroke="none" opacity="0.92" />
+  </g>
+</svg>

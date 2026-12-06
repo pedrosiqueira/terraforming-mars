@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <!-- Céu crepuscular sereno lavanda-rosa dentro da cúpula -->
+    <linearGradient id="k30-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3c2857" />
+      <stop offset="38%" stop-color="#765587" />
+      <stop offset="72%" stop-color="#cc8a9c" />
+      <stop offset="100%" stop-color="#f5c6aa" />
+    </linearGradient>
+    <!-- Brilho suave da estrela pérola -->
+    <radialGradient id="k30-starglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9" />
+      <stop offset="45%" stop-color="#ffeef5" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#cc8a9c" stop-opacity="0" />
+    </radialGradient>
+    <!-- Rocha marciana salmão-terracota intocada -->
+    <linearGradient id="k30-mtn-l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7a67c" />
+      <stop offset="55%" stop-color="#d96b43" />
+      <stop offset="100%" stop-color="#a84326" />
+    </linearGradient>
+    <linearGradient id="k30-mtn-r" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b5492e" />
+      <stop offset="100%" stop-color="#6b231d" />
+    </linearGradient>
+    <!-- Arco de arenito natural -->
+    <linearGradient id="k30-arch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f29466" />
+      <stop offset="55%" stop-color="#c95632" />
+      <stop offset="100%" stop-color="#802c1b" />
+    </linearGradient>
+    <!-- Bronze-rosado polido do pedestal -->
+    <linearGradient id="k30-bronze" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#fae0cf" />
+      <stop offset="38%" stop-color="#d49374" />
+      <stop offset="72%" stop-color="#9e5a40" />
+      <stop offset="100%" stop-color="#5e2e20" />
+    </linearGradient>
+    <!-- Borda de cristal pérola -->
+    <linearGradient id="k30-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="50%" stop-color="#d5e2f0" />
+      <stop offset="100%" stop-color="#8ea2ba" />
+    </linearGradient>
+    <!-- Recorte interno da cúpula sino-diamante -->
+    <clipPath id="k30-dome-in">
+      <path d="M120,34 L166,64 L184,114 L181,164 Q120,178 59,164 L56,114 L74,64 Z" />
+    </clipPath>
+  </defs>
+
+  <!-- Campo base da cúpula de cristal (sino-diamante facetado) -->
+  <path d="M120,24 L173,59 L193,114 L189,169 Q120,185 51,169 L47,114 L67,59 Z" fill="url(#k30-glass)" />
+
+  <!-- Cena preservada de Marte intocado dentro da cúpula -->
+  <g clip-path="url(#k30-dome-in)">
+    <!-- Céu crepuscular lavanda-rosa -->
+    <rect x="46" y="28" width="148" height="154" fill="url(#k30-sky)" />
+
+    <!-- Estrela pérola solitária e serena acima do pico -->
+    <circle cx="120" cy="66" r="24" fill="url(#k30-starglow)" />
+    <g stroke="#361f47" stroke-width="1.6" stroke-linejoin="round">
+      <polygon points="120,49 123.6,62.4 137,66 123.6,69.6 120,83 116.4,69.6 103,66 116.4,62.4" fill="#ffffff" />
+      <polygon points="120,58 122.4,63.6 128,66 122.4,68.4 120,74 117.6,68.4 112,66 117.6,63.6" fill="#fff0e0" stroke="none" />
+    </g>
+
+    <!-- Mesas/serras distantes ao fundo -->
+    <path d="M50,136 L72,122 L92,128 L120,120 L152,129 L190,122 L190,174 L50,174 Z" fill="#a85b66" opacity="0.72" />
+
+    <!-- Pico marciano recortado principal -->
+    <g stroke="#29131f" stroke-width="2.4" stroke-linejoin="round">
+      <!-- Pico secundário direito (atrás do arco) -->
+      <polygon points="114,148 140,108 166,148" fill="#ba5438" />
+      <polygon points="140,108 166,148 144,148" fill="#7d2c26" stroke="none" />
+      <polygon points="114,148 140,108 166,148" fill="none" />
+      <!-- Pico principal central-esquerdo -->
+      <polygon points="54,154 81,116 90,122 106,90 124,117 131,112 152,154" fill="url(#k30-mtn-l)" />
+      <!-- Face sombreada direita do pico -->
+      <polygon points="106,90 112,118 106,136 122,154 152,154 131,112 124,117" fill="url(#k30-mtn-r)" stroke="none" />
+      <polygon points="81,116 88,132 82,148 96,154 90,122" fill="#8f3626" stroke="none" opacity="0.65" />
+      <!-- Crista iluminada -->
+      <path d="M106,92 L92,120 M81,118 L63,144" stroke="#ffd2b8" stroke-width="1.8" stroke-linecap="round" opacity="0.75" />
+      <polygon points="54,154 81,116 90,122 106,90 124,117 131,112 152,154" fill="none" />
+    </g>
+
+    <!-- Arco natural de arenito do deserto (direita-centro, com vão aberto) -->
+    <g stroke="#29131f" stroke-width="2.4" stroke-linejoin="round">
+      <path fill-rule="evenodd" d="M110,162 C113,136 126,118 147,118 C166,118 180,133 187,162 Z M126,158 C128,141 136,130 147,130 C158,130 165,141 168,158 Z" fill="url(#k30-arch)" />
+      <path d="M120,136 C128,123 139,120 151,121" fill="none" stroke="#ffc9a8" stroke-width="2" stroke-linecap="round" opacity="0.75" />
+    </g>
+
+    <!-- Dunas suaves de areia vermelha intocada na base -->
+    <path d="M48,147 Q86,135 128,151 T192,148 L192,182 L48,182 Z" fill="#d96b43" stroke="#29131f" stroke-width="2.4" />
+    <path d="M48,158 Q98,148 144,160 T192,157 L192,182 L48,182 Z" fill="#9c3b22" stroke="#29131f" stroke-width="2.2" />
+    <path d="M60,148 Q88,141 118,150" fill="none" stroke="#ffbfa0" stroke-width="2" stroke-linecap="round" opacity="0.7" />
+
+    <!-- Reflexos translúcidos das facetas do cristal sobre a cena -->
+    <polygon points="120,34 74,64 96,74 120,46" fill="#ffffff" opacity="0.28" />
+    <polygon points="74,64 56,114 78,114 96,74" fill="#ffffff" opacity="0.2" />
+    <polygon points="56,114 59,164 81,164 78,114" fill="#e6f2ff" opacity="0.14" />
+    <!-- Linhas geométricas sutis das facetas do vidro -->
+    <g fill="none" stroke="#f5faff" stroke-width="1.8" stroke-linecap="round" opacity="0.62">
+      <path d="M120,34 L96,74 L78,114 L82,168" />
+      <path d="M120,34 L144,74 L162,114 L158,168" />
+      <path d="M74,64 L96,74 H144 L166,64" />
+    </g>
+    <!-- Brilho especular branco nítido na faceta superior esquerda -->
+    <polygon points="82,68 92,72 78,108 69,105" fill="#ffffff" opacity="0.52" />
+  </g>
+
+  <!-- Facetas da moldura de cristal-pérola (contorno escuro para papel branco) -->
+  <g stroke="#241321" stroke-width="2" stroke-linejoin="round">
+    <polygon points="120,24 67,59 74,64 120,34" fill="#ffffff" />
+    <polygon points="120,24 173,59 166,64 120,34" fill="#d9e4f0" />
+    <polygon points="67,59 47,114 56,114 74,64" fill="#eef4fa" />
+    <polygon points="173,59 193,114 184,114 166,64" fill="#a8bad0" />
+    <polygon points="47,114 51,169 59,164 56,114" fill="#c7d6e6" />
+    <polygon points="193,114 189,169 181,164 184,114" fill="#8296ad" />
+  </g>
+  <!-- Contornos externo e interno da cúpula -->
+  <path d="M120,24 L173,59 L193,114 L189,169 Q120,185 51,169 L47,114 L67,59 Z" fill="none" stroke="#241321" stroke-width="4.6" stroke-linejoin="round" />
+  <path d="M120,34 L166,64 L184,114 L181,164 Q120,178 59,164 L56,114 L74,64 Z" fill="none" stroke="#241321" stroke-width="2.8" stroke-linejoin="round" />
+
+  <!-- Remate/coroa delicada de bronze-rosado no ápice da cúpula -->
+  <polygon points="120,19 126,26 120,33 114,26" fill="url(#k30-bronze)" stroke="#241321" stroke-width="2.6" stroke-linejoin="round" />
+
+  <!-- Pedestal crescente em bronze-rosado polido -->
+  <g stroke="#241321" stroke-linejoin="round">
+    <!-- Plinto / pé escalonado inferior -->
+    <polygon points="94,188 146,188 156,204 84,204" fill="#99583e" stroke-width="3.4" />
+    <rect x="74" y="203" width="92" height="11" rx="4" fill="url(#k30-bronze)" stroke-width="3.6" />
+    <line x1="82" y1="207" x2="158" y2="207" stroke="#fff0e3" stroke-width="1.8" stroke-linecap="round" opacity="0.7" />
+
+    <!-- Crescente principal abraçando a base da cúpula -->
+    <path d="M29,144 C46,162 81,173 120,173 C159,173 194,162 211,144 C198,179 162,198 120,198 C78,198 42,179 29,144 Z" fill="url(#k30-bronze)" stroke-width="4.4" />
+    <!-- Sombra chanfrada inferior do crescente -->
+    <path d="M48,167 C68,183 93,191 120,191 C147,191 172,183 192,167 C174,187 148,196 120,196 C92,196 66,187 48,167 Z" fill="#592a1e" stroke="none" opacity="0.58" />
+    <!-- Brilho superior do crescente -->
+    <path d="M44,158 C65,171 91,178 120,178 C149,178 175,171 196,158" fill="none" stroke="#ffefe3" stroke-width="2.6" stroke-linecap="round" opacity="0.82" />
+    <!-- Contorno final nítido -->
+    <path d="M29,144 C46,162 81,173 120,173 C159,173 194,162 211,144 C198,179 162,198 120,198 C78,198 42,179 29,144 Z" fill="none" stroke="#241321" stroke-width="4.4" />
+
+    <!-- Gema central pérola-lavanda no pedestal -->
+    <polygon points="120,176 130,185.5 120,195 110,185.5" fill="#f5eefc" stroke-width="2.6" />
+    <polygon points="120,176 130,185.5 120,195" fill="#b89ec9" stroke="none" opacity="0.6" />
+    <polygon points="120,176 130,185.5 120,195 110,185.5" fill="none" stroke-width="2.4" />
+    <!-- Pequenos rebites ornamentais -->
+    <circle cx="84" cy="182" r="2.8" fill="#fae0cf" stroke-width="1.6" />
+    <circle cx="156" cy="182" r="2.8" fill="#fae0cf" stroke-width="1.6" />
+  </g>
+</svg>

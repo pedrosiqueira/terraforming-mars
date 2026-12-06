@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="k47-chrome" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8592ad" />
+      <stop offset="32%" stop-color="#ffffff" />
+      <stop offset="68%" stop-color="#c4cfe0" />
+      <stop offset="100%" stop-color="#535d78" />
+    </linearGradient>
+    <linearGradient id="k47-purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a85cff" />
+      <stop offset="50%" stop-color="#691fd1" />
+      <stop offset="100%" stop-color="#350a75" />
+    </linearGradient>
+    <linearGradient id="k47-gold-ring" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c98614" />
+      <stop offset="32%" stop-color="#fff0a3" />
+      <stop offset="65%" stop-color="#f2ba32" />
+      <stop offset="100%" stop-color="#b5710b" />
+    </linearGradient>
+    <radialGradient id="k47-bead" cx="0.34" cy="0.3" r="0.72">
+      <stop offset="0%" stop-color="#fffbe0" />
+      <stop offset="45%" stop-color="#f7c43b" />
+      <stop offset="100%" stop-color="#a66208" />
+    </radialGradient>
+    <linearGradient id="k47-center-face" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#eeff6b" />
+      <stop offset="50%" stop-color="#9cf51d" />
+      <stop offset="100%" stop-color="#3ad426" />
+    </linearGradient>
+    <clipPath id="k47-orbit-back">
+      <rect x="0" y="0" width="240" height="131" />
+    </clipPath>
+    <clipPath id="k47-orbit-front">
+      <rect x="0" y="126" width="240" height="114" />
+    </clipPath>
+  </defs>
+
+  <!-- Metade traseira do anel orbital dourado (Nobel-gold, com contorno roxo-escuro para papel branco) -->
+  <g transform="rotate(-19 120 129)">
+    <g clip-path="url(#k47-orbit-back)">
+      <ellipse cx="120" cy="129" rx="92" ry="30" fill="none" stroke="#1b0a30" stroke-width="11.4" />
+      <ellipse cx="120" cy="129" rx="92" ry="30" fill="none" stroke="#d99a1e" stroke-width="5.4" />
+    </g>
+    <!-- Conta dourada Nobel 1 (traseira superior direita) -->
+    <g transform="translate(189,109)" stroke="#1b0a30" stroke-linejoin="round">
+      <path d="M-11,4 C-12,-4 -7,-9 -2,-9 C-6,-4 -6,2 -3,7 Z" fill="#ffd95c" stroke-width="1.6" />
+      <path d="M11,4 C12,-4 7,-9 2,-9 C6,-4 6,2 3,7 Z" fill="#e6a322" stroke-width="1.6" />
+      <circle cx="0" cy="0" r="7.4" fill="url(#k47-bead)" stroke-width="2.6" />
+      <circle cx="-2.2" cy="-2.2" r="2.2" fill="#ffffff" stroke="none" opacity="0.9" />
+    </g>
+    <!-- Conta dourada Nobel 2 (esquerda) -->
+    <g transform="translate(36,117)" stroke="#1b0a30" stroke-linejoin="round">
+      <path d="M-11,4 C-12,-4 -7,-9 -2,-9 C-6,-4 -6,2 -3,7 Z" fill="#ffd95c" stroke-width="1.6" />
+      <path d="M11,4 C12,-4 7,-9 2,-9 C6,-4 6,2 3,7 Z" fill="#e6a322" stroke-width="1.6" />
+      <circle cx="0" cy="0" r="7.6" fill="url(#k47-bead)" stroke-width="2.6" />
+      <circle cx="-2.2" cy="-2.2" r="2.2" fill="#ffffff" stroke="none" opacity="0.9" />
+    </g>
+  </g>
+
+  <!-- Seis pernas metálicas da cauda (3 à esquerda + espelho exato à direita) -->
+  <g id="k47-legs-l" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Perna traseira externa (mais sombreada em prata-ameixa) -->
+    <polyline points="107,162 60,143 34,203" fill="none" stroke="#1b0a30" stroke-width="10.2" />
+    <polyline points="107,162 60,143 34,203" fill="none" stroke="#8588a8" stroke-width="4.4" />
+    <polyline points="105,161 60,142.5 35,200" fill="none" stroke="#d9dff0" stroke-width="1.4" opacity="0.7" />
+    <circle cx="60" cy="143" r="4.6" fill="#c8d0e6" stroke="#1b0a30" stroke-width="2.4" />
+    <!-- Perna média -->
+    <polyline points="108,166 72,163 57,210" fill="none" stroke="#1b0a30" stroke-width="10.8" />
+    <polyline points="108,166 72,163 57,210" fill="none" stroke="#c0cbe0" stroke-width="4.8" />
+    <polyline points="106,165 72,162 58,207" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.85" />
+    <circle cx="72" cy="163" r="5" fill="#e6edf7" stroke="#1b0a30" stroke-width="2.4" />
+    <circle cx="72" cy="163" r="2" fill="#9cf51d" stroke="none" />
+    <!-- Perna frontal interna -->
+    <polyline points="112,170 89,180 84,213" fill="none" stroke="#1b0a30" stroke-width="11" />
+    <polyline points="112,170 89,180 84,213" fill="none" stroke="#e4ecf7" stroke-width="5" />
+    <polyline points="110,169 89,179 85,210" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0.9" />
+    <circle cx="89" cy="180" r="4.8" fill="#ffffff" stroke="#1b0a30" stroke-width="2.4" />
+    <circle cx="89" cy="180" r="1.9" fill="#9cf51d" stroke="none" />
+    <!-- Garras / pontas de ancoragem -->
+    <polygon points="34,203 29,210 38,207" fill="#a8b4cc" stroke="#1b0a30" stroke-width="2" />
+    <polygon points="57,210 54,217 61,213" fill="#dce4f2" stroke="#1b0a30" stroke-width="2" />
+    <polygon points="84,213 83,219 88,215" fill="#ffffff" stroke="#1b0a30" stroke-width="2" />
+  </g>
+  <use href="#k47-legs-l" transform="translate(240,0) scale(-1,1)" />
+
+  <!-- Colar, haste (bainha contrátil) cromada e placa basal -->
+  <g stroke="#1b0a30" stroke-linejoin="round">
+    <!-- Espícula de injeção inferior -->
+    <polygon points="115,171 125,171 120,187" fill="#9cf51d" stroke-width="2.8" />
+    <!-- Haste cromada segmentada (prolongada sob a cabeça e sob a placa) -->
+    <rect x="110.5" y="121" width="19" height="44" fill="url(#k47-chrome)" stroke-width="3.6" />
+    <!-- Gomos helicoidais da bainha -->
+    <rect x="108.5" y="131" width="23" height="6.2" rx="2.5" fill="url(#k47-chrome)" stroke-width="2.2" />
+    <rect x="108.5" y="138.5" width="23" height="6.2" rx="2.5" fill="url(#k47-chrome)" stroke-width="2.2" />
+    <rect x="108.5" y="146" width="23" height="6.2" rx="2.5" fill="url(#k47-chrome)" stroke-width="2.2" />
+    <rect x="108.5" y="153.5" width="23" height="6.2" rx="2.5" fill="url(#k47-chrome)" stroke-width="2.2" />
+    <!-- Colar roxo-real sob o capsídeo -->
+    <polygon points="105,121 135,121 131,130 109,130" fill="url(#k47-purple)" stroke-width="3" />
+    <line x1="110" y1="124.5" x2="128" y2="124.5" stroke="#dcb8ff" stroke-width="1.6" stroke-linecap="round" opacity="0.85" />
+    <!-- Placa basal hexagonal metálica -->
+    <polygon points="99,161 141,161 137,172 103,172" fill="url(#k47-chrome)" stroke-width="3.4" />
+    <polygon points="113,162 127,162 124,171 116,171" fill="url(#k47-purple)" stroke-width="2" />
+    <circle cx="120" cy="166.5" r="2.2" fill="#e5ff66" stroke="none" />
+  </g>
+
+  <!-- Cabeça icosaédrica cristalina em verde-limão neon e esmeralda (10 facetas exatas) -->
+  <g stroke="#1b0a30" stroke-linejoin="round">
+    <!-- Facetas superiores -->
+    <polygon points="120,22 120,44 76,48" fill="#f0ff78" stroke-width="2" />
+    <polygon points="120,22 164,48 120,44" fill="#ccff36" stroke-width="2" />
+    <!-- Facetas laterais superiores -->
+    <polygon points="76,48 120,44 92,91" fill="#a2f51d" stroke-width="2" />
+    <polygon points="164,48 148,91 120,44" fill="#5ce022" stroke-width="2" />
+    <!-- Facetas laterais inferiores -->
+    <polygon points="76,48 92,91 76,99" fill="#32bf28" stroke-width="2" />
+    <polygon points="164,48 164,99 148,91" fill="#138a2b" stroke-width="2" />
+    <!-- Faceta triangular frontal central -->
+    <polygon points="120,44 148,91 92,91" fill="url(#k47-center-face)" stroke-width="2.2" />
+    <!-- Facetas inferiores -->
+    <polygon points="76,99 92,91 120,124" fill="#1c9e2e" stroke-width="2" />
+    <polygon points="92,91 148,91 120,124" fill="#27b829" stroke-width="2" />
+    <polygon points="148,91 164,99 120,124" fill="#0b5e21" stroke-width="2" />
+
+    <!-- Reflexos cristalinos internos (arestas especulares e núcleo bioativo) -->
+    <polyline points="80,50 120,44 145,87" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.72" />
+    <line x1="120" y1="25" x2="120" y2="43" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.82" />
+    <polygon points="120,59 132,81 108,81" fill="#f7ffbd" stroke="none" opacity="0.58" />
+    <polygon points="120,66 125.5,76.5 114.5,76.5" fill="#7c2ae8" stroke="#1b0a30" stroke-width="1.6" />
+    <!-- Estrela de brilho cristalino no vértice superior -->
+    <polygon points="120,37 121.8,42.2 127,44 121.8,45.8 120,51 118.2,45.8 113,44 118.2,42.2" fill="#ffffff" stroke="none" opacity="0.94" />
+
+    <!-- Contorno hexagonal externo nítido -->
+    <polygon points="120,22 164,48 164,99 120,124 76,99 76,48" fill="none" stroke="#1b0a30" stroke-width="5" />
+  </g>
+
+  <!-- Metade dianteira do anel orbital dourado (passa na frente da haste do vírus) -->
+  <g transform="rotate(-19 120 129)">
+    <g clip-path="url(#k47-orbit-front)">
+      <ellipse cx="120" cy="129" rx="92" ry="30" fill="none" stroke="#1b0a30" stroke-width="12.2" />
+      <ellipse cx="120" cy="129" rx="92" ry="30" fill="none" stroke="url(#k47-gold-ring)" stroke-width="6.2" />
+      <ellipse cx="120" cy="127.8" rx="90.8" ry="28.8" fill="none" stroke="#fffbe0" stroke-width="1.7" opacity="0.88" />
+    </g>
+    <!-- Conta dourada Nobel 3 (frontal inferior direita) -->
+    <g transform="translate(178,152)" stroke="#1b0a30" stroke-linejoin="round">
+      <path d="M-12,4 C-13,-4 -7,-10 -2,-10 C-6,-4 -6,2 -3,8 Z" fill="#ffe066" stroke-width="1.7" />
+      <path d="M12,4 C13,-4 7,-10 2,-10 C6,-4 6,2 3,8 Z" fill="#e6a322" stroke-width="1.7" />
+      <circle cx="0" cy="0" r="8.2" fill="url(#k47-bead)" stroke-width="2.8" />
+      <circle cx="-2.4" cy="-2.4" r="2.4" fill="#ffffff" stroke="none" opacity="0.92" />
+    </g>
+  </g>
+</svg>

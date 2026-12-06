@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <radialGradient id="k40-bg" cx="0.5" cy="0.45" r="0.65">
+      <stop offset="0%" stop-color="#194e5e" />
+      <stop offset="65%" stop-color="#0d313d" />
+      <stop offset="100%" stop-color="#071e26" />
+    </radialGradient>
+    <linearGradient id="k40-glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e3f9ff" />
+      <stop offset="32%" stop-color="#ffffff" />
+      <stop offset="72%" stop-color="#b9e4f0" />
+      <stop offset="100%" stop-color="#7eb8c9" />
+    </linearGradient>
+    <linearGradient id="k40-liquid" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#2ef7e2" />
+      <stop offset="48%" stop-color="#0dd4b0" />
+      <stop offset="100%" stop-color="#088a68" />
+    </linearGradient>
+    <linearGradient id="k40-orbit" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9ec0cf" />
+      <stop offset="45%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#bfd9e6" />
+    </linearGradient>
+    <radialGradient id="k40-bubble" cx="0.34" cy="0.3" r="0.72">
+      <stop offset="0%" stop-color="#e8fffb" />
+      <stop offset="42%" stop-color="#35f2dc" />
+      <stop offset="100%" stop-color="#079c84" />
+    </radialGradient>
+    <clipPath id="k40-hex-in">
+      <polygon points="120,62 180,96 180,164 120,198 60,164 60,96" />
+    </clipPath>
+    <clipPath id="k40-flask-in">
+      <path d="M109,75 H131 V105 L161,164 C164,170 160,176 153,176 H87 C80,176 76,170 79,164 L109,105 Z" />
+    </clipPath>
+    <clipPath id="k40-orbit-back">
+      <rect x="0" y="0" width="240" height="133" />
+    </clipPath>
+    <clipPath id="k40-orbit-front">
+      <rect x="0" y="129" width="240" height="111" />
+    </clipPath>
+  </defs>
+
+  <!-- Conectores de circuito laterais (prolongados atrás do hexágono) -->
+  <g id="k40-pins-l" stroke="#071c22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M46,108 H31 L25,114" fill="none" stroke-width="7.2" />
+    <path d="M46,108 H31 L25,114" fill="none" stroke="#e4f5fc" stroke-width="3" />
+    <circle cx="25" cy="114" r="5" fill="#1fe6d2" stroke-width="2.6" />
+    <path d="M46,130 H24" fill="none" stroke-width="7.2" />
+    <path d="M46,130 H24" fill="none" stroke="#18c9db" stroke-width="3" />
+    <circle cx="24" cy="130" r="5.2" fill="#2af2a8" stroke-width="2.6" />
+    <path d="M46,152 H31 L25,146" fill="none" stroke-width="7.2" />
+    <path d="M46,152 H31 L25,146" fill="none" stroke="#12a8bd" stroke-width="3" />
+    <circle cx="25" cy="146" r="5" fill="#1fe6d2" stroke-width="2.6" />
+  </g>
+  <use href="#k40-pins-l" transform="translate(240,0) scale(-1,1)" />
+
+  <!-- Campo interno ardósia-petróleo do distintivo hexagonal -->
+  <polygon points="120,44 196,87 196,173 120,216 44,173 44,87" fill="url(#k40-bg)" />
+
+  <!-- Trilhas de circuito internas (simétricas) -->
+  <g clip-path="url(#k40-hex-in)">
+    <g id="k40-trace-l" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M58,108 H74 L83,99 V82" stroke="#14c9b8" stroke-width="2.4" opacity="0.6" />
+      <circle cx="83" cy="82" r="3" fill="#2af2a8" stroke="none" opacity="0.78" />
+      <path d="M58,132 H70 L78,124" stroke="#22e0f0" stroke-width="2" opacity="0.52" />
+      <circle cx="78" cy="124" r="2.6" fill="#22e0f0" stroke="none" opacity="0.72" />
+      <path d="M58,154 H72 L80,162 V176" stroke="#12d68a" stroke-width="2.4" opacity="0.58" />
+      <circle cx="72" cy="154" r="2.4" fill="#2af2a8" stroke="none" opacity="0.72" />
+      <path d="M98,64 V77 L105,84" stroke="#22e0f0" stroke-width="2" opacity="0.48" />
+      <circle cx="105" cy="84" r="2.3" fill="#7dfff4" stroke="none" opacity="0.65" />
+    </g>
+    <use href="#k40-trace-l" transform="translate(240,0) scale(-1,1)" />
+    <!-- Halo suave atrás do frasco -->
+    <circle cx="120" cy="144" r="46" fill="#17e8d6" opacity="0.16" />
+  </g>
+
+  <!-- Moldura hexagonal chanfrada em meia-esquadria (branco-gelo e ciano) -->
+  <g stroke="#071c22" stroke-width="2.2" stroke-linejoin="round">
+    <polygon points="120,44 44,87 60,96 120,62" fill="#f5fcff" />
+    <polygon points="120,44 196,87 180,96 120,62" fill="#d7edf7" />
+    <polygon points="44,87 44,173 60,164 60,96" fill="#e6f5fc" />
+    <polygon points="196,87 196,173 180,164 180,96" fill="#17c7db" />
+    <polygon points="196,173 120,216 120,198 180,164" fill="#097d96" />
+    <polygon points="120,216 44,173 60,164 120,198" fill="#0fa6bd" />
+  </g>
+  <!-- Arestas brilhantes e entalhes técnicos na moldura -->
+  <path d="M52,163 V92 L119,53" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.85" />
+  <line x1="188" y1="95" x2="188" y2="165" stroke="#8ff7ff" stroke-width="2" stroke-linecap="round" opacity="0.65" />
+  <line x1="126" y1="204" x2="177" y2="175" stroke="#47e0f0" stroke-width="1.8" stroke-linecap="round" opacity="0.48" />
+  <!-- Contornos externo e interno nítidos -->
+  <polygon points="120,44 196,87 196,173 120,216 44,173 44,87" fill="none" stroke="#071c22" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="120,62 180,96 180,164 120,198 60,164 60,96" fill="none" stroke="#071c22" stroke-width="3.6" stroke-linejoin="round" />
+
+  <!-- Metade traseira da órbita prateada (atrás do frasco) -->
+  <g transform="rotate(-25 120 132)">
+    <g clip-path="url(#k40-orbit-back)">
+      <ellipse cx="120" cy="132" rx="71" ry="21" fill="none" stroke="#071c22" stroke-width="10.8" />
+      <ellipse cx="120" cy="132" rx="71" ry="21" fill="none" stroke="#c3dbe6" stroke-width="5.2" />
+    </g>
+  </g>
+
+  <!-- Frasco Erlenmeyer cônico de vidro -->
+  <g>
+    <!-- Corpo de vidro -->
+    <path d="M107,74 H133 V104 L164,164 C168,172 162,179 154,179 H86 C78,179 72,172 76,164 L107,104 Z" fill="url(#k40-glass)" stroke="#071c22" stroke-width="4.4" stroke-linejoin="round" />
+    <!-- Conteúdo interno recortado -->
+    <g clip-path="url(#k40-flask-in)">
+      <!-- Fundo escuro sutil do vidro superior -->
+      <rect x="74" y="74" width="92" height="62" fill="#134252" opacity="0.22" />
+      <!-- Líquido turquesa-esmeralda luminoso -->
+      <path d="M72,135 Q96,128 120,135 T168,135 V180 H72 Z" fill="url(#k40-liquid)" />
+      <!-- Sombra de profundidade à direita do líquido -->
+      <path d="M126,133 L166,133 V180 H136 C135,162 132,147 126,133 Z" fill="#066b54" opacity="0.45" />
+      <!-- Menisco / superfície brilhante do líquido -->
+      <path d="M76,135 Q98,128 120,135 T164,135" fill="none" stroke="#9effef" stroke-width="3.2" stroke-linecap="round" />
+      <path d="M76,138 Q98,131 120,138 T164,138" fill="none" stroke="#065947" stroke-width="1.6" opacity="0.6" />
+      <!-- Bolhas internas subindo no líquido -->
+      <circle cx="104" cy="161" r="4.6" fill="#7dffea" stroke="#06614d" stroke-width="1.4" />
+      <circle cx="128" cy="153" r="3.4" fill="#9eff94" stroke="#06614d" stroke-width="1.3" />
+      <circle cx="116" cy="144" r="2.6" fill="#d9fff8" stroke="none" />
+      <circle cx="137" cy="166" r="2.8" fill="#7dffea" stroke="none" opacity="0.85" />
+      <!-- Reflexo especular vertical do vidro à esquerda -->
+      <path d="M113,78 V105 L86,164 C85,167 86,170 89,171" fill="none" stroke="#ffffff" stroke-width="5.2" stroke-linecap="round" opacity="0.72" />
+      <!-- Traços de graduação no lado direito -->
+      <g stroke="#0a3b47" stroke-width="2" stroke-linecap="round" opacity="0.72">
+        <line x1="133" y1="120" x2="141" y2="120" />
+        <line x1="139" y1="130" x2="146" y2="130" />
+        <line x1="142" y1="145" x2="152" y2="145" />
+        <line x1="148" y1="157" x2="156" y2="157" />
+      </g>
+    </g>
+    <!-- Contorno final nítido do corpo -->
+    <path d="M107,74 H133 V104 L164,164 C168,172 162,179 154,179 H86 C78,179 72,172 76,164 L107,104 Z" fill="none" stroke="#071c22" stroke-width="4.2" stroke-linejoin="round" />
+    <!-- Borda / lábio superior do gargalo -->
+    <rect x="100" y="65" width="40" height="10" rx="4.5" fill="url(#k40-glass)" stroke="#071c22" stroke-width="3.6" />
+    <line x1="106" y1="68.8" x2="128" y2="68.8" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.9" />
+  </g>
+
+  <!-- Metade dianteira da órbita prateada (passa na frente do frasco) -->
+  <g transform="rotate(-25 120 132)">
+    <g clip-path="url(#k40-orbit-front)">
+      <ellipse cx="120" cy="132" rx="71" ry="21" fill="none" stroke="#071c22" stroke-width="11.6" />
+      <ellipse cx="120" cy="132" rx="71" ry="21" fill="none" stroke="url(#k40-orbit)" stroke-width="6" />
+      <ellipse cx="120" cy="130.8" rx="70" ry="19.8" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0.88" />
+    </g>
+    <!-- Partícula orbital esmeralda-ciano -->
+    <circle cx="57" cy="141" r="6.2" fill="#2af7c8" stroke="#071c22" stroke-width="2.6" />
+    <circle cx="55.2" cy="139.2" r="2" fill="#ffffff" stroke="none" />
+  </g>
+
+  <!-- Três bolhas luminosas subindo acima do gargalo (com contorno escuro para papel branco) -->
+  <g stroke="#071c22" stroke-linejoin="round">
+    <!-- Bolha inferior -->
+    <circle cx="115" cy="51" r="7.5" fill="url(#k40-bubble)" stroke-width="3" />
+    <circle cx="112.5" cy="48.5" r="2.4" fill="#ffffff" stroke="none" opacity="0.92" />
+    <!-- Bolha média -->
+    <circle cx="129" cy="36" r="9.2" fill="url(#k40-bubble)" stroke-width="3.2" />
+    <circle cx="126" cy="33" r="3" fill="#ffffff" stroke="none" opacity="0.92" />
+    <!-- Bolha superior -->
+    <circle cx="113" cy="24" r="6" fill="#42ff9e" stroke-width="2.8" />
+    <circle cx="111.2" cy="22.2" r="1.9" fill="#ffffff" stroke="none" opacity="0.92" />
+  </g>
+</svg>

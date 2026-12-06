@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="k45-rose-f" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffdfd1" />
+      <stop offset="45%" stop-color="#e89a7d" />
+      <stop offset="100%" stop-color="#b86046" />
+    </linearGradient>
+    <linearGradient id="k45-rose-s" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ad5840" />
+      <stop offset="100%" stop-color="#692d1d" />
+    </linearGradient>
+    <linearGradient id="k45-rose-t" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff0e8" />
+      <stop offset="100%" stop-color="#f2b69d" />
+    </linearGradient>
+    <linearGradient id="k45-gold-hi" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffe570" />
+      <stop offset="50%" stop-color="#fff8cc" />
+      <stop offset="100%" stop-color="#ffd54a" />
+    </linearGradient>
+    <linearGradient id="k45-gold-lo" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9e5c06" />
+      <stop offset="55%" stop-color="#db9518" />
+      <stop offset="100%" stop-color="#b56c08" />
+    </linearGradient>
+    <linearGradient id="k45-silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="48%" stop-color="#c6d6e3" />
+      <stop offset="100%" stop-color="#6b7f94" />
+    </linearGradient>
+    <linearGradient id="k45-copper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffd2b5" />
+      <stop offset="50%" stop-color="#d97a4a" />
+      <stop offset="100%" stop-color="#873c18" />
+    </linearGradient>
+    <linearGradient id="k45-base" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#194a3a" />
+      <stop offset="100%" stop-color="#0a2119" />
+    </linearGradient>
+    <linearGradient id="k45-ruby" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff6b8b" />
+      <stop offset="45%" stop-color="#d91644" />
+      <stop offset="100%" stop-color="#780722" />
+    </linearGradient>
+  </defs>
+
+  <!-- Plinto arquitetônico em obsidiana-esmeralda e latão -->
+  <g stroke="#141016" stroke-linejoin="round">
+    <polygon points="24,209 32,193 176,193 184,209" fill="url(#k45-base)" stroke-width="4.4" />
+    <polygon points="32,193 176,193 171,199 37,199" fill="#e6b84c" stroke-width="2" />
+    <line x1="36" y1="204.5" x2="172" y2="204.5" stroke="#2d8065" stroke-width="1.8" stroke-linecap="round" opacity="0.7" />
+  </g>
+
+  <!-- Três pilares escalonados ascendentes em ouro-rosé polido -->
+  <g stroke="#141016" stroke-linejoin="round">
+    <!-- Pilar 1 (esquerdo) -->
+    <polygon points="34,144 45,136 76,136 65,144" fill="url(#k45-rose-t)" stroke-width="3.2" />
+    <polygon points="65,144 76,136 76,194 65,194" fill="url(#k45-rose-s)" stroke-width="3.2" />
+    <rect x="34" y="144" width="31" height="50" fill="url(#k45-rose-f)" stroke-width="3.6" />
+    <line x1="40" y1="149" x2="40" y2="189" stroke="#fff3ed" stroke-width="2.2" stroke-linecap="round" opacity="0.8" />
+    <rect x="44" y="182" width="11" height="5" fill="url(#k45-ruby)" stroke-width="1.5" />
+
+    <!-- Pilar 2 (central) -->
+    <polygon points="82,113 93,105 124,105 113,113" fill="url(#k45-rose-t)" stroke-width="3.2" />
+    <polygon points="113,113 124,105 124,194 113,194" fill="url(#k45-rose-s)" stroke-width="3.2" />
+    <rect x="82" y="113" width="31" height="81" fill="url(#k45-rose-f)" stroke-width="3.6" />
+    <line x1="88" y1="118" x2="88" y2="189" stroke="#fff3ed" stroke-width="2.2" stroke-linecap="round" opacity="0.8" />
+    <rect x="92" y="182" width="11" height="5" fill="url(#k45-ruby)" stroke-width="1.5" />
+
+    <!-- Pilar 3 (direito) -->
+    <polygon points="130,82 141,74 172,74 161,82" fill="url(#k45-rose-t)" stroke-width="3.2" />
+    <polygon points="161,82 172,74 172,194 161,194" fill="url(#k45-rose-s)" stroke-width="3.2" />
+    <rect x="130" y="82" width="31" height="112" fill="url(#k45-rose-f)" stroke-width="3.6" />
+    <line x1="136" y1="87" x2="136" y2="189" stroke="#fff3ed" stroke-width="2.2" stroke-linecap="round" opacity="0.8" />
+    <rect x="140" y="182" width="11" height="5" fill="url(#k45-ruby)" stroke-width="1.5" />
+    <!-- Filetes arquitetônicos sutis no pilar alto -->
+    <line x1="154" y1="87" x2="154" y2="177" stroke="#994732" stroke-width="1.5" opacity="0.55" />
+  </g>
+
+  <!-- Cubo aramado geométrico suspenso, partido em duas metades pelo impacto -->
+  <!-- Metade superior-esquerda -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <polygon points="145,42 171,28 189,38 163,52" fill="#154737" stroke="none" opacity="0.88" />
+    <polygon points="145,42 163,52 153,72 145,67" fill="#0d2e23" stroke="none" opacity="0.88" />
+    <path d="M145,67 L145,42 L171,28 L189,38 M145,42 L163,52 L185,40 M163,52 L155,68" fill="none" stroke="#141016" stroke-width="6.4" />
+    <path d="M145,67 L145,42 L171,28 L189,38 M145,42 L163,52 L185,40 M163,52 L155,68" fill="none" stroke="#f5d376" stroke-width="2.6" />
+    <circle cx="145" cy="42" r="3.4" fill="#fff5bf" stroke="#141016" stroke-width="1.8" />
+    <circle cx="171" cy="28" r="3.4" fill="#fff5bf" stroke="#141016" stroke-width="1.8" />
+  </g>
+  <!-- Metade inferior-direita (deslocada pela fratura) -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <polygon points="176,68 198,56 198,81 174,95" fill="#123d2f" stroke="none" opacity="0.88" />
+    <path d="M161,88 L174,95 L198,81 L198,56 L188,50 M174,95 L176,68 L198,56" fill="none" stroke="#141016" stroke-width="6.4" />
+    <path d="M161,88 L174,95 L198,81 L198,56 L188,50 M174,95 L176,68 L198,56" fill="none" stroke="#c9d9e6" stroke-width="2.6" />
+    <circle cx="198" cy="81" r="3.4" fill="#e6f2fa" stroke="#141016" stroke-width="1.8" />
+    <circle cx="174" cy="95" r="3.4" fill="#e6f2fa" stroke="#141016" stroke-width="1.8" />
+  </g>
+
+  <!-- Seta-diamante ascendente em ouro-bullion bissectando os pilares -->
+  <g stroke="#141016" stroke-linejoin="round">
+    <!-- Contorno unificado grosso -->
+    <polygon points="21,180 137,81 124,72 177,54 155,105 147,94 27,188" fill="#141016" stroke="#141016" stroke-width="6" />
+    <!-- Metade superior iluminada da haste e da ponta -->
+    <polygon points="21,180 137,81 124,72 177,54 24,184" fill="url(#k45-gold-hi)" stroke-width="2.2" />
+    <!-- Metade inferior sombreada da haste e da ponta -->
+    <polygon points="24,184 177,54 155,105 147,94 27,188" fill="url(#k45-gold-lo)" stroke-width="2.2" />
+    <!-- Faceta especular interna da ponta de diamante -->
+    <polygon points="131,74 172,57 148,79" fill="#ffffff" stroke="none" opacity="0.72" />
+    <!-- Linha de crista central -->
+    <line x1="25" y1="183" x2="173" y2="57" stroke="#fffbe0" stroke-width="1.9" opacity="0.88" />
+    <!-- Gema rubi lapidada incrustada na cabeça da seta -->
+    <polygon points="145,79 156,70 154,84 143,89" fill="url(#k45-ruby)" stroke-width="2" />
+    <circle cx="151" cy="77" r="1.7" fill="#ffd6e0" stroke="none" />
+  </g>
+
+  <!-- Lingotes chanfrados de prata-titânio e cobre-titânio estilhaçando do cubo -->
+  <g stroke="#141016" stroke-linejoin="round">
+    <!-- Lingote prata superior esquerdo -->
+    <g transform="translate(122,36) rotate(-26)">
+      <polygon points="-15,-5 15,-5 19,7 -19,7" fill="url(#k45-silver)" stroke-width="3" />
+      <polygon points="-11,-8 11,-8 15,-5 -15,-5" fill="#ffffff" stroke-width="2" />
+      <polygon points="11,-8 15,-5 19,7 13,7" fill="#63778c" stroke="none" opacity="0.6" />
+      <line x1="-10" y1="-2" x2="9" y2="-2" stroke="#ffffff" stroke-width="1.6" opacity="0.85" />
+    </g>
+    <!-- Lingote prata superior direito -->
+    <g transform="translate(203,37) rotate(22)">
+      <polygon points="-15,-5 15,-5 19,7 -19,7" fill="url(#k45-silver)" stroke-width="3" />
+      <polygon points="-11,-8 11,-8 15,-5 -15,-5" fill="#ffffff" stroke-width="2" />
+      <line x1="-9" y1="-1.5" x2="10" y2="-1.5" stroke="#ffffff" stroke-width="1.5" opacity="0.85" />
+    </g>
+    <!-- Lingote cobre-titânio direito -->
+    <g transform="translate(206,105) rotate(36)">
+      <polygon points="-14,-4.5 14,-4.5 18,6.5 -18,6.5" fill="url(#k45-copper)" stroke-width="3" />
+      <polygon points="-10,-7.5 10,-7.5 14,-4.5 -14,-4.5" fill="#ffe0cc" stroke-width="2" />
+    </g>
+    <!-- Pequeno lingote prata inferior direito -->
+    <g transform="translate(194,137) rotate(14)">
+      <polygon points="-11,-3.8 11,-3.8 14,5.2 -14,5.2" fill="url(#k45-silver)" stroke-width="2.8" />
+      <polygon points="-8,-6 8,-6 11,-3.8 -11,-3.8" fill="#ffffff" stroke-width="1.8" />
+    </g>
+    <!-- Centelhas e lascas rubi/ouro no impacto -->
+    <polygon points="183,24 185.5,29.5 191,32 185.5,34.5 183,40 180.5,34.5 175,32 180.5,29.5" fill="#ffe86b" stroke-width="1.8" />
+    <polygon points="212,68 218,64 217,72 211,75" fill="url(#k45-ruby)" stroke-width="2" />
+    <polygon points="103,60 110,55 113,63 106,66" fill="url(#k45-copper)" stroke-width="2.2" />
+  </g>
+</svg>
