@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="k01-gold" x1="0.18" y1="0.06" x2="0.82" y2="0.96">
+      <stop offset="0%" stop-color="#fff4b8" />
+      <stop offset="28%" stop-color="#f2c44d" />
+      <stop offset="62%" stop-color="#d49524" />
+      <stop offset="100%" stop-color="#a86d10" />
+    </linearGradient>
+    <linearGradient id="k01-gold-hi" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffbe0" />
+      <stop offset="55%" stop-color="#f7cf63" />
+      <stop offset="100%" stop-color="#c4851a" />
+    </linearGradient>
+    <linearGradient id="k01-wing-top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff2b0" />
+      <stop offset="55%" stop-color="#ecc04b" />
+      <stop offset="100%" stop-color="#c78a1e" />
+    </linearGradient>
+    <linearGradient id="k01-wing-bot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d49628" />
+      <stop offset="100%" stop-color="#8c570c" />
+    </linearGradient>
+    <linearGradient id="k01-leaf-l" x1="0.1" y1="0.1" x2="0.9" y2="0.95">
+      <stop offset="0%" stop-color="#6ef284" />
+      <stop offset="52%" stop-color="#1ec745" />
+      <stop offset="100%" stop-color="#0d7a27" />
+    </linearGradient>
+    <linearGradient id="k01-leaf-r" x1="0.9" y1="0.08" x2="0.1" y2="0.95">
+      <stop offset="0%" stop-color="#7ef790" />
+      <stop offset="50%" stop-color="#20cc48" />
+      <stop offset="100%" stop-color="#0d7a27" />
+    </linearGradient>
+    <clipPath id="k01-inner">
+      <circle cx="120" cy="101" r="50.5" />
+    </clipPath>
+  </defs>
+
+  <!-- Asas/louros dourados laterais (esquerda e espelho direita) -->
+  <g id="k01-wings">
+    <g id="k01-wing-left">
+      <!-- Contorno unificado -->
+      <path d="M27,104 C31,134 52,163 87,181 L87,196 C46,177 28,149 27,125 L33,127 C30,119 28,112 27,104 Z" fill="#1e130c" stroke="#1e130c" stroke-width="8" stroke-linejoin="round" />
+      <!-- Pena superior -->
+      <path d="M28,105 C38,131 58,154 87,168 L87,180 C54,165 34,141 28,105 Z" fill="url(#k01-wing-top)" stroke="#1e130c" stroke-width="2.6" stroke-linejoin="round" />
+      <path d="M32,120 C43,143 61,161 87,173 L87,180 C56,166 37,145 32,120 Z" fill="url(#k01-wing-bot)" />
+      <!-- Pena inferior -->
+      <path d="M29,128 C40,152 60,171 87,184 L87,195 C56,181 36,158 29,128 Z" fill="url(#k01-wing-top)" stroke="#1e130c" stroke-width="2.6" stroke-linejoin="round" />
+      <path d="M34,141 C45,161 63,177 87,189 L87,195 C58,182 40,164 34,141 Z" fill="url(#k01-wing-bot)" />
+      <!-- Linha de brilho -->
+      <path d="M32,112 C43,134 61,154 84,166" fill="none" stroke="#fffce0" stroke-width="2.1" stroke-linecap="round" opacity="0.75" />
+    </g>
+    <use href="#k01-wing-left" transform="translate(240,0) scale(-1,1)" />
+  </g>
+
+  <!-- Interior do anel de Vênus (fundo transparente na metade superior) -->
+  <g clip-path="url(#k01-inner)">
+    <!-- Broto verde central -->
+    <g stroke="#083815" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Folha esquerda -->
+      <path d="M119,106 C100,107 84,92 85,73 C104,76 119,87 120,103 Z" fill="url(#k01-leaf-l)" stroke-width="3.6" />
+      <path d="M92,79 C103,82 112,89 116,97" fill="none" stroke="#b8ffc2" stroke-width="2.2" opacity="0.65" />
+      <path d="M118,103 C109,94 100,86 92,80" fill="none" stroke="#0b541f" stroke-width="2.1" />
+      <!-- Folha direita (levemente mais alta) -->
+      <path d="M121,105 C140,104 156,88 156,67 C136,71 121,84 120,102 Z" fill="url(#k01-leaf-r)" stroke-width="3.6" />
+      <path d="M149,73 C138,77 129,85 125,94" fill="none" stroke="#c2ffcb" stroke-width="2.2" opacity="0.7" />
+      <path d="M121,102 C131,91 140,82 149,74" fill="none" stroke="#0b541f" stroke-width="2.1" />
+      <!-- Caule -->
+      <path d="M115,126 C116,115 116,106 114,100 L126,100 C124,106 124,115 125,126 Z" fill="#18b53e" stroke-width="3.4" />
+      <path d="M120,122 L120,101" fill="none" stroke="#7ef790" stroke-width="2" />
+    </g>
+
+    <!-- Solo arado em camadas — colina esquerda (atrás) -->
+    <path d="M62,110 C86,108 110,115 129,128 L129,160 L62,160 Z" fill="#c97d4b" stroke="#241208" stroke-width="3.2" />
+    <path d="M62,120 C85,118 106,125 124,137 L124,160 L62,160 Z" fill="#a15429" stroke="#241208" stroke-width="2.8" />
+    <path d="M62,131 C83,130 101,136 116,147 L116,160 L62,160 Z" fill="#733516" stroke="#241208" stroke-width="2.6" />
+    <path d="M68,113 C89,112 108,118 122,127" fill="none" stroke="#e8a776" stroke-width="2" opacity="0.6" />
+
+    <!-- Solo arado em camadas — colina direita (frente) -->
+    <path d="M94,158 C108,125 138,108 178,110 L178,160 Z" fill="#cc804d" stroke="#241208" stroke-width="3.4" />
+    <path d="M105,158 C119,131 145,119 178,120 L178,160 Z" fill="#a15328" stroke="#241208" stroke-width="2.8" />
+    <path d="M119,158 C132,139 152,130 178,131 L178,160 Z" fill="#703315" stroke="#241208" stroke-width="2.6" />
+    <path d="M136,158 C147,147 161,142 178,142 L178,160 Z" fill="#4f220c" stroke="#241208" stroke-width="2.2" />
+    <path d="M101,149 C114,126 141,113 172,114" fill="none" stroke="#ebb081" stroke-width="2.2" opacity="0.6" />
+  </g>
+
+  <!-- Símbolo de Vênus dourado chanfrado -->
+  <!-- Contorno externo unificado -->
+  <g fill="#1e130c" stroke="#1e130c" stroke-width="10" stroke-linejoin="round">
+    <path fill-rule="evenodd" d="M120,33 A68,68 0 1,0 120,169 A68,68 0 1,0 120,33 Z M120,51 A50,50 0 1,1 120,151 A50,50 0 1,1 120,51 Z" />
+    <path d="M112,163 H128 V186 H146 V202 H128 V219 H112 V202 H94 V186 H112 Z" />
+  </g>
+  <!-- Corpo metálico dourado -->
+  <path fill-rule="evenodd" d="M120,33 A68,68 0 1,0 120,169 A68,68 0 1,0 120,33 Z M120,51 A50,50 0 1,1 120,151 A50,50 0 1,1 120,51 Z" fill="url(#k01-gold)" />
+  <path d="M112,163 H128 V186 H146 V202 H128 V219 H112 V202 H94 V186 H112 Z" fill="url(#k01-gold)" />
+  <!-- Brilho chanfrado superior do anel -->
+  <path d="M62,92 A59,59 0 0,1 176,86" fill="none" stroke="#fffbe0" stroke-width="7.5" stroke-linecap="round" opacity="0.72" />
+  <!-- Sombra chanfrada inferior do anel -->
+  <path d="M72,135 A59,59 0 0,0 168,135" fill="none" stroke="#7d4d07" stroke-width="4.2" stroke-linecap="round" opacity="0.45" />
+  <!-- Arestas nítidas da cruz -->
+  <path d="M115,168 V189 H97 V193 M125,189 H143" fill="none" stroke="#fff3b5" stroke-width="2" stroke-linecap="round" opacity="0.7" />
+  <path d="M97,199 H115 V216 H125 V199 H143" fill="none" stroke="#734505" stroke-width="2.2" stroke-linejoin="round" opacity="0.55" />
+  <!-- Contorno interno do anel para recorte nítido sobre o solo -->
+  <circle cx="120" cy="101" r="50.5" fill="none" stroke="#1e130c" stroke-width="4" />
+</svg>

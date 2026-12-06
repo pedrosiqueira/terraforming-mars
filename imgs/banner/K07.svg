@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="k07-cyan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8cf7f5" />
+      <stop offset="48%" stop-color="#1ec2d1" />
+      <stop offset="100%" stop-color="#0d6e82" />
+    </linearGradient>
+    <linearGradient id="k07-ivory" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="60%" stop-color="#eef2ec" />
+      <stop offset="100%" stop-color="#b4c8cc" />
+    </linearGradient>
+    <linearGradient id="k07-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff5ba" />
+      <stop offset="48%" stop-color="#eab33d" />
+      <stop offset="100%" stop-color="#9e6412" />
+    </linearGradient>
+    <linearGradient id="k07-halo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7ebd2" />
+      <stop offset="100%" stop-color="#fff9eb" />
+    </linearGradient>
+    <clipPath id="k07-dome-clip">
+      <path d="M56,90 C56,48 82,31 120,31 C158,31 184,48 184,90 C184,113 162,126 138,131 H102 C78,126 56,113 56,90 Z" />
+    </clipPath>
+    <clipPath id="k07-mini-clip">
+      <circle cx="0" cy="0" r="14" />
+    </clipPath>
+    <clipPath id="k07-halo-front">
+      <rect x="104" y="182" width="32" height="26" />
+    </clipPath>
+    <g id="k07-mini-balloon">
+      <circle cx="0" cy="0" r="14.5" fill="url(#k07-ivory)" stroke="#142029" stroke-width="3.4" />
+      <g clip-path="url(#k07-mini-clip)">
+        <path d="M-15,-14 H-5 C-9,-4 -9,4 -5,14 H-15 Z" fill="url(#k07-cyan)" />
+        <path d="M15,-14 H5 C9,-4 9,4 5,14 H15 Z" fill="url(#k07-cyan)" />
+        <path d="M-5,-14 C-9,-4 -9,4 -5,14 M5,-14 C9,-4 9,4 5,14" fill="none" stroke="#18424d" stroke-width="1.3" />
+        <rect x="-15" y="-2" width="30" height="4" fill="#e8b23a" stroke="#5e3a08" stroke-width="1" />
+        <ellipse cx="0" cy="11" rx="14" ry="5" fill="#0d4452" opacity="0.22" />
+      </g>
+      <circle cx="0" cy="0" r="14.5" fill="none" stroke="#142029" stroke-width="3.2" />
+      <rect x="-3.5" y="17.5" width="7" height="4.5" rx="1" fill="#d99a26" stroke="#142029" stroke-width="2" />
+      <line x1="-2.5" y1="14.5" x2="-2.5" y2="17.5" stroke="#142029" stroke-width="1.5" />
+      <line x1="2.5" y1="14.5" x2="2.5" y2="17.5" stroke="#142029" stroke-width="1.5" />
+    </g>
+  </defs>
+
+  <!-- Arco/halo marfim inferior em crescente -->
+  <path id="k07-halo-shape" d="M47,108 C38,162 72,202 120,202 C168,202 202,162 193,108 C196,154 164,189 120,189 C76,189 44,154 47,108 Z" fill="url(#k07-halo)" stroke="#191612" stroke-width="3.8" stroke-linejoin="round" />
+
+  <!-- Balão principal (cúpula listrada ciano e marfim) -->
+  <path d="M56,90 C56,48 82,31 120,31 C158,31 184,48 184,90 C184,113 162,126 138,131 H102 C78,126 56,113 56,90 Z" fill="url(#k07-cyan)" stroke="#142029" stroke-width="4.6" />
+  <g clip-path="url(#k07-dome-clip)">
+    <!-- Gomos marfim e ciano -->
+    <path d="M120,30 C105,46 101,84 111,132 H129 C139,84 135,46 120,30 Z" fill="url(#k07-ivory)" />
+    <path d="M111,31 C84,44 72,82 89,132 H102 C87,86 93,48 114,31 Z" fill="url(#k07-ivory)" />
+    <path d="M129,31 C156,44 168,82 151,132 H138 C153,86 147,48 126,31 Z" fill="url(#k07-ivory)" />
+    <!-- Nervuras dos gomos -->
+    <g fill="none" stroke="#133d4a" stroke-width="2.1">
+      <path d="M114,31 C93,48 87,86 102,132" />
+      <path d="M118,31 C104,48 101,86 111,132" />
+      <path d="M122,31 C136,48 139,86 129,132" />
+      <path d="M126,31 C147,48 153,86 138,132" />
+      <path d="M107,32 C76,47 64,84 82,132" />
+      <path d="M133,32 C164,47 176,84 158,132" />
+    </g>
+    <!-- Sombra suave na metade inferior (sob o anel dourado) -->
+    <rect x="52" y="96" width="136" height="40" fill="#0d3c4a" opacity="0.24" />
+    <!-- Brilho superior suave -->
+    <ellipse cx="106" cy="52" rx="32" ry="12" transform="rotate(-14 106 52)" fill="#ffffff" opacity="0.32" />
+  </g>
+  <path d="M56,90 C56,48 82,31 120,31 C158,31 184,48 184,90 C184,113 162,126 138,131 H102 C78,126 56,113 56,90 Z" fill="none" stroke="#142029" stroke-width="4.4" stroke-linejoin="round" />
+
+  <!-- Colar metálico inferior do balão -->
+  <g stroke="#1a140c" stroke-width="2.8" stroke-linejoin="round">
+    <path d="M101,126 H139 L134,136 H106 Z" fill="url(#k07-gold)" />
+    <path d="M107,136 H133 L128,143 H112 Z" fill="#b87818" />
+  </g>
+
+  <!-- Cabos de sustentação da gôndola -->
+  <g stroke="#141e26" stroke-width="2.3" stroke-linecap="round">
+    <line x1="90" y1="117" x2="103" y2="152" />
+    <line x1="150" y1="117" x2="137" y2="152" />
+    <line x1="108" y1="140" x2="112" y2="152" />
+    <line x1="132" y1="140" x2="128" y2="152" />
+  </g>
+
+  <!-- Mini balões satélites laterais e esferas sensoras -->
+  <use href="#k07-mini-balloon" transform="translate(73,139)" />
+  <use href="#k07-mini-balloon" transform="translate(167,139)" />
+  <g stroke="#142029" stroke-width="2.6">
+    <circle cx="88" cy="166" r="6.5" fill="url(#k07-ivory)" />
+    <circle cx="152" cy="166" r="6.5" fill="url(#k07-ivory)" />
+  </g>
+  <circle cx="86" cy="164" r="2" fill="#ffffff" />
+  <circle cx="150" cy="164" r="2" fill="#ffffff" />
+
+  <!-- Gôndola / torre cônica da cidade nas nuvens -->
+  <g stroke="#141e26" stroke-linejoin="round">
+    <!-- Pequena cúpula superior -->
+    <path d="M111,153 C111,146 129,146 129,153 Z" fill="#63e6f2" stroke-width="2.4" />
+    <!-- Ponta inferior sob o halo -->
+    <polygon points="115.5,196 124.5,196 120,217" fill="#c9861c" stroke-width="2.8" />
+    <!-- Corpo cônico azul-turquesa -->
+    <polygon points="99,156 141,156 125.5,197 114.5,197" fill="url(#k07-cyan)" stroke-width="3" />
+    <!-- Frisos dourados verticais e anéis horizontais -->
+    <line x1="112" y1="156" x2="117" y2="195" stroke="#f0be4a" stroke-width="2.6" />
+    <line x1="128" y1="156" x2="123" y2="195" stroke="#b87616" stroke-width="2.6" />
+    <rect x="96" y="152" width="48" height="6" rx="2" fill="url(#k07-gold)" stroke-width="2.6" />
+    <rect x="105" y="167" width="30" height="5" rx="1.5" fill="url(#k07-gold)" stroke-width="2.2" />
+    <rect x="110" y="178" width="20" height="4.2" rx="1" fill="url(#k07-gold)" stroke-width="2" />
+    <!-- Reflexo branco central -->
+    <polygon points="117.5,158 122.5,158 121.2,194 118.8,194" fill="#a8fcff" stroke="none" opacity="0.7" />
+  </g>
+  <!-- Trecho inferior do halo marfim passando suavemente à frente da base da gôndola -->
+  <use href="#k07-halo-shape" clip-path="url(#k07-halo-front)" />
+
+  <!-- Asas douradas acopladas ao anel equatorial -->
+  <g id="k07-wing-l" stroke="#1a140c" stroke-width="3.2" stroke-linejoin="round">
+    <path d="M51,95 C38,89 27,82 18,74 C22,87 28,96 36,102 L29,101 C34,107 41,111 49,112 Z" fill="url(#k07-gold)" />
+    <path d="M25,81 C32,88 40,94 49,99" fill="none" stroke="#fffbe0" stroke-width="1.8" stroke-linecap="round" />
+    <path d="M30,93 C36,98 42,102 48,105" fill="none" stroke="#7d4a08" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <use href="#k07-wing-l" transform="translate(240,0) scale(-1,1)" />
+
+  <!-- Anel dourado equatorial (frontal, emoldurando o balão) -->
+  <ellipse cx="120" cy="100" rx="71" ry="17.5" fill="none" stroke="#1a140c" stroke-width="14.5" />
+  <ellipse cx="120" cy="100" rx="71" ry="17.5" fill="none" stroke="url(#k07-gold)" stroke-width="8.4" />
+  <ellipse cx="120" cy="98.6" rx="70.5" ry="16.2" fill="none" stroke="#fffbe0" stroke-width="2" opacity="0.82" />
+</svg>

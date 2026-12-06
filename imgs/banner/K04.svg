@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="k04-ray" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe985" />
+      <stop offset="100%" stop-color="#e3a11e" />
+    </linearGradient>
+    <radialGradient id="k04-globe" cx="0.36" cy="0.28" r="0.72">
+      <stop offset="0%" stop-color="#f0fcff" />
+      <stop offset="42%" stop-color="#9be6f7" />
+      <stop offset="82%" stop-color="#4ab9e0" />
+      <stop offset="100%" stop-color="#2286ba" />
+    </radialGradient>
+    <linearGradient id="k04-hull-top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffbe0" />
+      <stop offset="100%" stop-color="#f2d68a" />
+    </linearGradient>
+    <linearGradient id="k04-hull-mid" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b87618" />
+      <stop offset="50%" stop-color="#f7c852" />
+      <stop offset="100%" stop-color="#b87618" />
+    </linearGradient>
+    <linearGradient id="k04-wing-hi" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffefb0" />
+      <stop offset="55%" stop-color="#e8b33c" />
+      <stop offset="100%" stop-color="#bf7e18" />
+    </linearGradient>
+    <linearGradient id="k04-wing-lo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c9851e" />
+      <stop offset="100%" stop-color="#874f0a" />
+    </linearGradient>
+    <clipPath id="k04-clip">
+      <circle cx="120" cy="117" r="53.5" />
+    </clipPath>
+  </defs>
+
+  <!-- Raios solares dourados (com contorno escuro para boa leitura em papel branco) -->
+  <g transform="translate(120,117)" stroke="#291b08" stroke-width="2.6" stroke-linejoin="round">
+    <polygon points="-7,-55 -10,-93 10,-93 7,-55" fill="url(#k04-ray)" transform="rotate(-74)" />
+    <polygon points="-7,-55 -10,-94 10,-94 7,-55" fill="url(#k04-ray)" transform="rotate(-55)" />
+    <polygon points="-7,-55 -10,-95 10,-95 7,-55" fill="url(#k04-ray)" transform="rotate(-37)" />
+    <polygon points="-7,-55 -10,-96 10,-96 7,-55" fill="url(#k04-ray)" transform="rotate(-18.5)" />
+    <polygon points="-7.5,-55 -11,-98 11,-98 7.5,-55" fill="url(#k04-ray)" transform="rotate(0)" />
+    <polygon points="-7,-55 -10,-96 10,-96 7,-55" fill="url(#k04-ray)" transform="rotate(18.5)" />
+    <polygon points="-7,-55 -10,-95 10,-95 7,-55" fill="url(#k04-ray)" transform="rotate(37)" />
+    <polygon points="-7,-55 -10,-94 10,-94 7,-55" fill="url(#k04-ray)" transform="rotate(55)" />
+    <polygon points="-7,-55 -10,-93 10,-93 7,-55" fill="url(#k04-ray)" transform="rotate(74)" />
+  </g>
+
+  <!-- Asas douradas em três camadas (esquerda e espelho direita) -->
+  <g id="k04-wings">
+    <g id="k04-wing-left">
+      <path d="M18,86 L62,120 L66,144 L23,114 Z" fill="url(#k04-wing-hi)" stroke="#1d140c" stroke-width="3.6" stroke-linejoin="round" />
+      <path d="M22,102 L64,132 L66,144 L23,114 Z" fill="url(#k04-wing-lo)" />
+      <path d="M23,121 C38,144 58,162 84,174 L84,187 C54,173 32,152 23,121 Z" fill="url(#k04-wing-hi)" stroke="#1d140c" stroke-width="3.6" stroke-linejoin="round" />
+      <path d="M27,134 C41,154 60,170 84,181 L84,187 C56,174 36,156 27,134 Z" fill="url(#k04-wing-lo)" />
+      <path d="M28,144 C42,167 61,184 85,194 L85,206 C56,193 36,173 28,144 Z" fill="url(#k04-wing-hi)" stroke="#1d140c" stroke-width="3.6" stroke-linejoin="round" />
+      <path d="M33,157 C46,176 64,191 85,200 L85,206 C59,194 41,178 33,157 Z" fill="url(#k04-wing-lo)" />
+      <!-- Destaque de borda superior -->
+      <line x1="22" y1="92" x2="58" y2="119" stroke="#fffce0" stroke-width="2" stroke-linecap="round" opacity="0.8" />
+    </g>
+    <use href="#k04-wing-left" transform="translate(240,0) scale(-1,1)" />
+  </g>
+
+  <!-- Casco / berço dourado da arca envolvendo a base do globo -->
+  <g stroke="#1d140c" stroke-linejoin="round">
+    <!-- Corpo inferior bronze -->
+    <path d="M58,118 A62,62 0 0,0 182,118 L184,138 C182,182 154,209 120,210 C86,209 58,182 56,138 Z" fill="#8f540d" stroke-width="4.4" />
+    <!-- Faixa média dourada -->
+    <path d="M58,116 A62,62 0 0,0 182,116 L182,132 C178,173 152,197 120,198 C88,197 62,173 58,132 Z" fill="url(#k04-hull-mid)" stroke-width="3.2" />
+    <!-- Faixa superior creme-dourada -->
+    <path d="M59,112 A61,61 0 0,0 181,112 C180,156 153,185 120,186 C87,185 60,156 59,112 Z" fill="url(#k04-hull-top)" stroke-width="3.4" />
+    <!-- Reflexo vertical sutil no centro do casco -->
+    <path d="M115,187 H125 L123,207 H117 Z" fill="#fff5bf" stroke="none" opacity="0.55" />
+  </g>
+
+  <!-- Globo da biosfera -->
+  <circle cx="120" cy="117" r="54.5" fill="url(#k04-globe)" stroke="#12212c" stroke-width="5" />
+  <g clip-path="url(#k04-clip)">
+    <!-- Brilho interno suave -->
+    <circle cx="120" cy="117" r="50.5" fill="none" stroke="#ffffff" stroke-width="3.2" opacity="0.45" />
+    <!-- Crescente de água na base -->
+    <path d="M77,140 Q120,164 163,140 C154,160 138,167 120,167 C102,167 86,160 77,140 Z" fill="#1877b8" stroke="#0c3c61" stroke-width="2.4" stroke-linejoin="round" />
+    <path d="M84,145 Q120,164 156,145" fill="none" stroke="#8ce6ff" stroke-width="2.4" stroke-linecap="round" opacity="0.8" />
+
+    <!-- Árvore da Vida -->
+    <g stroke="#083b17" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Tronco e raízes -->
+      <path d="M100,158 C109,153 113,144 113,131 C107,124 100,119 95,116 L101,113 C106,116 111,119 115,123 L115,111 L125,111 L125,123 C129,119 134,116 139,113 L145,116 C140,119 133,124 127,131 C127,144 131,153 140,158 C131,158 125,155 120,152 C115,155 109,158 100,158 Z" fill="#138c30" stroke-width="2.8" />
+      <path d="M119,150 C119,138 119,126 119,116" fill="none" stroke="#4ce368" stroke-width="2.6" />
+      <!-- Sombra traseira da copa -->
+      <path d="M77,114 C75,103 83,96 90,94 C88,83 98,74 109,75 C114,68 126,68 131,75 C142,74 152,83 150,94 C157,96 165,103 163,114 C160,123 148,125 137,123 C131,126 109,126 103,123 C92,125 80,123 77,114 Z" fill="#0d6e26" stroke-width="3.2" />
+      <!-- Camada média da copa -->
+      <path d="M80,111 C80,103 88,98 96,100 C103,95 113,95 120,99 C127,95 137,95 144,100 C152,98 160,103 160,111 C156,116 146,118 136,115 C127,119 113,119 104,115 C94,118 84,116 80,111 Z" fill="#1eb840" stroke="none" />
+      <path d="M90,94 C91,85 100,80 109,83 C114,78 126,78 131,83 C140,80 149,85 150,94 C144,98 135,98 128,96 C123,99 117,99 112,96 C105,98 96,98 90,94 Z" fill="#2ad14e" stroke="none" />
+      <!-- Topos iluminados da copa -->
+      <path d="M106,77 C112,70 128,70 134,77 C127,82 113,82 106,77 Z" fill="#7cf26b" stroke="none" />
+      <ellipse cx="98" cy="89" rx="10" ry="4.5" fill="#6ae860" stroke="none" />
+      <ellipse cx="141" cy="89" rx="10" ry="4.5" fill="#6ae860" stroke="none" />
+      <ellipse cx="92" cy="107" rx="11" ry="4.2" fill="#5ce058" stroke="none" />
+      <ellipse cx="147" cy="107" rx="11" ry="4.2" fill="#5ce058" stroke="none" />
+      <ellipse cx="120" cy="105" rx="13" ry="4.8" fill="#68e861" stroke="none" />
+      <!-- Linhas internas de volume da copa -->
+      <path d="M89,96 Q102,102 114,97 M126,97 Q138,102 151,96 M97,115 Q120,122 143,115" fill="none" stroke="#084018" stroke-width="1.8" opacity="0.7" />
+    </g>
+
+    <!-- Reflexo curvo de vidro -->
+    <path d="M76,104 A45,45 0 0,1 106,72" fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" opacity="0.75" />
+    <circle cx="74" cy="113" r="2.8" fill="#ffffff" opacity="0.72" />
+  </g>
+  <!-- Anel externo nítido sobre o clip -->
+  <circle cx="120" cy="117" r="54.5" fill="none" stroke="#12212c" stroke-width="4.6" />
+</svg>

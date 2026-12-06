@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="k02-hex-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7fbff" />
+      <stop offset="50%" stop-color="#c6d7e8" />
+      <stop offset="100%" stop-color="#7c96b0" />
+    </linearGradient>
+    <linearGradient id="k02-dome" x1="0.28" y1="0.15" x2="0.82" y2="0.92">
+      <stop offset="0%" stop-color="#e3feff" />
+      <stop offset="38%" stop-color="#6ce2f0" />
+      <stop offset="78%" stop-color="#20a5bf" />
+      <stop offset="100%" stop-color="#116a82" />
+    </linearGradient>
+    <linearGradient id="k02-ray" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fff4ad" />
+      <stop offset="55%" stop-color="#f5b324" />
+      <stop offset="100%" stop-color="#d4720c" />
+    </linearGradient>
+    <!-- Bloco reutilizável de hexágono metálico chanfrado (centrado em 0,0) -->
+    <g id="k02-hex">
+      <!-- Paredes 3D inferiores -->
+      <polygon points="-44,16 0,37 0,48 -44,27" fill="#5e768f" stroke="#141a24" stroke-width="3.6" stroke-linejoin="round" />
+      <polygon points="0,37 44,16 44,27 0,48" fill="#3f546b" stroke="#141a24" stroke-width="3.6" stroke-linejoin="round" />
+      <!-- Face superior (borda metálica) -->
+      <polygon points="0,-37 44,-16 44,16 0,37 -44,16 -44,-16" fill="url(#k02-hex-rim)" stroke="#141a24" stroke-width="4" stroke-linejoin="round" />
+      <!-- Plataforma interna rebaixada (duas metades para relevo) -->
+      <polygon points="0,-29 -34,-12 -34,12 0,29" fill="#dfeaf5" stroke="#4c647d" stroke-width="2" stroke-linejoin="round" />
+      <polygon points="0,-29 34,-12 34,12 0,29" fill="#b8cbe0" stroke="#4c647d" stroke-width="2" stroke-linejoin="round" />
+      <!-- Linha central sutil de brilho -->
+      <line x1="0" y1="-28" x2="0" y2="28" stroke="#ffffff" stroke-width="1.6" opacity="0.65" />
+    </g>
+    <!-- Bloco reutilizável de cúpula habitacional (centrado em 0,0) -->
+    <g id="k02-colony">
+      <!-- Sombra de contato -->
+      <ellipse cx="0" cy="11" rx="28" ry="10.5" fill="#2c3e52" opacity="0.32" />
+      <!-- Base cilíndrica -->
+      <path d="M-26,4 V9 A26,10 0 0,0 26,9 V4 Z" fill="#9fb5cb" stroke="#141a24" stroke-width="2.8" stroke-linejoin="round" />
+      <ellipse cx="0" cy="4" rx="26" ry="10" fill="#e6f0f8" stroke="#141a24" stroke-width="2.6" />
+      <!-- Cúpula geodésica de vidro -->
+      <path d="M-22,4 C-22,-16 -12,-24 0,-24 C12,-24 22,-16 22,4 A22,8.5 0 0,1 -22,4 Z" fill="url(#k02-dome)" stroke="#141a24" stroke-width="2.8" stroke-linejoin="round" />
+      <!-- Nervuras geodésicas -->
+      <path d="M-9,-22 C-12,-11 -13,-1 -11,8" fill="none" stroke="#0f5569" stroke-width="1.6" opacity="0.7" />
+      <path d="M9,-22 C12,-11 13,-1 11,8" fill="none" stroke="#0f5569" stroke-width="1.6" opacity="0.7" />
+      <path d="M-20,-7 Q0,-1 20,-7" fill="none" stroke="#0f5569" stroke-width="1.6" opacity="0.7" />
+      <!-- Reflexo superior branco -->
+      <path d="M-12,-17 C-5,-21 4,-21 10,-16 C4,-13 -5,-12 -12,-14 Z" fill="#ffffff" opacity="0.78" />
+      <!-- Escotilha frontal -->
+      <rect x="-7.5" y="9" width="15" height="6.5" rx="2" fill="#32b8d1" stroke="#141a24" stroke-width="2.1" />
+      <line x1="-4.5" y1="11.2" x2="4.5" y2="11.2" stroke="#d9fcff" stroke-width="1.4" stroke-linecap="round" />
+    </g>
+  </defs>
+
+  <!-- Raios dourados do marcador comunitário (com contorno escuro para fundo branco) -->
+  <g transform="translate(120,67)" stroke="#291708" stroke-width="2.1" stroke-linejoin="round">
+    <polygon points="32,-2 54,0 32,2" fill="url(#k02-ray)" transform="rotate(-180)" />
+    <polygon points="31,-2 52,0 31,2" fill="url(#k02-ray)" transform="rotate(-153)" />
+    <polygon points="31,-2 51,0 31,2" fill="url(#k02-ray)" transform="rotate(-128)" />
+    <polygon points="31,-2 51,0 31,2" fill="url(#k02-ray)" transform="rotate(-108)" />
+    <polygon points="31,-2.4 55,0 31,2.4" fill="url(#k02-ray)" transform="rotate(-90)" />
+    <polygon points="31,-2 51,0 31,2" fill="url(#k02-ray)" transform="rotate(-72)" />
+    <polygon points="31,-2 51,0 31,2" fill="url(#k02-ray)" transform="rotate(-52)" />
+    <polygon points="31,-2 52,0 31,2" fill="url(#k02-ray)" transform="rotate(-27)" />
+    <polygon points="32,-2 54,0 32,2" fill="url(#k02-ray)" transform="rotate(0)" />
+    <polygon points="30,-1.8 49,0 30,1.8" fill="url(#k02-ray)" transform="rotate(24)" />
+    <polygon points="30,-1.8 49,0 30,1.8" fill="url(#k02-ray)" transform="rotate(156)" />
+  </g>
+
+  <!-- Hexágono superior -->
+  <use href="#k02-hex" transform="translate(120,111)" />
+
+  <!-- Hexágonos inferiores (esquerda e direita) -->
+  <use href="#k02-hex" transform="translate(76,170)" />
+  <use href="#k02-hex" transform="translate(164,170)" />
+
+  <!-- Duas cúpulas de colônia -->
+  <use href="#k02-colony" transform="translate(76,166)" />
+  <use href="#k02-colony" transform="translate(164,166)" />
+
+  <!-- Marcador / farol dourado facetado no hexágono superior -->
+  <g stroke="#211206" stroke-linejoin="round">
+    <!-- Sombra na plataforma -->
+    <polygon points="120,101 146,113 120,126 94,113" fill="#2c3e52" opacity="0.28" stroke="none" />
+    <!-- Pedestal escalonado -->
+    <polygon points="120,122 97,111 97,104 120,115" fill="#d9891c" stroke-width="2.6" />
+    <polygon points="120,122 143,111 143,104 120,115" fill="#9c550b" stroke-width="2.6" />
+    <polygon points="120,93 143,104 120,115 97,104" fill="#f7c443" stroke-width="2.4" />
+    <!-- Trapézio intermediário do pedestal -->
+    <polygon points="120,112 101,103 108,87 120,95" fill="#e89d25" stroke-width="2.3" />
+    <polygon points="120,112 139,103 132,87 120,95" fill="#a85c0d" stroke-width="2.3" />
+    <!-- Contorno grosso externo do cristal -->
+    <polygon points="120,39 141,62 120,103 99,62" fill="#211206" stroke="#211206" stroke-width="7" />
+    <!-- Facetas do cristal dourado -->
+    <polygon points="120,39 99,62 111,66" fill="#fff5b8" stroke-width="1.8" />
+    <polygon points="120,39 111,66 129,66" fill="#ffd859" stroke-width="1.8" />
+    <polygon points="120,39 129,66 141,62" fill="#e0941b" stroke-width="1.8" />
+    <polygon points="99,62 111,66 120,103" fill="#f2ad29" stroke-width="1.8" />
+    <polygon points="111,66 129,66 120,103" fill="#d48114" stroke-width="1.8" />
+    <polygon points="129,66 141,62 120,103" fill="#944d08" stroke-width="1.8" />
+    <!-- Brilho central -->
+    <line x1="120" y1="42" x2="112" y2="65" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" opacity="0.85" />
+  </g>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <radialGradient id="k09-plum" cx="0.5" cy="0.45" r="0.65">
+      <stop offset="0%" stop-color="#3f2766" />
+      <stop offset="100%" stop-color="#1b0e33" />
+    </radialGradient>
+    <linearGradient id="k09-flame" x1="0" y1="0.5" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#fff5a6" />
+      <stop offset="40%" stop-color="#ffad1c" />
+      <stop offset="82%" stop-color="#e36409" />
+      <stop offset="100%" stop-color="#bd3d00" />
+    </linearGradient>
+    <radialGradient id="k09-meteor" cx="0.34" cy="0.3" r="0.72">
+      <stop offset="0%" stop-color="#ffe78f" />
+      <stop offset="52%" stop-color="#df861c" />
+      <stop offset="100%" stop-color="#8c3b08" />
+    </radialGradient>
+    <linearGradient id="k09-chev-l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff4b0" />
+      <stop offset="55%" stop-color="#f2ba30" />
+      <stop offset="100%" stop-color="#d48c16" />
+    </linearGradient>
+    <linearGradient id="k09-chev-r" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d99118" />
+      <stop offset="55%" stop-color="#f5c445" />
+      <stop offset="100%" stop-color="#a8620a" />
+    </linearGradient>
+  </defs>
+
+  <!-- Duas divisas (chevrons) douradas abaixo do escudo -->
+  <g stroke="#1b1208" stroke-width="3.6" stroke-linejoin="round">
+    <!-- Divisa superior -->
+    <polygon points="50,145 120,183 120,199 50,161" fill="url(#k09-chev-l)" />
+    <polygon points="190,145 120,183 120,199 190,161" fill="url(#k09-chev-r)" />
+    <line x1="54" y1="150" x2="118" y2="185" stroke="#fffbe0" stroke-width="2" stroke-linecap="round" opacity="0.8" />
+    <!-- Divisa inferior -->
+    <polygon points="50,168 120,206 120,222 50,184" fill="url(#k09-chev-l)" />
+    <polygon points="190,168 120,206 120,222 190,184" fill="url(#k09-chev-r)" />
+    <line x1="54" y1="173" x2="118" y2="208" stroke="#fffbe0" stroke-width="2" stroke-linecap="round" opacity="0.8" />
+  </g>
+
+  <!-- Escudo hexagonal dourado -->
+  <!-- Fundo índigo-púrpura interno -->
+  <polygon points="120,34 190,72 190,138 120,176 50,138 50,72" fill="url(#k09-plum)" />
+  <!-- 6 facetas chanfradas da moldura dourada -->
+  <g stroke="#1b1208" stroke-width="2.2" stroke-linejoin="round">
+    <polygon points="120,34 50,72 67,82 120,52" fill="#fff4b5" />
+    <polygon points="120,34 190,72 173,82 120,52" fill="#f2b830" />
+    <polygon points="190,72 190,138 173,128 173,82" fill="#d99118" />
+    <polygon points="190,138 120,176 120,158 173,128" fill="#a8620a" />
+    <polygon points="120,176 50,138 67,128 120,158" fill="#cc8214" />
+    <polygon points="50,138 50,72 67,82 67,128" fill="#f7ca52" />
+  </g>
+  <!-- Brilhos metálicos nas bordas da moldura -->
+  <path d="M58,128 L58,77 L119,43" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" opacity="0.72" />
+  <polygon points="154,53 166,59 158,71 149,66" fill="#fff9cc" opacity="0.72" />
+  <polygon points="181,96 189,102 189,113 181,107" fill="#fff9cc" opacity="0.58" />
+  <!-- Contornos externo e interno nítidos -->
+  <polygon points="120,34 190,72 190,138 120,176 50,138 50,72" fill="none" stroke="#1b1208" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="120,52 173,82 173,128 120,158 67,128 67,82" fill="none" stroke="#1b1208" stroke-width="3.8" stroke-linejoin="round" />
+
+  <!-- Diamante dourado lapidado no centro -->
+  <g stroke="#291504" stroke-linejoin="round">
+    <!-- Contorno externo -->
+    <polygon points="94,76 146,76 162,98 120,145 78,98" fill="#1b1208" stroke="#1b1208" stroke-width="6.5" />
+    <!-- Facetas da coroa (topo) -->
+    <polygon points="94,76 146,76 135,98 105,98" fill="#ffd95c" stroke-width="1.6" />
+    <polygon points="94,76 112,76 120,98 105,98" fill="#fff8cc" stroke-width="1.4" />
+    <polygon points="94,76 78,98 105,98" fill="#ffca42" stroke-width="1.6" />
+    <polygon points="146,76 162,98 135,98" fill="#d98212" stroke-width="1.6" />
+    <polygon points="131,76 146,76 135,98" fill="#e89a1c" stroke-width="1.4" />
+    <!-- Facetas do pavilhão (base) -->
+    <polygon points="78,98 105,98 120,145" fill="#e08c16" stroke-width="1.6" />
+    <polygon points="105,98 135,98 120,145" fill="#f7b72b" stroke-width="1.6" />
+    <polygon points="105,98 120,98 120,145" fill="#c9720c" stroke-width="1.4" opacity="0.65" />
+    <polygon points="135,98 162,98 120,145" fill="#a85607" stroke-width="1.6" />
+    <!-- Aresta brilhante e estrela de reflexo -->
+    <line x1="81" y1="98" x2="158" y2="98" stroke="#fff9cc" stroke-width="2" opacity="0.88" />
+    <polygon points="105,88 107.2,95.8 115,98 107.2,100.2 105,108 102.8,100.2 95,98 102.8,95.8" fill="#ffffff" stroke="none" opacity="0.92" />
+  </g>
+
+  <!-- Asteroide / meteoro em chamas cruzando o topo esquerdo -->
+  <g stroke="#1e0e04" stroke-linejoin="round">
+    <!-- Cauda de fogo em arco -->
+    <path d="M59,46 C58,31 74,21 97,12 C91,20 88,24 88,24 C122,12 158,24 176,51 C156,34 126,28 101,37 C91,41 87,56 76,62 C64,66 54,58 59,46 Z" fill="url(#k09-flame)" stroke-width="3.6" />
+    <!-- Núcleo mais quente da cauda -->
+    <path d="M77,36 C106,21 138,24 162,40 C138,28 110,27 86,42 Z" fill="#fff7b8" stroke="none" opacity="0.88" />
+    <!-- Rocha do meteoro -->
+    <circle cx="72" cy="46" r="14.5" fill="url(#k09-meteor)" stroke-width="3.4" />
+    <circle cx="67" cy="41" r="3.4" fill="#9c4309" stroke="none" opacity="0.7" />
+    <circle cx="77" cy="49" r="3.8" fill="#7d3206" stroke="none" opacity="0.75" />
+    <circle cx="66" cy="52" r="2.2" fill="#7d3206" stroke="none" opacity="0.68" />
+    <circle cx="76" cy="39" r="2.1" fill="#fff2ad" stroke="none" opacity="0.8" />
+  </g>
+</svg>

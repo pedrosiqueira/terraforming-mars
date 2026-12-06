@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="k05-steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#354354" />
+      <stop offset="22%" stop-color="#879ab0" />
+      <stop offset="40%" stop-color="#f5f9fc" />
+      <stop offset="58%" stop-color="#b4c4d6" />
+      <stop offset="82%" stop-color="#586a80" />
+      <stop offset="100%" stop-color="#2c3847" />
+    </linearGradient>
+    <linearGradient id="k05-flute" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#53657a" />
+      <stop offset="38%" stop-color="#ffffff" />
+      <stop offset="70%" stop-color="#98abbf" />
+      <stop offset="100%" stop-color="#3a495c" />
+    </linearGradient>
+    <linearGradient id="k05-flame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff8bd" />
+      <stop offset="45%" stop-color="#ffaa14" />
+      <stop offset="100%" stop-color="#d93b00" />
+    </linearGradient>
+    <linearGradient id="k05-flame-up" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#fff8bd" />
+      <stop offset="45%" stop-color="#ffaa14" />
+      <stop offset="100%" stop-color="#d93b00" />
+    </linearGradient>
+    <linearGradient id="k05-rock" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#c26c3a" />
+      <stop offset="55%" stop-color="#8f451e" />
+      <stop offset="100%" stop-color="#592810" />
+    </linearGradient>
+    <clipPath id="k05-hazard-clip">
+      <polygon points="71,59 95,51 145,51 169,59 169,76 145,69 95,69 71,76" />
+    </clipPath>
+    <clipPath id="k05-cone-clip">
+      <polygon points="74,62 166,62 120,173" />
+    </clipPath>
+  </defs>
+
+  <!-- Asteroide rachado na base -->
+  <g stroke="#1f1108" stroke-linejoin="round">
+    <path d="M58,178 L66,158 L84,148 L104,158 L113,172 L120,178 L127,172 L136,158 L156,148 L174,158 L182,178 L175,199 L158,215 L134,224 L106,224 L82,215 L65,199 Z" fill="url(#k05-rock)" stroke-width="4.4" />
+    <!-- Facetas claras superiores -->
+    <polygon points="66,158 84,148 100,159 90,172 72,170" fill="#cf7946" stroke-width="2" />
+    <polygon points="174,158 156,148 140,159 150,172 168,170" fill="#ba6534" stroke-width="2" />
+    <polygon points="72,170 92,172 98,194 76,196 63,182" fill="#a85629" stroke-width="2" />
+    <polygon points="168,170 148,172 142,194 164,196 177,182" fill="#7d3b18" stroke-width="2" />
+    <!-- Facetas sombreadas inferiores -->
+    <polygon points="76,196 100,195 112,218 85,213" fill="#6e3214" stroke-width="2" />
+    <polygon points="164,196 140,195 128,218 155,213" fill="#52230c" stroke-width="2" />
+    <!-- Fissura de energia mineral ciano brilhante -->
+    <path d="M92,155 L108,175 L84,183 L103,187 L107,204 L117,196 L120,217 L123,196 L133,204 L137,187 L156,183 L132,175 L148,155 L125,169 L120,176 L115,169 Z" fill="#17dce0" stroke="#09383d" stroke-width="2.6" />
+    <path d="M101,163 L114,177 L97,183 L111,186 L114,196 L120,190 L120,206 L122,190 L126,196 L129,186 L143,183 L126,177 L139,163 L120,177 Z" fill="#d9ffff" stroke="none" />
+  </g>
+
+  <!-- Faíscas e clarão do impacto -->
+  <g stroke="#2e1304" stroke-width="2" stroke-linejoin="round">
+    <path d="M120,194 L111,175 L82,146 L109,161 L96,136 L115,156 L120,152 L125,156 L144,136 L131,161 L158,146 L129,175 Z" fill="#ff9d0f" />
+    <path d="M120,188 L113,173 L94,154 L113,165 L120,158 L127,165 L146,154 L127,173 Z" fill="#fff5a8" stroke="none" />
+    <!-- Fagulhas soltas -->
+    <polygon points="72,124 85,137 81,140" fill="#ffb824" stroke-width="1.4" />
+    <polygon points="168,124 155,137 159,140" fill="#ffb824" stroke-width="1.4" />
+    <polygon points="64,142 78,148 76,152" fill="#ffd954" stroke-width="1.4" />
+    <polygon points="176,142 162,148 164,152" fill="#ffd954" stroke-width="1.4" />
+  </g>
+
+  <!-- Broca helicoidal metálica -->
+  <g>
+    <polygon points="74,62 166,62 120,173" fill="url(#k05-steel)" stroke="#161d26" stroke-width="4.2" stroke-linejoin="round" />
+    <!-- Sombras abaixo de cada lâmina espiral -->
+    <g clip-path="url(#k05-cone-clip)" fill="#1d2733" opacity="0.48">
+      <path d="M74,85 C98,82 134,76 164,68 L164,77 C134,85 98,91 74,94 Z" />
+      <path d="M84,108 C108,104 136,96 158,86 L158,95 C136,105 108,113 84,117 Z" />
+      <path d="M94,132 C114,127 134,120 148,111 L148,119 C134,128 114,135 94,140 Z" />
+      <path d="M105,154 C118,150 129,145 137,138 L137,145 C129,152 118,157 105,161 Z" />
+    </g>
+    <!-- Lâminas espirais chanfradas (ultrapassam levemente o cone) -->
+    <g fill="url(#k05-flute)" stroke="#161d26" stroke-width="2.8" stroke-linejoin="round">
+      <path d="M75,83 C98,81 133,75 163,66 L165,72 C135,82 100,88 77,91 Z" />
+      <path d="M84,106 C108,102 136,94 157,84 L158,90 C137,101 109,109 86,113 Z" />
+      <path d="M94,129 C114,125 134,117 148,108 L149,114 C135,123 115,131 96,136 Z" />
+      <path d="M105,151 C118,147 129,141 138,134 L138,140 C129,147 118,153 107,157 Z" />
+    </g>
+    <!-- Ponta reforçada -->
+    <path d="M113,157 L120,173 L127,157" fill="none" stroke="#161d26" stroke-width="3.6" stroke-linejoin="round" />
+  </g>
+
+  <!-- Propulsores laterais (esquerda e espelho direita) -->
+  <g id="k05-thrusters">
+    <g id="k05-thruster-l">
+      <!-- Suporte -->
+      <rect x="61" y="47" width="12" height="9" fill="#5e6f82" stroke="#161d26" stroke-width="2.6" />
+      <!-- Chamas superior e inferior -->
+      <path d="M47,40 C46,30 51,23 54,19 C57,23 62,30 61,40 Z" fill="url(#k05-flame-up)" stroke="#2b1204" stroke-width="2.2" stroke-linejoin="round" />
+      <path d="M47,64 C46,75 51,83 54,89 C57,83 62,75 61,64 Z" fill="url(#k05-flame)" stroke="#2b1204" stroke-width="2.2" stroke-linejoin="round" />
+      <!-- Cápsula -->
+      <rect x="45" y="38" width="18" height="28" rx="4" fill="#35556e" stroke="#161d26" stroke-width="3.2" />
+      <rect x="48" y="42" width="12" height="20" rx="2" fill="#1e6f7a" stroke="#161d26" stroke-width="1.6" />
+      <rect x="51.5" y="45" width="5" height="14" rx="1" fill="#ff9d1c" />
+      <line x1="45" y1="42" x2="63" y2="42" stroke="#9ab4c9" stroke-width="1.8" />
+      <line x1="45" y1="62" x2="63" y2="62" stroke="#161d26" stroke-width="2" />
+    </g>
+    <use href="#k05-thruster-l" transform="translate(240,0) scale(-1,1)" />
+  </g>
+
+  <!-- Cabeçote octogonal blindado -->
+  <g stroke="#161d26" stroke-linejoin="round">
+    <!-- Tampa superior metálica -->
+    <polygon points="82,36 100,21 140,21 158,36" fill="#5d6a7a" stroke-width="3.8" />
+    <polygon points="100,21 140,21 143,35 97,35" fill="#7d8c9e" stroke-width="2.2" />
+    <line x1="103" y1="25" x2="137" y2="25" stroke="#c8d4e0" stroke-width="2" opacity="0.7" />
+
+    <!-- Faixa azul blindada (3 faces) -->
+    <polygon points="71,41 95,34 95,52 71,59" fill="#224066" stroke-width="3.2" />
+    <polygon points="95,34 145,34 145,52 95,52" fill="#366294" stroke-width="3.2" />
+    <polygon points="145,34 169,41 169,59 145,52" fill="#1d3554" stroke-width="3.2" />
+    <!-- Rebites -->
+    <g fill="#a9c6e8" stroke="none">
+      <circle cx="101" cy="39" r="1.8" /><circle cx="139" cy="39" r="1.8" />
+      <circle cx="101" cy="47" r="1.8" /><circle cx="139" cy="47" r="1.8" />
+    </g>
+
+    <!-- Faixa de listras de segurança (amarelo/preto) -->
+    <polygon points="71,59 95,51 145,51 169,59 169,76 145,69 95,69 71,76" fill="#f5ad18" stroke="none" />
+    <g clip-path="url(#k05-hazard-clip)" stroke="none">
+      <g fill="#21262e">
+        <polygon points="58,82 78,44 88,44 68,82" />
+        <polygon points="78,82 98,44 108,44 88,82" />
+        <polygon points="98,82 118,44 128,44 108,82" />
+        <polygon points="118,82 138,44 148,44 128,82" />
+        <polygon points="138,82 158,44 168,44 148,82" />
+        <polygon points="158,82 178,44 188,44 168,82" />
+      </g>
+      <!-- Sombra nas faces inclinadas -->
+      <polygon points="71,59 95,51 95,69 71,76" fill="#000000" opacity="0.18" />
+      <polygon points="145,51 169,59 169,76 145,69" fill="#000000" opacity="0.28" />
+    </g>
+    <polygon points="71,59 95,51 145,51 169,59 169,76 145,69 95,69 71,76" fill="none" stroke="#161d26" stroke-width="3.6" />
+    <line x1="95" y1="51" x2="95" y2="69" stroke="#161d26" stroke-width="2.4" />
+    <line x1="145" y1="51" x2="145" y2="69" stroke="#161d26" stroke-width="2.4" />
+  </g>
+</svg>

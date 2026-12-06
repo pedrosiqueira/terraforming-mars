@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="k08-crimson" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9e1c26" />
+      <stop offset="100%" stop-color="#610e16" />
+    </linearGradient>
+    <linearGradient id="k08-ivory" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e3dfd5" />
+      <stop offset="48%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#c9c3b6" />
+    </linearGradient>
+    <linearGradient id="k08-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff4b5" />
+      <stop offset="50%" stop-color="#e5a92e" />
+      <stop offset="100%" stop-color="#9e620e" />
+    </linearGradient>
+    <clipPath id="k08-oct-in">
+      <polygon points="93,61 147,61 183,97 183,153 147,189 93,189 57,153 57,97" />
+    </clipPath>
+  </defs>
+
+  <!-- Campo carmesim interno do brasão octogonal -->
+  <polygon points="86,44 154,44 200,90 200,160 154,206 86,206 40,160 40,90" fill="url(#k08-crimson)" stroke="#1c120d" stroke-width="5.4" stroke-linejoin="round" />
+
+  <!-- Elementos internos (muralha e contrafortes) recortados no octógono -->
+  <g clip-path="url(#k08-oct-in)">
+    <!-- Contrafortes diagonais dourados (esquerda e direita) -->
+    <g stroke="#1c120d" stroke-width="2.6" stroke-linejoin="round">
+      <!-- Esquerdo -->
+      <polygon points="56,129 102,83 102,94 64,132" fill="#f0bf4d" />
+      <polygon points="62,135 102,95 102,101 68,135" fill="#b87616" />
+      <line x1="72" y1="125" x2="72" y2="135" stroke-width="2" />
+      <line x1="82" y1="115" x2="82" y2="135" stroke-width="2" />
+      <line x1="92" y1="105" x2="92" y2="135" stroke-width="2" />
+      <!-- Direito -->
+      <polygon points="184,129 138,83 138,94 176,132" fill="#e0a32c" />
+      <polygon points="178,135 138,95 138,101 172,135" fill="#9c5e0c" />
+      <line x1="168" y1="125" x2="168" y2="135" stroke-width="2" />
+      <line x1="158" y1="115" x2="158" y2="135" stroke-width="2" />
+      <line x1="148" y1="105" x2="148" y2="135" stroke-width="2" />
+    </g>
+
+    <!-- Muralha "Mars Wall" com ameias -->
+    <g stroke="#1c120d" stroke-width="2.8" stroke-linejoin="round">
+      <path d="M52,130 H62 V136 H69 V130 H78 V136 H85 V130 H96 V192 H52 Z" fill="#ebe8e0" />
+      <path d="M188,130 H178 V136 H171 V130 H162 V136 H155 V130 H144 V192 H188 Z" fill="#dbd6cb" />
+      <line x1="73" y1="136" x2="73" y2="190" stroke="#9e988c" stroke-width="1.8" />
+      <line x1="167" y1="136" x2="167" y2="190" stroke="#8a8478" stroke-width="1.8" />
+      <line x1="56" y1="141" x2="94" y2="141" stroke="#b8b2a6" stroke-width="1.6" />
+      <line x1="146" y1="141" x2="184" y2="141" stroke="#a6a094" stroke-width="1.6" />
+    </g>
+  </g>
+
+  <!-- Moldura octogonal dourada chanfrada (8 facetas em meia-esquadria) -->
+  <g stroke="#1c120d" stroke-width="2.4" stroke-linejoin="round">
+    <polygon points="86,44 154,44 147,61 93,61" fill="#f7ce5e" />
+    <polygon points="154,44 200,90 183,97 147,61" fill="#fff2b0" />
+    <polygon points="200,90 200,160 183,153 183,97" fill="#e0a228" />
+    <polygon points="200,160 154,206 147,189 183,153" fill="#ba7916" />
+    <polygon points="154,206 86,206 93,189 147,189" fill="#995d0c" />
+    <polygon points="86,206 40,160 57,153 93,189" fill="#c7871d" />
+    <polygon points="40,160 40,90 57,97 57,153" fill="#edc04c" />
+    <polygon points="40,90 86,44 93,61 57,97" fill="#fff6c4" />
+  </g>
+  <!-- Contornos externo e interno do octógono -->
+  <polygon points="86,44 154,44 200,90 200,160 154,206 86,206 40,160 40,90" fill="none" stroke="#1c120d" stroke-width="4.8" stroke-linejoin="round" />
+  <polygon points="93,61 147,61 183,97 183,153 147,189 93,189 57,153 57,97" fill="none" stroke="#1c120d" stroke-width="3.6" stroke-linejoin="round" />
+
+  <!-- Torres de vigia laterais estilo pagode (projetadas para fora do octógono) -->
+  <g id="k08-turret-l" stroke="#1c120d" stroke-linejoin="round">
+    <path d="M29,124 H39 V131 H46 V124 H57 V151 H29 Z" fill="#f0ede6" stroke-width="3.4" />
+    <rect x="49" y="126" width="6.5" height="23" fill="#cfc9bc" stroke="none" />
+    <!-- Beiral curvo estilo asiático -->
+    <path d="M18,113 Q36,119 61,117 L59,124 H29 Z" fill="#ffffff" stroke-width="3.2" />
+    <line x1="27" y1="121.5" x2="57" y2="121.5" stroke="#c49a47" stroke-width="2" />
+  </g>
+  <use href="#k08-turret-l" transform="translate(240,0) scale(-1,1)" />
+
+  <!-- Torre central monumental (ponta bipartida ultrapassa o topo do octógono) -->
+  <g stroke="#1c120d" stroke-linejoin="round">
+    <!-- Contorno unificado da torre -->
+    <path d="M84,189 L94,116 L99,112 L102,58 L107,32 L116,23 V48 H124 V23 L133,32 L138,58 L141,112 L146,116 L156,189 Z" fill="url(#k08-ivory)" stroke-width="4.4" />
+    <!-- Sombreamento de volume nas laterais inclinadas -->
+    <polygon points="86,188 96,117 107,117 101,188" fill="#d9d4c9" stroke="none" />
+    <polygon points="154,188 144,117 133,117 139,188" fill="#bfb9ac" stroke="none" />
+    <!-- Faixas douradas inferiores nas laterais -->
+    <polygon points="90,147 104,143 103,161 88,164" fill="url(#k08-gold)" stroke-width="2.4" />
+    <polygon points="150,147 136,143 137,161 152,164" fill="url(#k08-gold)" stroke-width="2.4" />
+    <!-- Painel frontal central elevado -->
+    <polygon points="101,188 109,122 131,122 139,188" fill="#f7f5f0" stroke-width="2.6" />
+    <!-- Colar dourado central -->
+    <polygon points="109,122 112,106 128,106 131,122" fill="url(#k08-gold)" stroke-width="2.6" />
+    <!-- Linhas de friso nos ombros -->
+    <line x1="95" y1="115" x2="110" y2="108" stroke="#c9891e" stroke-width="3" />
+    <line x1="145" y1="115" x2="130" y2="108" stroke="#a66b10" stroke-width="3" />
+    <!-- Núcleo vertical de janelas douradas -->
+    <rect x="112" y="70" width="16" height="36" fill="#9e620e" stroke-width="2.6" />
+    <rect x="115.5" y="73.5" width="9" height="13.5" fill="#ffd966" stroke-width="1.6" />
+    <rect x="115.5" y="89.5" width="9" height="13" fill="#f5bd38" stroke-width="1.6" />
+    <!-- Janela alta entre os chifres da torre -->
+    <polygon points="116,47 124,47 125,68 115,68" fill="#f2b938" stroke-width="2.2" />
+    <rect x="118.2" y="51" width="3.6" height="13" fill="#fff6c4" stroke="none" />
+    <!-- Janelas laterais altas -->
+    <polygon points="102,60 108,58 107,74 101,75" fill="#f5b936" stroke-width="2" />
+    <polygon points="138,60 132,58 133,74 139,75" fill="#e09c1e" stroke-width="2" />
+    <!-- Linhas arquitetônicas sutis -->
+    <line x1="108" y1="186" x2="112" y2="126" stroke="#ffffff" stroke-width="2" opacity="0.8" />
+    <line x1="129" y1="126" x2="133" y2="186" stroke="#c7c1b4" stroke-width="1.8" />
+    <!-- Portal dourado imperial na base -->
+    <rect x="108" y="160" width="24" height="29" fill="#9c5e0c" stroke-width="2.8" />
+    <rect x="112" y="164" width="16" height="25" fill="#f2b838" stroke-width="2" />
+    <rect x="117" y="166" width="6" height="22" fill="#fff3b0" stroke="none" />
+  </g>
+</svg>

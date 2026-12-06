@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="k03-ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffef9e" />
+      <stop offset="45%" stop-color="#e8b038" />
+      <stop offset="100%" stop-color="#b57416" />
+    </linearGradient>
+    <radialGradient id="k03-ice" cx="0.34" cy="0.3" r="0.72">
+      <stop offset="0%" stop-color="#ebfdff" />
+      <stop offset="42%" stop-color="#6edcf7" />
+      <stop offset="82%" stop-color="#2299cc" />
+      <stop offset="100%" stop-color="#14628f" />
+    </radialGradient>
+    <radialGradient id="k03-mars" cx="0.32" cy="0.3" r="0.74">
+      <stop offset="0%" stop-color="#f7a06d" />
+      <stop offset="45%" stop-color="#d45c31" />
+      <stop offset="85%" stop-color="#963415" />
+      <stop offset="100%" stop-color="#69200b" />
+    </radialGradient>
+    <radialGradient id="k03-pearl" cx="0.35" cy="0.28" r="0.72">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="52%" stop-color="#d8f2ec" />
+      <stop offset="84%" stop-color="#a8bdd4" />
+      <stop offset="100%" stop-color="#7c87ab" />
+    </radialGradient>
+    <clipPath id="k03-over-top">
+      <rect x="85" y="45" width="75" height="62" />
+    </clipPath>
+    <clipPath id="k03-over-left">
+      <rect x="20" y="90" width="60" height="65" />
+    </clipPath>
+  </defs>
+
+  <!-- Órbita 1 (inclinada +38°, desce da esquerda para direita) -->
+  <g transform="rotate(38 120 122)">
+    <ellipse cx="120" cy="122" rx="100" ry="52" fill="none" stroke="#1b140e" stroke-width="17" />
+    <ellipse cx="120" cy="122" rx="100" ry="52" fill="none" stroke="url(#k03-ring)" stroke-width="10.2" />
+    <ellipse cx="120" cy="122" rx="101.6" ry="53.6" fill="none" stroke="#fff7c4" stroke-width="2.1" opacity="0.75" />
+  </g>
+
+  <!-- Órbita 2 (inclinada -38°, sobe da esquerda para direita) -->
+  <g transform="rotate(-38 120 122)">
+    <ellipse cx="120" cy="122" rx="100" ry="52" fill="none" stroke="#1b140e" stroke-width="17" />
+    <ellipse cx="120" cy="122" rx="100" ry="52" fill="none" stroke="url(#k03-ring)" stroke-width="10.2" />
+    <ellipse cx="120" cy="122" rx="101.6" ry="53.6" fill="none" stroke="#fff7c4" stroke-width="2.1" opacity="0.75" />
+  </g>
+
+  <!-- Cruzamento entrelaçado: Órbita 1 passa por cima no cruzamento esquerdo -->
+  <g clip-path="url(#k03-over-left)">
+    <g transform="rotate(38 120 122)">
+      <ellipse cx="120" cy="122" rx="100" ry="52" fill="none" stroke="#1b140e" stroke-width="17" />
+      <ellipse cx="120" cy="122" rx="100" ry="52" fill="none" stroke="url(#k03-ring)" stroke-width="10.2" />
+      <ellipse cx="120" cy="122" rx="101.6" ry="53.6" fill="none" stroke="#fff7c4" stroke-width="2.1" opacity="0.75" />
+    </g>
+  </g>
+
+  <!-- Setas/divisas douradas flanqueando o losango central -->
+  <g stroke="#1b140e" stroke-width="3.8" stroke-linejoin="round">
+    <polygon points="55,122 76,102 86,102 67,122 86,142 76,142" fill="#f7cf62" />
+    <polygon points="185,122 164,102 154,102 173,122 154,142 164,142" fill="#ebb842" />
+  </g>
+
+  <!-- Núcleo octaedro / diamante comercial dourado -->
+  <g stroke="#1b140e" stroke-linejoin="round">
+    <polygon points="120,64 162,122 120,180 78,122" fill="#1b140e" stroke="#1b140e" stroke-width="8" />
+    <!-- Facetas superiores -->
+    <polygon points="120,64 78,122 98,122" fill="#f0c05a" stroke-width="1.6" />
+    <polygon points="120,64 98,122 120,104" fill="#fff6c7" stroke-width="1.6" />
+    <polygon points="120,64 120,104 142,122" fill="#f2c14e" stroke-width="1.6" />
+    <polygon points="120,64 142,122 162,122" fill="#c9882c" stroke-width="1.6" />
+    <!-- Facetas centrais (plano do meio) -->
+    <polygon points="120,104 98,122 120,141" fill="#e8ad4a" stroke-width="1.6" />
+    <polygon points="120,104 142,122 120,141" fill="#bd7c2a" stroke-width="1.6" />
+    <!-- Facetas inferiores -->
+    <polygon points="78,122 98,122 120,180" fill="#c27a34" stroke-width="1.6" />
+    <polygon points="98,122 120,141 120,180" fill="#d99345" stroke-width="1.6" />
+    <polygon points="120,141 142,122 120,180" fill="#a85e22" stroke-width="1.6" />
+    <polygon points="142,122 162,122 120,180" fill="#7d4116" stroke-width="1.6" />
+    <!-- Reflexos de aresta -->
+    <line x1="120" y1="68" x2="120" y2="103" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.85" />
+    <line x1="120" y1="68" x2="99" y2="121" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" opacity="0.7" />
+  </g>
+
+  <!-- Planeta/lua 1: gelo ciano (superior esquerdo) -->
+  <g transform="translate(71,61)">
+    <circle r="21" fill="url(#k03-ice)" stroke="#141a24" stroke-width="4.2" />
+    <ellipse cx="-6" cy="-7" rx="7" ry="4.5" transform="rotate(-28 -6 -7)" fill="#ffffff" opacity="0.7" />
+    <circle cx="7" cy="4" r="4" fill="#187ca8" opacity="0.45" />
+    <circle cx="-4" cy="9" r="2.6" fill="#187ca8" opacity="0.4" />
+    <circle cx="8" cy="-8" r="2.2" fill="#e8feff" opacity="0.7" />
+  </g>
+
+  <!-- Planeta/lua 2: Marte terracota (superior direito) -->
+  <g transform="translate(194,91)">
+    <circle r="17.5" fill="url(#k03-mars)" stroke="#1e120c" stroke-width="4" />
+    <circle cx="-5.5" cy="-5.5" r="4.6" fill="#ffd2a8" opacity="0.72" />
+    <circle cx="5" cy="4" r="3.4" fill="#6b220c" opacity="0.52" />
+    <circle cx="-3" cy="8" r="2.1" fill="#6b220c" opacity="0.48" />
+    <circle cx="7" cy="-6" r="1.8" fill="#7a2910" opacity="0.45" />
+  </g>
+
+  <!-- Planeta/lua 3: lua pérola (inferior central) -->
+  <g transform="translate(120,185)">
+    <circle r="16" fill="url(#k03-pearl)" stroke="#1a1824" stroke-width="4" />
+    <ellipse cx="-4.5" cy="-5" rx="5.5" ry="3.4" transform="rotate(-24 -4.5 -5)" fill="#ffffff" opacity="0.82" />
+    <path d="M-12,7 A15,15 0 0,0 13,5 A13,11 0 0,1 -12,7 Z" fill="#828cb5" opacity="0.48" />
+  </g>
+</svg>

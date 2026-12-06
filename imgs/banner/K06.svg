@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <radialGradient id="k06-mars" cx="0.34" cy="0.3" r="0.72">
+      <stop offset="0%" stop-color="#f58d5e" />
+      <stop offset="48%" stop-color="#dc562b" />
+      <stop offset="84%" stop-color="#a83518" />
+      <stop offset="100%" stop-color="#78220d" />
+    </radialGradient>
+    <linearGradient id="k06-arc" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#4ee865" />
+      <stop offset="50%" stop-color="#22c440" />
+      <stop offset="100%" stop-color="#0f8c2a" />
+    </linearGradient>
+    <linearGradient id="k06-ring" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b8c7d6" />
+      <stop offset="45%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#d6e2ed" />
+    </linearGradient>
+    <linearGradient id="k06-rocket" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="58%" stop-color="#dce6f0" />
+      <stop offset="100%" stop-color="#96abc0" />
+    </linearGradient>
+    <clipPath id="k06-mars-clip">
+      <circle cx="116" cy="114" r="61.5" />
+    </clipPath>
+    <clipPath id="k06-ring-back">
+      <rect x="0" y="0" width="240" height="118" />
+    </clipPath>
+    <clipPath id="k06-ring-front">
+      <rect x="0" y="108" width="240" height="132" />
+    </clipPath>
+  </defs>
+
+  <!-- Arco verde de terraformação abaixo de Marte -->
+  <path d="M36,151 A87,87 0 0,0 202,126 L185,112 A69,69 0 0,1 53,144 Z" fill="url(#k06-arc)" stroke="#111e14" stroke-width="4.8" stroke-linejoin="round" />
+  <path d="M48,154 A78,78 0 0,0 192,129" fill="none" stroke="#9effa8" stroke-width="2.4" stroke-linecap="round" opacity="0.55" />
+
+  <!-- Metade traseira da órbita (atrás de Marte) -->
+  <g transform="rotate(-28 116 114)">
+    <g clip-path="url(#k06-ring-back)">
+      <ellipse cx="116" cy="114" rx="103" ry="26" fill="none" stroke="#151b22" stroke-width="15" />
+      <ellipse cx="116" cy="114" rx="103" ry="26" fill="none" stroke="#cfdbe6" stroke-width="8.2" />
+    </g>
+  </g>
+
+  <!-- Planeta Marte -->
+  <circle cx="116" cy="114" r="62.5" fill="url(#k06-mars)" stroke="#1c110d" stroke-width="5.2" />
+  <g clip-path="url(#k06-mars-clip)">
+    <!-- Sombra suave de terminador inferior direito -->
+    <path d="M168,66 A62,62 0 0,1 66,166 A76,72 0 0,0 168,66 Z" fill="#5e1908" opacity="0.28" />
+    <!-- Calota polar norte -->
+    <path d="M90,52 L144,52 L139,62 L130,61 L126,66 L116,64 L108,67 L101,62 L92,62 Z" fill="#f7fbff" stroke="#c3d4e3" stroke-width="1.6" stroke-linejoin="round" />
+    <path d="M96,60 L108,65 L117,62 L127,64 L136,59" fill="none" stroke="#b6c9db" stroke-width="1.8" stroke-linecap="round" />
+
+    <!-- Crateras sombreadas com borda iluminada -->
+    <!-- Grande superior esquerda -->
+    <g transform="translate(88,92) rotate(-36)">
+      <ellipse cx="0" cy="0" rx="18" ry="13.5" fill="#9c3318" stroke="#691f0c" stroke-width="2.2" />
+      <ellipse cx="1.8" cy="1.8" rx="15" ry="10.8" fill="#c24825" />
+      <path d="M-15,5 A17,12.5 0 0,0 16,-2" fill="none" stroke="#faab82" stroke-width="2.5" stroke-linecap="round" opacity="0.72" />
+    </g>
+    <!-- Média superior direita -->
+    <g transform="translate(145,79) rotate(24)">
+      <ellipse cx="0" cy="0" rx="10.5" ry="6.8" fill="#8f2c14" stroke="#5e1a09" stroke-width="1.8" />
+      <ellipse cx="0.8" cy="1.2" rx="8.4" ry="5" fill="#b84220" />
+      <path d="M-8,3 A10,6 0 0,0 9,1" fill="none" stroke="#f7a379" stroke-width="1.8" stroke-linecap="round" opacity="0.68" />
+    </g>
+    <!-- Média inferior direita -->
+    <g transform="translate(146,142) rotate(-34)">
+      <ellipse cx="0" cy="0" rx="11.5" ry="8.8" fill="#822711" stroke="#541608" stroke-width="1.8" />
+      <ellipse cx="1" cy="1.4" rx="9.2" ry="6.8" fill="#ab3b1c" />
+      <path d="M-9,4 A11,8 0 0,0 10,0" fill="none" stroke="#f29568" stroke-width="1.8" stroke-linecap="round" opacity="0.6" />
+    </g>
+    <!-- Pequenas -->
+    <ellipse cx="129" cy="105" rx="5.5" ry="4.4" transform="rotate(14 129 105)" fill="#9e3317" stroke="#6b200d" stroke-width="1.5" />
+    <ellipse cx="75" cy="129" rx="5.8" ry="7.4" transform="rotate(-14 75 129)" fill="#a83a1c" stroke="#70230f" stroke-width="1.5" />
+    <ellipse cx="97" cy="160" rx="5.2" ry="3.8" transform="rotate(12 97 160)" fill="#7d2510" stroke="#521507" stroke-width="1.4" />
+    <circle cx="95" cy="123" r="3.4" fill="#b54120" opacity="0.7" />
+    <circle cx="164" cy="121" r="3" fill="#7a230e" opacity="0.7" />
+    <!-- Brilho sutil na borda superior esquerda -->
+    <path d="M66,92 A54,54 0 0,1 89,65" fill="none" stroke="#ffd2b5" stroke-width="3.2" stroke-linecap="round" opacity="0.55" />
+  </g>
+  <circle cx="116" cy="114" r="62.5" fill="none" stroke="#1c110d" stroke-width="4.8" />
+
+  <!-- Metade dianteira da órbita (passa na frente de Marte e do arco verde) -->
+  <g transform="rotate(-28 116 114)">
+    <g clip-path="url(#k06-ring-front)">
+      <ellipse cx="116" cy="114" rx="103" ry="26" fill="none" stroke="#151b22" stroke-width="16.5" />
+      <ellipse cx="116" cy="114" rx="103" ry="26" fill="none" stroke="url(#k06-ring)" stroke-width="9.8" />
+      <ellipse cx="116" cy="112.2" rx="101.5" ry="24.6" fill="none" stroke="#ffffff" stroke-width="2.2" opacity="0.85" />
+    </g>
+    <!-- Fechamento suave da ponta esquerda do anel -->
+    <path d="M13,114 A103,26 0 0,1 18,105" fill="none" stroke="#151b22" stroke-width="15" stroke-linecap="round" />
+    <path d="M13,114 A103,26 0 0,1 19,104" fill="none" stroke="#c3d1de" stroke-width="8.4" stroke-linecap="round" />
+  </g>
+
+  <!-- Foguete retrô na ponta superior direita da órbita -->
+  <g transform="translate(202,65) rotate(51)" stroke="#151b22" stroke-linejoin="round">
+    <!-- Aletas laterais -->
+    <path d="M-8,4 L-15,14 L-7,12 Z" fill="#9fb2c7" stroke-width="3" />
+    <path d="M8,4 L15,14 L7,12 Z" fill="#7d93ab" stroke-width="3" />
+    <!-- Fuselagem -->
+    <path d="M0,-17 C6,-10 9,-2 8,10 H-8 C-9,-2 -6,-10 0,-17 Z" fill="url(#k06-rocket)" stroke-width="3.4" />
+    <!-- Faixa sutil na base -->
+    <line x1="-7" y1="6.5" x2="7" y2="6.5" stroke="#5d738a" stroke-width="2" />
+    <!-- Escotilha redonda -->
+    <circle cx="0" cy="-3" r="3.4" fill="#63d2eb" stroke="#151b22" stroke-width="2" />
+    <circle cx="-1" cy="-4" r="1" fill="#ffffff" stroke="none" />
+  </g>
+</svg>
