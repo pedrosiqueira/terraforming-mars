@@ -958,5 +958,15 @@ const BANNERS = {
   "207": "imgs/banner/207.png",
   "208": "imgs/banner/208.png",
   "209": "imgs/banner/209.png",
-  "210": "imgs/banner/210.png"
+  "210": "imgs/banner/210.png",
+  "K01": "imgs/banner/K01.png",
+  "K02": "imgs/banner/K02.png",
+  "K03": "imgs/banner/K03.png",
+  "K04": "imgs/banner/K04.png",
+  "K05": "imgs/banner/K05.png",
+  "K06": "imgs/banner/K06.png",
+  "K07": "imgs/banner/K07.png",
+  "K08": "imgs/banner/K08.png",
+  "K09": "imgs/banner/K09.png",
+  "K10": "imgs/banner/K10.png"
 };
