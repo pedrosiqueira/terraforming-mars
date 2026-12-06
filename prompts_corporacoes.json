@@ -1,0 +1,317 @@
+{
+  "categoria": "corporacoes",
+  "referencia": "imgs/banner/K01.png",
+  "proporcao": "3:4",
+  "tamanho": "1K",
+  "grade": [150, 200],
+  "cores_max": 64,
+  "distancia_fusao": 21.0,
+  "estilo_base": "Generate a single 3:4 vertical portrait 16-bit SNES / Star Fox 2 era retro sci-fi pixel-art corporate emblem banner matching the EXACT visual style, native pixel grid scale (150x200 chunky square pixels upscaled 6x), bevelled dark gunmetal-slate outer pixel frame with chamfered brass corner rivets and thin muted brass-gold inner border line touching the dark inner outline, crisp dark tinted pixel outlines (~2 native pixels thick), classic 3-to-4 shade pixel ramps, and retro horizontal checkerboard Bayer dithering of the attached reference image. Copy ONLY the artistic style, pixel density, border frame, and shading technique from the reference — create a COMPLETELY NEW emblem, silhouette, and color palette for this corporation.",
+  "restricoes": "STRICT CONSTRAINTS: Authentic crisp square pixel art with NO blurry gradients, NO anti-aliasing mush, NO painterly brush strokes, NO 3D CGI rendering, NO CRT scanlines, NO outer white border. Bold high-contrast centered silhouette (~65% of interior height) readable when printed small at 29x35 mm. ABSOLUTELY NO TEXT, NO LETTERS, NO NUMBERS, NO CURRENCY SYMBOLS, NO RUNES, NO CHINESE/JAPANESE CHARACTERS, NO INITIALS, NO WATERMARKS anywhere. NO characters, NO faces, NO animals, NO people.",
+  "cartas": [
+    {
+      "id": "K11",
+      "titulo": "Ecotec",
+      "titulo_en": "Ecotec",
+      "paleta": "Deep bio-teal and dark turquoise-slate background; glowing chartreuse-lime, bright aqua-cyan, and emerald-green living organisms; clean brushed silver-cream glass capsule highlights; very dark teal-black pixel outlines.",
+      "emblema": "A sleek symmetrical crystalline hexagonal bio-incubator / petri-dish emblem framed in brushed silver-teal, containing glowing bioluminescent cyan-and-lime microbial cell spheres breaking down dark mineral crystals at the base and nourishing twin graceful emerald fern-like sprouts curling upward.",
+      "fundo": "Deep dark emerald-teal upper sky transitioning via crisp horizontal checkerboard pixel dithering into muted aqua-jade bio-mist bands, soft dark-teal terraced hills along the bottom edge, and tiny glowing chartreuse pixel spores/stars."
+    },
+    {
+      "id": "K12",
+      "titulo": "Factorum",
+      "titulo_en": "Factorum",
+      "paleta": "Heavy dark gunmetal-charcoal and smoky iron-grey background; warm industrial burnt-orange and furnace-amber glow; brushed steel-silver and dark bronze machinery; bright electric hazard-yellow energy highlights; near-black charcoal pixel outlines.",
+      "emblema": "A mighty symmetrical industrial conglomerate crest featuring a large bevelled dark-steel toothed cogwheel behind a stepped armored foundry citadel with twin blocky furnace chimneys, glowing orange blast-furnace vents, and a bold bright electric-yellow vertical lightning-pylon spire down the center.",
+      "fundo": "Dark smoky charcoal upper sky transitioning via crisp horizontal checkerboard pixel dithering into warm dusty burnt-sienna industrial smog haze and silhouetted distant rectangular factory roofs along the bottom, with tiny pale-amber sparks."
+    },
+    {
+      "id": "K13",
+      "titulo": "Helion",
+      "titulo_en": "Helion",
+      "paleta": "Deep cosmic crimson-violet upper space transitioning into blazing solar amber-orange and bright pale lemon-gold; gleaming white-gold and polished copper solar sails; dark burgundy-black pixel outlines.",
+      "emblema": "A dazzling symmetrical orbital soletta / solar-sail emblem: a bright blazing golden-white circular sun core encircled by four sharp angled Star Fox-style metallic-gold diamond solar-sail mirror petals fanned cleanly outward, focusing a crisp tapering beam of bright yellow-white sunlight straight downward toward the horizon.",
+      "fundo": "Deep dark plum-crimson space upper band transitioning via crisp horizontal checkerboard pixel dithering into glowing burnt-orange solar corona bands, tiny pale-gold pixel stars, and a faint curved frosty-red Martian limb warming at the bottom."
+    },
+    {
+      "id": "K14",
+      "titulo": "Interplanetary Cinematics",
+      "titulo_en": "Interplanetary Cinematics",
+      "paleta": "Glamorous midnight-navy and deep royal-indigo sky; classic bold cinema crimson-red; gleaming chrome-silver projector reel and warm golden-cream spotlight beams; dark navy-black pixel outlines.",
+      "emblema": "A retro-futuristic orbital broadcast and cinema emblem: a gleaming chrome-silver stylized camera-aperture / perforated circular film reel cradling a glossy crimson-red Mars sphere at its center, dynamically wrapped by a sleek sweeping metallic film-strip ribbon with sprocket holes and crossed by two diagonal golden-yellow premiere spotlight beams rising behind it.",
+      "fundo": "Midnight-navy night sky transitioning via crisp horizontal checkerboard pixel dithering into deep velvet-indigo and subtle dark-crimson marquee glow bands along the bottom, dotted with crisp twinkling white-gold pixel star sparkles."
+    },
+    {
+      "id": "K15",
+      "titulo": "Inventrix",
+      "titulo_en": "Inventrix",
+      "paleta": "Deep cobalt-blue and sapphire laboratory sky; crisp luminous ice-cyan, clean optical white, and cool titanium-silver; subtle pale-mint precision accents; dark cobalt-black pixel outlines.",
+      "emblema": "A razor-sharp pure-science research insignia: a radiant faceted ice-cyan geometric octahedron crystal core suspended at the center of three sleek symmetrical intersecting white-and-silver elliptical atomic orbit rings, framed on left and right by angled titanium precision-caliper bracket chevrons.",
+      "fundo": "Deep dark cobalt-navy upper sky transitioning via crisp horizontal checkerboard pixel dithering into rich bright cerulean-blue bands with faint symmetrical technical tick marks, tiny pale-cyan cross-stars, and a clean curved dark-blue horizon arc at the base."
+    },
+    {
+      "id": "K16",
+      "titulo": "Cooperativa Kuiper",
+      "titulo_en": "Kuiper Cooperative",
+      "paleta": "Abyssal deep-space sapphire-indigo (beyond Neptune); glacial frost-cyan, crisp ice-white, pale Neptune periwinkle-blue, and dark gunmetal asteroid slate; very dark indigo-black pixel outlines.",
+      "emblema": "An outer-solar-system icy-belt logistics emblem: a bold sweeping crystalline silver-blue orbital slingshot crescent linking a pair of jagged dark-slate frosted asteroids and a bright blazing ice-cyan comet core streaking diagonally across the center with crisp trailing cyan-and-white pixel ice shards.",
+      "fundo": "Near-black abyssal sapphire outer-space sky transitioning via crisp horizontal checkerboard pixel dithering into cold deep Neptune-blue bands, dotted with tiny crisp ice-white pixel stars and a faint distant pale-blue gas-giant rim below."
+    },
+    {
+      "id": "K17",
+      "titulo": "Lakefront Resorts",
+      "titulo_en": "Lakefront Resorts",
+      "paleta": "Warm tropical sunset apricot-peach and soft coral-gold upper sky meeting sparkling bright turquoise-and-azure Martian ocean water; sleek pearl-ivory white resort domes and warm terracotta shoreline sand; deep slate-teal pixel outlines.",
+      "emblema": "An inviting retro-futuristic coastal resort emblem inside a sleek rounded circular/arch window crest: gleaming terraced ivory-white modernist hotel pavilions and twin glowing turquoise glass resort domes perched on a curved sandy-terracotta Martian cape, overlooking shimmering layered azure ocean pixel waves with a bright golden sunset reflection path.",
+      "fundo": "Warm dusty coral-gold sunset sky transitioning via crisp horizontal checkerboard pixel dithering into pale peach-cream cloud strips above sparkling dark-teal ocean horizon lines across the bottom edge."
+    },
+    {
+      "id": "K18",
+      "titulo": "Manutech",
+      "titulo_en": "Manutech",
+      "paleta": "Crisp industrial steel-teal and dark petrol-blue backdrop; gleaming warm aluminum-silver and clean matte pearl-white components; vivid safety burnt-orange accent stripes; dark slate-black pixel outlines.",
+      "emblema": "An ultra-efficient high-tech manufacturing emblem: a bold symmetrical isometric hexagon built from precision-machined interlocking silver truss plates, featuring two sleek synchronized articulated white-and-orange robotic assembly arms converging from left and right to lock a glowing golden-orange forged component cube right in the center.",
+      "fundo": "Dark petrol-teal upper panel transitioning via crisp horizontal checkerboard pixel dithering into clean slate-cyan technical drafting bands with faint vertical alignment dots, tiny crisp pixel highlights, and a dark metallic geometric floor strip below."
+    },
+    {
+      "id": "K19",
+      "titulo": "Guilda de Mineração",
+      "titulo_en": "Mining Guild",
+      "paleta": "Earthy deep Martian mahogany-brown and dark iron-slate background; rugged hammered copper-bronze and dark burnt-orange; gleaming raw silver-steel and bright pale-gold ore veins; near-black umber pixel outlines.",
+      "emblema": "A sturdy classic miners' union guild badge: a heavy chamfered copper-and-iron pentagonal heraldic shield displaying two symmetrical crossed heavy retro sci-fi plasma-pickaxes over a dark faceted rock-tunnel arch bursting with sharp gleaming silver-steel and amber-gold crystal ore clusters.",
+      "fundo": "Dark umber-slate underground-sky band transitioning via crisp horizontal checkerboard pixel dithering into rich rusty mahogany and ochre Martian bedrock strata ridges along the bottom edge, with tiny amber lantern-like sparkles."
+    },
+    {
+      "id": "K20",
+      "titulo": "Mons Insurance",
+      "titulo_en": "Mons Insurance",
+      "paleta": "Trustworthy deep corporate slate-teal and emerald-navy backdrop; polished brushed gold and reassuring mint-white protective shield; contrasting blazing orange-red incoming meteor; dark navy-black pixel outlines.",
+      "emblema": "A reassuring bold planetary-protection crest: a thick bevelled metallic gold-and-emerald heater shield emblazoned internally with a crisp stepped terracotta Olympus Mons volcano silhouette, surrounded along its upper rim by a glowing turquoise energy-barrier arc cleanly deflecting a small flaming orange pixel meteor into harmless golden sparks.",
+      "fundo": "Deep slate-navy sky transitioning via crisp horizontal checkerboard pixel dithering into calm muted pine-teal bands, soft distant layered volcano slopes along the bottom edge, and tidy crisp white-gold pixel stars."
+    },
+    {
+      "id": "K21",
+      "titulo": "Morning Star Inc.",
+      "titulo_en": "Morning Star Inc",
+      "paleta": "Luminous dawn magenta-violet and deep twilight-plum upper sky; warm rose-gold, sunlit champagne-amber, and dazzling brilliant pale-yellow star radiance; deep plum-black pixel outlines.",
+      "emblema": "An iconic radiant dawn-of-Venus emblem: a razor-sharp symmetrical eight-pointed pale-gold and pure-white morning star bursting brilliantly inside a sleek futuristic chamfered diamond-arch golden halo ring, hovering right above the glowing curved pale-amber cloud rim of Venus below.",
+      "fundo": "Twilight violet-plum upper sky transitioning via crisp horizontal checkerboard pixel dithering into luminous rose-gold and pale apricot-yellow dawn clouds across the lower third, with tiny crisp twinkling diamond pixel stars."
+    },
+    {
+      "id": "K22",
+      "titulo": "Nirgal Enterprises",
+      "titulo_en": "Nirgal Enterprises",
+      "paleta": "Warm Martian sandstone ochre, earthy sienna-terracotta, fresh sunlit sage-green and bright meadow-lime; crisp warm cream-gold unity accents; dark umber-brown pixel outlines.",
+      "emblema": "A welcoming grassroots Martian coalition emblem: a circular warm-gold segmented unity ring framing a stylized symmetrical view down Nirgal Vallis — terraced rusty sandstone canyon walls planted with vibrant green crop strips flanking a sparkling turquoise winding river channel crossed by an elegant curved cream-and-gold aqueduct arch bridge.",
+      "fundo": "Warm dusty dusk-amber sky transitioning via crisp horizontal checkerboard pixel dithering into pale sandy-ochre bands and stepped terraced canyon-mesa silhouettes along the bottom edge, with tiny warm pixel stars."
+    },
+    {
+      "id": "K23",
+      "titulo": "Palladin Shipping",
+      "titulo_en": "Palladin Shipping",
+      "paleta": "Deep iron-indigo asteroid-belt space; rugged gunmetal-silver, royal steel-blue hull plating, bright fiery thruster-amber, and crisp glowing electric-cyan tractor-beam highlights; dark charcoal-black pixel outlines.",
+      "emblema": "A bold Belt freight-forwarder insignia: a symmetrical top-down view of a chunky armored retro sci-fi orbital tug-freighter (SNES Star Fox capital-ship badge style) with twin blazing orange thruster plumes above, gripping a massive craggy bronze-brown asteroid inside a crisp glowing hexagonal cyan magnetic tractor-harness frame below.",
+      "fundo": "Deep dark indigo-charcoal space transitioning via crisp horizontal checkerboard pixel dithering into muted steel-navy bands, tiny drifting distant dark-grey asteroid dots, and crisp pale-amber and white pixel stars."
+    },
+    {
+      "id": "K24",
+      "titulo": "Pharmacy Union",
+      "titulo_en": "Pharmacy Union",
+      "paleta": "Clean sterile pale-ice aqua and cool clinical slate-blue backdrop; crisp bright pearl-white, vivid medical crimson-coral, and healing bright mint-turquoise; tiny dark-violet virus fragments; dark teal-black pixel outlines.",
+      "emblema": "A crisp noble Martian healthcare emblem: a bold gleaming pearl-white and brushed-silver hexagonal medical shield housing a thick symmetrical bevelled crimson-coral futuristic cross at its center, flanked symmetrically by a glowing mint-aqua protective pulse ring shattering two tiny dark-purple spiky virus dots into clean turquoise healing sparkles.",
+      "fundo": "Cool clinical cerulean-teal upper sky transitioning via crisp horizontal checkerboard pixel dithering into bright clean ice-mint bands, soft sterile geometric horizon lines along the bottom, and crisp tiny white cross-sparkles."
+    },
+    {
+      "id": "K25",
+      "titulo": "Philares",
+      "titulo_en": "Philares",
+      "paleta": "Rich warm dusk-bronze and muted plum-slate backdrop; vivid contrasting board-tile colors — bright jade-green, gleaming silver-blue, sparkling azure ocean, and warm terracotta-red — tied together with bright luminous gold; dark umber-black pixel outlines.",
+      "emblema": "A dynamic synergy-and-adjacency emblem: a tight symmetrical diamond cluster of four bevelled isometric hexagonal terraforming tiles (top emerald forest-hex, left azure water-hex, right silver domed city-hex, bottom rusty orange Mars-hex) whose shared interior borders blaze with brilliant glowing metallic-gold energy link lines and a bright golden diamond node in the very center.",
+      "fundo": "Muted dark bronze-plum upper sky transitioning via crisp horizontal checkerboard pixel dithering into warm sunlit copper-amber horizon bands and subtle flat hexagonal terrain silhouettes along the bottom edge."
+    },
+    {
+      "id": "K26",
+      "titulo": "PhoboLog",
+      "titulo_en": "Phobolog",
+      "paleta": "Stark obsidian-black deep space with electric violet-indigo nebula glow; gleaming brushed titanium-silver, cool ice-blue orbital lights, and deep charcoal crater rock; pure near-black pixel outlines.",
+      "emblema": "A flagship titanium space-logistics emblem: the iconic potato-shaped craggy dark-silver silhouette of moon Phobos (showing its prominent Stickney crater shadow) encircled dynamically by a sleek angled triple-stripe gleaming titanium orbital drydock ring lined with tiny crisp cyan-blue beacon lights and accented below by sharp symmetrical silver wing-chevrons.",
+      "fundo": "Obsidian-black upper space transitioning via crisp horizontal checkerboard pixel dithering into deep electric indigo-violet nebula strips, crisp tiny ice-white pixel star sparkles, and a subtle dark-red curve of Mars far below."
+    },
+    {
+      "id": "K27",
+      "titulo": "Point Luna",
+      "titulo_en": "Point Luna",
+      "paleta": "Deep lunar midnight-indigo space; luminous pale moon-silver, cool chalk-grey, and crisp basalt craters; vibrant sapphire-and-emerald tiny Earth accent; bright golden-white launch beam; dark navy-black pixel outlines.",
+      "emblema": "A sleek lunar spaceport springboard insignia: a bold textured cratered silver-white crescent Moon cradling a sharp symmetrical triangular titanium launch-spire tower on its inner curve, shooting a crisp blazing pale-gold and cyan vertical trajectory arrow beam straight upward past the crescent tips, with a small detailed blue-and-green Earth globe hovering cleanly upper-left.",
+      "fundo": "Deep starry lunar midnight-blue space transitioning via crisp horizontal checkerboard pixel dithering into dusky dark-slate bands, tiny sharp white pixel stars, and a subtle pale-grey cratered lunar ridge right along the bottom edge."
+    },
+    {
+      "id": "K28",
+      "titulo": "Polyphemos",
+      "titulo_en": "Polyphemos",
+      "paleta": "Imposing dark smoky bronze-charcoal and dusty umber-crimson deep space; heavy armored pewter-grey and weathered dull antique-gold plating; one intense glowing fiery amber-red central core; near-black outlines.",
+      "emblema": "A monumental autonomous megaship crest evoking the mythical cyclops: a massive symmetrical heavily-armored octagonal deep-space dreadnought-ark silhouette with layered ribbed cargo-bay flanks and stubby industrial nose-fins, dominated dead-center by a single iconic glowing faceted amber-red circular cyclops sensor-eye / reactor lens radiating tiny bright red-gold glint pixels.",
+      "fundo": "Smoky dark charcoal-maroon deep space transitioning via crisp horizontal checkerboard pixel dithering into moody dark bronze-umber haze, dotted with sparse tiny cold white and dim amber pixel stars."
+    },
+    {
+      "id": "K29",
+      "titulo": "Poseidon",
+      "titulo_en": "Poseidon",
+      "paleta": "Deep abyssal ocean-navy and stormy dark steel-blue background; bright gleaming seafoam-cyan and crisp aqua wave foam; authoritative polished silver-chrome and antique brass-gold badge accents; dark navy-black pixel outlines.",
+      "emblema": "A commanding colonial law-enforcement crest: a tall razor-sharp symmetrical metallic silver-and-gold futuristic trident standing upright at the center of a bevelled dark-navy hexagonal security badge shield, flanked by sleek angled Star Fox-style tactical wing bars and underlined by two symmetric curling seafoam-cyan pixel tidal wave arcs.",
+      "fundo": "Deep abyssal midnight-navy upper sky transitioning via crisp horizontal checkerboard pixel dithering into rich stormy marine-blue bands, subtle dark-aqua cresting wave silhouettes along the bottom, and tiny crisp silver cross-stars."
+    },
+    {
+      "id": "K30",
+      "titulo": "Pristar",
+      "titulo_en": "Pristar",
+      "paleta": "Serene twilight-lavender and dusty muted rose upper sky; untouched warm salmon-terracotta and rust-ochre desert rock; delicate translucent pearl-white crystal dome and soft burnished rose-bronze metal; dark umber-plum pixel outlines.",
+      "emblema": "A serene untouched-Mars preservation emblem: a gleaming symmetrical faceted diamond/bell crystal glass sanctuary dome perched on a delicate burnished bronze crescent pedestal, safeguarding inside a pristine jagged red-rock Martian mountain peak and a natural desert sandstone arch untouched by industry, with a single quiet glowing pearl star hovering above the peak.",
+      "fundo": "Calm twilight dusty-lavender sky transitioning via crisp horizontal checkerboard pixel dithering into warm soft rose-terracotta desert dusk bands and smooth tranquil red-sand dune curves along the bottom edge."
+    },
+    {
+      "id": "K31",
+      "titulo": "Recyclon",
+      "titulo_en": "Recyclon",
+      "paleta": "Clean eco-industrial dark moss-teal background; vivid fresh chartreuse-green and bright emerald-lime; sleek recycled brushed-aluminum silver; soft pale-mint highlights; very dark forest-black pixel outlines.",
+      "emblema": "A bold crisp closed-loop eco-recycling emblem: three thick chamfered alternating metallic-silver and bright emerald-green pixel arrows locked in a tight symmetrical triangular recycling loop, surrounding a glowing central icon combining a tiny dark-teal gear-half fused seamlessly with a vibrant lime sprouting leaf and tiny bubbling microbe dots.",
+      "fundo": "Deep dark pine-teal upper band transitioning via crisp horizontal checkerboard pixel dithering into fresh muted sage-and-mint bands, tiny floating pale-lime bio-sparkles, and clean stepped geometric terrace lines along the bottom."
+    },
+    {
+      "id": "K32",
+      "titulo": "Robinson Industries",
+      "titulo_en": "Robinson Industries",
+      "paleta": "Dignified dark espresso-charcoal and warm slate-burgundy backdrop; rich gleaming antique brass-gold and ivory-cream; five tiny vivid jewel-tone accents (amber-gold, copper-brown, ice-silver, emerald-green, violet-orange); dark charcoal-black pixel outlines.",
+      "emblema": "A classic balanced diversified-conglomerate emblem: a sleek symmetrical art-deco sci-fi golden balance crest framed inside a bevelled diamond-oval brass ring, featuring five ascending vertical brushed-gold equalizer/pillar bars crowned cleanly by five tiny distinct geometric faceted resource cubes arranged in a harmonious balanced arc.",
+      "fundo": "Rich dark slate-brown upper sky transitioning via crisp horizontal checkerboard pixel dithering into warm muted burgundy-bronze corporate backdrop bands, subtle faint geometric frame lines, and tiny pale-gold star glints."
+    },
+    {
+      "id": "K33",
+      "titulo": "Sagitta Frontier Services",
+      "titulo_en": "Sagitta Frontier Services",
+      "paleta": "Bold frontier navy-charcoal background; vibrant utility safety-orange and warm brass-gold; crisp pure delivery-white and steel-grey; very dark navy-black pixel outlines.",
+      "emblema": "A dynamic frontier logistics and supply insignia: a razor-sharp gleaming white-and-orange winged futuristic arrow pointing boldly upward-right (or vertically symmetrical) straight through a crisp circular brass-gold compass reticle ring, with a sturdy compact chamfered steel supply-crate silhouette nestled cleanly behind its angled arrow fletching and crisp trailing speed notches.",
+      "fundo": "Dark frontier slate-navy upper sky transitioning via crisp horizontal checkerboard pixel dithering into warm dusty orange-ochre horizon bands, subtle horizontal dashed route dots, and tiny crisp white stars."
+    },
+    {
+      "id": "K34",
+      "titulo": "Saturn Systems",
+      "titulo_en": "Saturn Systems",
+      "paleta": "Deep velvety midnight-violet and dark outer-space indigo; warm creamy Saturn-ochre, golden-buff, and copper-amber atmospheric bands; gleaming pale-gold and icy silver-white concentric rings; dark indigo-black pixel outlines.",
+      "emblema": "A majestic outer-planets mining emblem: an iconic richly banded ochre-and-gold Saturn planet sphere encircled by wide dramatic razor-sharp layered concentric metallic-gold and cream planetary rings tilted diagonally across the center, accented by two gleaming tiny icy moons (pale cyan and warm amber) and crisp angular chrome bracket fins framing the upper and lower poles.",
+      "fundo": "Velvety deep midnight-violet upper space transitioning via crisp horizontal checkerboard pixel dithering into muted royal-indigo bands, dotted with tiny sharp gold and pale-blue pixel cross-stars."
+    },
+    {
+      "id": "K35",
+      "titulo": "Septem Tribus",
+      "titulo_en": "Septem Tribus",
+      "paleta": "Enigmatic deep obsidian-emerald and shadowy dark forest-plum backdrop; austere gleaming antique occult-gold and pale champagne-ivory; subtle glowing crimson-amber center jewel; near-black outlines.",
+      "emblema": "A mysterious shadowy secret-society emblem: a crisp symmetrical seven-pointed geometric star / heptagonal council seal built from seven interlocking sleek dark-emerald and antique-gold angled pillar-chevrons pointing inward toward a glowing pale-gold faceted geometric diamond-prism core (strictly abstract geometric prism, NO human eye!).",
+      "fundo": "Near-black shadowy emerald-slate upper sky transitioning via crisp horizontal checkerboard pixel dithering into moody dark forest-plum bands, faint symmetric vertical temple-corridor shadow lines, and seven tiny discrete golden pixel stars arranged quietly above."
+    },
+    {
+      "id": "K36",
+      "titulo": "Spire",
+      "titulo_en": "Spire",
+      "paleta": "Sophisticated cool metropolitan slate-indigo and high-altitude cerulean sky; gleaming mirror-glass sky-blue, crisp titanium silver-white, and sharp champagne-gold structural ribs; tiny sunlit cream cloud wisps; dark indigo-black pixel outlines.",
+      "emblema": "An awe-inspiring vertical megaproject insignia: a razor-sharp symmetrical 2 km needle-like supertall futuristic skyscraper spire tapering dramatically from a wide hexagonal golden-and-silver foundation up through tiny sculpted white pixel cloud wisps to a blindingly bright golden antenna beacon near the top, flanked by delicate symmetric hexagonal orbital network nodes.",
+      "fundo": "High-altitude deep cerulean-indigo upper sky transitioning via crisp horizontal checkerboard pixel dithering into crisp bright sky-blue and pale misty pearl-white cloud banks along the bottom edge."
+    },
+    {
+      "id": "K37",
+      "titulo": "Splice",
+      "titulo_en": "Splice",
+      "paleta": "Deep dark bio-violet and midnight-plum laboratory backdrop; vivid electric neon-magenta, glowing radioactive lime-green, and bright aqua-cyan; crisp optical silver-white frame reticle; very dark violet-black pixel outlines.",
+      "emblema": "A crisp cutting-edge genetic engineering emblem: a bold thick vertical double-helix DNA spiral twisting gracefully down the center of a sleek silver-white chamfered diamond-reticle ring, with one glowing neon-cyan strand and one vibrant electric-magenta strand bridged by bright lime-green pixel base-pair rungs and flanked by tiny floating cell spheres.",
+      "fundo": "Deep dark plum-violet upper sky transitioning via crisp horizontal checkerboard pixel dithering into rich dark royal-teal bands, faint subtle diagonal grid ticks, and tiny glowing cyan and magenta pixel sparkles."
+    },
+    {
+      "id": "K38",
+      "titulo": "Stormcraft Incorporated",
+      "titulo_en": "Stormcraft Incorporated",
+      "paleta": "Turbulent Jovian burnt-orange, deep storm-maroon, terracotta, and swirling cream-ochre cloud bands; rugged dark titanium-blue harvester ship; crackling electric bright ice-cyan lightning highlights; near-black maroon pixel outlines.",
+      "emblema": "A fierce Jupiter-harvesting emblem: a sleek armored symmetrical angular delta-wing storm-skimmer airship (Star Fox wing aesthetic) diving heroically across the eye of a stylized swirling circular cream-and-rust Great Red Spot cyclone vortex, flanked symmetrically by two sharp jagged bright electric-cyan pixel lightning bolts.",
+      "fundo": "Stormy deep maroon-brown upper Jovian atmosphere transitioning via crisp horizontal checkerboard pixel dithering into swirling horizontal bands of burnt-orange, rust, and pale ochre gas-giant clouds across the lower half."
+    },
+    {
+      "id": "K39",
+      "titulo": "Teractor",
+      "titulo_en": "Teractor",
+      "paleta": "Ultra-prestigious dark executive midnight-blue backdrop; gleaming platinum-silver, authoritative royal crimson-gold trim, deep sapphire-blue oceans, and refined emerald-teal continents; dark navy-black pixel outlines.",
+      "emblema": "An imposing Earth-hegemony megacorporation crest: a bold polished stylized Earth globe (sapphire oceans and crisp faceted emerald-silver landmass blocks) locked firmly inside a towering symmetrical crown-like platinum-silver and gleaming royal-gold monolithic arch collar with sharp tiered executive shoulder-chevrons below.",
+      "fundo": "Authoritative deep midnight-blue upper sky transitioning via crisp horizontal checkerboard pixel dithering into rich dark navy and faint subtle crimson-gold horizon sheen at the bottom, accented by crisp minimal white-gold stars."
+    },
+    {
+      "id": "K40",
+      "titulo": "TerraLabs Research",
+      "titulo_en": "TerraLabs Research",
+      "paleta": "Clean dark research slate-teal background; crisp pure lab white, vibrant electric turquoise-cyan, and subtle circuit-board emerald-green highlights; dark teal-black pixel outlines.",
+      "emblema": "A smart unmistakable R&D laboratory badge: a sleek symmetrical chamfered white-and-cyan hexagonal circuit badge housing a bold gleaming conical glass Erlenmeyer chemistry flask filled halfway with glowing bright turquoise-and-emerald liquid, crossed by a crisp angled silver orbital ellipse and emitting three rising glowing pixel bubbles above its neck.",
+      "fundo": "Dark cool slate-teal upper panel transitioning via crisp horizontal checkerboard pixel dithering into muted laboratory cyan-grey bands with subtle pixel circuit-trace step lines and tiny crisp white-cyan sparkles."
+    },
+    {
+      "id": "K41",
+      "titulo": "República de Tharsis",
+      "titulo_en": "Tharsis Republic",
+      "paleta": "Proud Martian vermilion-orange, deep terracotta-rust, warm sunlit ochre; noble civic ivory-white stone and bright peaceful sky-blue glass dome accents; burnished gold trim; dark rust-black pixel outlines.",
+      "emblema": "A proud civic city-state emblem: a balanced circular-shield crest featuring a grand symmetrical Martian domed capitol hall flanked by gleaming stepped ivory-white skyline colony towers, backed cleanly by three subtle terraced silhouette peaks (the three Tharsis volcanoes) and cradled below by a bold curving golden civic ribbon-banner (NO text on the ribbon!).",
+      "fundo": "Warm dusty crimson-terracotta upper sky transitioning via crisp horizontal checkerboard pixel dithering into bright sunlit Martian orange-peach haze and clean flat red-plateau silhouettes along the bottom edge."
+    },
+    {
+      "id": "K42",
+      "titulo": "ThorGate",
+      "titulo_en": "Thorgate",
+      "paleta": "Crisp Nordic glacial cobalt-blue and stormy electric-violet sky; frosty steel-silver and dark iron-blue pylons; blinding bright lightning yellow-white and glowing ice-cyan arcs; dark indigo-black pixel outlines.",
+      "emblema": "A dramatic Nordic high-energy emblem: a commanding symmetrical angular power-gate portal arch formed by two massive chamfered steel-blue tesla-coil monolith pylons connected by a glowing capacitor crossbar (zero letters or rune characters!), framing a fierce jagged vertical blazing yellow-white and cyan lightning bolt slamming down the center.",
+      "fundo": "Stormy dark Nordic slate-violet upper sky transitioning via crisp horizontal checkerboard pixel dithering into icy electric-blue atmospheric bands, jagged frosty snow-peak silhouettes far below, and tiny crackling cyan sparks."
+    },
+    {
+      "id": "K43",
+      "titulo": "Tycho Magnetics",
+      "titulo_en": "Tycho Magnetics",
+      "paleta": "Deep cybernetic midnight-indigo backdrop; vivid neon electric-violet, glowing plasma-magenta, crisp data-cyan, and shiny chrome-silver; near-black indigo pixel outlines.",
+      "emblema": "A hyper-advanced supercomputer and electromagnetism emblem: a gleaming chrome-silver symmetrical toroidal / dual-pole magnetic containment ring cradling a levitating faceted glowing cubic quantum-computer core in the center, wrapped left and right by crisp concentric looping cyan-and-magenta pixel magnetic-field flux lines dotted with bright energy nodes.",
+      "fundo": "Deep cybernetic midnight-indigo space transitioning via crisp horizontal checkerboard pixel dithering into dark neon-violet bands, faint symmetrical horizon data ticks along the bottom, and tiny crisp cyan/magenta star glints."
+    },
+    {
+      "id": "K44",
+      "titulo": "UNMI",
+      "titulo_en": "United Nations Mars Initiative",
+      "paleta": "Official diplomatic UN cerulean sky-blue and deep azure backdrop; crisp dignified pure white and warm soft gold; iconic split of sapphire Earth-blue and terracotta Mars-orange; dark navy-black pixel outlines.",
+      "emblema": "A noble world-government diplomacy emblem: a crisp centered planetary globe divided cleanly by a subtle bright diagonal-or-curved meridian showing sapphire-blue Earth oceans transitioning seamlessly into red-orange Mars with subtle white longitude/latitude grid lines, cradled symmetrically on both sides by classic curving pixel-art pure-white olive laurel wreaths (strictly NO letters or acronyms!).",
+      "fundo": "Deep diplomatic azure-blue upper sky transitioning via crisp horizontal checkerboard pixel dithering into classic calm UN cerulean-blue bands, a soft curved pale-blue atmospheric rim below, and tidy tiny white cross-stars."
+    },
+    {
+      "id": "K45",
+      "titulo": "Utopia Invest",
+      "titulo_en": "Utopia Invest",
+      "paleta": "Sleek decadent dark obsidian-emerald and rich deep forest-charcoal backdrop; gleaming luxury rose-gold, warm polished brass, crisp titanium-silver ingots, and tiny ruby-red accents; near-black outlines.",
+      "emblema": "A razor-sharp bold venture-capital emblem: three ascending stepped gleaming rose-gold architectural bar-pillars rising from left to right, bisected dynamically by a fierce upward-angled bright bullion-gold diamond arrow cracking a suspended geometric wire-cube cleanly into neat glistening silver and copper-titanium resource ingot shards.",
+      "fundo": "Rich dark obsidian-emerald upper sky transitioning via crisp horizontal checkerboard pixel dithering into sleek deep hunter-green bands with faint diagonal brass sheen lines and crisp tiny golden sparkle glints."
+    },
+    {
+      "id": "K46",
+      "titulo": "Valley Trust",
+      "titulo_en": "Valley Trust",
+      "paleta": "Deep silicon-indigo and cool tech-teal upper sky; bright sunny California-amber gold, warm bronze mountain slopes, clean emerald-mint circuit traces, and crisp ivory-white coin ring; dark indigo-black pixel outlines.",
+      "emblema": "An optimistic tech-founders coalition crest: a clean gleaming circular ivory-and-brass medallion ring framing two bold symmetrical faceted dark-teal mountain slopes forming a crisp geometric V-shaped valley notch, traced along their facets by glowing emerald-and-gold pixel circuit lines rising toward a single brilliant ascending white-gold star hovering in the sunny gap above.",
+      "fundo": "Deep evening silicon-indigo upper sky transitioning via crisp horizontal checkerboard pixel dithering into warm sunlit golden-amber horizon bands and gentle rolling dark-teal valley hills along the bottom edge."
+    },
+    {
+      "id": "K47",
+      "titulo": "Viron",
+      "titulo_en": "Viron",
+      "paleta": "Rich deep royal-purple and dark bio-plum background; blazing neon radioactive lime-chartreuse and bright emerald; sleek gleaming chrome-silver and soft Nobel-gold orbital accents; near-black purple pixel outlines.",
+      "emblema": "A striking high-science viral-enhancer emblem: an iconic hyper-clean symmetrical geometric icosahedral bacteriophage virus (glowing neon chartreuse-green faceted crystal head atop a sleek chrome stalk with six crisp angled metallic spider-like tail legs), encircled by a delicate gleaming golden elliptical orbit ring holding three tiny glowing gold laurel-beads (representing three Nobel laureates).",
+      "fundo": "Deep dark royal-plum upper sky transitioning via crisp horizontal checkerboard pixel dithering into rich moody bio-purple bands, dotted with tiny floating neon-lime and pale-gold pixel sparkles."
+    },
+    {
+      "id": "K48",
+      "titulo": "Vitor",
+      "titulo_en": "Vitor",
+      "paleta": "Celebratory royal azure-blue upper sky meeting warm radiant sunset-gold and festive coral-amber; gleaming polished trophy-gold and bright ivory-white; dark navy-black pixel outlines.",
+      "emblema": "A joyful crowdfunded-innovation victory emblem: a bold gleaming symmetrical metallic-gold futuristic innovation trophy / star-medal crest topped by a crisp glowing ivory-and-gold five-pointed star radiating symmetric angled victory chevron rays, resting atop a sleek semicircular halo of tiny luminous golden pixel nodes representing united public backers.",
+      "fundo": "Bright celebratory royal-azure upper sky transitioning via crisp horizontal checkerboard pixel dithering into warm festive coral-amber and sunlit pale-gold horizon glow bands, sparkling with tiny crisp golden pixel confetti-stars."
+    }
+  ]
+}
