@@ -1,0 +1,303 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" width="700" height="400">
+  <defs>
+    <clipPath id="c004-frame">
+      <rect x="0" y="0" width="700" height="400" />
+    </clipPath>
+    <linearGradient id="c004-sky" x1="0" y1="0" x2="0.15" y2="1">
+      <stop offset="0%" stop-color="#19446e" />
+      <stop offset="38%" stop-color="#3b82b0" />
+      <stop offset="72%" stop-color="#9ad0df" />
+      <stop offset="100%" stop-color="#f2c499" />
+    </linearGradient>
+    <radialGradient id="c004-sun" cx="0.22" cy="0.2" r="0.34">
+      <stop offset="0%" stop-color="#fffce0" stop-opacity="0.98" />
+      <stop offset="28%" stop-color="#ffe094" stop-opacity="0.72" />
+      <stop offset="62%" stop-color="#f5b77f" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#f5b77f" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="c004-sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2297bf" />
+      <stop offset="45%" stop-color="#146e96" />
+      <stop offset="100%" stop-color="#0b4466" />
+    </linearGradient>
+    <linearGradient id="c004-mesa-far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b87360" />
+      <stop offset="100%" stop-color="#874c45" />
+    </linearGradient>
+    <linearGradient id="c004-soil-l" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#cc6a3d" />
+      <stop offset="55%" stop-color="#9c4623" />
+      <stop offset="100%" stop-color="#612812" />
+    </linearGradient>
+    <linearGradient id="c004-soil-r" x1="0.8" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#c46236" />
+      <stop offset="58%" stop-color="#8d3d1d" />
+      <stop offset="100%" stop-color="#57220f" />
+    </linearGradient>
+    <linearGradient id="c004-cloud" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="62%" stop-color="#e3f3fa" />
+      <stop offset="100%" stop-color="#9dc3db" />
+    </linearGradient>
+    <linearGradient id="c004-cloud-hi" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffef7" />
+      <stop offset="65%" stop-color="#d7eef7" />
+      <stop offset="100%" stop-color="#8ab7d4" />
+    </linearGradient>
+    <linearGradient id="c004-trail" x1="0" y1="0.5" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#b8f7ff" stop-opacity="0.12" />
+      <stop offset="50%" stop-color="#e3fbff" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.98" />
+    </linearGradient>
+    <linearGradient id="c004-hull-top" x1="0" y1="0" x2="1" y2="0.8">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="58%" stop-color="#dceaf2" />
+      <stop offset="100%" stop-color="#9eb7c9" />
+    </linearGradient>
+    <linearGradient id="c004-hull-bot" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#8fa9bd" />
+      <stop offset="100%" stop-color="#4e6980" />
+    </linearGradient>
+    <linearGradient id="c004-eco" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3cf288" />
+      <stop offset="55%" stop-color="#17b560" />
+      <stop offset="100%" stop-color="#0b6e3c" />
+    </linearGradient>
+    <linearGradient id="c004-glass" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#fffbe0" stop-opacity="0.34" />
+      <stop offset="48%" stop-color="#7fe8f5" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#17789e" stop-opacity="0.32" />
+    </linearGradient>
+    <linearGradient id="c004-leaf" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#8aff85" />
+      <stop offset="50%" stop-color="#22c94c" />
+      <stop offset="100%" stop-color="#0b6e26" />
+    </linearGradient>
+    <linearGradient id="c004-rain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d4f6ff" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#7ce3ff" stop-opacity="0.06" />
+    </linearGradient>
+    <linearGradient id="c004-falcon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4ca3ff" />
+      <stop offset="100%" stop-color="#1b4d96" />
+    </linearGradient>
+    <linearGradient id="c004-thruster" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="40%" stop-color="#64f0ff" />
+      <stop offset="100%" stop-color="#008cff" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#c004-frame)">
+    <!-- Céu e halo solar filtrado -->
+    <rect x="0" y="0" width="700" height="270" fill="url(#c004-sky)" />
+    <rect x="0" y="0" width="700" height="270" fill="url(#c004-sun)" />
+    <circle cx="152" cy="78" r="36" fill="#fff9d6" opacity="0.92" />
+    <circle cx="152" cy="78" r="26" fill="#ffffff" opacity="0.7" />
+
+    <!-- Raios suaves de sol entre as nuvens -->
+    <g fill="#fff8d6" opacity="0.16">
+      <polygon points="120,108 176,108 92,265 18,265" />
+      <polygon points="168,112 208,108 262,265 188,265" />
+      <polygon points="212,102 238,96 362,265 316,265" />
+    </g>
+
+    <!-- Nuvens altas distantes -->
+    <g fill="#e8f5fa" opacity="0.55">
+      <path d="M-20,62 C25,52 75,52 122,60 C152,48 195,50 228,64 L-20,68 Z" />
+      <path d="M470,56 C520,40 578,42 622,56 C658,48 690,52 720,62 L462,64 Z" />
+    </g>
+
+    <!-- Segundo caça semeador ao fundo (esquerda) -->
+    <g transform="translate(88, 128) rotate(-14) scale(0.42)">
+      <path d="M-190,14 L-12,4 L-12,16 L-190,34 Z" fill="url(#c004-trail)" opacity="0.7" />
+      <polygon points="-32,12 46,-2 -8,-18 -26,2" fill="#d9edf5" stroke="#18324a" stroke-width="3.5" stroke-linejoin="round" />
+      <polygon points="-24,12 52,0 -12,20" fill="#8db2c9" stroke="#18324a" stroke-width="3.5" stroke-linejoin="round" />
+      <polygon points="-6,0 18,-3 4,-9" fill="#3de887" />
+    </g>
+
+    <!-- Mesas marcianas distantes -->
+    <path d="M0,252 L0,214 L46,204 L98,204 L126,222 L192,222 L218,236 L284,236 L310,252 Z" fill="url(#c004-mesa-far)" opacity="0.72" />
+    <path d="M446,252 L486,226 L538,226 L562,208 L636,206 L666,220 L700,216 L700,252 Z" fill="url(#c004-mesa-far)" opacity="0.68" />
+    <path d="M562,208 L636,206 L652,218 L576,220 Z" fill="#e69f7a" opacity="0.45" />
+
+    <!-- Oceano marciano (evoca os 3 oceanos) -->
+    <rect x="0" y="246" width="700" height="160" fill="url(#c004-sea)" />
+    <line x1="0" y1="246" x2="700" y2="246" stroke="#c8f2ff" stroke-width="2" opacity="0.65" />
+    <!-- Reflexos solares e ondas -->
+    <g fill="#9be8ff" opacity="0.42">
+      <rect x="96" y="254" width="110" height="3" rx="1.5" fill="#fff3c4" opacity="0.85" />
+      <rect x="118" y="262" width="76" height="3" rx="1.5" fill="#fff3c4" opacity="0.75" />
+      <rect x="132" y="271" width="54" height="3" rx="1.5" fill="#fff3c4" opacity="0.65" />
+      <rect x="280" y="259" width="72" height="2.6" rx="1.3" />
+      <rect x="412" y="266" width="96" height="2.8" rx="1.4" />
+      <rect x="242" y="280" width="118" height="3.2" rx="1.6" />
+      <rect x="378" y="294" width="84" height="3" rx="1.5" />
+      <rect x="520" y="283" width="66" height="2.6" rx="1.3" />
+      <rect x="290" y="314" width="102" height="3.4" rx="1.7" />
+    </g>
+
+    <!-- Chuva suave caindo das nuvens semeadas -->
+    <g stroke="url(#c004-rain)" stroke-width="2.2" stroke-linecap="round">
+      <line x1="48" y1="184" x2="26" y2="305" />
+      <line x1="84" y1="188" x2="60" y2="318" />
+      <line x1="122" y1="184" x2="98" y2="328" />
+      <line x1="160" y1="188" x2="136" y2="332" />
+      <line x1="196" y1="180" x2="174" y2="314" />
+      <line x1="234" y1="176" x2="212" y2="306" />
+      <line x1="274" y1="184" x2="252" y2="320" />
+      <line x1="312" y1="174" x2="290" y2="298" />
+      <line x1="354" y1="192" x2="332" y2="312" />
+      <line x1="66" y1="210" x2="48" y2="290" stroke-width="1.5" />
+      <line x1="142" y1="205" x2="122" y2="300" stroke-width="1.5" />
+      <line x1="218" y1="202" x2="198" y2="295" stroke-width="1.5" />
+      <line x1="292" y1="208" x2="274" y2="288" stroke-width="1.5" />
+    </g>
+
+    <!-- Rastros cintilantes de semeação saindo das asas da nave -->
+    <path d="M-10,162 C95,156 205,152 342,138 L352,150 C215,174 100,188 -10,204 Z" fill="url(#c004-trail)" />
+    <path d="M120,218 C210,206 310,194 420,174 L424,186 C318,214 220,234 115,244 Z" fill="url(#c004-trail)" opacity="0.82" />
+
+    <!-- Banco principal de nuvens fofas recém-formadas -->
+    <g stroke="#294e6e" stroke-width="3" stroke-linejoin="round">
+      <path d="M-18,190 C-18,162 4,142 32,144 C42,118 72,102 104,108 C122,88 158,86 180,104 C202,94 234,102 246,124 C268,122 288,136 292,154 C308,158 318,172 314,186 C298,194 268,196 240,192 C198,198 148,198 106,192 C60,198 14,196 -18,190 Z" fill="url(#c004-cloud)" />
+      <!-- Sombra inferior da nuvem -->
+      <path d="M-8,184 C32,190 74,189 108,182 C148,189 196,189 238,181 C268,186 292,184 307,178 C303,189 272,193 240,190 C198,196 148,196 106,190 C60,196 18,194 -8,184 Z" fill="#7da7c4" stroke="none" opacity="0.65" />
+      <!-- Nuvem secundária brotando da trilha -->
+      <path d="M236,162 C240,144 258,134 276,138 C288,122 316,120 332,134 C348,130 366,142 366,158 C344,166 266,169 236,162 Z" fill="url(#c004-cloud-hi)" stroke-width="2.6" />
+      <!-- Nuvem pequena atrás da nave -->
+      <path d="M188,224 C194,209 212,202 228,208 C240,194 266,194 278,208 C292,206 306,216 304,228 C274,234 214,234 188,224 Z" fill="url(#c004-cloud-hi)" stroke-width="2.4" />
+    </g>
+    <!-- Brilhos superiores das nuvens -->
+    <g fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" opacity="0.88">
+      <path d="M44,136 C56,118 76,112 96,116" />
+      <path d="M116,104 C132,94 156,94 170,106" />
+      <path d="M294,132 C306,126 320,128 328,136" />
+    </g>
+
+    <!-- Cristais/estrelas de semeação cintilando -->
+    <g fill="#ffffff" stroke="#5ceeff" stroke-width="1.2">
+      <polygon points="326,116 330,124 338,128 330,132 326,140 322,132 314,128 322,124" />
+      <polygon points="274,178 277,183 282,186 277,189 274,194 271,189 266,186 271,183" />
+      <polygon points="384,186 387,192 393,195 387,198 384,204 381,198 375,195 381,192" />
+      <circle cx="305" cy="148" r="3" />
+      <circle cx="350" cy="176" r="2.6" />
+      <circle cx="248" cy="196" r="2.4" />
+      <circle cx="404" cy="172" r="2.5" />
+    </g>
+
+    <!-- Margens marcianas em primeiro plano + brotos verdes crescendo -->
+    <!-- Ilhota média -->
+    <path d="M168,312 C210,298 262,300 296,316 L160,318 Z" fill="#a8522d" stroke="#36180c" stroke-width="2.2" />
+    <path d="M172,316 C214,312 258,312 292,317" fill="none" stroke="#c8f2ff" stroke-width="2.5" opacity="0.8" />
+
+    <!-- Costa esquerda (principal) -->
+    <path d="M-10,292 C66,286 146,300 218,332 C264,352 314,376 356,410 L-10,410 Z" fill="url(#c004-soil-l)" stroke="#2e1308" stroke-width="3.5" />
+    <path d="M-10,334 C54,324 126,338 192,366 C230,382 260,396 286,410 L-10,410 Z" fill="#702c14" opacity="0.6" />
+    <!-- Espuma da orla esquerda -->
+    <path d="M-4,292 C70,287 148,301 218,332 C240,342 262,352 280,362" fill="none" stroke="#c4f2ff" stroke-width="3.5" opacity="0.72" />
+    <!-- Faixa de musgo verde crescendo -->
+    <path d="M-10,308 C52,304 116,318 166,342 C134,348 80,344 26,338 C10,336 -2,334 -10,334 Z" fill="#21a843" stroke="#0c421a" stroke-width="2.4" />
+    <path d="M12,315 C58,314 102,324 140,338" fill="none" stroke="#8aff85" stroke-width="2.5" stroke-linecap="round" opacity="0.7" />
+
+    <!-- Costa direita -->
+    <path d="M710,298 C624,296 544,316 468,354 C428,374 396,392 368,410 L710,410 Z" fill="url(#c004-soil-r)" stroke="#2e1308" stroke-width="3.5" />
+    <path d="M710,300 C626,298 548,318 472,354" fill="none" stroke="#c4f2ff" stroke-width="3.2" opacity="0.65" />
+    <path d="M518,348 C578,326 644,318 710,322 L710,350 C648,344 580,352 518,348 Z" fill="#1fa140" stroke="#0c421a" stroke-width="2.4" />
+
+    <!-- Brotos e folhas vibrantes (esquerda) -->
+    <g stroke="#093815" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Broto grande esquerdo -->
+      <path d="M76,348 C76,326 78,308 82,292" fill="none" stroke="#18a83b" stroke-width="5.5" />
+      <path d="M76,348 C76,326 78,308 82,292" fill="none" stroke="#093815" stroke-width="2" />
+      <path d="M80,310 C54,306 38,284 44,262 C66,270 82,288 80,310 Z" fill="url(#c004-leaf)" />
+      <path d="M82,298 C108,292 126,268 122,246 C98,254 82,276 82,298 Z" fill="url(#c004-leaf)" />
+      <path d="M52,272 C64,280 72,290 76,302" fill="none" stroke="#c8ffc2" stroke-width="2" />
+      <path d="M114,256 C102,266 92,278 86,290" fill="none" stroke="#c8ffc2" stroke-width="2" />
+
+      <!-- Broto médio esquerdo -->
+      <path d="M164,368 C164,352 166,340 168,328" fill="none" stroke="#18a83b" stroke-width="4.5" />
+      <path d="M166,340 C146,336 134,320 140,304 C156,310 168,324 166,340 Z" fill="url(#c004-leaf)" />
+      <path d="M168,334 C188,330 202,312 198,296 C180,304 168,318 168,334 Z" fill="url(#c004-leaf)" />
+
+      <!-- Broto direito -->
+      <path d="M608,354 C606,336 604,322 600,308" fill="none" stroke="#18a83b" stroke-width="5" />
+      <path d="M602,322 C578,318 564,300 570,280 C590,288 604,304 602,322 Z" fill="url(#c004-leaf)" />
+      <path d="M604,316 C628,310 644,290 640,270 C618,278 604,296 604,316 Z" fill="url(#c004-leaf)" />
+      <path d="M532,374 C518,368 510,356 516,344 C528,350 536,360 532,374 Z" fill="url(#c004-leaf)" stroke-width="2.2" />
+      <path d="M534,372 C550,368 560,354 556,342 C542,348 534,360 534,372 Z" fill="url(#c004-leaf)" stroke-width="2.2" />
+    </g>
+
+    <!-- NAVE ATMOSFÉRICA ESTILO ARWING + PILOTO FALCÃO -->
+    <g transform="translate(468, 146) rotate(-13)">
+      <!-- Chama do propulsor traseiro -->
+      <polygon points="-132,12 -218,18 -132,26" fill="url(#c004-thruster)" opacity="0.92" />
+      <polygon points="-132,15 -182,19 -132,23" fill="#ffffff" />
+
+      <!-- Asa superior (traseira em perspectiva) -->
+      <polygon points="-112,4 -148,-74 -116,-78 -36,-10" fill="#c8dfed" stroke="#122638" stroke-width="3.6" stroke-linejoin="round" />
+      <polygon points="-122,-42 -136,-72 -118,-74 -92,-38" fill="url(#c004-eco)" stroke="#122638" stroke-width="2.4" stroke-linejoin="round" />
+      <!-- Pod semeador da asa superior -->
+      <rect x="-152" y="-76" width="38" height="14" rx="6" fill="#6f8da3" stroke="#122638" stroke-width="3" />
+      <circle cx="-150" cy="-69" r="5" fill="#9cf7ff" />
+
+      <!-- Aleta dorsal verde-turquesa -->
+      <polygon points="-116,-4 -128,-46 -94,-42 -66,-8" fill="url(#c004-eco)" stroke="#122638" stroke-width="3.2" stroke-linejoin="round" />
+
+      <!-- Bocal do propulsor -->
+      <polygon points="-134,6 -110,2 -110,32 -134,28" fill="#3a5266" stroke="#122638" stroke-width="3.2" stroke-linejoin="round" />
+      <ellipse cx="-132" cy="17" rx="4" ry="10" fill="#82f6ff" />
+
+      <!-- Fuselagem principal (parte inferior sombreada) -->
+      <polygon points="-118,22 146,16 42,36 -108,34" fill="url(#c004-hull-bot)" stroke="#122638" stroke-width="3.6" stroke-linejoin="round" />
+
+      <!-- Fuselagem principal (nariz e dorso branco angular) -->
+      <polygon points="-118,22 -96,-14 20,-18 148,14 40,24" fill="url(#c004-hull-top)" stroke="#122638" stroke-width="3.8" stroke-linejoin="round" />
+      <!-- Listras ecológicas verdes no nariz e lateral -->
+      <polygon points="48,-8 130,11 114,14 40,2" fill="url(#c004-eco)" stroke="#122638" stroke-width="2.2" stroke-linejoin="round" />
+      <polygon points="-98,8 28,2 18,12 -104,16" fill="#21b8a6" />
+      <!-- Linha de painel e brilho superior -->
+      <path d="M-86,-10 L18,-13 L130,11" fill="none" stroke="#ffffff" stroke-width="2.6" opacity="0.85" />
+      <line x1="36" y1="-12" x2="26" y2="23" stroke="#5f7c94" stroke-width="1.8" />
+
+      <!-- Interior do cockpit + PILOTO FALCÃO ANTROPOMÓRFICO -->
+      <path d="M-64,-11 C-42,-54 20,-56 58,-8 L-64,-7 Z" fill="#173047" stroke="#122638" stroke-width="3.4" />
+      <g transform="translate(-6, -8) scale(1.06)">
+        <!-- Ombros do traje de voo branco/laranja + lenço vermelho -->
+        <path d="M-24,4 C-22,-9 14,-9 18,4 Z" fill="#f0f5f7" stroke="#122638" stroke-width="2.4" />
+        <path d="M-12,-2 C-4,-6 6,-6 12,-2 L8,4 L-8,4 Z" fill="#e64539" stroke="#122638" stroke-width="2" />
+        <!-- Cabeça do falcão (perfil dinâmico olhando pra frente/direita) -->
+        <path d="M-18,-2 C-24,-14 -16,-28 0,-28 C12,-28 18,-21 18,-12 C18,-4 10,0 -2,0 Z" fill="url(#c004-falcon)" stroke="#122638" stroke-width="2.5" stroke-linejoin="round" />
+        <!-- Crista de penas estilizada (bem dentro da cúpula) -->
+        <polygon points="-14,-21 -27,-27 -13,-26 -21,-32 -5,-27" fill="#2c7be5" stroke="#122638" stroke-width="2" stroke-linejoin="round" />
+        <!-- Bochecha branca -->
+        <path d="M-8,-14 C0,-18 12,-16 14,-8 C10,-2 -2,-2 -8,-8 Z" fill="#f5f9fc" />
+        <!-- Faixa vermelha sob o olho (vibe piloto ás) -->
+        <path d="M0,-18 L12,-16 L10,-12 L-2,-14 Z" fill="#d93b30" />
+        <!-- Bico dourado curvado confiante -->
+        <path d="M15,-17 C26,-16 32,-10 29,-5 C24,-8 19,-8 14,-8 Z" fill="#ffd24d" stroke="#122638" stroke-width="2.4" stroke-linejoin="round" />
+        <path d="M14,-8 L24,-6 C21,-3 16,-3 12,-5 Z" fill="#d99616" stroke="#122638" stroke-width="2" />
+        <!-- Capacete/headset + visor verde-âmbar translúcido -->
+        <circle cx="-8" cy="-12" r="5" fill="#d8e3eb" stroke="#122638" stroke-width="2" />
+        <path d="M2,-22 L17,-19 L14,-12 L0,-14 Z" fill="#4dffb8" stroke="#122638" stroke-width="2" opacity="0.88" />
+        <circle cx="9" cy="-16" r="2.2" fill="#0d1e2e" />
+        <circle cx="10" cy="-17" r="0.9" fill="#ffffff" />
+      </g>
+      <!-- Cúpula de vidro do cockpit com reflexo -->
+      <path d="M-64,-11 C-42,-54 20,-56 58,-8 L42,-4 L-58,-6 Z" fill="url(#c004-glass)" stroke="#122638" stroke-width="3.6" stroke-linejoin="round" />
+      <path d="M-40,-33 C-15,-47 18,-44 39,-20" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round" opacity="0.78" />
+      <line x1="-26" y1="-44" x2="-34" y2="-7" stroke="#223b52" stroke-width="2.8" />
+
+      <!-- Asa inferior (em primeiro plano, grande e angular!) -->
+      <polygon points="-98,20 12,18 -72,74 -124,68" fill="url(#c004-hull-top)" stroke="#122638" stroke-width="3.8" stroke-linejoin="round" />
+      <polygon points="-72,74 -124,68 -120,76 -68,82" fill="#4e6980" stroke="#122638" stroke-width="3" stroke-linejoin="round" />
+      <polygon points="-86,32 -14,28 -52,58 -104,54" fill="url(#c004-eco)" stroke="#122638" stroke-width="2.6" stroke-linejoin="round" />
+      <!-- Bico/pod pulverizador de cristais na ponta da asa inferior -->
+      <rect x="-132" y="54" width="54" height="16" rx="7" fill="#5e7c94" stroke="#122638" stroke-width="3.2" />
+      <rect x="-112" y="58" width="24" height="6" rx="2" fill="#5cf7a9" />
+      <ellipse cx="-132" cy="62" rx="4.5" ry="7" fill="#a8fbff" stroke="#122638" stroke-width="2" />
+      <!-- Spray imediato saindo do bico -->
+      <path d="M-135,56 L-190,46 L-184,78 L-135,68 Z" fill="#ffffff" opacity="0.78" />
+    </g>
+  </g>
+</svg>

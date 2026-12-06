@@ -48,3 +48,12 @@ Não há build, bundler nem testes automatizados: o HTML abre direto do disco (`
 - Arquivos em UTF-8.
 - Mantenha as mudanças pequenas e focadas no pedido; não reformate arquivos inteiros.
 - Não faça commit nem push sem o usuário pedir.
+
+## Direção de arte dos banners (projetos)
+
+- **Estilo:** cel-shaded / quadrinhos sci-fi — traço de tinta escuro limpo e firme, blocos de cor vibrantes em tons planos/em degraus e brilhos especulares nítidos. Usar `imgs/banner/002.webp` como âncora visual de estilo.
+- **Formato e proporção:** WebP otimizado (`quality=82`, `method=6`), proporção exata **7:4** (`630×360` px, ~313 DPI na área de `51,1 × 29,2 mm`), *full bleed* (sem bordas, molduras ou margens brancas). Ao salvar `<id>.webp`, remover eventual arquivo antigo do mesmo `<id>` com outra extensão (`.png`/`.svg`) para evitar aviso de duplicidade, e rodar `py gerar_cartas.py`.
+- **Tema furry sci-fi (só quando faz sentido):** personagens antropomórficos originais (inspiração *Star Fox*), usados **apenas** quando a carta pede pessoas/equipes (treinamento, consórcios, laboratórios, postos de pesquisa etc.). Cartas de fenômenos cósmicos, paisagens, máquinas ou megaconstruções (ex.: `009 Asteroide`, `010 Cometa`) devem focar somente no próprio fenômeno/estrutura, sem forçar personagens.
+- **Composição limpa e tom:** 1–2 elementos focais fortes, bom espaço negativo e pouca informação visual para leitura clara quando impresso pequeno (`51,1 × 29,2 mm`). Tom sci-fi sério, épico e charmoso — evitar caretas ou expressões exageradas/cômicas.
+- **Proteção ambiental realista:** em ambiente **externo** (Marte, luas ou espaço), **todos** os personagens devem usar traje espacial completo e selado, com **capacete bolha/visor totalmente fechado** (orelhas, focinho e pelo 100% dentro do vidro; nunca sem capacete ou com visor aberto). Personagens sem capacete **somente** em interiores claramente pressurizados (ponte de nave, laboratório, estação fechada).
+- **Zero texto:** não incluir texto, letras, números, códigos no casco, logotipos, marcas d'água, balões de fala, onomatopeias ou HUD nas ilustrações.

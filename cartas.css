@@ -347,7 +347,6 @@ body {
 
 /* arte */
 .card-arte { z-index: 1; object-fit: contain; }
-.tipo-corporacao .card-arte img[src$=".png"] { image-rendering: pixelated; }
 
 /* texto e contexto (linhas posicionadas pelo cartas.js) */
 .card-texto { z-index: 2; color: #111; }

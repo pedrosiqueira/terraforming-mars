@@ -1,0 +1,340 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" width="700" height="400">
+  <defs>
+    <clipPath id="c008-frame">
+      <rect x="0" y="0" width="700" height="400" />
+    </clipPath>
+    <linearGradient id="c008-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#162854" />
+      <stop offset="34%" stop-color="#2c538c" />
+      <stop offset="68%" stop-color="#d67856" />
+      <stop offset="92%" stop-color="#ffcf7d" />
+      <stop offset="100%" stop-color="#fff0b8" />
+    </linearGradient>
+    <radialGradient id="c008-sun-glow" cx="0.44" cy="0.54" r="0.42">
+      <stop offset="0%" stop-color="#fffce0" stop-opacity="0.95" />
+      <stop offset="30%" stop-color="#ffd57a" stop-opacity="0.62" />
+      <stop offset="65%" stop-color="#f28c52" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#f28c52" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="c008-sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1f85a6" />
+      <stop offset="38%" stop-color="#125b7d" />
+      <stop offset="100%" stop-color="#092d47" />
+    </linearGradient>
+    <linearGradient id="c008-sea-sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff2b5" stop-opacity="0.82" />
+      <stop offset="55%" stop-color="#f5a95d" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#f5a95d" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="c008-ivory" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fffdf5" />
+      <stop offset="55%" stop-color="#e3ebf2" />
+      <stop offset="100%" stop-color="#8da6bf" />
+    </linearGradient>
+    <linearGradient id="c008-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff4b0" />
+      <stop offset="45%" stop-color="#f2bf44" />
+      <stop offset="100%" stop-color="#a86d10" />
+    </linearGradient>
+    <linearGradient id="c008-dome" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#d4ffff" stop-opacity="0.72" />
+      <stop offset="48%" stop-color="#48c4db" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#115c7a" stop-opacity="0.58" />
+    </linearGradient>
+    <linearGradient id="c008-park" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6cf07e" />
+      <stop offset="100%" stop-color="#147a32" />
+    </linearGradient>
+    <linearGradient id="c008-cape" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#e04338" />
+      <stop offset="55%" stop-color="#a81d22" />
+      <stop offset="100%" stop-color="#5e0d14" />
+    </linearGradient>
+    <linearGradient id="c008-mane" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#f09a37" />
+      <stop offset="52%" stop-color="#b55918" />
+      <stop offset="100%" stop-color="#692c09" />
+    </linearGradient>
+    <linearGradient id="c008-lion-fur" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe294" />
+      <stop offset="100%" stop-color="#d49539" />
+    </linearGradient>
+    <linearGradient id="c008-fox-fur" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff9947" />
+      <stop offset="100%" stop-color="#bf4d17" />
+    </linearGradient>
+    <linearGradient id="c008-balcony" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3c526b" />
+      <stop offset="100%" stop-color="#182436" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#c008-frame)">
+    <!-- Céu do pôr do sol marciano -->
+    <rect x="0" y="0" width="700" height="236" fill="url(#c008-sky)" />
+    <rect x="0" y="0" width="700" height="245" fill="url(#c008-sun-glow)" />
+
+    <!-- Estrelas sutis no alto -->
+    <g fill="#fff8d6" opacity="0.82">
+      <circle cx="52" cy="34" r="1.8" />
+      <circle cx="118" cy="22" r="1.4" />
+      <circle cx="196" cy="48" r="1.5" />
+      <circle cx="272" cy="26" r="2" />
+      <circle cx="388" cy="30" r="1.5" />
+      <circle cx="468" cy="20" r="1.8" />
+      <circle cx="548" cy="44" r="1.6" />
+      <circle cx="628" cy="26" r="2.1" />
+      <circle cx="668" cy="56" r="1.3" />
+    </g>
+
+    <!-- Lua marciana estilizada ao alto esquerdo -->
+    <circle cx="96" cy="76" r="16" fill="#f7dec2" opacity="0.35" />
+    <path d="M90,61 A16,16 0 1,0 109,87 A13,13 0 1,1 90,61 Z" fill="#fff3d6" opacity="0.82" />
+
+    <!-- Grande sol dourado atrás da Capital -->
+    <circle cx="298" cy="204" r="78" fill="#ffe699" opacity="0.52" />
+    <circle cx="298" cy="204" r="56" fill="#fff9d6" opacity="0.9" />
+
+    <!-- Nuvens longas cor-de-rosa e ouro -->
+    <g opacity="0.62">
+      <path d="M-10,126 C55,114 125,116 184,128 C142,134 52,134 -10,132 Z" fill="#ffcaa3" />
+      <path d="M402,118 C474,104 562,106 638,120 C578,126 482,126 402,124 Z" fill="#ffc49e" />
+      <path d="M126,158 C176,150 226,152 266,160 L118,162 Z" fill="#ffe5b5" />
+      <path d="M370,152 C434,142 502,144 554,154 L362,156 Z" fill="#ffe3b0" />
+    </g>
+
+    <!-- Pequenos caças/shuttles cruzando o céu (vibe Corneria / Star Fox) -->
+    <g>
+      <path d="M64,104 L168,78" stroke="#fff7d6" stroke-width="2" opacity="0.65" />
+      <polygon points="164,77 180,75 168,82 170,79" fill="#ffffff" />
+      <path d="M98,114 L190,94" stroke="#fff7d6" stroke-width="1.6" opacity="0.55" />
+      <polygon points="186,93 199,91 189,97" fill="#ffffff" />
+      <path d="M510,72 L438,88" stroke="#fff7d6" stroke-width="1.5" opacity="0.5" />
+      <polygon points="442,87 430,90 441,92" fill="#ffffff" />
+    </g>
+
+    <!-- Cordilheira marciana distante -->
+    <path d="M0,224 L0,194 L42,184 L88,198 L138,190 L176,208 L210,224 Z" fill="#7d4a57" opacity="0.72" />
+    <path d="M416,224 L468,196 L526,188 L586,202 L646,182 L700,194 L700,224 Z" fill="#784654" opacity="0.72" />
+
+    <!-- Oceano marciano cercando a Capital -->
+    <rect x="0" y="222" width="700" height="178" fill="url(#c008-sea)" />
+    <polygon points="222,222 374,222 448,400 112,400" fill="url(#c008-sea-sun)" />
+    <!-- Brilhos horizontais na água -->
+    <g fill="#ffeeb5" opacity="0.62">
+      <rect x="242" y="280" width="112" height="3.2" rx="1.6" />
+      <rect x="218" y="294" width="152" height="3.6" rx="1.8" />
+      <rect x="252" y="310" width="96" height="3.4" rx="1.7" />
+      <rect x="194" y="328" width="176" height="4" rx="2" />
+      <rect x="228" y="348" width="124" height="4.2" rx="2.1" />
+      <rect x="176" y="370" width="160" height="4.5" rx="2.2" />
+    </g>
+    <g fill="#73dcff" opacity="0.32">
+      <rect x="28" y="256" width="84" height="2.8" rx="1.4" />
+      <rect x="52" y="286" width="112" height="3.2" rx="1.6" />
+      <rect x="16" y="318" width="98" height="3.6" rx="1.8" />
+      <rect x="438" y="264" width="96" height="2.8" rx="1.4" />
+      <rect x="404" y="298" width="82" height="3.2" rx="1.6" />
+    </g>
+
+    <!-- A METRÓPOLE CAPITAL (ilha cercada de oceano) -->
+    <g id="c008-city">
+      <!-- Pontes luminosas em arco ligando às margens -->
+      <g stroke="#1b2e47" stroke-width="2" fill="none">
+        <path d="M-6,252 Q68,236 144,244" stroke="#fff3c4" stroke-width="3.6" />
+        <path d="M-6,256 L144,248" stroke="#c8d8e6" stroke-width="3" />
+        <line x1="36" y1="245" x2="36" y2="262" stroke="#5b7894" stroke-width="2.4" />
+        <line x1="86" y1="242" x2="86" y2="262" stroke="#5b7894" stroke-width="2.4" />
+
+        <path d="M448,244 Q544,232 640,256" stroke="#fff3c4" stroke-width="3.6" />
+        <path d="M448,248 L640,260" stroke="#c8d8e6" stroke-width="3" />
+        <line x1="504" y1="244" x2="504" y2="264" stroke="#5b7894" stroke-width="2.4" />
+        <line x1="564" y1="246" x2="564" y2="266" stroke="#5b7894" stroke-width="2.4" />
+      </g>
+
+      <!-- Reflexo suave da cidade no oceano -->
+      <g opacity="0.22" transform="translate(0, 504) scale(1, -0.58)">
+        <ellipse cx="298" cy="248" rx="164" ry="22" fill="#e8f6ff" />
+        <path d="M226,246 A72,72 0 0,1 370,246 Z" fill="#63e4ff" />
+        <polygon points="282,246 298,64 314,246" fill="#fff3c4" />
+      </g>
+
+      <!-- Base da ilha/plataforma da Capital -->
+      <path d="M116,250 C142,232 214,224 298,224 C382,224 454,232 480,250 L468,266 C418,274 358,278 298,278 C238,278 178,274 128,266 Z" fill="#3a526e" stroke="#142236" stroke-width="3" />
+      <path d="M126,252 C178,260 238,264 298,264 C358,264 418,260 470,252" fill="none" stroke="url(#c008-gold)" stroke-width="4" />
+      <!-- Espuma em volta da ilha -->
+      <path d="M120,267 C180,277 240,281 298,281 C356,281 416,277 476,267" fill="none" stroke="#c8f7ff" stroke-width="2.8" opacity="0.72" />
+
+      <!-- Jardins / parques verdes da orla -->
+      <path d="M142,246 C172,234 212,232 246,240 C278,232 320,232 352,240 C386,232 426,234 456,246 C406,256 192,256 142,246 Z" fill="url(#c008-park)" stroke="#0f4722" stroke-width="2" />
+
+      <!-- Torres secundárias traseiras -->
+      <g stroke="#1b2d47" stroke-width="2.2" stroke-linejoin="round">
+        <polygon points="168,242 174,174 190,174 196,242" fill="url(#c008-ivory)" />
+        <polygon points="198,242 204,152 222,144 228,242" fill="url(#c008-ivory)" />
+        <polygon points="366,242 372,146 390,154 396,242" fill="url(#c008-ivory)" />
+        <polygon points="398,242 404,176 420,176 426,242" fill="url(#c008-ivory)" />
+        <polygon points="242,240 248,136 266,126 272,240" fill="url(#c008-ivory)" />
+        <polygon points="324,240 330,126 348,136 354,240" fill="url(#c008-ivory)" />
+      </g>
+
+      <!-- Domos secundários laterais -->
+      <g stroke="#18304a" stroke-width="2.4">
+        <path d="M138,245 A36,34 0 0,1 210,245 Z" fill="url(#c008-dome)" />
+        <path d="M150,245 A24,33 0 0,1 198,245" fill="none" stroke="#d4ffff" stroke-width="1.2" opacity="0.6" />
+        <path d="M386,245 A36,34 0 0,1 458,245 Z" fill="url(#c008-dome)" />
+        <path d="M398,245 A24,33 0 0,1 446,245" fill="none" stroke="#d4ffff" stroke-width="1.2" opacity="0.6" />
+      </g>
+
+      <!-- Grande Domo Geodésico Central -->
+      <path d="M214,246 A84,82 0 0,1 382,246 Z" fill="url(#c008-dome)" stroke="#18304a" stroke-width="2.8" />
+      <g fill="none" stroke="#e0ffff" stroke-width="1.2" opacity="0.55">
+        <path d="M236,246 A62,81 0 0,1 360,246" />
+        <path d="M262,246 A36,81 0 0,1 334,246" />
+        <path d="M226,214 Q298,200 370,214" />
+        <path d="M248,186 Q298,176 348,186" />
+      </g>
+
+      <!-- TORRE-PINÁCULO CENTRAL (coração da Capital, atravessando acima do domo) -->
+      <g stroke="#1b2b42" stroke-width="2.6" stroke-linejoin="round">
+        <!-- Base larga -->
+        <polygon points="274,246 282,118 298,84 314,118 322,246" fill="url(#c008-ivory)" />
+        <!-- Friso dourado central -->
+        <polygon points="292,244 295,102 298,86 301,102 304,244" fill="url(#c008-gold)" stroke="none" />
+        <!-- Coroa / anel orbital de observação -->
+        <ellipse cx="298" cy="128" rx="34" ry="8" fill="url(#c008-gold)" stroke-width="2.4" />
+        <ellipse cx="298" cy="125" rx="28" ry="5" fill="#fffdf2" stroke="none" />
+        <ellipse cx="298" cy="150" rx="24" ry="5.5" fill="url(#c008-gold)" stroke-width="2" />
+        <!-- Agulha superior com farol -->
+        <polygon points="294,88 298,42 302,88" fill="url(#c008-gold)" stroke-width="2.2" />
+        <circle cx="298" cy="40" r="4.5" fill="#fffde0" stroke="#f2bf44" stroke-width="2" />
+      </g>
+      <!-- Luzes/janelas douradas das torres -->
+      <g fill="#ffe999" opacity="0.92">
+        <rect x="286" y="164" width="4" height="10" rx="1" />
+        <rect x="306" y="164" width="4" height="10" rx="1" />
+        <rect x="284" y="182" width="4" height="12" rx="1" />
+        <rect x="308" y="182" width="4" height="12" rx="1" />
+        <rect x="282" y="202" width="4" height="14" rx="1" />
+        <rect x="310" y="202" width="4" height="14" rx="1" />
+        <rect x="252" y="156" width="3.5" height="9" />
+        <rect x="258" y="172" width="3.5" height="9" />
+        <rect x="336" y="156" width="3.5" height="9" />
+        <rect x="342" y="172" width="3.5" height="9" />
+        <rect x="208" y="172" width="3" height="8" />
+        <rect x="378" y="172" width="3" height="8" />
+        <!-- Luzes da orla -->
+        <circle cx="158" cy="252" r="2.2" />
+        <circle cx="192" cy="256" r="2.2" />
+        <circle cx="228" cy="259" r="2.2" />
+        <circle cx="264" cy="260" r="2.4" />
+        <circle cx="298" cy="261" r="2.6" />
+        <circle cx="332" cy="260" r="2.4" />
+        <circle cx="368" cy="259" r="2.2" />
+        <circle cx="404" cy="256" r="2.2" />
+        <circle cx="438" cy="252" r="2.2" />
+      </g>
+    </g>
+
+    <!-- SACADA PANORÂMICA EM PRIMEIRO PLANO (canto inferior direito -> centro) -->
+    <g id="c008-balcony">
+      <!-- Vidro azulado do guarda-corpo -->
+      <polygon points="354,400 412,334 700,322 700,400" fill="#1b3a59" opacity="0.58" />
+      <!-- Piso e mureta baixa -->
+      <polygon points="340,400 402,366 700,356 700,400" fill="url(#c008-balcony)" stroke="#0d1521" stroke-width="3.2" />
+      <!-- Colunas do guarda-corpo -->
+      <g fill="#d5e2ed" stroke="#122033" stroke-width="2.6">
+        <polygon points="402,374 412,330 424,330 416,374" />
+        <polygon points="508,370 512,326 524,326 520,370" />
+        <polygon points="622,366 624,322 636,322 634,366" />
+      </g>
+      <!-- Corrimão elegante marfim + friso dourado -->
+      <polygon points="348,400 406,324 700,312 700,326 416,338 370,400" fill="url(#c008-ivory)" stroke="#122033" stroke-width="3.2" stroke-linejoin="round" />
+      <path d="M362,400 L414,332 L700,320" fill="none" stroke="url(#c008-gold)" stroke-width="4" />
+    </g>
+
+    <!-- PERSONAGENS FURRY NA SACADA: Governador Leão + Comandante Raposa -->
+    <!-- Comandante Raposa (à esquerda do leão, apontando/admirando a Capital) -->
+    <g id="c008-fox" transform="translate(476, 290)" stroke="#1a1518" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Cauda fofa laranja com ponta creme -->
+      <path d="M12,72 C36,66 48,84 42,108 C30,114 14,104 6,92 Z" fill="url(#c008-fox-fur)" />
+      <path d="M32,86 C43,90 45,100 40,108 C32,110 26,102 27,92 Z" fill="#fff4db" stroke="none" />
+      <!-- Tronco em uniforme azul-turquesa e branco (estende até a borda inferior) -->
+      <path d="M-16,18 C-14,4 12,4 16,20 L24,116 L-20,116 Z" fill="#1e6f8c" />
+      <path d="M-12,18 L6,16 L10,64 L-12,62 Z" fill="#eef6fa" stroke-width="2" />
+      <path d="M-16,60 L18,60 L19,69 L-17,69 Z" fill="url(#c008-gold)" stroke-width="2" />
+      <!-- Friso dourado no ombro -->
+      <path d="M-14,16 C-6,11 6,11 14,17" fill="none" stroke="#f7cf63" stroke-width="4" />
+      <!-- Braço apoiado no corrimão / segurando tablet -->
+      <path d="M-14,22 L-30,42 L-22,48 L-6,32" fill="#eef6fa" />
+      <polygon points="-44,34 -24,38 -28,50 -48,46" fill="#2c3e50" stroke-width="2.2" />
+      <polygon points="-42,36 -27,39 -29,47 -44,44" fill="#63f5ff" stroke="none" />
+      <!-- Pescoço -->
+      <rect x="-5" y="0" width="12" height="14" rx="4" fill="#ff9642" stroke-width="2.2" />
+      <!-- Orelhas pontudas de raposa -->
+      <polygon points="-6,-18 -20,-48 4,-26" fill="url(#c008-fox-fur)" />
+      <polygon points="-6,-22 -14,-40 0,-26" fill="#ffe6c4" stroke="none" />
+      <polygon points="4,-20 20,-48 16,-14" fill="url(#c008-fox-fur)" />
+      <polygon points="6,-22 15,-40 13,-18" fill="#ffe6c4" stroke="none" />
+      <!-- Cabeça em perfil 3/4 olhando para a cidade (esquerda) -->
+      <path d="M-14,-14 C-14,-28 12,-28 16,-12 C18,2 8,10 -4,8 C-12,7 -14,0 -14,-14 Z" fill="url(#c008-fox-fur)" />
+      <!-- Focinho afiado de raposa (esquerda) -->
+      <path d="M-12,-8 L-30,-2 C-28,6 -16,9 -6,7 Z" fill="url(#c008-fox-fur)" />
+      <path d="M-28,0 C-22,6 -12,7 -4,6 L-4,-2 Z" fill="#fff4db" stroke="none" />
+      <circle cx="-29" cy="-2" r="2.6" fill="#1c1414" stroke="none" />
+      <!-- Bochecha peluda creme -->
+      <path d="M-6,-2 C2,-4 10,0 10,6 C2,9 -6,8 -10,4 Z" fill="#fff4db" stroke="none" />
+      <!-- Olho + visor translúcido -->
+      <ellipse cx="-8" cy="-10" rx="2.6" ry="3.2" fill="#1a1a24" stroke="none" />
+      <circle cx="-9" cy="-11" r="1" fill="#ffffff" stroke="none" />
+      <path d="M-16,-14 L-1,-15 L1,-7 L-15,-8 Z" fill="#63f5ff" opacity="0.52" stroke="#184a5c" stroke-width="1.6" />
+    </g>
+
+    <!-- Governador Leão (protagonista imponente à direita, olhando a Capital) -->
+    <g id="c008-lion" transform="translate(578, 250)" stroke="#1c120d" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Capa carmesim esvoaçando para a direita -->
+      <path d="M-18,32 C22,30 62,48 98,102 L122,158 L-4,158 C-14,112 -22,72 -18,32 Z" fill="url(#c008-cape)" />
+      <path d="M20,44 C48,66 72,102 92,154" fill="none" stroke="#ff7a6b" stroke-width="2.6" opacity="0.45" />
+      <path d="M4,52 C22,86 30,122 36,154" fill="none" stroke="#4f0a10" stroke-width="3" opacity="0.55" />
+
+      <!-- Corpo em uniforme de gala branco e azul-marinho -->
+      <path d="M-36,42 C-34,18 28,18 36,44 L44,154 L-38,154 Z" fill="#1c3557" />
+      <path d="M-24,38 L10,36 L12,118 L-24,118 Z" fill="#f7f9fc" stroke-width="2.4" />
+      <!-- Cinto / faixa dourada -->
+      <path d="M-32,108 L26,106 L28,118 L-34,120 Z" fill="url(#c008-gold)" stroke-width="2.4" />
+      <!-- Cordão e medalhão dourado no peito -->
+      <path d="M-18,40 Q0,66 16,44" fill="none" stroke="#f5c953" stroke-width="3.6" />
+      <!-- Ombreiras douradas de gala -->
+      <path d="M-40,36 C-34,24 -14,22 -6,32 L-14,44 L-38,46 Z" fill="url(#c008-gold)" stroke-width="2.6" />
+      <path d="M8,32 C20,22 38,24 44,38 L38,48 L12,44 Z" fill="url(#c008-gold)" stroke-width="2.6" />
+
+      <!-- Braço esquerdo apoiado no corrimão -->
+      <path d="M-34,46 L-54,74 L-40,80 L-22,56" fill="#1c3557" />
+      <ellipse cx="-52" cy="76" rx="9" ry="7" fill="url(#c008-lion-fur)" stroke-width="2.6" />
+
+      <!-- Juba majestosa dourada-acobreada (silhueta icônica!) -->
+      <path d="M-24,-34 C-14,-56 16,-60 32,-44 C48,-38 56,-18 48,0 C54,18 40,38 22,44 C8,52 -16,50 -24,36 C-36,24 -36,-2 -28,-16 C-34,-24 -30,-30 -24,-34 Z" fill="url(#c008-mane)" />
+      <!-- Mechas de luz quente na juba (vinda do pôr do sol à esquerda) -->
+      <path d="M-20,-28 C-10,-46 10,-48 22,-36" fill="none" stroke="#ffcf78" stroke-width="3.6" opacity="0.72" />
+      <path d="M-24,2 C-24,18 -16,32 -4,38" fill="none" stroke="#ffbd59" stroke-width="3" opacity="0.6" />
+      <path d="M24,-30 C38,-20 42,-4 36,12" fill="none" stroke="#5e2407" stroke-width="2.8" opacity="0.55" />
+
+      <!-- Orelha arredondada de leão -->
+      <circle cx="-10" cy="-34" r="9.5" fill="url(#c008-lion-fur)" />
+      <circle cx="-11" cy="-34" r="4.5" fill="#9c551c" stroke="none" />
+
+      <!-- Rosto nobre de leão em perfil 3/4 olhando para a Capital -->
+      <path d="M-26,-24 C-14,-34 6,-28 10,-12 C12,6 0,20 -16,20 C-28,20 -34,12 -34,2 L-44,-2 C-46,-10 -38,-18 -26,-24 Z" fill="url(#c008-lion-fur)" />
+      <!-- Queixo/focinho claro e sorriso sereno -->
+      <path d="M-42,-2 C-38,10 -26,18 -16,16 C-18,6 -24,0 -42,-2 Z" fill="#fff2cc" stroke="none" />
+      <polygon points="-44,-4 -38,-8 -36,-1 -41,2" fill="#3b1d12" stroke="none" />
+      <path d="M-38,6 C-32,9 -26,8 -22,6" fill="none" stroke="#3b1d12" stroke-width="2.2" />
+      <!-- Sobrancelha expressiva e olho focado no horizonte -->
+      <path d="M-30,-16 L-18,-13" stroke="#4f260c" stroke-width="3" />
+      <ellipse cx="-24" cy="-10" rx="2.8" ry="3.2" fill="#1c1410" stroke="none" />
+      <circle cx="-25" cy="-11" r="1.1" fill="#fff7d6" stroke="none" />
+      <!-- Brilho quente do pôr do sol contornando o perfil -->
+      <path d="M-43,-4 C-42,-12 -34,-19 -24,-24" fill="none" stroke="#fff7c7" stroke-width="2.4" opacity="0.85" />
+    </g>
+  </g>
+</svg>
