@@ -74,9 +74,9 @@ Sempre que o `.ods` ou as imagens mudarem, rodar `py gerar_cartas.py` (opcional:
 - **i)** **Impressão (10 cartas por página, coladas sem espaço entre si, 1 mm do esquema = 1 mm no papel):**
   - **Verticais (56 × 87 mm):** A4 **deitado** (`landscape`, 297 × 210 mm), 5 colunas × 2 linhas = 280 × 174 mm, margens `18mm 8.5mm` (18 mm em cima/embaixo, 8,5 mm nas laterais).
   - **Horizontais (87 × 56 mm):** A4 **em pé** (`portrait`, 210 × 297 mm), 2 colunas × 5 linhas = 174 × 280 mm, margens `8.5mm 18mm` (8,5 mm em cima/embaixo, 18 mm nas laterais), sem rotacionar.
-  - Ao trocar a categoria no seletor de `cartas.html`, o `@page` (`#estilo-pagina`) e a grade de impressão (`.grade.print-h`) alternam automaticamente entre os dois modos (também aceita `?cat=<categoria>` na URL).
+  - Ao trocar a categoria no seletor de `cartas.html`, o `@page` (`#estilo-pagina`) e a grade de impressão (`.grade.print-h`) alternam automaticamente entre os dois modos.
   - Na janela de impressão do navegador: escala 100% e sem cabeçalhos e rodapés.
-  - Na tela, a página tem seletor de categoria, filtro por `id`, `title` ou `title_en`, zoom e indicador do modo de impressão.
+  - Na tela, a página tem seletor de categoria (`?cat=<categoria>`), filtro por `id`, `title` ou `title_en` (`?q=<busca>`), zoom e indicador do modo de impressão. Os dois filtros leem e atualizam a query string da URL (via `history.replaceState` sem recarregar quando permitido; em `file://` no Chrome/Edge, que bloqueia `replaceState`, a URL é atualizada ao trocar a categoria, pressionar Enter ou limpar a busca).
 - **j)** **Espaço inseparável (nbsp):** em qualquer coluna de texto (`title`, `text`, `context`, `requisites`, `div*`, `action*`, `vp`), o termo `~` (til) é trocado por um espaço inseparável (U+00A0), que nunca quebra a linha. Também vale o termo `&nbsp;`. O til e o `&nbsp;` não aparecem na carta. Dois usos:
   1. Em `text`, `context` e `title`, juntar palavras, ex.: `Gasta 5~M₡` nunca separa o 5 do M₡.
   2. Nas linhas `div71` a `divb1` (fonte monoespaçada), alinhar ícones entre linhas: o `~` vale exatamente 1 caractere de largura, então `+3 prod-megacredit` na linha de cima e `~- prod-power` na de baixo deixam os dois ícones alinhados.

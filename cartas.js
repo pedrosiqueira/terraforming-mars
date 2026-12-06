@@ -973,6 +973,7 @@
 
   // ---------- página, categorias e impressão ----------
   const grade = document.getElementById('cartas');
+  const formFiltros = document.getElementById('filtros');
   const selCat = document.getElementById('categoria');
   const busca = document.getElementById('busca');
   const infoImp = document.getElementById('info-impressao');
@@ -989,6 +990,8 @@
   }
   const ehHorizontal = (chave) => ['preludios', 'corporacoes', 'colonias', 'automa_corps', 'horizontais'].includes(chave);
 
+  const paramsIniciais = new URLSearchParams(location.search);
+
   // preenche contagens nas opções do seletor
   if (selCat) {
     for (const opt of selCat.options) {
@@ -996,12 +999,44 @@
       opt.textContent = `${opt.textContent} (${n})`;
       if (!n) opt.hidden = true;
     }
-    const paramCat = new URLSearchParams(location.search).get('cat');
+    const paramCat = paramsIniciais.get('cat');
     if (paramCat && [...selCat.options].some((o) => o.value === paramCat && !o.hidden)) {
       selCat.value = paramCat;
     } else if (filtrarCategoria(selCat.value).length === 0) {
       const primeira = [...selCat.options].find((o) => !o.hidden);
       if (primeira) selCat.value = primeira.value;
+    }
+  }
+
+  const paramQ = paramsIniciais.get('q');
+  if (paramQ !== null) busca.value = paramQ;
+  else if (document.activeElement !== busca) busca.value = '';
+
+  // Sincroniza os filtros (?cat=...&q=...) com a URL.
+  // Em file:// no Chrome/Edge, replaceState lança SecurityError; quando
+  // permitirNavegacao é true (troca de categoria, Enter ou limpar busca),
+  // aplica a query string navegando com location.replace.
+  function atualizarUrl(permitirNavegacao) {
+    const atual = new URLSearchParams(location.search);
+    const params = new URLSearchParams(location.search);
+    if (selCat) params.set('cat', selCat.value);
+    const q = busca.value.trim();
+    if (q) params.set('q', q);
+    else params.delete('q');
+    if (atual.get('cat') === params.get('cat') && atual.get('q') === params.get('q')) return false;
+
+    const url = new URL(location.href);
+    const qs = params.toString();
+    url.search = qs ? '?' + qs : '';
+    try {
+      history.replaceState(null, '', url.href);
+      return false;
+    } catch {
+      if (permitirNavegacao) {
+        location.replace(url.href);
+        return true;
+      }
+      return false;
     }
   }
 
@@ -1040,8 +1075,27 @@
   zoom.addEventListener('input', () => document.documentElement.style.setProperty('--mm', zoom.value + 'mm'));
   document.documentElement.style.setProperty('--mm', zoom.value + 'mm');
 
-  if (selCat) selCat.addEventListener('change', renderizarCategoria);
-  busca.addEventListener('input', aplicarBusca);
+  if (selCat) {
+    selCat.addEventListener('change', () => {
+      if (atualizarUrl(true)) return;
+      renderizarCategoria();
+    });
+  }
+  busca.addEventListener('input', () => {
+    aplicarBusca();
+    atualizarUrl(false);
+  });
+  busca.addEventListener('search', () => {
+    if (!busca.value.trim() && new URLSearchParams(location.search).has('q')) {
+      atualizarUrl(true);
+    }
+  });
+  if (formFiltros) {
+    formFiltros.addEventListener('submit', (ev) => {
+      ev.preventDefault();
+      if (!atualizarUrl(true)) aplicarBusca();
+    });
+  }
   document.getElementById('imprimir').addEventListener('click', () => window.print());
 
   renderizarCategoria();
