@@ -79,15 +79,15 @@ Responda apenas "Entendido" e aguarde o primeiro prompt.
 | `018` | Metano de Titã | Base | Não | Plano médio-próximo na decolagem | Nave-tanque (~60% alt.) + reflexo no lago | Pendente |
 | `019` | Hidrogênio Importado | Base | Não | Plano médio-próximo 3/4 | Cargueiro com 3 esferas (~75% larg.) | Pendente |
 | `020` | Posto Avançado de Pesquisa | Base | Sim (1) | Plano médio-curto em perspectiva | Lince (~65% alt.) + posto modular próximo | Pendente |
-| `021` | Porto Espacial de Fobos | Base | Sim (1) | Plano médio-curto em ângulo baixo | Guaxinim (~60% alt.) + cargueiro em Fobos | Antigo (`021.png`) |
-| `022` | Pó Polar Negro | Base | Não | Plano médio-próximo em ângulo alto | Dispersor (~55% larg.) + gelo derretendo | Antigo (`022.png`) |
-| `023` | Algas Árticas | Base | Não | Close-up diagonal de fenda glacial | Algas brilhantes (~65% alt.) entre gelo | Antigo (`023.png`) |
-| `024` | Predadores | Base | Não (fauna real) | Plano médio-curto ao nível do olhar | Tigre e leão reais (~70% da imagem) | Antigo (`024.png`) |
-| `025` | Estação Espacial | Era Corp. | Sim (1) | Plano médio-curto interno (cintura p/ cima) | Gato oficial (~55% alt.) + anel da estação | Antigo (`025.png`) |
-| `026` | Parque Nacional Eos Chasma | Base | Sim (2) | Plano médio-curto na borda do cânion | Panda-vermelho e castor (~60% alt.) + cânion | Antigo (`026.png`) |
-| `027` | Nave Colônia Interestelar | Era Corp. | Não | Plano médio-curto diagonal no espaço | Nave colônia (~72% larg.) + propulsores | Antigo (`027.png`) |
-| `028` | Frota de Segurança | Era Corp. | Sim (2) | Plano médio-curto em ponte de nave | Águia e husky (~65% alt.) + caças lá fora | Antigo (`028.png`) |
-| `029` | Cidade em Cúpula | Base | Não | Plano médio-curto em ângulo leve alto | Cúpula geodésica (~70% larg.) + torres | Antigo (`029.png`) |
+| `021` | Porto Espacial de Fobos | Base | Sim (1) | Plano médio-curto em ângulo baixo | Guaxinim (~60% alt.) + cargueiro em Fobos | **Pronta** (`021.webp`) |
+| `022` | Pó Polar Negro | Base | Não | Plano médio-próximo em ângulo alto | Dispersor (~55% larg.) + gelo derretendo | **Pronta** (`022.webp`) |
+| `023` | Algas Árticas | Base | Não | Close-up diagonal de fenda glacial | Algas brilhantes (~65% alt.) entre gelo | **Pronta** (`023.webp`) |
+| `024` | Predadores | Base | Não (fauna real) | Plano médio-curto ao nível do olhar | Tigre e leão reais (~70% da imagem) | **Pronta** (`024.webp`) |
+| `025` | Estação Espacial | Era Corp. | Sim (1) | Plano médio-curto interno (cintura p/ cima) | Gato oficial (~55% alt.) + anel da estação | **Pronta** (`025.webp`) |
+| `026` | Parque Nacional Eos Chasma | Base | Sim (2) | Plano médio-curto na borda do cânion | Panda-vermelho e castor (~60% alt.) + cânion | **Pronta** (`026.webp`) |
+| `027` | Nave Colônia Interestelar | Era Corp. | Não | Plano médio-curto diagonal no espaço | Nave colônia (~72% larg.) + propulsores | **Pronta** (`027.webp`) |
+| `028` | Frota de Segurança | Era Corp. | Sim (2) | Plano médio-curto em ponte de nave | Águia e husky (~65% alt.) + caças lá fora | **Pronta** (`028.webp`) |
+| `029` | Cidade em Cúpula | Base | Não | Plano médio-curto em ângulo leve alto | Cúpula geodésica (~70% larg.) + torres | **Pronta** (`029.webp`) |
 | `030` | Feixe Lunar | Base | Não | Plano médio-curto em ângulo baixo | Feixe ciano (~75% alt.) + coletor lunar | Antigo (`030.png`) |
 | `031` | Freio Aerodinâmico Ótimo | Base | Não | Close-up diagonal rasante | Cápsula (~60% larg.) + onda de plasma | Antigo (`031.png`) |
 | `032` | Cidade Subterrânea | Base | Não | Plano médio-curto em caverna ampla | Caverna urbana (~65% alt.) + tuneladora | Antigo (`032.png`) |
@@ -320,13 +320,13 @@ Responda apenas "Entendido" e aguarde o primeiro prompt.
 | `259` | Animais Venusianos | Vênus | Sim (1) | Plano médio-curto em biolaboratório | Cientista texugo + criatura venusiana em cúpula | Sem banner |
 | `260` | Insetos Venusianos | Vênus | Não (fauna real) | Macro fechado em rocha ácida | 2 besouros blindados (~62%) em rocha ácida | Sem banner |
 | `261` | Plantas Venusianas | Vênus | Não | Close-up diagonal de baixo p/ cima | Plantas venusianas (~60% alt.) + nuvens âmbar | Sem banner |
-| `P36` | Impressão de Casas | Prelúdio | Não | Plano médio diagonal fechado | Braço impressor 3D (~65% alt.) + parede curva | Sem banner |
-| `P37` | Assentamento em Tubo de Lava | Prelúdio | Não | Plano médio-curto dentro da caverna | Módulos urbanos (~55% larg.) no tubo de lava | Sem banner |
-| `P38` | Investigação Marciana | Prelúdio | Sim (1) | Plano médio-curto (cintura p/ cima) | Texugo geólogo (~65% alt.) + rocha marciana | Sem banner |
-| `P39` | Psicrófilos | Prelúdio | Não (micróbios) | Macro estilizado em ângulo fechado | 3 bactérias (~60% larg.) entre cristais gelo | Sem banner |
-| `P40` | Coordenação de Pesquisa | Prelúdio | Sim (2) | Plano médio frontal (cintura p/ cima) | Coruja e raposa (~65% alt.) + holograma | Sem banner |
-| `P41` | Memorial SF | Prelúdio | Não | Contra-plongée solene fechado | Monumento de três lâminas (~72% alt.) | Sem banner |
-| `P42` | Hotéis Espaciais | Prelúdio | Não | Plano médio-curto em três-quartos | Hotel orbital anelar (~65% larg.) + Terra | Sem banner |
+| `P36` | Impressão de Casas | Prelúdio | Não | Plano médio diagonal fechado | Braço impressor 3D (~65% alt.) + parede curva | **Pronta** (`P36.webp`) |
+| `P37` | Assentamento em Tubo de Lava | Prelúdio | Não | Plano médio-curto dentro da caverna | Módulos urbanos (~55% larg.) no tubo de lava | **Pronta** (`P37.webp`) |
+| `P38` | Investigação Marciana | Prelúdio | Sim (1) | Plano médio-curto (cintura p/ cima) | Texugo geólogo (~65% alt.) + rocha marciana | **Pronta** (`P38.webp`) |
+| `P39` | Psicrófilos | Prelúdio | Não (micróbios) | Macro estilizado em ângulo fechado | 3 bactérias (~60% larg.) entre cristais gelo | **Pronta** (`P39.webp`) |
+| `P40` | Coordenação de Pesquisa | Prelúdio | Sim (2) | Plano médio frontal (cintura p/ cima) | Coruja e raposa (~65% alt.) + holograma | **Pronta** (`P40.webp`) |
+| `P41` | Memorial SF | Prelúdio | Não | Contra-plongée solene fechado | Monumento de três lâminas (~72% alt.) | **Pronta** (`P41.webp`) |
+| `P42` | Hotéis Espaciais | Prelúdio | Não | Plano médio-curto em três-quartos | Hotel orbital anelar (~65% larg.) + Terra | **Pronta** (`P42.webp`) |
 | `C01` | Jatos Comerciais | Colônias | Não | Close-up diagonal ascendente | Jato comercial (~68% larg.) entre nuvens | Sem banner |
 | `C02` | Ataque Aéreo | Colônias | Não | Plano fechado em mergulho diagonal | Caça furtivo (~55% larg.) + feixes e explosão | Sem banner |
 | `C03` | Coletores Atmosféricos | Colônias | Não | Plano médio-curto em ângulo baixo | Coletor flutuante (~65% alt.) + vórtice gás | Sem banner |
