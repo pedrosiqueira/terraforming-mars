@@ -105,7 +105,7 @@ Responda apenas "Entendido" e aguarde o primeiro prompt.
 | `047` | Algas | Base | Não | Plano próximo subaquático | Algas verdes + feixes de luz (~72%) | Antigo (`047.png`) |
 | `048` | Líquen Adaptado | Base | Não | Close-up macro em rocha | Rocha vermelha com líquen vibrante (~68%) | **Pronta** (`048.webp`) |
 | `049` | Tardígrados | Era Corp. | Não (fauna real) | Macro extremo em perfil 3/4 | Tardígrado translúcido gigante (~62%) | Antigo (`049.png`) |
-| `050` | Vírus | Era Corp. | Não (micróbios) | Macro dinâmico em plano fechado | 3 partículas virais geométricas (~66%) | Antigo (`050.png`) |
+| `050` | Vírus | Era Corp. | Não (micróbios) | Macro dinâmico em plano fechado | 3 partículas virais geométricas (~66%) | **Pronta** (`050.webp`) |
 | `051` | Resort Miranda | Era Corp. | Sim (2) | Plano médio interno em ângulo leve | 2 hóspedes (~55% alt.) + paredão gelado | Antigo (`051.png`) |
 | `052` | Peixes | Base | Não (fauna real) | Close-up subaquático diagonal | 2 barracudas (~65% larg.) em água turquesa | Antigo (`052.png`) |
 | `053` | Lago Marineris | Base | Não | Plano médio-alto em ângulo picado | Cachoeira gigante e lago (~70% da cena) | Antigo (`053.png`) |
@@ -116,98 +116,98 @@ Responda apenas "Entendido" e aguarde o primeiro prompt.
 | `058` | Feixe de um Asteroide de Tório | Base | Não | Close-up inclinado no espaço | Asteroide-reator (~50%) + feixe intenso | Antigo (`058.png`) |
 | `059` | Mangue | Base | Não | Plano médio rente à água | Manguezais (~68% alt.) e raízes na água | Antigo (`059.png`) |
 | `060` | Árvores | Base | Não | Plano médio-curto levemente contrapicado | 2 árvores frutíferas (~72% alt.) | Antigo (`060.png`) |
-| `061` | Consórcio do Grande Escarpamento | Era Corp. | Sim (2) | Plano médio-curto interno (cintura p/ cima) | Falcão e texugo (~60% alt.) + escarpa | Antigo (`061.png`) |
-| `062` | Depósito de Minério | Era Corp. | Não | Close-up macro na fenda rochosa | Veios metálicos gigantes (~70% da cena) | Antigo (`062.png`) |
-| `063` | Expedição de Mineração | Base | Sim (2) | Plano médio-curto (cintura p/ cima) | Urso e guaxinim (~62% alt.) + perfuratriz | Antigo (`063.png`) |
-| `064` | Área de Mineração | Era Corp. | Não | Plano médio-curto em perspectiva baixa | Torre de extração (~65% alt.) + duto | Antigo (`064.png`) |
-| `065` | Indústria de Construção | Era Corp. | Sim (1) | Plano médio-curto contrapicado | Castor (~64% alt.) + viga de aço gigante | Antigo (`065.png`) |
-| `066` | Reivindicação de Área | Era Corp. | Sim (1) | Plano médio-curto em contra-plongée | Texugo (~64% alt.) fincando baliza luminosa | Antigo (`066.png`) |
-| `067` | Direitos de Mineração | Base | Sim (2) | Plano médio-curto diagonal interno | Coruja e gato (~62% alt.) + minério central | Antigo (`067.png`) |
-| `068` | Patrocinadores | Era Corp. | Sim (1) | Plano médio-curto em três-quartos | Leão executivo (~68% alt.) + Terra ao fundo | Antigo (`068.png`) |
-| `069` | Catapulta Elétrica | Era Corp. | Não | Plano médio-curto em diagonal | Rampa eletromagnética (~70%) + cápsula | Antigo (`069.png`) |
-| `070` | Catapulta Terrestre | Era Corp. | Não | Close-up orbital em ângulo inclinado | Anel lançador orbital (~60%) + nave de carga | Antigo (`070.png`) |
-| `071` | Ligas Avançadas | Era Corp. | Não | Close-up macro em ângulo baixo | Lingote metálico prismático (~55%) + garras | Antigo (`071.png`) |
-| `072` | Aves | Base | Não (fauna real) | Close-up aéreo dinâmico | Duas aves reais em voo (~65% do quadro) | Antigo (`072.png`) |
-| `073` | Universidade de Marte | Era Corp. | Sim (2) | Plano médio-curto interno | Panda-vermelho e lontra (~65%) + holo-Marte | Antigo (`073.png`) |
-| `074` | Realçadores Virais | Era Corp. | Não (micróbios) | Macro científico em close-up | 2 vírus geométricos (~60%) + membrana celular | Antigo (`074.png`) |
-| `075` | Reboque de Cometa | Base | Não | Plano médio-curto orbital diagonal | Cometa de gelo + rebocador (~68% do quadro) | Antigo (`075.png`) |
-| `076` | Espelhos Espaciais | Base | Não | Plano médio-curto em ângulo alto | Espelhos hexagonais (~65%) + feixe solar | Antigo (`076.png`) |
-| `077` | Energia do Vento Solar | Base | Não | Close-up espacial em diagonal | Sonda coletora (~60%) + ondas de vento solar | Antigo (`077.png`) |
-| `078` | Asteroide de Gelo | Base | Não | Close-up dinâmico de entrada | Asteroide glacial (~58%) + vapor turquesa | Antigo (`078.png`) |
-| `079` | Extrator Quântico | Era Corp. | Não | Close-up frontal simétrico | Anéis giroscópicos + fenda quântica (~70%) | Antigo (`079.png`) |
-| `080` | Asteroide de Gelo Gigante | Base | Não | Close-up épico de impacto | Monólito glacial (~68%) + explosão térmica | Antigo (`080.png`) |
-| `081` | Colônia de Ganímedes | Base | Não | Plano médio em contra-plongée leve | Domo geodésico (~55%) + Júpiter gigante | Antigo (`081.png`) |
-| `082` | Minas Penais de Calisto | Era Corp. | Sim (1) | Plano médio-curto interno (cintura p/ cima) | Diretor texugo (~60%) + escavadeira fora | Antigo (`082.png`) |
-| `083` | Espelho Espacial Gigante | Base | Não | Plano médio diagonal espacial | Espelho hexagonal (~65%) + feixe solar | Antigo (`083.png`) |
-| `084` | Sonda Trans-Netuno | Era Corp. | Não | Close-up diagonal em órbita distante | Sonda dourada (~55%) + rocha gelada | Antigo (`084.png`) |
-| `085` | Distrito Comercial | Era Corp. | Sim (2) | Plano médio-curto em galeria interna | Gato e lontra (~65% alt.) em átrio | Antigo (`085.png`) |
-| `086` | Força de Trabalho Robótica | Era Corp. | Não | Plano médio-curto industrial | Dois robôs montadores (~68% alt.) | Antigo (`086.png`) |
-| `087` | Gramíneas | Base | Não | Macro rente ao solo marciano | Tufos de grama verde (~65% do quadro) | Antigo (`087.png`) |
-| `088` | Urze | Base | Não | Close-up inclinado (plongée 35°) | Moita de urze roxa (~62% do quadro) | Antigo (`088.png`) |
-| `089` | Energia de Peróxido | Base | Não | Plano médio-curto em ângulo baixo | Reator de peróxido (~68% alt.) | Antigo (`089.png`) |
-| `090` | Pesquisa | Era Corp. | Sim (2) | Plano médio interno (dois cientistas) | Coruja e raposa-ártica (~66% alt.) | Antigo (`090.png`) |
-| `091` | Reparo Genético | Era Corp. | Sim (1) | Close-up médio interno (cintura p/ cima) | Panda-vermelho (~55%) + hélice de DNA | Antigo (`091.png`) |
-| `092` | Indústrias de Mineração de Io | Era Corp. | Não | Plano médio em ângulo dinâmico | Torre mineradora (~60%) + magma e Júpiter | Antigo (`092.png`) |
-| `093` | Arbustos | Base | Não | Plano próximo ao nível do solo | Arbusto lenhoso (~64% alt.) contra vento | Antigo (`093.png`) |
-| `094` | Conversor de Massa | Era Corp. | Não | Plano médio fechado centralizado | Anéis magnéticos (~70%) + núcleo violeta | Antigo (`094.png`) |
-| `095` | Complexo de Física | Era Corp. | Sim (1) | Plano médio-curto interno assimétrico | Falcão físico (~58%) + anel supercapacitor | Antigo (`095.png`) |
-| `096` | Estufas | Base | Sim (1) | Plano médio-curto (cintura p/ cima) | Panda-vermelho (~62% alt.) + plantas | Antigo (`096.png`) |
-| `097` | Zona Nuclear | Base | Não | Contra-plongée fechado em diagonal | Cogumelo nuclear (~70% alt.) + cratera | Antigo (`097.png`) |
+| `061` | Consórcio do Grande Escarpamento | Era Corp. | Sim (2) | Plano médio-curto interno (cintura p/ cima) | Falcão e texugo (~60% alt.) + escarpa | **Pronta** (`061.webp`) |
+| `062` | Depósito de Minério | Era Corp. | Não | Close-up macro na fenda rochosa | Veios metálicos gigantes (~70% da cena) | **Pronta** (`062.webp`) |
+| `063` | Expedição de Mineração | Base | Sim (2) | Plano médio-curto (cintura p/ cima) | Urso e guaxinim (~62% alt.) + perfuratriz | **Pronta** (`063.webp`) |
+| `064` | Área de Mineração | Era Corp. | Não | Plano médio-curto em perspectiva baixa | Torre de extração (~65% alt.) + duto | **Pronta** (`064.webp`) |
+| `065` | Indústria de Construção | Era Corp. | Sim (1) | Plano médio-curto contrapicado | Castor (~64% alt.) + viga de aço gigante | **Pronta** (`065.webp`) |
+| `066` | Reivindicação de Área | Era Corp. | Sim (1) | Plano médio-curto em contra-plongée | Texugo (~64% alt.) fincando baliza luminosa | **Pronta** (`066.webp`) |
+| `067` | Direitos de Mineração | Base | Sim (2) | Plano médio-curto diagonal interno | Coruja e gato (~62% alt.) + minério central | **Pronta** (`067.webp`) |
+| `068` | Patrocinadores | Era Corp. | Sim (1) | Plano médio-curto em três-quartos | Leão executivo (~68% alt.) + Terra ao fundo | **Pronta** (`068.webp`) |
+| `069` | Catapulta Elétrica | Era Corp. | Não | Plano médio-curto em diagonal | Rampa eletromagnética (~70%) + cápsula | **Pronta** (`069.webp`) |
+| `070` | Catapulta Terrestre | Era Corp. | Não | Close-up orbital em ângulo inclinado | Anel lançador orbital (~60%) + nave de carga | **Pronta** (`070.webp`) |
+| `071` | Ligas Avançadas | Era Corp. | Não | Close-up macro em ângulo baixo | Lingote metálico prismático (~55%) + garras | **Pronta** (`071.webp`) |
+| `072` | Aves | Base | Não (fauna real) | Close-up aéreo dinâmico | Duas aves reais em voo (~65% do quadro) | **Pronta** (`072.webp`) |
+| `073` | Universidade de Marte | Era Corp. | Sim (2) | Plano médio-curto interno | Panda-vermelho e lontra (~65%) + holo-Marte | **Pronta** (`073.webp`) |
+| `074` | Realçadores Virais | Era Corp. | Não (micróbios) | Macro científico em close-up | 2 vírus geométricos (~60%) + membrana celular | **Pronta** (`074.webp`) |
+| `075` | Reboque de Cometa | Base | Não | Plano médio-curto orbital diagonal | Cometa de gelo + rebocador (~68% do quadro) | **Pronta** (`075.webp`) |
+| `076` | Espelhos Espaciais | Base | Não | Plano médio-curto em ângulo alto | Espelhos hexagonais (~65%) + feixe solar | **Pronta** (`076.webp`) |
+| `077` | Energia do Vento Solar | Base | Não | Close-up espacial em diagonal | Sonda coletora (~60%) + ondas de vento solar | **Pronta** (`077.webp`) |
+| `078` | Asteroide de Gelo | Base | Não | Close-up dinâmico de entrada | Asteroide glacial (~58%) + vapor turquesa | **Pronta** (`078.webp`) |
+| `079` | Extrator Quântico | Era Corp. | Não | Close-up frontal simétrico | Anéis giroscópicos + fenda quântica (~70%) | **Pronta** (`079.webp`) |
+| `080` | Asteroide de Gelo Gigante | Base | Não | Close-up épico de impacto | Monólito glacial (~68%) + explosão térmica | **Pronta** (`080.webp`) |
+| `081` | Colônia de Ganímedes | Base | Não | Plano médio em contra-plongée leve | Domo geodésico (~55%) + Júpiter gigante | **Pronta** (`081.webp`) |
+| `082` | Minas Penais de Calisto | Era Corp. | Sim (1) | Plano médio-curto interno (cintura p/ cima) | Diretor texugo (~60%) + escavadeira fora | **Pronta** (`082.webp`) |
+| `083` | Espelho Espacial Gigante | Base | Não | Plano médio diagonal espacial | Espelho hexagonal (~65%) + feixe solar | **Pronta** (`083.webp`) |
+| `084` | Sonda Trans-Netuno | Era Corp. | Não | Close-up diagonal em órbita distante | Sonda dourada (~55%) + rocha gelada | **Pronta** (`084.webp`) |
+| `085` | Distrito Comercial | Era Corp. | Sim (2) | Plano médio-curto em galeria interna | Gato e lontra (~65% alt.) em átrio | **Pronta** (`085.webp`) |
+| `086` | Força de Trabalho Robótica | Era Corp. | Não | Plano médio-curto industrial | Dois robôs montadores (~68% alt.) | **Pronta** (`086.webp`) |
+| `087` | Gramíneas | Base | Não | Macro rente ao solo marciano | Tufos de grama verde (~65% do quadro) | **Pronta** (`087.webp`) |
+| `088` | Urze | Base | Não | Close-up inclinado (plongée 35°) | Moita de urze roxa (~62% do quadro) | **Pronta** (`088.webp`) |
+| `089` | Energia de Peróxido | Base | Não | Plano médio-curto em ângulo baixo | Reator de peróxido (~68% alt.) | **Pronta** (`089.webp`) |
+| `090` | Pesquisa | Era Corp. | Sim (2) | Plano médio interno (dois cientistas) | Coruja e raposa-ártica (~66% alt.) | **Pronta** (`090.webp`) |
+| `091` | Reparo Genético | Era Corp. | Sim (1) | Close-up médio interno (cintura p/ cima) | Panda-vermelho (~55%) + hélice de DNA | **Pronta** (`091.webp`) |
+| `092` | Indústrias de Mineração de Io | Era Corp. | Não | Plano médio em ângulo dinâmico | Torre mineradora (~60%) + magma e Júpiter | **Pronta** (`092.webp`) |
+| `093` | Arbustos | Base | Não | Plano próximo ao nível do solo | Arbusto lenhoso (~64% alt.) contra vento | **Pronta** (`093.webp`) |
+| `094` | Conversor de Massa | Era Corp. | Não | Plano médio fechado centralizado | Anéis magnéticos (~70%) + núcleo violeta | **Pronta** (`094.webp`) |
+| `095` | Complexo de Física | Era Corp. | Sim (1) | Plano médio-curto interno assimétrico | Falcão físico (~58%) + anel supercapacitor | **Pronta** (`095.webp`) |
+| `096` | Estufas | Base | Sim (1) | Plano médio-curto (cintura p/ cima) | Panda-vermelho (~62% alt.) + plantas | **Pronta** (`096.webp`) |
+| `097` | Zona Nuclear | Base | Não | Contra-plongée fechado em diagonal | Cogumelo nuclear (~70% alt.) + cratera | **Pronta** (`097.webp`) |
 | `098` | Resort Tropical | Era Corp. | Sim (1) | Plano médio-curto em 3/4 | Jaguatirica (~58% alt.) + piscina | Antigo (`098.png`) |
-| `099` | Estação de Pedágio | Era Corp. | Não | Close-up diagonal em órbita | Pórtico de pedágio (~68% larg.) + feixe | Antigo (`099.png`) |
-| `100` | Geradores a Combustível | Base | Não | Close-up frontal em três-quartos | Gerador duplo (~70% alt.) + tubulação | Antigo (`100.png`) |
-| `101` | Siderúrgica de Ferro | Base | Não | Close-up diagonal fechado | Cadinho de ferro (~66% alt.) + eletrodos | Antigo (`101.png`) |
-| `102` | Rede Elétrica | Base | Não | Contra-plongée acentuado fechado | Torre elétrica (~72% alt.) + arcos ciano | Antigo (`102.png`) |
-| `103` | Siderúrgica de Aço | Base | Não | Close-up lateral de alta energia | Conversor de aço (~68% larg.) + faíscas | Antigo (`103.png`) |
-| `104` | Processadora de Minério | Base | Não | Macro angular de cima (3/4) | Britador (~66% larg.) + titânio azul | Antigo (`104.png`) |
-| `105` | Escritório da Terra | Era Corp. | Sim (1) | Plano médio-curto (cintura p/ cima) | Falcão (~60% alt.) + globo da Terra | Antigo (`105.png`) |
-| `106` | Empresa adquirida | Era Corp. | Não | Contra-plongée arquitetônico | Torre esmeralda e ouro (~72% alt.) | Antigo (`106.png`) |
-| `107` | Arquivos de Mídia | Era Corp. | Não | Perspectiva central fechada | Racks de dados (~70% alt.) + hologramas | Antigo (`107.png`) |
-| `108` | Cidade Aberta | Base | Não | Plano médio-curto em terraço elevado | Torres abertas (~65% alt.) + árvores | Antigo (`108.png`) |
-| `109` | Grupo de Mídia | Era Corp. | Sim (1) | Plano médio-curto de estúdio | Raposa âncora (~62% alt.) + câmeras | Antigo (`109.png`) |
-| `110` | Rede de Negócios | Era Corp. | Sim (2) | Plano médio-curto a dois | Husky e texugo (~62% alt.) em lounge | Antigo (`110.png`) |
-| `111` | Contatos de Negócios | Era Corp. | Sim (2) | Plano médio-curto (cintura para cima) | Coruja e lontra executivos (~68% da tela) | Antigo (`111.png`) |
-| `112` | Comitê Subornado | Era Corp. | Sim (2) | Plano médio fechado em ângulo alto | Urso e texugo com maleta (~70% da tela) | Antigo (`112.png`) |
-| `113` | Energia Solar | Base | Não | Plano médio-curto contra-plongée | Painéis solares inclinados (~68% quadro) | Antigo (`113.png`) |
-| `114` | Filtros de Respiração | Base | Não | Close-up diagonal de equipamento | Máscara respiratória com filtros (~62%) | Antigo (`114.png`) |
-| `115` | Fotossíntese Artificial | Base | Não | Close-up vertical inclinado | Reator fotoquímico verde-ouro (~65%) | Antigo (`115.png`) |
-| `116` | Lago Artificial | Base | Não | Plano médio-alto em três-quartos | Lago artificial turquesa e barragem (~65%) | Antigo (`116.png`) |
-| `117` | Energia Geotérmica | Base | Não | Plano baixo dramático sobre fenda | Usina sobre fenda incandescente (~65%) | Antigo (`117.png`) |
-| `118` | Agricultura | Base | Sim (1) | Plano médio-curto em estufa | Panda-vermelho agrônomo e plantação (~66%) | Antigo (`118.png`) |
-| `119` | Selos Antipoeira | Base | Não | Close-up diagonal de vedação | Escotilha travando contra poeira (~70%) | Antigo (`119.png`) |
-| `120` | Área Urbanizada | Base | Não | Plano médio-amplo arquitetônico | Três grandes domos e passarelas (~68%) | Antigo (`120.png`) |
-| `121` | Sabotagem | Era Corp. | Sim (1) | Plano médio-curto de perfil/costas | Gato sabotador na tubulação (~65%) | Antigo (`121.png`) |
-| `122` | Musgo | Base | Não | Macro estilizado rente ao solo | Colônias de musgo e solo úmido (~68%) | Antigo (`122.png`) |
-| `123` | Centro Industrial | Era Corp. | Não | Plano médio fechado industrial | Alto-forno e aço derretido (~68%) | Antigo (`123.png`) |
-| `124` | Assaltantes Contratados | Era Corp. | Sim (2) | Plano médio-curto externo em ação | Tigre e falcão em trajes EVA (~70%) | Antigo (`124.png`) |
-| `125` | Hackers | Era Corp. | Sim (1) | Plano médio-curto com telas à frente | Guaxinim hacker e telas holográficas (~70%) | Antigo (`125.png`) |
-| `126` | Fábricas de GEE | Base | Não | Contra-plongée médio-curto | Reatores de GEE (~65% alt.) + plumas âmbar | Antigo (`126.png`) |
-| `127` | Reservatório Subterrâneo | Base | Não | Close-up diagonal subterrâneo | Jato d'água (~60% alt.) rompendo rocha | Antigo (`127.png`) |
-| `128` | Zona Ecológica | Base | Sim (1) | Plano médio-curto em estufa | Lontra (~58% alt.) + cervo e aves reais | Antigo (`128.png`) |
-| `129` | Zepelins | Base | Não | Close-up aéreo em 3/4 | Zepelim prateado (~68% larg.) sobre Marte | Antigo (`129.png`) |
-| `130` | Vermes | Base | Não (fauna real) | Macro em corte transversal | Vermes (~60% quad.) cavando solo escuro | Antigo (`130.png`) |
-| `131` | Decompositores | Base | Não (micróbios) | Macro rente ao solo | Cogumelos e micróbios (~65% quad.) em tronco | Antigo (`131.png`) |
-| `132` | Energia de Fusão | Base | Sim (1) | Plano médio-curto interno | Coruja (~62% alt.) + reator de fusão ciano | Antigo (`132.png`) |
-| `133` | Fungo Simbiótico | Base | Não (micróbios) | Macro diagonal fechado | Fungo dourado (~60% quad.) + musgo verde | Antigo (`133.png`) |
-| `134` | Fungo de Frio Extremo | Base | Não (micróbios) | Macro de baixo entre cristais | Fungo glacial (~60% quad.) em gelo azul | Antigo (`134.png`) |
-| `135` | Ecossistemas Avançados | Base | Não (fauna real) | Close-up em camadas naturais | Ave, sapo, samambaias e fungos (~70%) | Antigo (`135.png`) |
-| `136` | Grande Represa | Base | Não | Plano médio-curto em diagonal | Grande represa (~65% quad.) + vertedouros | Antigo (`136.png`) |
-| `137` | Cartel | Era Corp. | Sim (2) | Plano médio-curto em sala fechada | Corvo e tigre (~68% larg.) + globo da Terra | Antigo (`137.png`) |
-| `138` | Mina a Céu Aberto | Base | Sim (1) | Plano médio-curto (cintura p/ cima) | Texugo (~64% alt.) + escavadeira de mina | Antigo (`138.png`) |
-| `139` | Energia das Ondas | Base | Não | Close-up rente às ondas | Geradores laranja (~62% larg.) em ondas | Antigo (`139.png`) |
-| `140` | Fluxos de Lava | Base | Não | Close-up diagonal na cratera | Caldeira e rios de lava (~70% do quadro) | Antigo (`140.png`) |
-| `141` | Usina Elétrica | Base | Não | Plano médio-curto em contra-plongée leve | Gerador modular (~65% alt.) + bobinas ciano | Antigo (`141.png`) |
-| `142` | Área de Mohole | Base | Não | Plano médio-curto de ângulo alto | Poço de magma (~60% larg.) + torre de broca | Antigo (`142.png`) |
-| `143` | Grande Comboio | Base | Não | Plano médio espacial em diagonal | Cargueiro gigante (~70% larg.) + 2 naves | Antigo (`143.png`) |
-| `144` | Mina de Titânio | Era Corp. | Não | Close-up diagonal em contra-plongée | Escavadeira laser (~62% alt.) + veios prata | Antigo (`144.png`) |
-| `145` | Energia de Estresse Tectônico | Base | Não | Plano médio-curto frontal inclinado | Torres sísmicas (~68% alt.) + arco elétrico | Antigo (`145.png`) |
-| `146` | Musgo Nitrofílico | Base | Não | Macro estilizado ao nível do solo | Tufo de musgo (~65% larg.) em rocha salgada | Antigo (`146.png`) |
-| `147` | Herbívoros | Base | Não (fauna real) | Plano médio ao nível dos olhos | Dois íbexes (~60% alt.) em colina verde | Antigo (`147.png`) |
-| `148` | Insetos | Base | Não (fauna real) | Macro diagonal bem fechado | Duas abelhas (~58% alt.) sobre flor coral | Antigo (`148.png`) |
-| `149` | Projeto Favorito do CEO | Era Corp. | Sim (2) | Plano médio-curto (cintura p/ cima) | CEO leopardo + engenheira lontra + núcleo | Antigo (`149.png`) |
-| `150` | Tecnologia Antigravidade | Era Corp. | Sim (1) | Plano médio-curto em contra-plongée leve | Cientista coruja (~64% alt.) + caixa flutuante | Antigo (`150.png`) |
-| `151` | Empréstimo para Investimento | Era Corp. | Sim (2) | Plano médio-curto sobre a mesa | Banqueiro texugo + diretora panda-vermelho | Antigo (`151.png`) |
-| `152` | Isolamento Térmico | Base | Não | Close-up arquitetônico em corte | Painel isolante (~70% alt.) contra geada | Antigo (`152.png`) |
+| `099` | Estação de Pedágio | Era Corp. | Não | Close-up diagonal em órbita | Pórtico de pedágio (~68% larg.) + feixe | **Pronta** (`099.webp`) |
+| `100` | Geradores a Combustível | Base | Não | Close-up frontal em três-quartos | Gerador duplo (~70% alt.) + tubulação | **Pronta** (`100.webp`) |
+| `101` | Siderúrgica de Ferro | Base | Não | Close-up diagonal fechado | Cadinho de ferro (~66% alt.) + eletrodos | **Pronta** (`101.webp`) |
+| `102` | Rede Elétrica | Base | Não | Contra-plongée acentuado fechado | Torre elétrica (~72% alt.) + arcos ciano | **Pronta** (`102.webp`) |
+| `103` | Siderúrgica de Aço | Base | Não | Close-up lateral de alta energia | Conversor de aço (~68% larg.) + faíscas | **Pronta** (`103.webp`) |
+| `104` | Processadora de Minério | Base | Não | Macro angular de cima (3/4) | Britador (~66% larg.) + titânio azul | **Pronta** (`104.webp`) |
+| `105` | Escritório da Terra | Era Corp. | Sim (1) | Plano médio-curto (cintura p/ cima) | Falcão (~60% alt.) + globo da Terra | **Pronta** (`105.webp`) |
+| `106` | Empresa adquirida | Era Corp. | Não | Contra-plongée arquitetônico | Torre esmeralda e ouro (~72% alt.) | **Pronta** (`106.webp`) |
+| `107` | Arquivos de Mídia | Era Corp. | Não | Perspectiva central fechada | Racks de dados (~70% alt.) + hologramas | **Pronta** (`107.webp`) |
+| `108` | Cidade Aberta | Base | Não | Plano médio-curto em terraço elevado | Torres abertas (~65% alt.) + árvores | **Pronta** (`108.webp`) |
+| `109` | Grupo de Mídia | Era Corp. | Sim (1) | Plano médio-curto de estúdio | Raposa âncora (~62% alt.) + câmeras | **Pronta** (`109.webp`) |
+| `110` | Rede de Negócios | Era Corp. | Sim (2) | Plano médio-curto a dois | Husky e texugo (~62% alt.) em lounge | **Pronta** (`110.webp`) |
+| `111` | Contatos de Negócios | Era Corp. | Sim (2) | Plano médio-curto (cintura para cima) | Coruja e lontra executivos (~68% da tela) | **Pronta** (`111.webp`) |
+| `112` | Comitê Subornado | Era Corp. | Sim (2) | Plano médio fechado em ângulo alto | Urso e texugo com maleta (~70% da tela) | **Pronta** (`112.webp`) |
+| `113` | Energia Solar | Base | Não | Plano médio-curto contra-plongée | Painéis solares inclinados (~68% quadro) | **Pronta** (`113.webp`) |
+| `114` | Filtros de Respiração | Base | Não | Close-up diagonal de equipamento | Máscara respiratória com filtros (~62%) | **Pronta** (`114.webp`) |
+| `115` | Fotossíntese Artificial | Base | Não | Close-up vertical inclinado | Reator fotoquímico verde-ouro (~65%) | **Pronta** (`115.webp`) |
+| `116` | Lago Artificial | Base | Não | Plano médio-alto em três-quartos | Lago artificial turquesa e barragem (~65%) | **Pronta** (`116.webp`) |
+| `117` | Energia Geotérmica | Base | Não | Plano baixo dramático sobre fenda | Usina sobre fenda incandescente (~65%) | **Pronta** (`117.webp`) |
+| `118` | Agricultura | Base | Sim (1) | Plano médio-curto em estufa | Panda-vermelho agrônomo e plantação (~66%) | **Pronta** (`118.webp`) |
+| `119` | Selos Antipoeira | Base | Não | Close-up diagonal de vedação | Escotilha travando contra poeira (~70%) | **Pronta** (`119.webp`) |
+| `120` | Área Urbanizada | Base | Não | Plano médio-amplo arquitetônico | Três grandes domos e passarelas (~68%) | **Pronta** (`120.webp`) |
+| `121` | Sabotagem | Era Corp. | Sim (1) | Plano médio-curto de perfil/costas | Gato sabotador na tubulação (~65%) | **Pronta** (`121.webp`) |
+| `122` | Musgo | Base | Não | Macro estilizado rente ao solo | Colônias de musgo e solo úmido (~68%) | **Pronta** (`122.webp`) |
+| `123` | Centro Industrial | Era Corp. | Não | Plano médio fechado industrial | Alto-forno e aço derretido (~68%) | **Pronta** (`123.webp`) |
+| `124` | Assaltantes Contratados | Era Corp. | Sim (2) | Plano médio-curto externo em ação | Tigre e falcão em trajes EVA (~70%) | **Pronta** (`124.webp`) |
+| `125` | Hackers | Era Corp. | Sim (1) | Plano médio-curto com telas à frente | Guaxinim hacker e telas holográficas (~70%) | **Pronta** (`125.webp`) |
+| `126` | Fábricas de GEE | Base | Não | Contra-plongée médio-curto | Reatores de GEE (~65% alt.) + plumas âmbar | **Pronta** (`126.webp`) |
+| `127` | Reservatório Subterrâneo | Base | Não | Close-up diagonal subterrâneo | Jato d'água (~60% alt.) rompendo rocha | **Pronta** (`127.webp`) |
+| `128` | Zona Ecológica | Base | Sim (1) | Plano médio-curto em estufa | Lontra (~58% alt.) + cervo e aves reais | **Pronta** (`128.webp`) |
+| `129` | Zepelins | Base | Não | Close-up aéreo em 3/4 | Zepelim prateado (~68% larg.) sobre Marte | **Pronta** (`129.webp`) |
+| `130` | Vermes | Base | Não (fauna real) | Macro em corte transversal | Vermes (~60% quad.) cavando solo escuro | **Pronta** (`130.webp`) |
+| `131` | Decompositores | Base | Não (micróbios) | Macro rente ao solo | Cogumelos e micróbios (~65% quad.) em tronco | **Pronta** (`131.webp`) |
+| `132` | Energia de Fusão | Base | Sim (1) | Plano médio-curto interno | Coruja (~62% alt.) + reator de fusão ciano | **Pronta** (`132.webp`) |
+| `133` | Fungo Simbiótico | Base | Não (micróbios) | Macro diagonal fechado | Fungo dourado (~60% quad.) + musgo verde | **Pronta** (`133.webp`) |
+| `134` | Fungo de Frio Extremo | Base | Não (micróbios) | Macro de baixo entre cristais | Fungo glacial (~60% quad.) em gelo azul | **Pronta** (`134.webp`) |
+| `135` | Ecossistemas Avançados | Base | Não (fauna real) | Close-up em camadas naturais | Ave, sapo, samambaias e fungos (~70%) | **Pronta** (`135.webp`) |
+| `136` | Grande Represa | Base | Não | Plano médio-curto em diagonal | Grande represa (~65% quad.) + vertedouros | **Pronta** (`136.webp`) |
+| `137` | Cartel | Era Corp. | Sim (2) | Plano médio-curto em sala fechada | Corvo e tigre (~68% larg.) + globo da Terra | **Pronta** (`137.webp`) |
+| `138` | Mina a Céu Aberto | Base | Sim (1) | Plano médio-curto (cintura p/ cima) | Texugo (~64% alt.) + escavadeira de mina | **Pronta** (`138.webp`) |
+| `139` | Energia das Ondas | Base | Não | Close-up rente às ondas | Geradores laranja (~62% larg.) em ondas | **Pronta** (`139.webp`) |
+| `140` | Fluxos de Lava | Base | Não | Close-up diagonal na cratera | Caldeira e rios de lava (~70% do quadro) | **Pronta** (`140.webp`) |
+| `141` | Usina Elétrica | Base | Não | Plano médio-curto em contra-plongée leve | Gerador modular (~65% alt.) + bobinas ciano | **Pronta** (`141.webp`) |
+| `142` | Área de Mohole | Base | Não | Plano médio-curto de ângulo alto | Poço de magma (~60% larg.) + torre de broca | **Pronta** (`142.webp`) |
+| `143` | Grande Comboio | Base | Não | Plano médio espacial em diagonal | Cargueiro gigante (~70% larg.) + 2 naves | **Pronta** (`143.webp`) |
+| `144` | Mina de Titânio | Era Corp. | Não | Close-up diagonal em contra-plongée | Escavadeira laser (~62% alt.) + veios prata | **Pronta** (`144.webp`) |
+| `145` | Energia de Estresse Tectônico | Base | Não | Plano médio-curto frontal inclinado | Torres sísmicas (~68% alt.) + arco elétrico | **Pronta** (`145.webp`) |
+| `146` | Musgo Nitrofílico | Base | Não | Macro estilizado ao nível do solo | Tufo de musgo (~65% larg.) em rocha salgada | **Pronta** (`146.webp`) |
+| `147` | Herbívoros | Base | Não (fauna real) | Plano médio ao nível dos olhos | Dois íbexes (~60% alt.) em colina verde | **Pronta** (`147.webp`) |
+| `148` | Insetos | Base | Não (fauna real) | Macro diagonal bem fechado | Duas abelhas (~58% alt.) sobre flor coral | **Pronta** (`148.webp`) |
+| `149` | Projeto Favorito do CEO | Era Corp. | Sim (2) | Plano médio-curto (cintura p/ cima) | CEO leopardo + engenheira lontra + núcleo | **Pronta** (`149.webp`) |
+| `150` | Tecnologia Antigravidade | Era Corp. | Sim (1) | Plano médio-curto em contra-plongée leve | Cientista coruja (~64% alt.) + caixa flutuante | **Pronta** (`150.webp`) |
+| `151` | Empréstimo para Investimento | Era Corp. | Sim (2) | Plano médio-curto sobre a mesa | Banqueiro texugo + diretora panda-vermelho | **Pronta** (`151.webp`) |
+| `152` | Isolamento Térmico | Base | Não | Close-up arquitetônico em corte | Painel isolante (~70% alt.) contra geada | **Pronta** (`152.webp`) |
 | `153` | Tecnologia de Adaptação | Base | Sim (1) | Plano médio-curto (cintura p/ cima) | Falcão com capacete (~66% alt.) + sonda | Antigo (`153.png`) |
 | `154` | Contrato de Conservação | Era Corp. | Sim (1) | Plano médio-curto em estufa fechada | Gata técnica (~64% alt.) + trocador térmico | **Pronta** (`154.webp`) |
 | `155` | Microrganismos Criados | Base | Não (micróbios) | Macro microscópico em diagonal | 3 micróbios ciano-lima (~62% alt.) no gelo | **Pronta** (`155.webp`) |
