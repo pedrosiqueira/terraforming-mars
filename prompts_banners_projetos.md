@@ -209,13 +209,13 @@ Responda apenas "Entendido" e aguarde o primeiro prompt.
 | `151` | Empréstimo para Investimento | Era Corp. | Sim (2) | Plano médio-curto sobre a mesa | Banqueiro texugo + diretora panda-vermelho | Antigo (`151.png`) |
 | `152` | Isolamento Térmico | Base | Não | Close-up arquitetônico em corte | Painel isolante (~70% alt.) contra geada | Antigo (`152.png`) |
 | `153` | Tecnologia de Adaptação | Base | Sim (1) | Plano médio-curto (cintura p/ cima) | Falcão com capacete (~66% alt.) + sonda | Antigo (`153.png`) |
-| `154` | Contrato de Conservação | Era Corp. | Sim (1) | Plano médio-curto em estufa fechada | Gata técnica (~64% alt.) + trocador térmico | Antigo (`154.png`) |
-| `155` | Microrganismos Criados | Base | Não (micróbios) | Macro microscópico em diagonal | 3 micróbios ciano-lima (~62% alt.) no gelo | Antigo (`155.png`) |
-| `156` | Tecnologia Padrão | Era Corp. | Sim (1) | Plano médio-curto em bancada | Lontra engenheira (~62% alt.) + núcleo modular | Antigo (`156.png`) |
-| `157` | Bactérias Redutoras de Nitrito | Base | Não (micróbios) | Macro diagonal estilizado | Bactérias (~55% quad.) + bolhas de nitrogênio | Antigo (`157.png`) |
-| `158` | Micróbios Industriais | Base | Não (micróbios) | Close-up frontal no biorreator | Tanque de micróbios (~65% alt.) + aço fundido | Antigo (`158.png`) |
-| `159` | Líquen | Base | Não | Macro em ângulo baixo | Líquen vivo (~60% larg.) sobre rocha e geada | Antigo (`159.png`) |
-| `160` | Consórcio de Distribuição de Energia | Era Corp. | Sim (2) | Plano médio-curto sobre mesa | Dois executivos (~60% alt.) + rede elétrica | Antigo (`160.png`) |
+| `154` | Contrato de Conservação | Era Corp. | Sim (1) | Plano médio-curto em estufa fechada | Gata técnica (~64% alt.) + trocador térmico | **Pronta** (`154.webp`) |
+| `155` | Microrganismos Criados | Base | Não (micróbios) | Macro microscópico em diagonal | 3 micróbios ciano-lima (~62% alt.) no gelo | **Pronta** (`155.webp`) |
+| `156` | Tecnologia Padrão | Era Corp. | Sim (1) | Plano médio-curto em bancada | Lontra engenheira (~62% alt.) + núcleo modular | **Pronta** (`156.webp`) |
+| `157` | Bactérias Redutoras de Nitrito | Base | Não (micróbios) | Macro diagonal estilizado | Bactérias (~55% quad.) + bolhas de nitrogênio | **Pronta** (`157.webp`) |
+| `158` | Micróbios Industriais | Base | Não (micróbios) | Close-up frontal no biorreator | Tanque de micróbios (~65% alt.) + aço fundido | **Pronta** (`158.webp`) |
+| `159` | Líquen | Base | Não | Macro em ângulo baixo | Líquen vivo (~60% larg.) sobre rocha e geada | **Pronta** (`159.webp`) |
+| `160` | Consórcio de Distribuição de Energia | Era Corp. | Sim (2) | Plano médio-curto sobre mesa | Dois executivos (~60% alt.) + rede elétrica | **Pronta** (`160.webp`) |
 | `161` | Comboio de Europa | Base | Não | Plano médio-curto espacial | Cargueiro (~50% larg.) rebocando gelo de Europa | **Pronta** (`161.webp`) |
 | `162` | GEE Importados | Base | Não | Close-up diagonal na atmosfera | Tanque orbital (~48% larg.) liberando gás âmbar | **Pronta** (`162.webp`) |
 | `163` | Nitrogênio Importado | Base | Não | Plano médio-curto em altitude | Duas naves-cisterna (~55% larg.) + rastro azul | **Pronta** (`163.webp`) |
