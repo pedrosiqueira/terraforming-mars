@@ -216,17 +216,17 @@ Responda apenas "Entendido" e aguarde o primeiro prompt.
 | `158` | Micróbios Industriais | Base | Não (micróbios) | Close-up frontal no biorreator | Tanque de micróbios (~65% alt.) + aço fundido | Antigo (`158.png`) |
 | `159` | Líquen | Base | Não | Macro em ângulo baixo | Líquen vivo (~60% larg.) sobre rocha e geada | Antigo (`159.png`) |
 | `160` | Consórcio de Distribuição de Energia | Era Corp. | Sim (2) | Plano médio-curto sobre mesa | Dois executivos (~60% alt.) + rede elétrica | Antigo (`160.png`) |
-| `161` | Comboio de Europa | Base | Não | Plano médio-curto espacial | Cargueiro (~50% larg.) rebocando gelo de Europa | Antigo (`161.png`) |
-| `162` | GEE Importados | Base | Não | Close-up diagonal na atmosfera | Tanque orbital (~48% larg.) liberando gás âmbar | Antigo (`162.png`) |
-| `163` | Nitrogênio Importado | Base | Não | Plano médio-curto em altitude | Duas naves-cisterna (~55% larg.) + rastro azul | Antigo (`163.png`) |
-| `164` | Micro-Moinhos | Base | Não | Close-up ao nível do solo | Dois micro-moinhos (~62% alt.) com bobina quente | Antigo (`164.png`) |
-| `165` | Geradores de Campo Magnético | Base | Não | Contra-plongée próximo | Torre toroidal (~65% alt.) + escudo magnético | Antigo (`165.png`) |
-| `166` | Ônibus Espaciais | Base | Não | Close-up dinâmico em 3/4 | Ônibus espacial (~64% larg.) planando em nuvens | Antigo (`166.png`) |
-| `167` | Importação de GEE Avançados | Base | Não | Close-up em perspectiva orbital | Dispensador hexagonal (~55% larg.) + gás verde | Antigo (`167.png`) |
-| `168` | Moinhos de Vento | Base | Não | Contra-plongée bem próximo | Rotor e pás de turbina (~70% alt.) no céu azul | Antigo (`168.png`) |
-| `169` | Agricultura de Tundra | Base | Sim (1) | Plano médio-curto agachado | Panda-vermelho (~64% alt.) + brotos na tundra | Antigo (`169.png`) |
-| `170` | Asteroide de Amônia com Freio Aerodinâmico | Base | Não | Close-up diagonal de entrada | Asteroide turquesa (~48% alt.) + chama verde | Antigo (`170.png`) |
-| `171` | Domo de Campo Magnético | Base | Não | Plano médio-curto frontal-diagonal | Domo verde (~55% alt.) e arco magnético ciano | Antigo (`171.png`) |
+| `161` | Comboio de Europa | Base | Não | Plano médio-curto espacial | Cargueiro (~50% larg.) rebocando gelo de Europa | **Pronta** (`161.webp`) |
+| `162` | GEE Importados | Base | Não | Close-up diagonal na atmosfera | Tanque orbital (~48% larg.) liberando gás âmbar | **Pronta** (`162.webp`) |
+| `163` | Nitrogênio Importado | Base | Não | Plano médio-curto em altitude | Duas naves-cisterna (~55% larg.) + rastro azul | **Pronta** (`163.webp`) |
+| `164` | Micro-Moinhos | Base | Não | Close-up ao nível do solo | Dois micro-moinhos (~62% alt.) com bobina quente | **Pronta** (`164.webp`) |
+| `165` | Geradores de Campo Magnético | Base | Não | Contra-plongée próximo | Torre toroidal (~65% alt.) + escudo magnético | **Pronta** (`165.webp`) |
+| `166` | Ônibus Espaciais | Base | Não | Close-up dinâmico em 3/4 | Ônibus espacial (~64% larg.) planando em nuvens | **Pronta** (`166.webp`) |
+| `167` | Importação de GEE Avançados | Base | Não | Close-up em perspectiva orbital | Dispensador hexagonal (~55% larg.) + gás verde | **Pronta** (`167.webp`) |
+| `168` | Moinhos de Vento | Base | Não | Contra-plongée bem próximo | Rotor e pás de turbina (~70% alt.) no céu azul | **Pronta** (`168.webp`) |
+| `169` | Agricultura de Tundra | Base | Sim (1) | Plano médio-curto agachado | Panda-vermelho (~64% alt.) + brotos na tundra | **Pronta** (`169.webp`) |
+| `170` | Asteroide de Amônia com Freio Aerodinâmico | Base | Não | Close-up diagonal de entrada | Asteroide turquesa (~48% alt.) + chama verde | **Pronta** (`170.webp`) |
+| `171` | Domo de Campo Magnético | Base | Não | Plano médio-curto frontal-diagonal | Domo verde (~55% alt.) e arco magnético ciano | **Pronta** (`171.webp`) |
 | `172` | Animais de Estimação | Base | Sim (1) | Plano médio-curto interno (cintura p/ cima) | Urso tutor + gato e cão reais (~65% alt.) | **Pronta** (`172.webp`) |
 | `173` | Habitats Protegidos | Era Corp. | Sim (1) | Plano médio-curto em três-quartos | Guarda texugo (~65% alt.) + bio-domo blindado | **Pronta** (`173.webp`) |
 | `174` | Vale Protegido | Base | Não | Plano médio em ângulo alto moderado | Dique curvo + vale verde (~68% alt.) | **Pronta** (`174.webp`) |
