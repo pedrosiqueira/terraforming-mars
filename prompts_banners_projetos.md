@@ -93,13 +93,13 @@ Responda apenas "Entendido" e aguarde o primeiro prompt.
 | `035` | Formigas | Base | Não (fauna real) | Macro ao nível do solo | 3 formigas grandes (~65% larg.) + musgo | **Pronta** (`035.webp`) |
 | `036` | Liberação de Gases Inertes | Base | Não | Plano médio fechado em ângulo baixo | Tanques esféricos + pluma gasosa (~62%) | **Pronta** (`036.webp`) |
 | `037` | Asteroide Rico em Nitrogênio | Base | Não | Close-up espacial em diagonal | Asteroide congelado azul-ciano (~52%) | **Pronta** (`037.webp`) |
-| `038` | Construção de Rovers | Base | Sim (1) | Plano médio-curto em hangar fechado | Castor engenheiro + rover (~65%) | Antigo (`038.png`) |
-| `039` | Colisão de Deimos | Base | Não | Plano próximo inclinado dramático | Lua Deimos em impacto sobre Marte (~60%) | Antigo (`039.png`) |
-| `040` | Mineração de Asteroides | Base | Sim (1) | Plano médio-curto espacial diagonal | Texugo minerador + cristais + Júpiter | Antigo (`040.png`) |
-| `041` | Fábrica de Alimentos | Base | Sim (1) | Plano médio-curto interno limpo | Lontra técnica + esteira de alimentos | Antigo (`041.png`) |
-| `042` | Arqueabactérias | Base | Não (micróbios) | Macro estilizado em plano fechado | 3 arqueabactérias verdes (~68%) | Antigo (`042.png`) |
-| `043` | Processamento de Carbonatos | Base | Não | Plano médio fechado três-quartos | Forno de carbonatos + jato térmico | Antigo (`043.png`) |
-| `044` | Reserva Natural | Base | Sim (1) | Plano médio-curto em paisagem natural | Falcão de capacete + arco marciano | Antigo (`044.png`) |
+| `038` | Construção de Rovers | Base | Sim (1) | Plano médio-curto em hangar fechado | Castor engenheiro + rover (~65%) | **Pronta** (`038.webp`) |
+| `039` | Colisão de Deimos | Base | Não | Plano próximo inclinado dramático | Lua Deimos em impacto sobre Marte (~60%) | **Pronta** (`039.webp`) |
+| `040` | Mineração de Asteroides | Base | Sim (1) | Plano médio-curto espacial diagonal | Texugo minerador + cristais + Júpiter | **Pronta** (`040.webp`) |
+| `041` | Fábrica de Alimentos | Base | Sim (1) | Plano médio-curto interno limpo | Lontra técnica + esteira de alimentos | **Pronta** (`041.webp`) |
+| `042` | Arqueabactérias | Base | Não (micróbios) | Macro estilizado em plano fechado | 3 arqueabactérias verdes (~68%) | **Pronta** (`042.webp`) |
+| `043` | Processamento de Carbonatos | Base | Não | Plano médio fechado três-quartos | Forno de carbonatos + jato térmico | **Pronta** (`043.webp`) |
+| `044` | Reserva Natural | Base | Sim (1) | Plano médio-curto em paisagem natural | Falcão de capacete + arco marciano | **Pronta** (`044.webp`) |
 | `045` | Energia Nuclear | Base | Não | Plano médio fechado contraplongée | Reator nuclear + torre + brilho ciano | Antigo (`045.png`) |
 | `046` | Colheita de Raios | Era Corp. | Não | Plano médio fechado vertical | Supercapacitor + raio + receptor (~75%) | Antigo (`046.png`) |
 | `047` | Algas | Base | Não | Plano próximo subaquático | Algas verdes + feixes de luz (~72%) | Antigo (`047.png`) |
