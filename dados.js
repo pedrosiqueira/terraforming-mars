@@ -796,7 +796,7 @@ const BANNERS = {
   "045": "imgs/banner/045.png",
   "046": "imgs/banner/046.png",
   "047": "imgs/banner/047.png",
-  "048": "imgs/banner/048.png",
+  "048": "imgs/banner/048.webp",
   "049": "imgs/banner/049.png",
   "050": "imgs/banner/050.png",
   "051": "imgs/banner/051.png",
