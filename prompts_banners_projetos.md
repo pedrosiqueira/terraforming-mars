@@ -39,19 +39,16 @@ Prompts escritos especificamente para **IAs de imagem mais simples** (como ChatG
 
 ---
 
-## Prompt-base opcional (só se for usar várias cartas no mesmo chat)
+## Prompt-base para gerar imagens das cartas do jogo de tabuleiro Terraforming Mars para impressão na impressora Epson l4260
 
-```text
 Você vai gerar ilustrações horizontais 16:9 para banners pequenos de cartas de tabuleiro (tamanho impresso: 5 cm × 3 cm).
 Siga estas regras em TODAS as imagens:
 1. ESTILO FIXO: ilustração 2D de quadrinhos sci-fi modernos (cel-shaded / animação adulta). Contornos de tinta preto-azulado ou preto-escuro bem visíveis, grossos e uniformes. Pintura em blocos de cor vibrantes com apenas 2 a 3 degraus nítidos de sombra (cel-shading duro, sem textura de óleo, sem fotorrealismo, sem aparência 3D/CGI, sem borrões). Brilhos especulares nítidos em branco ou tom claro.
 2. ENQUADRAMENTO FECHADO: a imagem será impressa muito pequena (5 × 3 cm). Sempre use câmera próxima, formas grandes, poucos elementos e detalhes simples e grossos. Nunca desenhe objetos minúsculos ou panoramas muito distantes.
 3. FULL BLEED: a arte preenche 100% da imagem até as 4 bordas. Sem molduras, sem margens brancas, sem borda de quadrinho. Mantenha os elementos mais importantes fora dos 6% extremos da esquerda e da direita.
 4. ZERO TEXTO: nunca desenhe letras, palavras, números, códigos em naves, logotipos, placas, símbolos químicos, balões de fala, onomatopeias ou telas com texto.
-5. TOM SÉRIO: sci-fi elegante, épico e focado. Nunca faça caretas ou expressões bobas.
 
 Responda apenas "Entendido" e aguarde o primeiro prompt.
-```
 
 ---
 
@@ -74,11 +71,11 @@ Responda apenas "Entendido" e aguarde o primeiro prompt.
 | `013` | Elevador Espacial | Era Corp. | Não | Plano médio-próximo no bonde | Bonde (~40%) + coluna/cabo grosso vertical | **Pronta** (`013.webp`) |
 | `014` | Centro de Desenvolvimento | Era Corp. | Sim (2) | Plano médio-curto (cintura p/ cima) | Gata + husky (~75% alt.) + vidro ciano | **Pronta** (`014.webp`) |
 | `015` | Magnetizador Equatorial | Base | Não | Plano fechado no planeta | Marte inteiro (~68% alt.) + anel e arcos | **Pronta** (`015.webp`) |
-| `016` | Cratera Domada | Base | Não | Aéreo oblíquo fechado | Domo na cratera (~75% larg., ~70% alt.) | Pendente |
-| `017` | Cidade de Noctis | Base | Não | Plano médio no vale | Domo + 3–4 torres (~55% larg.) na névoa | Pendente |
-| `018` | Metano de Titã | Base | Não | Plano médio-próximo na decolagem | Nave-tanque (~60% alt.) + reflexo no lago | Pendente |
-| `019` | Hidrogênio Importado | Base | Não | Plano médio-próximo 3/4 | Cargueiro com 3 esferas (~75% larg.) | Pendente |
-| `020` | Posto Avançado de Pesquisa | Base | Sim (1) | Plano médio-curto em perspectiva | Lince (~65% alt.) + posto modular próximo | Pendente |
+| `016` | Cratera Domada | Base | Não | Aéreo oblíquo fechado | Domo na cratera (~75% larg., ~70% alt.) | **Pronta** (`016.webp`) |
+| `017` | Cidade de Noctis | Base | Não | Plano médio no vale | Domo + 3–4 torres (~55% larg.) na névoa | **Pronta** (`017.webp`) |
+| `018` | Metano de Titã | Base | Não | Plano médio-próximo na decolagem | Nave-tanque (~60% alt.) + reflexo no lago | **Pronta** (`018.webp`) |
+| `019` | Hidrogênio Importado | Base | Não | Plano médio-próximo 3/4 | Cargueiro com 3 esferas (~75% larg.) | **Pronta** (`019.webp`) |
+| `020` | Posto Avançado de Pesquisa | Base | Sim (1) | Plano médio-curto em perspectiva | Lince (~65% alt.) + posto modular próximo | **Pronta** (`020.webp`) |
 | `021` | Porto Espacial de Fobos | Base | Sim (1) | Plano médio-curto em ângulo baixo | Guaxinim (~60% alt.) + cargueiro em Fobos | **Pronta** (`021.webp`) |
 | `022` | Pó Polar Negro | Base | Não | Plano médio-próximo em ângulo alto | Dispersor (~55% larg.) + gelo derretendo | **Pronta** (`022.webp`) |
 | `023` | Algas Árticas | Base | Não | Close-up diagonal de fenda glacial | Algas brilhantes (~65% alt.) entre gelo | **Pronta** (`023.webp`) |
@@ -88,14 +85,14 @@ Responda apenas "Entendido" e aguarde o primeiro prompt.
 | `027` | Nave Colônia Interestelar | Era Corp. | Não | Plano médio-curto diagonal no espaço | Nave colônia (~72% larg.) + propulsores | **Pronta** (`027.webp`) |
 | `028` | Frota de Segurança | Era Corp. | Sim (2) | Plano médio-curto em ponte de nave | Águia e husky (~65% alt.) + caças lá fora | **Pronta** (`028.webp`) |
 | `029` | Cidade em Cúpula | Base | Não | Plano médio-curto em ângulo leve alto | Cúpula geodésica (~70% larg.) + torres | **Pronta** (`029.webp`) |
-| `030` | Feixe Lunar | Base | Não | Plano médio-curto em ângulo baixo | Feixe ciano (~75% alt.) + coletor lunar | Antigo (`030.png`) |
-| `031` | Freio Aerodinâmico Ótimo | Base | Não | Close-up diagonal rasante | Cápsula (~60% larg.) + onda de plasma | Antigo (`031.png`) |
-| `032` | Cidade Subterrânea | Base | Não | Plano médio-curto em caverna ampla | Caverna urbana (~65% alt.) + tuneladora | Antigo (`032.png`) |
-| `033` | Comedores de Regolito | Base | Não (micróbios) | Macro estilizado em rocha marciana | Micróbios (~55%) + bolhas cristalinas | Antigo (`033.png`) |
-| `034` | Bactérias Produtoras de GEE | Base | Não (micróbios) | Macro estilizado de bacilos em suspensão | Bactérias grandes (~65%) + gás dourado | Antigo (`034.png`) |
-| `035` | Formigas | Base | Não (fauna real) | Macro ao nível do solo | 3 formigas grandes (~65% larg.) + musgo | Antigo (`035.png`) |
-| `036` | Liberação de Gases Inertes | Base | Não | Plano médio fechado em ângulo baixo | Tanques esféricos + pluma gasosa (~62%) | Antigo (`036.png`) |
-| `037` | Asteroide Rico em Nitrogênio | Base | Não | Close-up espacial em diagonal | Asteroide congelado azul-ciano (~52%) | Antigo (`037.png`) |
+| `030` | Feixe Lunar | Base | Não | Plano médio-curto em ângulo baixo | Feixe ciano (~75% alt.) + coletor lunar | **Pronta** (`030.webp`) |
+| `031` | Freio Aerodinâmico Ótimo | Base | Não | Close-up diagonal rasante | Cápsula (~60% larg.) + onda de plasma | **Pronta** (`031.webp`) |
+| `032` | Cidade Subterrânea | Base | Não | Plano médio-curto em caverna ampla | Caverna urbana (~65% alt.) + tuneladora | **Pronta** (`032.webp`) |
+| `033` | Comedores de Regolito | Base | Não (micróbios) | Macro estilizado em rocha marciana | Micróbios (~55%) + bolhas cristalinas | **Pronta** (`033.webp`) |
+| `034` | Bactérias Produtoras de GEE | Base | Não (micróbios) | Macro estilizado de bacilos em suspensão | Bactérias grandes (~65%) + gás dourado | **Pronta** (`034.webp`) |
+| `035` | Formigas | Base | Não (fauna real) | Macro ao nível do solo | 3 formigas grandes (~65% larg.) + musgo | **Pronta** (`035.webp`) |
+| `036` | Liberação de Gases Inertes | Base | Não | Plano médio fechado em ângulo baixo | Tanques esféricos + pluma gasosa (~62%) | **Pronta** (`036.webp`) |
+| `037` | Asteroide Rico em Nitrogênio | Base | Não | Close-up espacial em diagonal | Asteroide congelado azul-ciano (~52%) | **Pronta** (`037.webp`) |
 | `038` | Construção de Rovers | Base | Sim (1) | Plano médio-curto em hangar fechado | Castor engenheiro + rover (~65%) | Antigo (`038.png`) |
 | `039` | Colisão de Deimos | Base | Não | Plano próximo inclinado dramático | Lua Deimos em impacto sobre Marte (~60%) | Antigo (`039.png`) |
 | `040` | Mineração de Asteroides | Base | Sim (1) | Plano médio-curto espacial diagonal | Texugo minerador + cristais + Júpiter | Antigo (`040.png`) |
@@ -230,19 +227,19 @@ Responda apenas "Entendido" e aguarde o primeiro prompt.
 | `169` | Agricultura de Tundra | Base | Sim (1) | Plano médio-curto agachado | Panda-vermelho (~64% alt.) + brotos na tundra | Antigo (`169.png`) |
 | `170` | Asteroide de Amônia com Freio Aerodinâmico | Base | Não | Close-up diagonal de entrada | Asteroide turquesa (~48% alt.) + chama verde | Antigo (`170.png`) |
 | `171` | Domo de Campo Magnético | Base | Não | Plano médio-curto frontal-diagonal | Domo verde (~55% alt.) e arco magnético ciano | Antigo (`171.png`) |
-| `172` | Animais de Estimação | Base | Sim (1) | Plano médio-curto interno (cintura p/ cima) | Urso tutor + gato e cão reais (~65% alt.) | Antigo (`172.png`) |
-| `173` | Habitats Protegidos | Era Corp. | Sim (1) | Plano médio-curto em três-quartos | Guarda texugo (~65% alt.) + bio-domo blindado | Antigo (`173.png`) |
-| `174` | Vale Protegido | Base | Não | Plano médio em ângulo alto moderado | Dique curvo + vale verde (~68% alt.) | Antigo (`174.png`) |
-| `175` | Satélites | Era Corp. | Não | Close-up orbital inclinado | Satélite dourado-azul (~65% alt.) em órbita | Antigo (`175.png`) |
-| `176` | Agricultura de Noctis | Base | Sim (1) | Plano médio-curto em cânion | Panda-vermelho (~62% alt.) + canteiros no cânion | Antigo (`176.png`) |
-| `177` | Usina de Eletrólise de Água | Base | Não | Plano médio-curto costeiro | Reatores e tanques (~64% alt.) + arcos elétricos | Antigo (`177.png`) |
-| `178` | Captadores de Calor | Base | Não | Plano médio em ângulo contra-plongée | Torres térmicas cobre-grafite (~70% alt.) | Antigo (`178.png`) |
-| `179` | Fábrica de Solo | Base | Não | Plano médio-curto diagonal | Tambor processador (~65% alt.) e solo fértil | Antigo (`179.png`) |
-| `180` | Fábrica de Combustível | Era Corp. | Não | Plano médio em contra-plongée leve | Tanques criogênicos e foguete (~68% alt.) | Antigo (`180.png`) |
-| `181` | Derretimento da Calota de Gelo | Base | Não | Plano médio-curto dramático | Falésia de gelo (~70% alt.) e cascata azul | Antigo (`181.png`) |
-| `182` | Baluartes Corporativos | Era Corp. | Não | Plano médio em contra-plongée | Torre-fortaleza corporativa (~72% alt.) | Antigo (`182.png`) |
-| `183` | Queima de Biomassa | Base | Não | Close-up industrial frontal-oblíquo | Fornalha em chamas (~65% alt.) e toras | Antigo (`183.png`) |
-| `184` | Gado | Base | Não (fauna real) | Plano médio-curto em campo aberto | Duas vacas reais (~60% alt.) em pasto de domo | Antigo (`184.png`) |
+| `172` | Animais de Estimação | Base | Sim (1) | Plano médio-curto interno (cintura p/ cima) | Urso tutor + gato e cão reais (~65% alt.) | **Pronta** (`172.webp`) |
+| `173` | Habitats Protegidos | Era Corp. | Sim (1) | Plano médio-curto em três-quartos | Guarda texugo (~65% alt.) + bio-domo blindado | **Pronta** (`173.webp`) |
+| `174` | Vale Protegido | Base | Não | Plano médio em ângulo alto moderado | Dique curvo + vale verde (~68% alt.) | **Pronta** (`174.webp`) |
+| `175` | Satélites | Era Corp. | Não | Close-up orbital inclinado | Satélite dourado-azul (~65% alt.) em órbita | **Pronta** (`175.webp`) |
+| `176` | Agricultura de Noctis | Base | Sim (1) | Plano médio-curto em cânion | Panda-vermelho (~62% alt.) + canteiros no cânion | **Pronta** (`176.webp`) |
+| `177` | Usina de Eletrólise de Água | Base | Não | Plano médio-curto costeiro | Reatores e tanques (~64% alt.) + arcos elétricos | **Pronta** (`177.webp`) |
+| `178` | Captadores de Calor | Base | Não | Plano médio em ângulo contra-plongée | Torres térmicas cobre-grafite (~70% alt.) | **Pronta** (`178.webp`) |
+| `179` | Fábrica de Solo | Base | Não | Plano médio-curto diagonal | Tambor processador (~65% alt.) e solo fértil | **Pronta** (`179.webp`) |
+| `180` | Fábrica de Combustível | Era Corp. | Não | Plano médio em contra-plongée leve | Tanques criogênicos e foguete (~68% alt.) | **Pronta** (`180.webp`) |
+| `181` | Derretimento da Calota de Gelo | Base | Não | Plano médio-curto dramático | Falésia de gelo (~70% alt.) e cascata azul | **Pronta** (`181.webp`) |
+| `182` | Baluartes Corporativos | Era Corp. | Não | Plano médio em contra-plongée | Torre-fortaleza corporativa (~72% alt.) | **Pronta** (`182.webp`) |
+| `183` | Queima de Biomassa | Base | Não | Close-up industrial frontal-oblíquo | Fornalha em chamas (~65% alt.) e toras | **Pronta** (`183.webp`) |
+| `184` | Gado | Base | Não (fauna real) | Plano médio-curto em campo aberto | Duas vacas reais (~60% alt.) em pasto de domo | **Pronta** (`184.webp`) |
 | `185` | Conferência do Olimpo | Era Corp. | Sim (3) | Plano médio em sala panorâmica | 3 cientistas furry (~62% alt.) e mesa oval | **Pronta** (`185.webp`) |
 | `186` | Trajes Antirradiação | Era Corp. | Sim (1) | Plano médio-curto (cintura p/ cima) | Gata estilosa em traje (~80% alt.) | **Pronta** (`186.webp`) |
 | `187` | Bombeio de aquífero | Base | Não | Plano médio em ângulo baixo | Estação de bombeio (~60% alt.) + jato d'água | **Pronta** (`187.webp`) |
