@@ -100,12 +100,12 @@ Responda apenas "Entendido" e aguarde o primeiro prompt.
 | `042` | Arqueabactérias | Base | Não (micróbios) | Macro estilizado em plano fechado | 3 arqueabactérias verdes (~68%) | **Pronta** (`042.webp`) |
 | `043` | Processamento de Carbonatos | Base | Não | Plano médio fechado três-quartos | Forno de carbonatos + jato térmico | **Pronta** (`043.webp`) |
 | `044` | Reserva Natural | Base | Sim (1) | Plano médio-curto em paisagem natural | Falcão de capacete + arco marciano | **Pronta** (`044.webp`) |
-| `045` | Energia Nuclear | Base | Não | Plano médio fechado contraplongée | Reator nuclear + torre + brilho ciano | Antigo (`045.png`) |
+| `045` | Energia Nuclear | Base | Não | Plano médio fechado contraplongée | Reator nuclear + torre + brilho ciano | **Pronta** (`045.webp`) |
 | `046` | Colheita de Raios | Era Corp. | Não | Plano médio fechado vertical | Supercapacitor + raio + receptor (~75%) | Antigo (`046.png`) |
 | `047` | Algas | Base | Não | Plano próximo subaquático | Algas verdes + feixes de luz (~72%) | Antigo (`047.png`) |
 | `048` | Líquen Adaptado | Base | Não | Close-up macro em rocha | Rocha vermelha com líquen vibrante (~68%) | **Pronta** (`048.webp`) |
 | `049` | Tardígrados | Era Corp. | Não (fauna real) | Macro extremo em perfil 3/4 | Tardígrado translúcido gigante (~62%) | Antigo (`049.png`) |
-| `050` | Vírus | Era Corp. | Não (micróbios) | Macro dinâmico em plano fechado | 3 partículas virais geométricas (~66%) | **Pronta** (`050.webp`) |
+| `050` | Vírus | Era Corp. | Não (micróbios) | Macro dinâmico em plano fechado | 3 partículas virais geométricas (~66%) | Antigo (`050.png`) |
 | `051` | Resort Miranda | Era Corp. | Sim (2) | Plano médio interno em ângulo leve | 2 hóspedes (~55% alt.) + paredão gelado | Antigo (`051.png`) |
 | `052` | Peixes | Base | Não (fauna real) | Close-up subaquático diagonal | 2 barracudas (~65% larg.) em água turquesa | Antigo (`052.png`) |
 | `053` | Lago Marineris | Base | Não | Plano médio-alto em ângulo picado | Cachoeira gigante e lago (~70% da cena) | Antigo (`053.png`) |
