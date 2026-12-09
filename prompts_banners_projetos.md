@@ -106,7 +106,7 @@ Responda apenas "Entendido" e aguarde o primeiro prompt.
 | `048` | Líquen Adaptado | Base | Não | Close-up macro em rocha | Rocha vermelha com líquen vibrante (~68%) | **Pronta** (`048.webp`) |
 | `049` | Tardígrados | Era Corp. | Não (fauna real) | Macro extremo em perfil 3/4 | Tardígrado translúcido gigante (~62%) | **Pronta** (`049.webp`) |
 | `050` | Vírus | Era Corp. | Não (micróbios) | Macro dinâmico em plano fechado | 3 partículas virais geométricas (~66%) | Antigo (`050.png`) |
-| `051` | Resort Miranda | Era Corp. | Sim (2) | Plano médio interno em ângulo leve | 2 hóspedes (~55% alt.) + paredão gelado | Antigo (`051.png`) |
+| `051` | Resort Miranda | Era Corp. | Sim (2) | Plano médio interno em ângulo leve | 2 hóspedes (~55% alt.) + paredão gelado | **Pronta** (`051.webp`) |
 | `052` | Peixes | Base | Não (fauna real) | Close-up subaquático diagonal | 2 barracudas (~65% larg.) em água turquesa | **Pronta** (`052.webp`) |
 | `053` | Lago Marineris | Base | Não | Plano médio-alto em ângulo picado | Cachoeira gigante e lago (~70% da cena) | **Pronta** (`053.webp`) |
 | `054` | Animais Pequenos | Base | Não (fauna real) | Close-up rasteiro (nível do solo) | 2 roedores reais (~55% larg.) nas rochas | **Pronta** (`054.webp`) |
@@ -153,7 +153,7 @@ Responda apenas "Entendido" e aguarde o primeiro prompt.
 | `095` | Complexo de Física | Era Corp. | Sim (1) | Plano médio-curto interno assimétrico | Falcão físico (~58%) + anel supercapacitor | **Pronta** (`095.webp`) |
 | `096` | Estufas | Base | Sim (1) | Plano médio-curto (cintura p/ cima) | Panda-vermelho (~62% alt.) + plantas | **Pronta** (`096.webp`) |
 | `097` | Zona Nuclear | Base | Não | Contra-plongée fechado em diagonal | Cogumelo nuclear (~70% alt.) + cratera | **Pronta** (`097.webp`) |
-| `098` | Resort Tropical | Era Corp. | Sim (1) | Plano médio-curto em 3/4 | Jaguatirica (~58% alt.) + piscina | Antigo (`098.png`) |
+| `098` | Resort Tropical | Era Corp. | Sim (1) | Plano médio-curto em 3/4 | Jaguatirica (~58% alt.) + piscina | **Pronta** (`098.webp`) |
 | `099` | Estação de Pedágio | Era Corp. | Não | Close-up diagonal em órbita | Pórtico de pedágio (~68% larg.) + feixe | **Pronta** (`099.webp`) |
 | `100` | Geradores a Combustível | Base | Não | Close-up frontal em três-quartos | Gerador duplo (~70% alt.) + tubulação | **Pronta** (`100.webp`) |
 | `101` | Siderúrgica de Ferro | Base | Não | Close-up diagonal fechado | Cadinho de ferro (~66% alt.) + eletrodos | **Pronta** (`101.webp`) |
@@ -208,7 +208,7 @@ Responda apenas "Entendido" e aguarde o primeiro prompt.
 | `150` | Tecnologia Antigravidade | Era Corp. | Sim (1) | Plano médio-curto em contra-plongée leve | Cientista coruja (~64% alt.) + caixa flutuante | **Pronta** (`150.webp`) |
 | `151` | Empréstimo para Investimento | Era Corp. | Sim (2) | Plano médio-curto sobre a mesa | Banqueiro texugo + diretora panda-vermelho | **Pronta** (`151.webp`) |
 | `152` | Isolamento Térmico | Base | Não | Close-up arquitetônico em corte | Painel isolante (~70% alt.) contra geada | **Pronta** (`152.webp`) |
-| `153` | Tecnologia de Adaptação | Base | Sim (1) | Plano médio-curto (cintura p/ cima) | Falcão com capacete (~66% alt.) + sonda | Antigo (`153.png`) |
+| `153` | Tecnologia de Adaptação | Base | Sim (1) | Plano médio-curto (cintura p/ cima) | Falcão com capacete (~66% alt.) + sonda | **Pronta** (`153.webp`) |
 | `154` | Contrato de Conservação | Era Corp. | Sim (1) | Plano médio-curto em estufa fechada | Gata técnica (~64% alt.) + trocador térmico | **Pronta** (`154.webp`) |
 | `155` | Microrganismos Criados | Base | Não (micróbios) | Macro microscópico em diagonal | 3 micróbios ciano-lima (~62% alt.) no gelo | **Pronta** (`155.webp`) |
 | `156` | Tecnologia Padrão | Era Corp. | Sim (1) | Plano médio-curto em bancada | Lontra engenheira (~62% alt.) + núcleo modular | **Pronta** (`156.webp`) |
@@ -256,13 +256,13 @@ Responda apenas "Entendido" e aguarde o primeiro prompt.
 | `198` | Ônibus de Imigrantes | Base | Não | Plano médio dinâmico em 3/4 | Nave de passageiros (~72% larg.) em voo | **Pronta** (`198.webp`) |
 | `199` | Área Restrita | Era Corp. | Sim (1) | Plano médio-curto (cintura p/ cima) | Texugo vigia (~60% alt.) + portão laser | **Pronta** (`199.webp`) |
 | `200` | Cidade dos Imigrantes | Base | Sim (2) | Plano médio-curto (cintura p/ cima) | 2 imigrantes (~62% alt.) dentro do domo | **Pronta** (`200.webp`) |
-| `201` | Extração de Energia | Era Corp. | Sim (1) | Plano médio-curto em contra-plongée | Guaxinim + torre de energia (~68% alt.) | Antigo (`201.png`) |
+| `201` | Extração de Energia | Era Corp. | Sim (1) | Plano médio-curto em contra-plongée | Guaxinim + torre de energia (~68% alt.) | **Pronta** (`201.webp`) |
 | `202` | Detonações Subterrâneas | Base | Não | Corte transversal médio-curto | Câmara térmica subterrânea (~65% alt.) | **Pronta** (`202.webp`) |
 | `203` | Soletta | Base | Não | Plano médio orbital em diagonal | Espelho orbital (~62% larg.) + feixe | **Pronta** (`203.webp`) |
 | `204` | Demonstração de Tecnologia | Era Corp. | Não | Plano médio-curto inclinado | Foguete experimental + sonda (~65% alt.) | **Pronta** (`204.webp`) |
 | `205` | Fábrica Química | Base | Não | Plano médio-curto em perspectiva | Reatores químicos esféricos (~62% alt.) | **Pronta** (`205.webp`) |
 | `206` | Design Especial | Base | Sim (1) | Plano médio-curto em estúdio | Panda-vermelho + holograma 3D (~65% alt.) | **Pronta** (`206.webp`) |
-| `207` | Laboratório Médico | Era Corp. | Sim (1) | Plano médio-curto clínico | Coruja médica + cápsula bio (~68% alt.) | Antigo (`207.png`) |
+| `207` | Laboratório Médico | Era Corp. | Sim (1) | Plano médio-curto clínico | Coruja médica + cápsula bio (~68% alt.) | **Pronta** (`207.webp`) |
 | `208` | Central de IA | Era Corp. | Não | Plano médio simétrico (contra-plongée) | Núcleo monolítico de IA (~72% alt.) | **Pronta** (`208.webp`) |
 | `209` | Asteroide Pequeno | Promo | Não | Plano médio-curto em picado | Cratera recém-aberta + meteorito (~65%) | **Pronta** (`209.webp`) |
 | `210` | Robôs Autorreplicantes | Promo | Não | Plano médio-curto robótico | Robô montando cópia idêntica (~68%) | **Pronta** (`210.webp`) |
