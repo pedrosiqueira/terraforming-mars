@@ -101,20 +101,20 @@ Responda apenas "Entendido" e aguarde o primeiro prompt.
 | `043` | Processamento de Carbonatos | Base | Não | Plano médio fechado três-quartos | Forno de carbonatos + jato térmico | **Pronta** (`043.webp`) |
 | `044` | Reserva Natural | Base | Sim (1) | Plano médio-curto em paisagem natural | Falcão de capacete + arco marciano | **Pronta** (`044.webp`) |
 | `045` | Energia Nuclear | Base | Não | Plano médio fechado contraplongée | Reator nuclear + torre + brilho ciano | **Pronta** (`045.webp`) |
-| `046` | Colheita de Raios | Era Corp. | Não | Plano médio fechado vertical | Supercapacitor + raio + receptor (~75%) | Antigo (`046.png`) |
-| `047` | Algas | Base | Não | Plano próximo subaquático | Algas verdes + feixes de luz (~72%) | Antigo (`047.png`) |
+| `046` | Colheita de Raios | Era Corp. | Não | Plano médio fechado vertical | Supercapacitor + raio + receptor (~75%) | **Pronta** (`046.webp`) |
+| `047` | Algas | Base | Não | Plano próximo subaquático | Algas verdes + feixes de luz (~72%) | **Pronta** (`047.webp`) |
 | `048` | Líquen Adaptado | Base | Não | Close-up macro em rocha | Rocha vermelha com líquen vibrante (~68%) | **Pronta** (`048.webp`) |
-| `049` | Tardígrados | Era Corp. | Não (fauna real) | Macro extremo em perfil 3/4 | Tardígrado translúcido gigante (~62%) | Antigo (`049.png`) |
+| `049` | Tardígrados | Era Corp. | Não (fauna real) | Macro extremo em perfil 3/4 | Tardígrado translúcido gigante (~62%) | **Pronta** (`049.webp`) |
 | `050` | Vírus | Era Corp. | Não (micróbios) | Macro dinâmico em plano fechado | 3 partículas virais geométricas (~66%) | Antigo (`050.png`) |
 | `051` | Resort Miranda | Era Corp. | Sim (2) | Plano médio interno em ângulo leve | 2 hóspedes (~55% alt.) + paredão gelado | Antigo (`051.png`) |
-| `052` | Peixes | Base | Não (fauna real) | Close-up subaquático diagonal | 2 barracudas (~65% larg.) em água turquesa | Antigo (`052.png`) |
-| `053` | Lago Marineris | Base | Não | Plano médio-alto em ângulo picado | Cachoeira gigante e lago (~70% da cena) | Antigo (`053.png`) |
-| `054` | Animais Pequenos | Base | Não (fauna real) | Close-up rasteiro (nível do solo) | 2 roedores reais (~55% larg.) nas rochas | Antigo (`054.png`) |
-| `055` | Agricultura de Algas Marinhas | Base | Não | Plano médio subaquático contrapicado | Algas gigantes (~70% alt.) + boia amarela | Antigo (`055.png`) |
-| `056` | Mina | Era Corp. | Não | Plano médio-curto em três-quartos | Escavadeira rotativa (~65% larg.) na rocha | Antigo (`056.png`) |
-| `057` | Estaleiro de Vesta | Era Corp. | Não | Plano médio-curto diagonal em órbita | Casco de nave no estaleiro (~70% larg.) | Antigo (`057.png`) |
-| `058` | Feixe de um Asteroide de Tório | Base | Não | Close-up inclinado no espaço | Asteroide-reator (~50%) + feixe intenso | Antigo (`058.png`) |
-| `059` | Mangue | Base | Não | Plano médio rente à água | Manguezais (~68% alt.) e raízes na água | Antigo (`059.png`) |
+| `052` | Peixes | Base | Não (fauna real) | Close-up subaquático diagonal | 2 barracudas (~65% larg.) em água turquesa | **Pronta** (`052.webp`) |
+| `053` | Lago Marineris | Base | Não | Plano médio-alto em ângulo picado | Cachoeira gigante e lago (~70% da cena) | **Pronta** (`053.webp`) |
+| `054` | Animais Pequenos | Base | Não (fauna real) | Close-up rasteiro (nível do solo) | 2 roedores reais (~55% larg.) nas rochas | **Pronta** (`054.webp`) |
+| `055` | Agricultura de Algas Marinhas | Base | Não | Plano médio subaquático contrapicado | Algas gigantes (~70% alt.) + boia amarela | **Pronta** (`055.webp`) |
+| `056` | Mina | Era Corp. | Não | Plano médio-curto em três-quartos | Escavadeira rotativa (~65% larg.) na rocha | **Pronta** (`056.webp`) |
+| `057` | Estaleiro de Vesta | Era Corp. | Não | Plano médio-curto diagonal em órbita | Casco de nave no estaleiro (~70% larg.) | **Pronta** (`057.webp`) |
+| `058` | Feixe de um Asteroide de Tório | Base | Não | Close-up inclinado no espaço | Asteroide-reator (~50%) + feixe intenso | **Pronta** (`058.webp`) |
+| `059` | Mangue | Base | Não | Plano médio rente à água | Manguezais (~68% alt.) e raízes na água | **Pronta** (`059.webp`) |
 | `060` | Árvores | Base | Não | Plano médio-curto levemente contrapicado | 2 árvores frutíferas (~72% alt.) | Antigo (`060.png`) |
 | `061` | Consórcio do Grande Escarpamento | Era Corp. | Sim (2) | Plano médio-curto interno (cintura p/ cima) | Falcão e texugo (~60% alt.) + escarpa | **Pronta** (`061.webp`) |
 | `062` | Depósito de Minério | Era Corp. | Não | Close-up macro na fenda rochosa | Veios metálicos gigantes (~70% da cena) | **Pronta** (`062.webp`) |
@@ -263,9 +263,9 @@ Responda apenas "Entendido" e aguarde o primeiro prompt.
 | `205` | Fábrica Química | Base | Não | Plano médio-curto em perspectiva | Reatores químicos esféricos (~62% alt.) | **Pronta** (`205.webp`) |
 | `206` | Design Especial | Base | Sim (1) | Plano médio-curto em estúdio | Panda-vermelho + holograma 3D (~65% alt.) | **Pronta** (`206.webp`) |
 | `207` | Laboratório Médico | Era Corp. | Sim (1) | Plano médio-curto clínico | Coruja médica + cápsula bio (~68% alt.) | Antigo (`207.png`) |
-| `208` | Central de IA | Era Corp. | Não | Plano médio simétrico (contra-plongée) | Núcleo monolítico de IA (~72% alt.) | Antigo (`208.png`) |
+| `208` | Central de IA | Era Corp. | Não | Plano médio simétrico (contra-plongée) | Núcleo monolítico de IA (~72% alt.) | **Pronta** (`208.webp`) |
 | `209` | Asteroide Pequeno | Promo | Não | Plano médio-curto em picado | Cratera recém-aberta + meteorito (~65%) | **Pronta** (`209.webp`) |
-| `210` | Robôs Autorreplicantes | Promo | Não | Plano médio-curto robótico | Robô montando cópia idêntica (~68%) | Antigo (`210.png`) |
+| `210` | Robôs Autorreplicantes | Promo | Não | Plano médio-curto robótico | Robô montando cópia idêntica (~68%) | **Pronta** (`210.webp`) |
 | `211` | Algas da Neve | Promo | Não | Macro estilizado em diagonal | Algas carmesim dentro do gelo (~70%) | **Pronta** (`211.webp`) |
 | `212` | Pinguins | Promo | Não (fauna real) | Plano médio-curto ao nível do gelo | Três pinguins em bloco de gelo (~65%) | Sem banner |
 | `213` | Cartógrafos Aéreos | Vênus | Sim (1) | Plano médio-curto em aeróstato | Lontra com traje (~64% alt.) em Vênus | Sem banner |
