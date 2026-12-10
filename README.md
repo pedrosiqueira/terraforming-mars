@@ -214,5 +214,7 @@ Reduzem sozinhos para caber, exceto o custo e as tags, que ficam sempre com 7,3 
 
 revisão das seguintes cartas de projeto:
 
-- 63 gostaria que não tivesse furry, mas aquelas grandes máquinas, como em "C:\Users\opedr\OneDrive\Pictures\Screenshots\mining-expeddition.png"
+- 063 gostaria que não tivesse furry, mas aquelas grandes máquinas, como em "C:\Users\opedr\OneDrive\Pictures\Screenshots\mining-expeddition.png"
 - 127 queria apenas o aquífero, e não uma água entrando no aquífero (?). a ideia do aquífero é tirar água dele, e não colocar...
+- 174 parece que o mar está adentrando na floresta. queria algo mais plausível como em "C:\Users\opedr\OneDrive\Pictures\Screenshots\protected -valley.png"
+- 185 aqui acho que prefiro mostrar o olimpo e uma construção nele, sem furry

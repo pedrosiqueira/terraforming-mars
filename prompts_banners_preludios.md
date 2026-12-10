@@ -51,67 +51,67 @@ Prompts independentes e prontos para copiar e colar no **Gemini Nano Banana**, c
 | `P03` | Biocombustíveis | Prelúdio | Não | `29,2 × 40,15 mm` | Plano médio-fechado vertical interno | Torre fotobiorreatora verde + visores âmbar + plantas | **Pronta** (`P03.webp`) |
 | `P04` | Biolaboratório | Prelúdio | Sim (1) | `29,2 × 37,60 mm` | Plano médio-curto vertical interno (cintura p/ cima) | Cientista lebre + cápsula iluminada com muda marciana | **Pronta** (`P04.webp`) |
 | `P05` | Suporte à Biosfera | Prelúdio | Não | `29,2 × 40,15 mm` | Câmera baixa vertical em Marte | Muda frondosa + solo verdejando + torre de névoa | **Pronta** (`P05.webp`) |
-| `P06` | Império Empresarial | Prelúdio | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical interno (cintura p/ cima) | Urso executivo + maquete orbital + torres terrestres | Pendente |
-| `P07` | Agricultura em Domos | Prelúdio | Não | `29,2 × 40,15 mm` | Plano médio-baixo vertical dentro da cúpula | Canteiros com batatas + teto geodésico + céu laranja | Pendente |
-| `P08` | Doação | Prelúdio | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical interno (cintura p/ cima) | Gato-siamês aristocrata + maleta com brilho dourado | Pendente |
-| `P09` | Assentamento Inicial | Prelúdio | Não | `29,2 × 37,60 mm` | Plano médio-baixo vertical em Marte | Dois módulos pioneiros + domo-estufa verde + Fobos | Pendente |
-| `P10` | Especialistas em Ecologia | Prelúdio | Sim (2) | `29,2 × 40,15 mm` | Plano médio vertical interno em estufa | Raposa e texugo + planta marciana bioluminescente | Pendente |
-| `P11` | Patrocinador Excêntrico | Prelúdio | Sim (1) | `29,2 × 40,15 mm` | Contra-plongée vertical em átrio monumental | Tigre-dourado extravagante + holograma de foguete | Pendente |
-| `P12` | Floresta Experimental | Prelúdio | Não | `29,2 × 37,60 mm` | Contra-plongée vertical sob cúpula | Corredor de árvores marcianas + torre-sensor ciano | Pendente |
-| `P13` | Mineração Galileana | Prelúdio | Não | `29,2 × 40,15 mm` | Contra-plongée vertical em lua joviana | Torre mineradora com laser + veios + Júpiter gigante | Pendente |
-| `P14` | Grande Aquífero | Prelúdio | Não | `29,2 × 40,15 mm` | Plano vertical fechado em caverna | Cascata colossal + mar subterrâneo turquesa em Marte | Pendente |
-| `P15` | Asteroide Gigante | Prelúdio | Não | `29,2 × 40,15 mm` | Queda vertical dramática em órbita baixa | Asteroide em chamas mergulhando sobre curva de Marte | Pendente |
-| `P16` | Posto de Pesquisa de Io | Prelúdio | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical externo (capacete bolha) | Lince de capacete + posto + vulcão de Io + Júpiter | Pendente |
-| `P17` | Empréstimo | Prelúdio | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical em escritório | Doberman austero + cilindros dourados + ampulheta | Pendente |
-| `P18` | Indústrias Marcianas | Prelúdio | Não | `29,2 × 40,15 mm` | Contra-plongée vertical em polo fabril | Torres industriais + guindaste erguendo viga + solda | Pendente |
-| `P19` | Asteroide Rico em Metais | Prelúdio | Não | `29,2 × 40,15 mm` | Reentrada quase vertical sobre Marte | Asteroide metálico de titânio/ferro em chamas | Pendente |
-| `P20` | Companhia de Metais | Prelúdio | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical em ponte industrial | Executiva pantera-negra + barra bimetálica + siderurgia | Pendente |
-| `P21` | Operações de Mineração | Prelúdio | Não | `29,2 × 40,15 mm` | Plano médio-fechado em ângulo baixo | Roda-cortadora gigante escavando veio metálico | Pendente |
-| `P22` | Mohole | Prelúdio | Não | `29,2 × 40,15 mm` | Plongée vertical vertiginoso | Anéis do poço profundo descendo até magma brilhante | Pendente |
-| `P23` | Escavação Mohole | Prelúdio | Não | `29,2 × 40,15 mm` | Contra-plongée vertical na borda do poço | Torre de extração + caçamba com minério + clarão | Pendente |
-| `P24` | Remessa de Nitrogênio | Prelúdio | Não | `29,2 × 40,15 mm` | Plano médio vertical em descida atmosférica | Cargueiro com 3 tanques liberando gás azul-branco | Pendente |
-| `P25` | Estaleiro Orbital | Prelúdio | Não | `29,2 × 37,60 mm` | Plano médio vertical em órbita terrestre | Esqueleto de nave em montagem + braços + Terra | Pendente |
-| `P26` | Indústrias Polares | Prelúdio | Não | `29,2 × 37,60 mm` | Plano médio-fechado vertical no polo | Usina térmica derretendo calota polar em canais | Pendente |
-| `P27` | Geração de Energia | Prelúdio | Não | `29,2 × 40,15 mm` | Contra-plongée vertical monumental | Três reatores em degraus com núcleos violeta-ciano | Pendente |
-| `P28` | Rede de Pesquisa | Prelúdio | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical interno | Raposa-do-ártico + rede 3D holográfica ascendente | Pendente |
-| `P29` | Assentamento Autossuficiente | Prelúdio | Não | `29,2 × 40,15 mm` | Aéreo oblíquo vertical fechado | Cidade-domo luminosa + parques + anel solar | Pendente |
-| `P30` | Usina de Fundição | Prelúdio | Não | `29,2 × 40,15 mm` | Plano médio vertical interno em usina | Aço fundido embaixo + bolhas de oxigênio subindo | Pendente |
-| `P31` | Apoio da Sociedade | Prelúdio | Sim (2) | `29,2 × 40,15 mm` | Plano médio-curto vertical em praça de domo | Lontra e castor cooperando sob cúpula verde | Pendente |
-| `P32` | Fornecedor | Prelúdio | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical em hangar | Texugo gerente + vigas de aço + cilindros de energia | Pendente |
-| `P33` | Entrega de Suprimentos | Prelúdio | Não | `29,2 × 40,15 mm` | Plano médio vertical em descida final | Cápsula de carga com paraquedas e retrofoguetes | Pendente |
-| `P34` | Empreiteiro da UNMI | Prelúdio | Sim (1) | `29,2 × 37,60 mm` | Plano médio-curto vertical interno | Coordenadora águia + holo-Marte + Terra pela janela | Pendente |
-| `P35` | Agência Espacial Adquirida | Prelúdio | Não | `29,2 × 37,60 mm` | Contra-plongée vertical épico na base | Grande foguete na torre de lançamento ao amanhecer | Pendente |
-| `P43` | Ciência Aplicada | Prelúdio 2 | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical em oficina | Guaxinim conectando núcleo brilhante a 4 prismas | Pendente |
-| `P44` | Aprimoradores Atmosféricos | Prelúdio 2 + Vênus | Não | `29,2 × 37,60 mm` | Plano médio vertical nas nuvens de Vênus | Dirigível processador lançando feixe de vapor azul | Pendente |
-| `P45` | Conselho de Diretores | Prelúdio 2 | Sim (2) | `29,2 × 37,60 mm` | Plano médio vertical em sala de diretoria | Lobo-guará e coruja-real + holo-Marte vertical | Pendente |
-| `P46` | Polo Comercial de Colônias | Prelúdio 2 + Colônias | Não | `29,2 × 40,15 mm` | Plano médio vertical em órbita profunda | Torre-estação de anéis + 2 cargueiros atracando | Pendente |
-| `P47` | Corredores do Poder | Prelúdio 2 + Reviravolta | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical em corredor alto | Corvo-imperial estrategista entre colunas e luz âmbar | Pendente |
-| `P48` | Colonização Precoce | Prelúdio 2 + Colônias | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical externo (capacete bolha) | Raposa de capacete fincando baliza + módulo + anéis | Pendente |
-| `P49` | Polo Comercial Flutuante | Prelúdio 2 | Não | `29,2 × 40,15 mm` | Plano médio vertical sobre mar de nuvens | Plataforma suspensa por cúpula-balão + aerobarco | Pendente |
-| `P50` | Organização Focada | Prelúdio 2 | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical interno limpo | Gata-tigrada trocando cubo apagado por cubo ciano | Pendente |
-| `P51` | Altos Círculos | Prelúdio 2 + Reviravolta | Sim (2) | `29,2 × 40,15 mm` | Plano médio vertical em mezanino orbital | Leoa e cervo aristocratas sob cúpula estelar | Pendente |
-| `P52` | Complexo Industrial | Prelúdio 2 | Não | `29,2 × 40,15 mm` | Contra-plongée vertical de fachada modular | Silos na base + usina no meio + estufa no topo | Pendente |
-| `P53` | Asteroides do Cinturão Principal | Prelúdio 2 | Não | `29,2 × 40,15 mm` | Cascata diagonal vertical no cinturão | 3 asteroides metálicos + mineradora + Júpiter/Marte | Pendente |
-| `P54` | Prêmio Nobel | Prelúdio 2 | Não | `29,2 × 37,60 mm` | Close-up cerimonial vertical em pedestal | Medalha monumental de ouro sob feixe em salão nobre | Pendente |
-| `P55` | Antiga Colônia de Mineração | Prelúdio 2 + Colônias | Não | `29,2 × 37,60 mm` | Plano médio vertical em borda de cratera | Antiga torre/domo desgastados iluminando titânio | Pendente |
-| `P56` | Aliança Planetária | Prelúdio 2 + Vênus | Não | `29,2 × 37,60 mm` | Composição cósmica vertical emblemática | Vênus, Terra e Júpiter ligados por arcos sobre Marte | Pendente |
-| `P57` | Programa de Preservação | Prelúdio 2 | Não | `29,2 × 40,15 mm` | Plano médio vertical em cânion intocado | Arco natural de rocha vermelha + baliza discreta | Pendente |
-| `P58` | Projeto Éden | Prelúdio 2 | Não | `29,2 × 40,15 mm` | Plano vertical em 3 camadas paisagísticas | Oceano na base + floresta no meio + cidade no topo | Pendente |
-| `P59` | Recessão | Prelúdio 2 | Sim (1) | `29,2 × 37,60 mm` | Plano médio-curto vertical financeiro | Raposo-cinzento com barra de ouro + painéis vermelhos | Pendente |
-| `P60` | Ascensão ao Poder | Prelúdio 2 + Reviravolta | Sim (1) | `29,2 × 40,15 mm` | Contra-plongée heroico em plenário | Puma líder discursando em púlpito sob holofotes | Pendente |
-| `P61` | Bactérias do Solo | Prelúdio 2 | Não (micróbios) | `29,2 × 40,15 mm` | Corte transversal macro-vertical do solo | Bactérias luminosas nas raízes + brotos rompendo solo | Pendente |
-| `P62` | Rotas Espaciais | Prelúdio 2 | Não | `29,2 × 40,15 mm` | Plano médio vertical em pórtico orbital | Arco de salto luminoso + cargueiro com rastros | Pendente |
-| `P63` | Infraestrutura Adequada | Prelúdio 2 | Não | `29,2 × 40,15 mm` | Plano médio vertical elevado em Marte | Viaduto com trem maglev + dutos + avenida tubular | Pendente |
-| `P64` | Acordo de Terraformação | Prelúdio 2 | Sim (2) | `29,2 × 40,15 mm` | Plano médio vertical diplomático | Águia e raposa em aperto de mãos + holo-Marte | Pendente |
-| `P65` | Contrato de Vênus | Prelúdio 2 + Vênus | Sim (1) | `29,2 × 37,60 mm` | Plano médio-curto vertical sobre Vênus | Guepardo chefe do conselho + selo dourado + Vênus | Pendente |
-| `P66` | Sombra Solar L1 de Vênus | Prelúdio 2 + Vênus | Não | `29,2 × 37,60 mm` | Alinhamento vertical cósmico | Sol no topo + megavela hexagonal + Vênus sombreado | Pendente |
-| `P67` | Conselheiro do Governo Mundial | Prelúdio 2 | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical em câmara | Coruja-das-torres + 3 anéis holográficos limpos | Pendente |
-| `X39` | Arquivos Corporativos | Promo + Prelúdio | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical em cofre | Panda-vermelho arquivista + estantes luminosas | Pendente |
-| `X40` | Dobrar a Aposta | Promo + Prelúdio | Não | `29,2 × 40,15 mm` | Contra-plongée vertical simétrico | Dois foguetes gêmeos decolando lado a lado | Pendente |
-| `X41` | Fusão | Promo + Prelúdio | Sim (2) | `29,2 × 40,15 mm` | Plano médio-curto vertical em átrio | Husky e raposa CEOs + dois anéis entrelaçados | Pendente |
-| `X42` | Novo Parceiro | Promo + Prelúdio | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical em oficina | Lontra fundadora exibindo motor prismático ciano | Pendente |
-| `X43` | Largada na Frente | Promo + Prelúdio | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical externo (capacete bolha) | Shiba de capacete bolha travado avançando na frente | Pendente |
-| `X49` | Técnicas Antidesertificação | Promo + Prelúdio | Não | `29,2 × 37,60 mm` | Plano médio-baixo vertical no deserto | Raízes fixando duna + blocos bio-cristalizados | Pendente |
+| `P06` | Império Empresarial | Prelúdio | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical interno (cintura p/ cima) | Urso executivo + maquete orbital + torres terrestres | **Pronta** (`P06.webp`) |
+| `P07` | Agricultura em Domos | Prelúdio | Não | `29,2 × 40,15 mm` | Plano médio-baixo vertical dentro da cúpula | Canteiros com batatas + teto geodésico + céu laranja | **Pronta** (`P07.webp`) |
+| `P08` | Doação | Prelúdio | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical interno (cintura p/ cima) | Gato-siamês aristocrata + maleta com brilho dourado | **Pronta** (`P08.webp`) |
+| `P09` | Assentamento Inicial | Prelúdio | Não | `29,2 × 37,60 mm` | Plano médio-baixo vertical em Marte | Dois módulos pioneiros + domo-estufa verde + Fobos | **Pronta** (`P09.webp`) |
+| `P10` | Especialistas em Ecologia | Prelúdio | Sim (2) | `29,2 × 40,15 mm` | Plano médio vertical interno em estufa | Raposa e texugo + planta marciana bioluminescente | **Pronta** (`P10.webp`) |
+| `P11` | Patrocinador Excêntrico | Prelúdio | Sim (1) | `29,2 × 40,15 mm` | Contra-plongée vertical em átrio monumental | Tigre-dourado extravagante + holograma de foguete | **Pronta** (`P11.webp`) |
+| `P12` | Floresta Experimental | Prelúdio | Não | `29,2 × 37,60 mm` | Contra-plongée vertical sob cúpula | Corredor de árvores marcianas + torre-sensor ciano | **Pronta** (`P12.webp`) |
+| `P13` | Mineração Galileana | Prelúdio | Não | `29,2 × 40,15 mm` | Contra-plongée vertical em lua joviana | Torre mineradora com laser + veios + Júpiter gigante | **Pronta** (`P13.webp`) |
+| `P14` | Grande Aquífero | Prelúdio | Não | `29,2 × 40,15 mm` | Plano vertical fechado em caverna | Cascata colossal + mar subterrâneo turquesa em Marte | **Pronta** (`P14.webp`) |
+| `P15` | Asteroide Gigante | Prelúdio | Não | `29,2 × 40,15 mm` | Queda vertical dramática em órbita baixa | Asteroide em chamas mergulhando sobre curva de Marte | **Pronta** (`P15.webp`) |
+| `P16` | Posto de Pesquisa de Io | Prelúdio | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical externo (capacete bolha) | Lince de capacete + posto + vulcão de Io + Júpiter | **Pronta** (`P16.webp`) |
+| `P17` | Empréstimo | Prelúdio | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical em escritório | Doberman austero + cilindros dourados + ampulheta | **Pronta** (`P17.webp`) |
+| `P18` | Indústrias Marcianas | Prelúdio | Não | `29,2 × 40,15 mm` | Contra-plongée vertical em polo fabril | Torres industriais + guindaste erguendo viga + solda | **Pronta** (`P18.webp`) |
+| `P19` | Asteroide Rico em Metais | Prelúdio | Não | `29,2 × 40,15 mm` | Reentrada quase vertical sobre Marte | Asteroide metálico de titânio/ferro em chamas | **Pronta** (`P19.webp`) |
+| `P20` | Companhia de Metais | Prelúdio | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical em ponte industrial | Executiva pantera-negra + barra bimetálica + siderurgia | **Pronta** (`P20.webp`) |
+| `P21` | Operações de Mineração | Prelúdio | Não | `29,2 × 40,15 mm` | Plano médio-fechado em ângulo baixo | Roda-cortadora gigante escavando veio metálico | **Pronta** (`P21.webp`) |
+| `P22` | Mohole | Prelúdio | Não | `29,2 × 40,15 mm` | Plongée vertical vertiginoso | Anéis do poço profundo descendo até magma brilhante | **Pronta** (`P22.webp`) |
+| `P23` | Escavação Mohole | Prelúdio | Não | `29,2 × 40,15 mm` | Contra-plongée vertical na borda do poço | Torre de extração + caçamba com minério + clarão | **Pronta** (`P23.webp`) |
+| `P24` | Remessa de Nitrogênio | Prelúdio | Não | `29,2 × 40,15 mm` | Plano médio vertical em descida atmosférica | Cargueiro com 3 tanques liberando gás azul-branco | **Pronta** (`P24.webp`) |
+| `P25` | Estaleiro Orbital | Prelúdio | Não | `29,2 × 37,60 mm` | Plano médio vertical em órbita terrestre | Esqueleto de nave em montagem + braços + Terra | **Pronta** (`P25.webp`) |
+| `P26` | Indústrias Polares | Prelúdio | Não | `29,2 × 37,60 mm` | Plano médio-fechado vertical no polo | Usina térmica derretendo calota polar em canais | **Pronta** (`P26.webp`) |
+| `P27` | Geração de Energia | Prelúdio | Não | `29,2 × 40,15 mm` | Contra-plongée vertical monumental | Três reatores em degraus com núcleos violeta-ciano | **Pronta** (`P27.webp`) |
+| `P28` | Rede de Pesquisa | Prelúdio | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical interno | Raposa-do-ártico + rede 3D holográfica ascendente | **Pronta** (`P28.webp`) |
+| `P29` | Assentamento Autossuficiente | Prelúdio | Não | `29,2 × 40,15 mm` | Aéreo oblíquo vertical fechado | Cidade-domo luminosa + parques + anel solar | **Pronta** (`P29.webp`) |
+| `P30` | Usina de Fundição | Prelúdio | Não | `29,2 × 40,15 mm` | Plano médio vertical interno em usina | Aço fundido embaixo + bolhas de oxigênio subindo | **Pronta** (`P30.webp`) |
+| `P31` | Apoio da Sociedade | Prelúdio | Sim (2) | `29,2 × 40,15 mm` | Plano médio-curto vertical em praça de domo | Lontra e castor cooperando sob cúpula verde | **Pronta** (`P31.webp`) |
+| `P32` | Fornecedor | Prelúdio | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical em hangar | Texugo gerente + vigas de aço + cilindros de energia | **Pronta** (`P32.webp`) |
+| `P33` | Entrega de Suprimentos | Prelúdio | Não | `29,2 × 40,15 mm` | Plano médio vertical em descida final | Cápsula de carga com paraquedas e retrofoguetes | **Pronta** (`P33.webp`) |
+| `P34` | Empreiteiro da UNMI | Prelúdio | Sim (1) | `29,2 × 37,60 mm` | Plano médio-curto vertical interno | Coordenadora águia + holo-Marte + Terra pela janela | **Pronta** (`P34.webp`) |
+| `P35` | Agência Espacial Adquirida | Prelúdio | Não | `29,2 × 37,60 mm` | Contra-plongée vertical épico na base | Grande foguete na torre de lançamento ao amanhecer | **Pronta** (`P35.webp`) |
+| `P43` | Ciência Aplicada | Prelúdio 2 | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical em oficina | Guaxinim conectando núcleo brilhante a 4 prismas | **Pronta** (`P43.webp`) |
+| `P44` | Aprimoradores Atmosféricos | Prelúdio 2 + Vênus | Não | `29,2 × 37,60 mm` | Plano médio vertical nas nuvens de Vênus | Dirigível processador lançando feixe de vapor azul | **Pronta** (`P44.webp`) |
+| `P45` | Conselho de Diretores | Prelúdio 2 | Sim (2) | `29,2 × 37,60 mm` | Plano médio vertical em sala de diretoria | Lobo-guará e coruja-real + holo-Marte vertical | **Pronta** (`P45.webp`) |
+| `P46` | Polo Comercial de Colônias | Prelúdio 2 + Colônias | Não | `29,2 × 40,15 mm` | Plano médio vertical em órbita profunda | Torre-estação de anéis + 2 cargueiros atracando | **Pronta** (`P46.webp`) |
+| `P47` | Corredores do Poder | Prelúdio 2 + Reviravolta | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical em corredor alto | Corvo-imperial estrategista entre colunas e luz âmbar | **Pronta** (`P47.webp`) |
+| `P48` | Colonização Precoce | Prelúdio 2 + Colônias | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical externo (capacete bolha) | Raposa de capacete fincando baliza + módulo + anéis | **Pronta** (`P48.webp`) |
+| `P49` | Polo Comercial Flutuante | Prelúdio 2 | Não | `29,2 × 40,15 mm` | Plano médio vertical sobre mar de nuvens | Plataforma suspensa por cúpula-balão + aerobarco | **Pronta** (`P49.webp`) |
+| `P50` | Organização Focada | Prelúdio 2 | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical interno limpo | Gata-tigrada trocando cubo apagado por cubo ciano | **Pronta** (`P50.webp`) |
+| `P51` | Altos Círculos | Prelúdio 2 + Reviravolta | Sim (2) | `29,2 × 40,15 mm` | Plano médio vertical em mezanino orbital | Leoa e cervo aristocratas sob cúpula estelar | **Pronta** (`P51.webp`) |
+| `P52` | Complexo Industrial | Prelúdio 2 | Não | `29,2 × 40,15 mm` | Contra-plongée vertical de fachada modular | Silos na base + usina no meio + estufa no topo | **Pronta** (`P52.webp`) |
+| `P53` | Asteroides do Cinturão Principal | Prelúdio 2 | Não | `29,2 × 40,15 mm` | Cascata diagonal vertical no cinturão | 3 asteroides metálicos + mineradora + Júpiter/Marte | **Pronta** (`P53.webp`) |
+| `P54` | Prêmio Nobel | Prelúdio 2 | Não | `29,2 × 37,60 mm` | Close-up cerimonial vertical em pedestal | Medalha monumental de ouro sob feixe em salão nobre | **Pronta** (`P54.webp`) |
+| `P55` | Antiga Colônia de Mineração | Prelúdio 2 + Colônias | Não | `29,2 × 37,60 mm` | Plano médio vertical em borda de cratera | Antiga torre/domo desgastados iluminando titânio | **Pronta** (`P55.webp`) |
+| `P56` | Aliança Planetária | Prelúdio 2 + Vênus | Não | `29,2 × 37,60 mm` | Composição cósmica vertical emblemática | Vênus, Terra e Júpiter ligados por arcos sobre Marte | **Pronta** (`P56.webp`) |
+| `P57` | Programa de Preservação | Prelúdio 2 | Não | `29,2 × 40,15 mm` | Plano médio vertical em cânion intocado | Arco natural de rocha vermelha + baliza discreta | **Pronta** (`P57.webp`) |
+| `P58` | Projeto Éden | Prelúdio 2 | Não | `29,2 × 40,15 mm` | Plano vertical em 3 camadas paisagísticas | Oceano na base + floresta no meio + cidade no topo | **Pronta** (`P58.webp`) |
+| `P59` | Recessão | Prelúdio 2 | Sim (1) | `29,2 × 37,60 mm` | Plano médio-curto vertical financeiro | Raposo-cinzento com barra de ouro + painéis vermelhos | **Pronta** (`P59.webp`) |
+| `P60` | Ascensão ao Poder | Prelúdio 2 + Reviravolta | Sim (1) | `29,2 × 40,15 mm` | Contra-plongée heroico em plenário | Puma líder discursando em púlpito sob holofotes | **Pronta** (`P60.webp`) |
+| `P61` | Bactérias do Solo | Prelúdio 2 | Não (micróbios) | `29,2 × 40,15 mm` | Corte transversal macro-vertical do solo | Bactérias luminosas nas raízes + brotos rompendo solo | **Pronta** (`P61.webp`) |
+| `P62` | Rotas Espaciais | Prelúdio 2 | Não | `29,2 × 40,15 mm` | Plano médio vertical em pórtico orbital | Arco de salto luminoso + cargueiro com rastros | **Pronta** (`P62.webp`) |
+| `P63` | Infraestrutura Adequada | Prelúdio 2 | Não | `29,2 × 40,15 mm` | Plano médio vertical elevado em Marte | Viaduto com trem maglev + dutos + avenida tubular | **Pronta** (`P63.webp`) |
+| `P64` | Acordo de Terraformação | Prelúdio 2 | Sim (2) | `29,2 × 40,15 mm` | Plano médio vertical diplomático | Águia e raposa em aperto de mãos + holo-Marte | **Pronta** (`P64.webp`) |
+| `P65` | Contrato de Vênus | Prelúdio 2 + Vênus | Sim (1) | `29,2 × 37,60 mm` | Plano médio-curto vertical sobre Vênus | Guepardo chefe do conselho + selo dourado + Vênus | **Pronta** (`P65.webp`) |
+| `P66` | Sombra Solar L1 de Vênus | Prelúdio 2 + Vênus | Não | `29,2 × 37,60 mm` | Alinhamento vertical cósmico | Sol no topo + megavela hexagonal + Vênus sombreado | **Pronta** (`P66.webp`) |
+| `P67` | Conselheiro do Governo Mundial | Prelúdio 2 | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical em câmara | Coruja-das-torres + 3 anéis holográficos limpos | **Pronta** (`P67.webp`) |
+| `X39` | Arquivos Corporativos | Promo + Prelúdio | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical em cofre | Panda-vermelho arquivista + estantes luminosas | **Pronta** (`X39.webp`) |
+| `X40` | Dobrar a Aposta | Promo + Prelúdio | Não | `29,2 × 40,15 mm` | Contra-plongée vertical simétrico | Dois foguetes gêmeos decolando lado a lado | **Pronta** (`X40.webp`) |
+| `X41` | Fusão | Promo + Prelúdio | Sim (2) | `29,2 × 40,15 mm` | Plano médio-curto vertical em átrio | Husky e raposa CEOs + dois anéis entrelaçados | **Pronta** (`X41.webp`) |
+| `X42` | Novo Parceiro | Promo + Prelúdio | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical em oficina | Lontra fundadora exibindo motor prismático ciano | **Pronta** (`X42.webp`) |
+| `X43` | Largada na Frente | Promo + Prelúdio | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical externo (capacete bolha) | Shiba de capacete bolha travado avançando na frente | **Pronta** (`X43.webp`) |
+| `X49` | Técnicas Antidesertificação | Promo + Prelúdio | Não | `29,2 × 37,60 mm` | Plano médio-baixo vertical no deserto | Raízes fixando duna + blocos bio-cristalizados | **Pronta** (`X49.webp`) |
 | `X54` | Métodos Estabelecidos | Promo + Prelúdio | Não | `29,2 × 40,15 mm` | Plano médio vertical em canteiro de obras | Guindaste amarelo erguendo módulo + painel solar | Pendente |
 | `X55` | Coletor Solar Gigante | Promo + Prelúdio + Vênus | Não | `29,2 × 40,15 mm` | Close-up vertical em órbita de Vênus | Matriz solar hexagonal disparando feixe p/ Vênus | Pendente |
 | `X65` | Planejamento Estratégico de Base | Promo + Prelúdio + Colônias | Sim (1) | `29,2 × 37,60 mm` | Plano médio-curto vertical em sala técnica | Castor planejador + holo-cidade ligada a colônia | Pendente |
@@ -286,7 +286,7 @@ Torre e rochas com superfícies limpas, sem detalhes minúsculos que virem ruíd
 ---
 
 
-### `P06` — Império Empresarial (*Business Empire*)
+### `P06` — Império Empresarial (*Business Empire*) *(já pronta — `imgs/banner/P06.webp`)*
 *Furry: Sim (1) · Tag: Terra (`tag-earth`) · Expansão: Prelúdio · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/P06.webp`*
 
 > **Efeito:** `+6 prod-megacredit` / `-6 rec-megacredit` (*Aumenta tua produção de M₡ em 6. Paga 6 M₡.*) · **Contexto:** *Numerosos ativos na Terra que apoiam seus esforços em Marte.*
@@ -318,7 +318,7 @@ Superfícies de vidro, mesa e terno totalmente lisas. NÃO copiar o lobo nem a n
 
 ---
 
-### `P07` — Agricultura em Domos (*Dome Farming*)
+### `P07` — Agricultura em Domos (*Dome Farming*) *(já pronta — `imgs/banner/P07.webp`)*
 *Furry: Não · Tag: Construção (`tag-building`), Planta (`tag-plant`) · Expansão: Prelúdio · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P07.webp`*
 
 > **Efeito:** `+2 prod-megacredit` / `+1 prod-plant` (*Aumenta tua produção de M₡ em 2 e tua produção de Planta em 1.*) · **Contexto:** *Cultivando flores, arbustos e árvores... mas principalmente batatas...*
@@ -350,7 +350,7 @@ Caixa metálica e vigas totalmente lisas. Não gerar em formato horizontal ou qu
 
 ---
 
-### `P08` — Doação (*Donation*)
+### `P08` — Doação (*Donation*) *(já pronta — `imgs/banner/P08.webp`)*
 *Furry: Sim (1) · Tag: sem tag · Expansão: Prelúdio · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/P08.webp`*
 
 > **Efeito:** `+21 rec-megacredit` (*Ganha 21 M₡.*) · **Contexto:** *De um benfeitor rico com absolutamente nenhuma agenda oculta.*
@@ -382,7 +382,7 @@ Superfícies da maleta, paredes e traje totalmente lisas. NÃO copiar o lobo nem
 
 ---
 
-### `P09` — Assentamento Inicial (*Early Settlement*)
+### `P09` — Assentamento Inicial (*Early Settlement*) *(já pronta — `imgs/banner/P09.webp`)*
 *Furry: Não · Tag: Cidade (`tag-city`), Construção (`tag-building`) · Expansão: Prelúdio · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P09.webp`*
 
 > **Efeito:** `~~ tile-city` / `+1 prod-plant` (*Aumenta tua produção de Planta em 1. Coloca 1 Cidade.*) · **Contexto:** *Os primeiros marcianos escreveram sua História da civilização pouco depois do anúncio da terraformação.*
@@ -415,7 +415,7 @@ Cascos dos módulos totalmente lisos. Não gerar em formato horizontal ou quadra
 
 ---
 
-### `P10` — Especialistas em Ecologia (*Ecology Experts*)
+### `P10` — Especialistas em Ecologia (*Ecology Experts*) *(já pronta — `imgs/banner/P10.webp`)*
 *Furry: Sim (2) · Tag: Micróbio (`tag-microbe`), Planta (`tag-plant`) · Expansão: Prelúdio · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/P10.webp`*
 
 > **Efeito:** `+1 prod-plant` / `JOGA CARTA*` (*Aumenta tua produção de Planta em 1. JOGA UMA CARTA DA MÃO, IGNORANDO REQUISITOS GLOBAIS.*) · **Contexto:** *Eu não fazia ideia de que vocês realmente podiam fazer isso.*
@@ -447,7 +447,7 @@ Prancha luminosa, jalecos e vidros totalmente lisos. NÃO copiar o lobo nem a ca
 
 ---
 
-### `P11` — Patrocinador Excêntrico (*Eccentric Sponsor*)
+### `P11` — Patrocinador Excêntrico (*Eccentric Sponsor*) *(já pronta — `imgs/banner/P11.webp`)*
 *Furry: Sim (1) · Tag: sem tag · Expansão: Prelúdio · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/P11.webp`*
 
 > **Efeito:** `JOGA CARTA: -25 rec-megacredit` (*Joga uma carta da mão, reduzindo o custo em 25 M₡.*) · **Contexto:** *Ele vai apoiar você, mas quer algo grande com o nome dele.*
@@ -479,7 +479,7 @@ Holograma do foguete, pedestal e roupas totalmente lisos. NÃO copiar o lobo nem
 
 ---
 
-### `P12` — Floresta Experimental (*Experimental Forest*)
+### `P12` — Floresta Experimental (*Experimental Forest*) *(já pronta — `imgs/banner/P12.webp`)*
 *Furry: Não · Tag: Planta (`tag-plant`) · Expansão: Prelúdio · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P12.webp`*
 
 > **Efeito:** `~~ tile-greenery` / `+2 rec-card superscript-tag-plant` (*Coloca 1 Vegetação e aumenta Oxigênio em 1. Revela cartas até revelar 2 com tag de Planta, pega-as e descarta o resto.*) · **Contexto:** *Nada estimula novos avanços ecológicos como ter um campo de testes biológico.*
@@ -512,7 +512,7 @@ Torre-sensor totalmente lisa. Não gerar em formato horizontal ou quadrado. Não
 
 ---
 
-### `P13` — Mineração Galileana (*Galilean Mining*)
+### `P13` — Mineração Galileana (*Galilean Mining*) *(já pronta — `imgs/banner/P13.webp`)*
 *Furry: Não · Tag: Joviana (`tag-jovian`) · Expansão: Prelúdio · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P13.webp`*
 
 > **Efeito:** `+2 prod-titanium` / `-5 rec-megacredit` (*Aumenta tua produção de Titânio em 2. Paga 5 M₡.*) · **Contexto:** *As grandes luas de Júpiter são ótimas para mineração.*
@@ -544,7 +544,7 @@ Casco da torre e faixas amarelas totalmente lisos. Não gerar em formato horizon
 
 ---
 
-### `P14` — Grande Aquífero (*Great Aquifer*)
+### `P14` — Grande Aquífero (*Great Aquifer*) *(já pronta — `imgs/banner/P14.webp`)*
 *Furry: Não · Tag: sem tag · Expansão: Prelúdio · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P14.webp`*
 
 > **Efeito:** `+2 tile-ocean` (*Coloca 2 Oceanos.*) · **Contexto:** *Você encontrou um grande!*
@@ -577,7 +577,7 @@ Paredões com planos grandes de rocha limpa. Não gerar em formato horizontal ou
 
 ---
 
-### `P15` — Asteroide Gigante (*Huge Asteroid*)
+### `P15` — Asteroide Gigante (*Huge Asteroid*) *(já pronta — `imgs/banner/P15.webp`)*
 *Furry: Não · Tag: sem tag · Expansão: Prelúdio · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P15.webp`*
 
 > **Efeito:** `+3 par-temperature` / `-5 rec-megacredit` (*Aumenta Temperatura em 3. Paga 5 M₡.*) · **Contexto:** *Impacto profundo em Marte antes que muitos se mudem para lá.*
@@ -609,7 +609,7 @@ Chamas e rochas em formas grandes e nítidas, sem fumaça granulada ou centenas 
 
 ---
 
-### `P16` — Posto de Pesquisa de Io (*Io Research Outpost*)
+### `P16` — Posto de Pesquisa de Io (*Io Research Outpost*) *(já pronta — `imgs/banner/P16.webp`)*
 *Furry: Sim (1) · Tag: Ciência (`tag-science`), Joviana (`tag-jovian`) · Expansão: Prelúdio · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/P16.webp`*
 
 > **Efeito:** `+1 prod-titanium` / `+1 rec-card` (*Aumenta tua produção de Titânio em 1. Ganha 1 carta.*) · **Contexto:** *Explorando o lugar mais vulcânico do sistema solar.*
@@ -644,7 +644,7 @@ Traje, posto modular e visor totalmente lisos. NÃO copiar o lobo nem a cabine d
 
 ---
 
-### `P17` — Empréstimo (*Loan*)
+### `P17` — Empréstimo (*Loan*) *(já pronta — `imgs/banner/P17.webp`)*
 *Furry: Sim (1) · Tag: sem tag · Expansão: Prelúdio · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/P17.webp`*
 
 > **Efeito:** `+30 rec-megacredit` / `~-2 prod-megacredit` (*Ganha 30 M₡. Diminui tua produção de M₡ em 2.*) · **Contexto:** *Se seus gastos excedem sua renda, sua manutenção será sua ruína.*
@@ -676,7 +676,7 @@ Lingotes, ampulheta, gravata e vidro totalmente lisos. NÃO copiar o lobo nem a 
 
 ---
 
-### `P18` — Indústrias Marcianas (*Martian Industries*)
+### `P18` — Indústrias Marcianas (*Martian Industries*) *(já pronta — `imgs/banner/P18.webp`)*
 *Furry: Não · Tag: Construção (`tag-building`) · Expansão: Prelúdio · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P18.webp`*
 
 > **Efeito:** `+1 prod-power prod-steel` / `+6 rec-megacredit` (*Aumenta tuas produções de Energia e Aço em 1 cada. Ganha 6 M₡.*) · **Contexto:** *Permitindo um crescimento constante da sociedade marciana.*
@@ -709,7 +709,7 @@ Torres, vigas e guindaste totalmente lisos. Não gerar em formato horizontal ou 
 
 ---
 
-### `P19` — Asteroide Rico em Metais (*Metal-Rich Asteroid*)
+### `P19` — Asteroide Rico em Metais (*Metal-Rich Asteroid*) *(já pronta — `imgs/banner/P19.webp`)*
 *Furry: Não · Tag: sem tag · Expansão: Prelúdio · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P19.webp`*
 
 > **Efeito:** `+1 par-temperature` / `+4 rec-titanium +4 rec-steel` (*Aumenta Temperatura em 1. Ganha 4 Titânio e 4 Aço.*) · **Contexto:** *Entrega de metal. Sem freios.*
@@ -742,7 +742,7 @@ Facetas metálicas limpas com poucos planos bem definidos. Não gerar em formato
 
 ---
 
-### `P20` — Companhia de Metais (*Metals Company*)
+### `P20` — Companhia de Metais (*Metals Company*) *(já pronta — `imgs/banner/P20.webp`)*
 *Furry: Sim (1) · Tag: sem tag · Expansão: Prelúdio · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/P20.webp`*
 
 > **Efeito:** `prod-megacredit prod-steel prod-titanium` (*Aumenta tuas produções de M₡, Aço e Titânio em 1 cada.*) · **Contexto:** *Sua aquisição desta empresa conecta você a todo o mercado de metais.*
@@ -773,7 +773,7 @@ Lingote, blazer e vidro totalmente lisos. NÃO copiar o lobo nem a nave da image
 
 ---
 
-### `P21` — Operações de Mineração (*Mining Operations*)
+### `P21` — Operações de Mineração (*Mining Operations*) *(já pronta — `imgs/banner/P21.webp`)*
 *Furry: Não · Tag: Construção (`tag-building`) · Expansão: Prelúdio · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P21.webp`*
 
 > **Efeito:** `+2 prod-steel` / `+4 rec-steel` (*Aumenta tua produção de Aço em 2. Ganha 4 Aço.*) · **Contexto:** *Seu valor está no seu metal.*
@@ -805,7 +805,7 @@ Chassi amarelo e cabine totalmente lisos. Não gerar em formato horizontal ou qu
 
 ---
 
-### `P22` — Mohole (*Mohole*)
+### `P22` — Mohole (*Mohole*) *(já pronta — `imgs/banner/P22.webp`)*
 *Furry: Não · Tag: Construção (`tag-building`) · Expansão: Prelúdio · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P22.webp`*
 
 > **Efeito:** `+3 prod-heat` / `+3 rec-heat` (*Aumenta tua produção de Calor em 3. Ganha 3 Calor.*) · **Contexto:** *Descendo até o calor do manto.*
@@ -837,7 +837,7 @@ Anéis metálicos e paredes totalmente lisos e limpos. Não gerar em formato hor
 
 ---
 
-### `P23` — Escavação Mohole (*Mohole Excavation*)
+### `P23` — Escavação Mohole (*Mohole Excavation*) *(já pronta — `imgs/banner/P23.webp`)*
 *Furry: Não · Tag: Construção (`tag-building`) · Expansão: Prelúdio · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P23.webp`*
 
 > **Efeito:** `+1 prod-steel +2 prod-heat` / `+2 rec-heat` (*Aumenta tua produção de Aço em 1 e de Calor em 2. Ganha 2 Calor.*) · **Contexto:** *Aproveitando todos os minerais que você escava.*
@@ -870,7 +870,7 @@ Torre, vigas e caçamba totalmente lisos. Não gerar em formato horizontal ou qu
 
 ---
 
-### `P24` — Remessa de Nitrogênio (*Nitrogen Shipment*)
+### `P24` — Remessa de Nitrogênio (*Nitrogen Shipment*) *(já pronta — `imgs/banner/P24.webp`)*
 *Furry: Não · Tag: sem tag · Expansão: Prelúdio · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P24.webp`*
 
 > **Efeito:** `+1 prod-plant g-tr` / `+5 rec-megacredit` (*Aumenta tua produção de Planta em 1. Aumenta teu TR em 1. Ganha 5 M₡.*) · **Contexto:** *Marte precisa dele para elevar a pressão do ar.*
@@ -902,7 +902,7 @@ Fuselagem e tanques totalmente lisos. Não gerar em formato horizontal ou quadra
 
 ---
 
-### `P25` — Estaleiro Orbital (*Orbital Construction Yard*)
+### `P25` — Estaleiro Orbital (*Orbital Construction Yard*) *(já pronta — `imgs/banner/P25.webp`)*
 *Furry: Não · Tag: Espaço (`tag-space`) · Expansão: Prelúdio · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P25.webp`*
 
 > **Efeito:** `+1 prod-titanium` / `+4 rec-titanium` (*Aumenta tua produção de Titânio em 1. Ganha 4 Titânio.*) · **Contexto:** *Materiais chegam à órbita da Terra de todo o sistema solar, para serem montados em naves interplanetárias.*
@@ -934,7 +934,7 @@ Placas da nave, treliças e braços totalmente lisos. Não gerar em formato hori
 
 ---
 
-### `P26` — Indústrias Polares (*Polar Industries*)
+### `P26` — Indústrias Polares (*Polar Industries*) *(já pronta — `imgs/banner/P26.webp`)*
 *Furry: Não · Tag: Construção (`tag-building`) · Expansão: Prelúdio · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P26.webp`*
 
 > **Efeito:** `~~ tile-ocean` / `+2 prod-heat` (*Aumenta tua produção de Calor em 2. Coloca 1 Oceano.*) · **Contexto:** *Os polos de Marte têm abundância de água e dióxido de carbono, prontos para a coleta.*
@@ -966,7 +966,7 @@ Paredes da usina e painéis radiadores totalmente lisos. Não gerar em formato h
 
 ---
 
-### `P27` — Geração de Energia (*Power Generation*)
+### `P27` — Geração de Energia (*Power Generation*) *(já pronta — `imgs/banner/P27.webp`)*
 *Furry: Não · Tag: Energia (`tag-power`) · Expansão: Prelúdio · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P27.webp`*
 
 > **Efeito:** `+3 prod-power` (*Aumenta tua produção de Energia em 3.*) · **Contexto:** *Uma base sólida para suas necessidades de energia.*
@@ -999,7 +999,7 @@ Carcaças e bases totalmente lisas. Não gerar em formato horizontal ou quadrado
 
 ---
 
-### `P28` — Rede de Pesquisa (*Research Network*)
+### `P28` — Rede de Pesquisa (*Research Network*) *(já pronta — `imgs/banner/P28.webp`)*
 *Furry: Sim (1) · Tag: Curinga (`tag-wild`) · Expansão: Prelúdio · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/P28.webp`*
 
 > **Efeito:** `+1 prod-megacredit` / `+3 rec-card` (*Aumenta tua produção de M₡ em 1. Ganha 3 cartas. Ao realizares uma ação, esta tag Curinga conta como qualquer tag à tua escolha.*) · **Contexto:** *Ter os contatos certos para cada problema científico.*
@@ -1031,7 +1031,7 @@ Esferas holográficas e painéis totalmente lisos (sem ícones, retratos ou text
 
 ---
 
-### `P29` — Assentamento Autossuficiente (*Self-Sufficient Settlement*)
+### `P29` — Assentamento Autossuficiente (*Self-Sufficient Settlement*) *(já pronta — `imgs/banner/P29.webp`)*
 *Furry: Não · Tag: Cidade (`tag-city`), Construção (`tag-building`) · Expansão: Prelúdio · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P29.webp`*
 
 > **Efeito:** `~~ tile-city` / `+2 prod-megacredit` (*Aumenta tua produção de M₡ em 2. Coloca 1 Cidade.*) · **Contexto:** *O investimento foi alto, mas está compensando agora.*
@@ -1063,7 +1063,7 @@ Torres, painéis e cúpula com formas grandes e limpas. Não gerar em formato ho
 
 ---
 
-### `P30` — Usina de Fundição (*Smelting Plant*)
+### `P30` — Usina de Fundição (*Smelting Plant*) *(já pronta — `imgs/banner/P30.webp`)*
 *Furry: Não · Tag: Construção (`tag-building`) · Expansão: Prelúdio · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P30.webp`*
 
 > **Efeito:** `+2 par-oxygen` / `+5 rec-steel` (*Aumenta Oxigênio em 2. Ganha 5 Aço.*) · **Contexto:** *Uma instalação protótipo para eletrólise do regolito em oxigênio e ferro.*
@@ -1095,7 +1095,7 @@ Moldes, tubos e cadinho totalmente lisos. Não gerar em formato horizontal ou qu
 
 ---
 
-### `P31` — Apoio da Sociedade (*Society Support*)
+### `P31` — Apoio da Sociedade (*Society Support*) *(já pronta — `imgs/banner/P31.webp`)*
 *Furry: Sim (2) · Tag: sem tag · Expansão: Prelúdio · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/P31.webp`*
 
 > **Efeito:** `+1 prod-plant prod-power prod-heat` / `-1 prod-megacredit` (*Aumenta tuas produções de Planta, Energia e Calor em 1 cada. Diminui tua produção de M₡ em 1.*) · **Contexto:** *Atender às necessidades da sociedade é bom, porque é a sua sociedade.*
@@ -1127,7 +1127,7 @@ Módulo de energia, roupas e varandas totalmente lisos. NÃO copiar o lobo nem a
 
 ---
 
-### `P32` — Fornecedor (*Supplier*)
+### `P32` — Fornecedor (*Supplier*) *(já pronta — `imgs/banner/P32.webp`)*
 *Furry: Sim (1) · Tag: Energia (`tag-power`) · Expansão: Prelúdio · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/P32.webp`*
 
 > **Efeito:** `+2 prod-power` / `+4 rec-steel` (*Aumenta tua produção de Energia em 2. Ganha 4 Aço.*) · **Contexto:** *Um subcontratado fornecendo energia e material para seus projetos.*
@@ -1158,7 +1158,7 @@ Vigas, cilindros, colete e console totalmente lisos. NÃO copiar o lobo nem a na
 
 ---
 
-### `P33` — Entrega de Suprimentos (*Supply Drop*)
+### `P33` — Entrega de Suprimentos (*Supply Drop*) *(já pronta — `imgs/banner/P33.webp`)*
 *Furry: Não · Tag: sem tag · Expansão: Prelúdio · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P33.webp`*
 
 > **Efeito:** `+3 rec-titanium +8 rec-steel +3 rec-plant` (*Ganha 3 Titânio, 8 Aço e 3 Plantas.*) · **Contexto:** *Permitindo acelerar sua colonização.*
@@ -1191,7 +1191,7 @@ Casco da cápsula e gomos do paraquedas totalmente lisos. Não gerar em formato 
 
 ---
 
-### `P34` — Empreiteiro da UNMI (*UNMI Contractor*)
+### `P34` — Empreiteiro da UNMI (*UNMI Contractor*) *(já pronta — `imgs/banner/P34.webp`)*
 *Furry: Sim (1) · Tag: Terra (`tag-earth`) · Expansão: Prelúdio · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/P34.webp`*
 
 > **Efeito:** `+3 g-tr` / `+1 rec-card` (*Aumenta teu TR em 3. Ganha 1 carta.*) · **Contexto:** *Seu trabalho inicial de terraformação para a UNMI é levado em conta pelo Comitê de Terraformação.*
@@ -1222,7 +1222,7 @@ Broche, uniforme, estação orbital e holograma totalmente lisos. NÃO copiar o 
 
 ---
 
-### `P35` — Agência Espacial Adquirida (*Acquired Space Agency*)
+### `P35` — Agência Espacial Adquirida (*Acquired Space Agency*) *(já pronta — `imgs/banner/P35.webp`)*
 *Furry: Não · Tag: sem tag · Expansão: Prelúdio · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P35.webp`*
 
 > **Efeito:** `+6 rec-titanium` / `+2 rec-card superscript-tag-space` (*Ganha 6 Titânio. Revela cartas até revelar 2 com tag de Espaço, pega-as e descarta o resto.*) · **Contexto:** *A Agência Espacial da Aliança Ocidental tem muito poder de barganha, agora à sua disposição.*
@@ -1257,7 +1257,7 @@ Casco do foguete, torre e base totalmente lisos. Não gerar em formato horizonta
 
 ## Seção 2 — Prelúdio 2 (`P43`–`P67`)
 
-### `P43` — Ciência Aplicada (*Applied Science*)
+### `P43` — Ciência Aplicada (*Applied Science*) *(já pronta — `imgs/banner/P43.webp`)*
 *Furry: Sim (1) · Tag: Curinga (`tag-wild`) · Expansão: Prelúdio 2 · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/P43.webp`*
 
 > **Efeito:** `rec-science → rec-wild superscript-g-asterisk | rec-wild` / `+6 rec-science` (*Ação: Remove 1 Ciência daqui para adicionar 1 recurso em QUALQUER CARTA COM RECURSO ou ganhar 1 recurso padrão. Adiciona 6 Ciências aqui.*) · **Contexto:** *Como fita adesiva, a ciência pode ser aplicada a quase tudo.*
@@ -1289,7 +1289,7 @@ Prismas, núcleo e avental totalmente lisos. NÃO copiar o lobo nem a cabine da 
 
 ---
 
-### `P44` — Aprimoradores Atmosféricos (*Atmospheric Enhancers*)
+### `P44` — Aprimoradores Atmosféricos (*Atmospheric Enhancers*) *(já pronta — `imgs/banner/P44.webp`)*
 *Furry: Não · Tag: Vênus (`tag-venus`) · Expansão: Prelúdio 2 + Vênus · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P44.webp`*
 
 > **Efeito:** `+2 par-temperature | +2 par-oxygen | +2 par-venus` / `+2 rec-card superscript-rec-floater` (*Aumenta Temperatura em 2, ou Oxigênio em 2, ou Vênus em 2. Ganha 2 cartas com ícone de Flutuador.*) · **Contexto:** *Manipular a atmosfera é central para a terraformação. Mudança climática feita pelo homem em sua melhor forma.*
@@ -1322,7 +1322,7 @@ Casco do balão e gôndola totalmente lisos. Não gerar em formato horizontal ou
 
 ---
 
-### `P45` — Conselho de Diretores (*Board of Directors*)
+### `P45` — Conselho de Diretores (*Board of Directors*) *(já pronta — `imgs/banner/P45.webp`)*
 *Furry: Sim (2) · Tag: Terra (`tag-earth`) · Expansão: Prelúdio 2 · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/P45.webp`*
 
 > **Efeito:** `12 rec-megacredit rec-director → rec-card superscript-exp-prelude *` / `+4 rec-director` (*Ação: COMPRA 1 PRELÚDIO: DESCARTA-O, OU PAGA 12 M₡ E REMOVE 1 DIRETOR DAQUI PARA JOGÁ-LO. Adiciona 4 Diretores aqui.*) · **Contexto:** *Vozes fortes na sala do conselho defendendo ideias ambiciosas e às vezes irrealistas.*
@@ -1355,7 +1355,7 @@ Holograma, mesa e trajes totalmente lisos. NÃO copiar o lobo cinza nem a ponte 
 
 ---
 
-### `P46` — Polo Comercial de Colônias (*Colony Trade Hub*)
+### `P46` — Polo Comercial de Colônias (*Colony Trade Hub*) *(já pronta — `imgs/banner/P46.webp`)*
 *Furry: Não · Tag: Espaço (`tag-space`) · Expansão: Prelúdio 2 + Colônias · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P46.webp`*
 
 > **Efeito:** `any-g-colony : +2 rec-megacredit` / `+1 prod-power` / `+2 rec-titanium` (*Efeito: Quando qualquer colônia é colocada, ganha 2 M₡. Aumenta tua produção de Energia em 1. Ganha 2 Titânio.*) · **Contexto:** *Um lugar para comércio e logística.*
@@ -1387,7 +1387,7 @@ Cascos das naves, contêineres e anéis totalmente lisos. Não gerar em formato 
 
 ---
 
-### `P47` — Corredores do Poder (*Corridors of Power*)
+### `P47` — Corredores do Poder (*Corridors of Power*) *(já pronta — `imgs/banner/P47.webp`)*
 *Furry: Sim (1) · Tag: Terra (`tag-earth`) · Expansão: Prelúdio 2 + Reviravolta · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/P47.webp`*
 
 > **Efeito:** `g-leader : rec-card` / `+1 g-tr` / `+4 rec-megacredit` (*Efeito: Cada vez que te tornares Líder de Partido, ganha 1 carta. Aumenta teu TR em 1 e ganha 4 M₡.*) · **Contexto:** *Controlando o fluxo de informação e de fundos.*
@@ -1418,7 +1418,7 @@ Tablete, broche, sobretudo e colunas totalmente lisos. NÃO copiar o lobo nem a 
 
 ---
 
-### `P48` — Colonização Precoce (*Early Colonization*)
+### `P48` — Colonização Precoce (*Early Colonization*) *(já pronta — `imgs/banner/P48.webp`)*
 *Furry: Sim (1) · Tag: Espaço (`tag-space`) · Expansão: Prelúdio 2 + Colônias · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/P48.webp`*
 
 > **Efeito:** `~~ g-colony` / `+3 rec-power` / `TRILHAS +2` (*Coloca 1 colônia. Ganha 3 Energia. AUMENTA TODAS AS TRILHAS DE COLÔNIA EM 2.*) · **Contexto:** *Juntando-se à primeira leva de colonos das luas distantes.*
@@ -1453,7 +1453,7 @@ Traje, baliza e módulo totalmente lisos. NÃO copiar o lobo nem a nave da image
 
 ---
 
-### `P49` — Polo Comercial Flutuante (*Floating Trade Hub*)
+### `P49` — Polo Comercial Flutuante (*Floating Trade Hub*) *(já pronta — `imgs/banner/P49.webp`)*
 *Furry: Não · Tag: Espaço (`tag-space`) · Expansão: Prelúdio 2 · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P49.webp`*
 
 > **Efeito:** `→ 2 rec-floater superscript-g-asterisk | X rec-floater → X rec-wild` (*Ação: Adiciona 2 Flutuadores em QUALQUER carta, ou remove qualquer número de Flutuadores daqui para ganhar a mesma quantidade de um recurso padrão.*) · **Contexto:** *Uma estrutura central para as comunidades flutuantes.*
@@ -1485,7 +1485,7 @@ Esfera, contêineres e aerobarco totalmente lisos. Não gerar em formato horizon
 
 ---
 
-### `P50` — Organização Focada (*Focused Organization*)
+### `P50` — Organização Focada (*Focused Organization*) *(já pronta — `imgs/banner/P50.webp`)*
 *Furry: Sim (1) · Tag: sem tag · Expansão: Prelúdio 2 · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/P50.webp`*
 
 > **Efeito:** `rec-card rec-wild → rec-card rec-wild` / `rec-card rec-wild` (*Ação: Descarta 1 carta e gasta 1 recurso padrão para ganhar 1 carta e 1 recurso padrão. Ganha 1 carta e 1 recurso padrão.*) · **Contexto:** *Cortando investimentos fracos para encontrar novos.*
@@ -1519,7 +1519,7 @@ Cubos, paredes e jaqueta totalmente lisos. NÃO copiar o lobo nem a ponte da nav
 
 ---
 
-### `P51` — Altos Círculos (*High Circles*)
+### `P51` — Altos Círculos (*High Circles*) *(já pronta — `imgs/banner/P51.webp`)*
 *Furry: Sim (2) · Tag: Terra (`tag-earth`) · Expansão: Prelúdio 2 + Reviravolta · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/P51.webp`*
 
 > **Efeito:** `: +1 g-influence` / `+1 g-tr +2 g-delegate` / `+1 rec-card superscript-g-asterisk` (*Efeito: Tens influência +1. Aumenta teu TR em 1 e ganha 2 cartas com REQUISITO DE PARTIDO. Coloca 2 delegados em 1 partido.*) · **Contexto:** *Bem conectado tanto a políticos quanto a burocratas não eleitos.*
@@ -1551,7 +1551,7 @@ Trajes, broche e pasta totalmente lisos. NÃO copiar o lobo nem a ponte da nave 
 
 ---
 
-### `P52` — Complexo Industrial (*Industrial Complex*)
+### `P52` — Complexo Industrial (*Industrial Complex*) *(já pronta — `imgs/banner/P52.webp`)*
 *Furry: Não · Tag: Construção (`tag-building`) · Expansão: Prelúdio 2 · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P52.webp`*
 
 > **Efeito:** `-18 rec-megacredit` / `PROD. < 1 → 1` (*Paga 18 M₡. AUMENTA TODAS AS TUAS PRODUÇÕES MENORES QUE 1 PARA 1.*) · **Contexto:** *Investindo pesado na produção de materiais básicos.*
@@ -1584,7 +1584,7 @@ Silos, paredes e cúpula totalmente lisos. Não gerar em formato horizontal ou q
 
 ---
 
-### `P53` — Asteroides do Cinturão Principal (*Main Belt Asteroids*)
+### `P53` — Asteroides do Cinturão Principal (*Main Belt Asteroids*) *(já pronta — `imgs/banner/P53.webp`)*
 *Furry: Não · Tag: Espaço (`tag-space`) · Expansão: Prelúdio 2 · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P53.webp`*
 
 > **Efeito:** `→ rec-asteroid superscript-g-asterisk` / `rec-asteroid : rec-titanium` / `-5 rec-megacredit` (*Ação: Adiciona 1 Asteroide em QUALQUER CARTA. Efeito: Ao ganhar 1 Asteroide AQUI, ganha 1 Titânio. Paga 5 M₡.*) · **VP:** `½ rec-asteroid` · **Contexto:** *Há muitos asteroides ricos em metal entre Marte e Júpiter.*
@@ -1616,7 +1616,7 @@ Casco da nave e facetas dos asteroides totalmente lisos. Não gerar em formato h
 
 ---
 
-### `P54` — Prêmio Nobel (*Nobel Prize*)
+### `P54` — Prêmio Nobel (*Nobel Prize*) *(já pronta — `imgs/banner/P54.webp`)*
 *Furry: Não · Tag: Curinga (`tag-wild`) · Expansão: Prelúdio 2 · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P54.webp`*
 
 > **Efeito:** `+5 rec-megacredit` / `+2 rec-card superscript-g-asterisk` (*Ganha 5 M₡. Ganha 2 cartas com requisitos.*) · **VP:** `2` · **Contexto:** *Alfred Nobel inventou a dinamite e usou sua riqueza para promover a ciência.*
@@ -1648,7 +1648,7 @@ Superfície da medalha, pedestal e colunas totalmente limpos e sem inscrições.
 
 ---
 
-### `P55` — Antiga Colônia de Mineração (*Old Mining Colony*)
+### `P55` — Antiga Colônia de Mineração (*Old Mining Colony*) *(já pronta — `imgs/banner/P55.webp`)*
 *Furry: Não · Tag: Espaço (`tag-space`) · Expansão: Prelúdio 2 + Colônias · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P55.webp`*
 
 > **Efeito:** `~~ g-colony` / `+1 prod-titanium` / `-1 rec-card` (*Aumenta tua produção de Titânio em 1. Coloca 1 colônia. Descarta 1 carta.*) · **Contexto:** *As primeiras colônias foram construídas em torno de empreitadas de mineração. Muitas ainda operam.*
@@ -1680,7 +1680,7 @@ Placas metálicas, domo e rochas com formas grandes e limpas (marcas de desgaste
 
 ---
 
-### `P56` — Aliança Planetária (*Planetary Alliance*)
+### `P56` — Aliança Planetária (*Planetary Alliance*) *(já pronta — `imgs/banner/P56.webp`)*
 *Furry: Não · Tag: Vênus (`tag-venus`), Joviana (`tag-jovian`), Terra (`tag-earth`) · Expansão: Prelúdio 2 + Vênus · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P56.webp`*
 
 > **Efeito:** `+2 g-tr` / `~~ rec-card superscript-tag-jovian rec-card superscript-tag-venus` (*Aumenta teu TR em 2. Ganha 1 carta Joviana e 1 carta de Vênus.*) · **Contexto:** *Agradando ao Governo Mundial ao apoiar a civilização humana onde quer que ela se espalhe.*
@@ -1714,7 +1714,7 @@ Planetas com faixas e continentes simples e limpos. Não gerar em formato horizo
 
 ---
 
-### `P57` — Programa de Preservação (*Preservation Program*)
+### `P57` — Programa de Preservação (*Preservation Program*) *(já pronta — `imgs/banner/P57.webp`)*
 *Furry: Não · Tag: sem tag · Expansão: Prelúdio 2 · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P57.webp`*
 
 > **Efeito:** `: PULA 1º g-tr / GERAÇÃO` / `+5 g-tr` (*Efeito: PULA O PRIMEIRO TR QUE GANHARES NA FASE DE AÇÃO DE CADA GERAÇÃO. Aumenta teu TR em 5.*) · **Contexto:** *Uma missão para preservar áreas de ambiente original em Marte.*
@@ -1746,7 +1746,7 @@ Baliza totalmente lisa sem placas nem letras. Não gerar em formato horizontal o
 
 ---
 
-### `P58` — Projeto Éden (*Project Eden*)
+### `P58` — Projeto Éden (*Project Eden*) *(já pronta — `imgs/banner/P58.webp`)*
 *Furry: Não · Tag: Planta (`tag-plant`), Cidade (`tag-city`) · Expansão: Prelúdio 2 · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P58.webp`*
 
 > **Efeito:** `~~ tile-ocean tile-city tile-greenery` / `-3 rec-card` (*Coloca 1 Oceano, 1 Cidade e 1 Vegetação. Descarta 3 cartas.*) · **Contexto:** *Muitas ideias entram na arrancada do novo lar da humanidade.*
@@ -1779,7 +1779,7 @@ Torres, cúpula e ondas com traços limpos e formas amplas. Não gerar em format
 
 ---
 
-### `P59` — Recessão (*Recession*)
+### `P59` — Recessão (*Recession*) *(já pronta — `imgs/banner/P59.webp`)*
 *Furry: Sim (1) · Tag: sem tag · Expansão: Prelúdio 2 · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/P59.webp`*
 
 > **Efeito:** `+10 rec-megacredit` / `~-5 any-rec-megacredit -1 any-prod-megacredit` (*CADA ADVERSÁRIO perde 5 M₡ e diminui a produção de M₡ em 1. Ganhas 10 M₡.*) · **Contexto:** *Por sorte, você vendeu seus ativos pouco antes da crise. Outros não tiveram a mesma sorte.*
@@ -1810,7 +1810,7 @@ Barra de ouro, painéis vermelhos e terno totalmente lisos. NÃO copiar o lobo n
 
 ---
 
-### `P60` — Ascensão ao Poder (*Rise to Power*)
+### `P60` — Ascensão ao Poder (*Rise to Power*) *(já pronta — `imgs/banner/P60.webp`)*
 *Furry: Sim (1) · Tag: sem tag · Expansão: Prelúdio 2 + Reviravolta · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/P60.webp`*
 
 > **Efeito:** `+3 prod-megacredit` / `+3 g-delegate superscript-g-asterisk` (*Aumenta tua produção de M₡ em 3 e coloca 3 delegados. PODES COLOCÁ-LOS EM PARTIDOS SEPARADOS.*) · **Contexto:** *Dominando a política marciana inicial.*
@@ -1842,7 +1842,7 @@ Púlpito, faixa rubi e paredes totalmente lisos. NÃO copiar o lobo nem a cabine
 
 ---
 
-### `P61` — Bactérias do Solo (*Soil Bacteria*)
+### `P61` — Bactérias do Solo (*Soil Bacteria*) *(já pronta — `imgs/banner/P61.webp`)*
 *Furry: Não (micróbios) · Tag: Micróbio (`tag-microbe`) · Expansão: Prelúdio 2 · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P61.webp`*
 
 > **Efeito:** `tag-plant | tag-microbe : rec-plant` / `+3 rec-plant` / `+2 rec-card superscript-tag-microbe` (*Efeito: Quando jogares tag de Planta ou Micróbio, incluindo esta, ganha 1 Planta. Ganha 2 cartas de Micróbio e 3 Plantas.*) · **Contexto:** *Usando seus truquezinhos sujos para ganhar terreno.*
@@ -1874,7 +1874,7 @@ Camadas de terra, raízes e bactérias desenhadas em formas grandes e limpas (na
 
 ---
 
-### `P62` — Rotas Espaciais (*Space Lanes*)
+### `P62` — Rotas Espaciais (*Space Lanes*) *(já pronta — `imgs/banner/P62.webp`)*
 *Furry: Não · Tag: Espaço (`tag-space`) · Expansão: Prelúdio 2 · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P62.webp`*
 
 > **Efeito:** `tag-jovian | tag-earth | tag-venus : -2 rec-megacredit` / `+3 rec-titanium` (*Efeito: Quando jogares tag Joviana, de Terra ou de Vênus, paga 2 M₡ a menos. Ganha 3 Titânio.*) · **Contexto:** *Estabelecendo rotas de entrega eficientes.*
@@ -1907,7 +1907,7 @@ Pórtico, contêineres e nave totalmente lisos. Não gerar em formato horizontal
 
 ---
 
-### `P63` — Infraestrutura Adequada (*Suitable Infrastructure*)
+### `P63` — Infraestrutura Adequada (*Suitable Infrastructure*) *(já pronta — `imgs/banner/P63.webp`)*
 *Furry: Não · Tag: Construção (`tag-building`) · Expansão: Prelúdio 2 · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P63.webp`*
 
 > **Efeito:** `+PROD. : +2 rec-megacredit` / `+5 rec-steel` (*Efeito: Uma vez por ação que fizeres, ganha 2 M₡ se aumentares qualquer produção. Ganha 5 Aço.*) · **Contexto:** *Permitindo uma integração econômica eficiente.*
@@ -1939,7 +1939,7 @@ Trem, viaduto e dutos totalmente lisos. Não gerar em formato horizontal ou quad
 
 ---
 
-### `P64` — Acordo de Terraformação (*Terraforming Deal*)
+### `P64` — Acordo de Terraformação (*Terraforming Deal*) *(já pronta — `imgs/banner/P64.webp`)*
 *Furry: Sim (2) · Tag: Terra (`tag-earth`) · Expansão: Prelúdio 2 · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/P64.webp`*
 
 > **Efeito:** `g-tr : +2 rec-megacredit` (*Efeito: Para cada nível que teu TR subir, ganha 2 M₡.*) · **Contexto:** *Garantindo financiamento adicional para seus esforços de terraformação.*
@@ -1972,7 +1972,7 @@ Trajes, mesa e globo totalmente lisos. NÃO copiar o lobo nem a cabine da imagem
 
 ---
 
-### `P65` — Contrato de Vênus (*Venus Contract*)
+### `P65` — Contrato de Vênus (*Venus Contract*) *(já pronta — `imgs/banner/P65.webp`)*
 *Furry: Sim (1) · Tag: Vênus (`tag-venus`) · Expansão: Prelúdio 2 + Vênus · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/P65.webp`*
 
 > **Efeito:** `par-venus : +3 rec-megacredit` / `+1 g-tr` / `+1 rec-card superscript-tag-venus` (*Efeito: Para cada nível que aumentares Vênus, ganha 3 M₡. Ganha 1 carta de Vênus. Aumenta teu TR em 1.*) · **Contexto:** *Como chefe do Conselho de Desenvolvimento de Vênus, você é responsável por garantir o progresso.*
@@ -2003,7 +2003,7 @@ Selo hexagonal, esfera holográfica, uniforme e janelas totalmente lisos. NÃO c
 
 ---
 
-### `P66` — Sombra Solar L1 de Vênus (*Venus L1 Shade*)
+### `P66` — Sombra Solar L1 de Vênus (*Venus L1 Shade*) *(já pronta — `imgs/banner/P66.webp`)*
 *Furry: Não · Tag: Espaço (`tag-space`) · Expansão: Prelúdio 2 + Vênus · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/P66.webp`*
 
 > **Efeito:** `+3 par-venus` (*Aumenta Vênus em 3.*) · **Contexto:** *Uma grande sombra solar no espaço, colocada no ponto de Lagrange entre o Sol e Vênus, reduzindo a radiação solar.*
@@ -2036,7 +2036,7 @@ Painéis hexagonais e nuvens de Vênus com formas grandes e limpas. Não gerar e
 
 ---
 
-### `P67` — Conselheiro do Governo Mundial (*World Government Advisor*)
+### `P67` — Conselheiro do Governo Mundial (*World Government Advisor*) *(já pronta — `imgs/banner/P67.webp`)*
 *Furry: Sim (1) · Tag: Terra (`tag-earth`) · Expansão: Prelúdio 2 · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/P67.webp`*
 
 > **Efeito:** `→ PAR. GLOBAL ( SEM g-tr )` / `+2 g-tr` / `+1 rec-card` (*Ação: AUMENTA 1 PARÂMETRO GLOBAL SEM RECEBER TR NEM OUTROS BÔNUS. Aumenta teu TR em 2. Ganha 1 carta.*) · **Contexto:** *A melhor linha de ação, por acaso, coincide com seus interesses.*
@@ -2070,7 +2070,7 @@ Anéis holográficos, pedestal e capa totalmente lisos (sem marcações numéric
 
 ## Seção 3 — Promo Prelúdio (`X39`–`X80`)
 
-### `X39` — Arquivos Corporativos (*Corporate Archives*)
+### `X39` — Arquivos Corporativos (*Corporate Archives*) *(já pronta — `imgs/banner/X39.webp`)*
 *Furry: Sim (1) · Tag: Ciência (`tag-science`) · Expansão: Promo + Prelúdio · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/X39.webp`*
 
 > **Efeito:** `+13 rec-megacredit` / `OLHA 7 rec-card (PEGA 2)` (*Ganha 13 M₡. Olha 7 cartas do baralho, escolhe 2 para a mão e descarta as outras 5.*) · **Contexto:** *O que parecia ficção tornou-se ciência.*
@@ -2101,7 +2101,7 @@ Cápsulas de dados, wireframe e colete totalmente lisos. NÃO copiar o lobo nem 
 
 ---
 
-### `X40` — Dobrar a Aposta (*Double Down*)
+### `X40` — Dobrar a Aposta (*Double Down*) *(já pronta — `imgs/banner/X40.webp`)*
 *Furry: Não · Tag: sem tag · Expansão: Promo + Prelúdio · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/X40.webp`*
 
 > **Efeito:** `COPIA rec-card superscript-exp-prelude *` (*Copia o efeito direto do teu outro Prelúdio.*) · **Contexto:** *Por que parar quando você tem um conceito vencedor?*
@@ -2133,7 +2133,7 @@ Cascos idênticos dos foguetes e plataformas totalmente lisos. Não gerar em for
 
 ---
 
-### `X41` — Fusão (*Merger*)
+### `X41` — Fusão (*Merger*) *(já pronta — `imgs/banner/X41.webp`)*
 *Furry: Sim (2) · Tag: sem tag · Expansão: Promo + Prelúdio · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/X41.webp`*
 
 > **Efeito:** `+4 CORP. (JOGA 1)` / `-42 rec-megacredit` (*Compra 4 cartas de Corporação, joga 1 delas e descarta as outras 3. Depois paga 42 M₡.*) · **Contexto:** *Trabalhando lado a lado para realizar nossos sonhos.*
@@ -2166,7 +2166,7 @@ Anéis entrelaçados, ternos e vidraça totalmente lisos. NÃO copiar o lobo da 
 
 ---
 
-### `X42` — Novo Parceiro (*New Partner*)
+### `X42` — Novo Parceiro (*New Partner*) *(já pronta — `imgs/banner/X42.webp`)*
 *Furry: Sim (1) · Tag: sem tag · Expansão: Promo + Prelúdio · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/X42.webp`*
 
 > **Efeito:** `+1 prod-megacredit` / `+2 rec-card superscript-exp-prelude *` (*Aumenta tua produção de M₡ em 1. Imediatamente compra 2 cartas de Prelúdio, joga 1 e descarta a outra.*) · **Contexto:** *Investindo numa promissora empresa start-up.*
@@ -2198,7 +2198,7 @@ Protótipo, jaqueta, camiseta e foguete totalmente lisos. NÃO copiar o lobo nem
 
 ---
 
-### `X43` — Largada na Frente (*Head Start*)
+### `X43` — Largada na Frente (*Head Start*) *(já pronta — `imgs/banner/X43.webp`)*
 *Furry: Sim (1) · Tag: sem tag · Expansão: Promo + Prelúdio · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/X43.webp`*
 
 > **Efeito:** `+2 rec-steel` / `+2 rec-megacredit / rec-card` / `2 AÇÕES IMEDIATAS` (*GANHA 2 AÇO. GANHA 2 M₡ POR CARTA DE PROJETO NA MÃO. REALIZA 2 AÇÕES IMEDIATAS.*) · **Contexto:** *Não esqueça o capacete.*
@@ -2233,7 +2233,7 @@ Traje, módulo e sonda totalmente lisos. NÃO copiar o lobo nem a ponte da nave 
 
 ---
 
-### `X49` — Técnicas Antidesertificação (*Anti-Desertification Techniques*)
+### `X49` — Técnicas Antidesertificação (*Anti-Desertification Techniques*) *(já pronta — `imgs/banner/X49.webp`)*
 *Furry: Não · Tag: Planta (`tag-plant`), Micróbio (`tag-microbe`) · Expansão: Promo + Prelúdio · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/X49.webp`*
 
 > **Efeito:** `+1 prod-plant prod-steel` / `+3 rec-megacredit` (*Ganha 3 M₡. Aumenta tuas produções de Planta e Aço em 1 cada.*) · **Contexto:** *Plantas fixadoras de solo em combinação com bactérias que convertem sais em materiais de construção.*
