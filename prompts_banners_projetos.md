@@ -105,7 +105,7 @@ Responda apenas "Entendido" e aguarde o primeiro prompt.
 | `047` | Algas | Base | Não | Plano próximo subaquático | Algas verdes + feixes de luz (~72%) | **Pronta** (`047.webp`) |
 | `048` | Líquen Adaptado | Base | Não | Close-up macro em rocha | Rocha vermelha com líquen vibrante (~68%) | **Pronta** (`048.webp`) |
 | `049` | Tardígrados | Era Corp. | Não (fauna real) | Macro extremo em perfil 3/4 | Tardígrado translúcido gigante (~62%) | **Pronta** (`049.webp`) |
-| `050` | Vírus | Era Corp. | Não (micróbios) | Macro dinâmico em plano fechado | 3 partículas virais geométricas (~66%) | Antigo (`050.png`) |
+| `050` | Vírus | Era Corp. | Não (micróbios) | Macro dinâmico em plano fechado | 3 partículas virais geométricas (~66%) | **Pronta** (`050.webp`) |
 | `051` | Resort Miranda | Era Corp. | Sim (2) | Plano médio interno em ângulo leve | 2 hóspedes (~55% alt.) + paredão gelado | **Pronta** (`051.webp`) |
 | `052` | Peixes | Base | Não (fauna real) | Close-up subaquático diagonal | 2 barracudas (~65% larg.) em água turquesa | **Pronta** (`052.webp`) |
 | `053` | Lago Marineris | Base | Não | Plano médio-alto em ângulo picado | Cachoeira gigante e lago (~70% da cena) | **Pronta** (`053.webp`) |
