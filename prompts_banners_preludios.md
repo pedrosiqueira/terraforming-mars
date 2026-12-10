@@ -112,11 +112,11 @@ Prompts independentes e prontos para copiar e colar no **Gemini Nano Banana**, c
 | `X42` | Novo Parceiro | Promo + Prelúdio | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical em oficina | Lontra fundadora exibindo motor prismático ciano | **Pronta** (`X42.webp`) |
 | `X43` | Largada na Frente | Promo + Prelúdio | Sim (1) | `29,2 × 40,15 mm` | Plano médio-curto vertical externo (capacete bolha) | Shiba de capacete bolha travado avançando na frente | **Pronta** (`X43.webp`) |
 | `X49` | Técnicas Antidesertificação | Promo + Prelúdio | Não | `29,2 × 37,60 mm` | Plano médio-baixo vertical no deserto | Raízes fixando duna + blocos bio-cristalizados | **Pronta** (`X49.webp`) |
-| `X54` | Métodos Estabelecidos | Promo + Prelúdio | Não | `29,2 × 40,15 mm` | Plano médio vertical em canteiro de obras | Guindaste amarelo erguendo módulo + painel solar | Pendente |
-| `X55` | Coletor Solar Gigante | Promo + Prelúdio + Vênus | Não | `29,2 × 40,15 mm` | Close-up vertical em órbita de Vênus | Matriz solar hexagonal disparando feixe p/ Vênus | Pendente |
-| `X65` | Planejamento Estratégico de Base | Promo + Prelúdio + Colônias | Sim (1) | `29,2 × 37,60 mm` | Plano médio-curto vertical em sala técnica | Castor planejador + holo-cidade ligada a colônia | Pendente |
-| `X78` | Plantas Albedo | Promo + Prelúdio | Não | `29,2 × 40,15 mm` | Close-up botânico vertical na geada | Plantas escuras com veios âmbar derretendo gelo | Pendente |
-| `X80` | Cidade em Expansão | Promo + Prelúdio | Não | `29,2 × 40,15 mm` | Plano vertical dividido mina + cidade | Mina de titânio embaixo + cidade crescendo na crista | Pendente |
+| `X54` | Métodos Estabelecidos | Promo + Prelúdio | Não | `29,2 × 40,15 mm` | Plano médio vertical em canteiro de obras | Guindaste amarelo erguendo módulo + painel solar | **Pronta** (`X54.webp`) |
+| `X55` | Coletor Solar Gigante | Promo + Prelúdio + Vênus | Não | `29,2 × 40,15 mm` | Close-up vertical em órbita de Vênus | Matriz solar hexagonal disparando feixe p/ Vênus | **Pronta** (`X55.webp`) |
+| `X65` | Planejamento Estratégico de Base | Promo + Prelúdio + Colônias | Sim (1) | `29,2 × 37,60 mm` | Plano médio-curto vertical em sala técnica | Castor planejador + holo-cidade ligada a colônia | **Pronta** (`X65.webp`) |
+| `X78` | Plantas Albedo | Promo + Prelúdio | Não | `29,2 × 40,15 mm` | Close-up botânico vertical na geada | Plantas escuras com veios âmbar derretendo gelo | **Pronta** (`X78.webp`) |
+| `X80` | Cidade em Expansão | Promo + Prelúdio | Não | `29,2 × 40,15 mm` | Plano vertical dividido mina + cidade | Mina de titânio embaixo + cidade crescendo na crista | **Pronta** (`X80.webp`) |
 
 ---
 
@@ -2265,7 +2265,7 @@ Blocos solidificados e muro totalmente lisos. Não gerar em formato horizontal o
 
 ---
 
-### `X54` — Métodos Estabelecidos (*Established Methods*)
+### `X54` — Métodos Estabelecidos (*Established Methods*) *(já pronta — `imgs/banner/X54.webp`)*
 *Furry: Não · Tag: sem tag · Expansão: Promo + Prelúdio · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/X54.webp`*
 
 > **Efeito:** `+30 rec-megacredit` / `2 PROJ. PADRÃO*` (*Ganha 30 M₡. Depois paga e realiza 2 projetos padrão (se não puderes pagar o 2º, gasta 10 M₡ ou o máximo possível).*) · **Contexto:** *Impulsionando seu começo com tecnologias comprovadas.*
@@ -2297,7 +2297,7 @@ Guindaste, módulo e painéis totalmente lisos. Não gerar em formato horizontal
 
 ---
 
-### `X55` — Coletor Solar Gigante (*Giant Solar Collector*)
+### `X55` — Coletor Solar Gigante (*Giant Solar Collector*) *(já pronta — `imgs/banner/X55.webp`)*
 *Furry: Não · Tag: Espaço (`tag-space`), Energia (`tag-power`) · Expansão: Promo + Prelúdio + Vênus · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/X55.webp`*
 
 > **Efeito:** `+2 prod-power` / `+1 par-venus` (*Aumenta tua produção de Energia em 2. Aumenta Vênus em 1.*) · **Contexto:** *Fazendo a luz solar produzir eletricidade em vez de calor.*
@@ -2329,7 +2329,7 @@ Módulos solares com poucos hexágonos grandes e bem definidos (nunca desenhar c
 
 ---
 
-### `X65` — Planejamento Estratégico de Base (*Strategic Base Planning*)
+### `X65` — Planejamento Estratégico de Base (*Strategic Base Planning*) *(já pronta — `imgs/banner/X65.webp`)*
 *Furry: Sim (1) · Tag: Espaço (`tag-space`), Construção (`tag-building`), Cidade (`tag-city`) · Expansão: Promo + Prelúdio + Colônias · Anexar `002.webp`: recomendado (referência só de traço/pintura; manter formato VERTICAL 3:4) · Novo arquivo: `imgs/banner/X65.webp`*
 
 > **Efeito:** `~~ tile-city g-colony` / `-3 rec-megacredit` (*Paga 3 M₡. Coloca 1 Cidade. Coloca 1 colônia.*) · **Contexto:** *Com tantos mundos para desenvolver, bons planejadores urbanos estão em falta.*
@@ -2361,7 +2361,7 @@ Hologramas wireframe, colete e mesa totalmente lisos. NÃO copiar o lobo nem a p
 
 ---
 
-### `X78` — Plantas Albedo (*Albedo Plants*)
+### `X78` — Plantas Albedo (*Albedo Plants*) *(já pronta — `imgs/banner/X78.webp`)*
 *Furry: Não · Tag: Planta (`tag-plant`) · Expansão: Promo + Prelúdio · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/X78.webp`*
 
 > **Efeito:** `tag-plant : +3 rec-heat` / `+1 prod-plant` / `+1 rec-plant` (*Efeito: Quando jogares tag de Planta, incluindo esta, ganha 3 Calor. Aumenta tua produção de Planta em 1. Ganha 1 Planta.*) · **Contexto:** *Projetadas para absorver calor tanto quanto luz.*
@@ -2393,7 +2393,7 @@ Folhas desenhadas em formas largas e poucas nervuras grossas bem legíveis (nada
 
 ---
 
-### `X80` — Cidade em Expansão (*Boom Town*)
+### `X80` — Cidade em Expansão (*Boom Town*) *(já pronta — `imgs/banner/X80.webp`)*
 *Furry: Não · Tag: Cidade (`tag-city`), Construção (`tag-building`) · Expansão: Promo + Prelúdio · Anexar `002.webp`: NÃO anexar (evita herdar formato horizontal ou personagem) · Novo arquivo: `imgs/banner/X80.webp`*
 
 > **Efeito:** `rec-titanium : -1 rec-megacredit` / `~~ tile-city superscript-g-asterisk` / `+2 prod-titanium` (*Efeito: Teu Titânio vale 1 M₡ a menos. Coloca 1 Cidade em uma área com BÔNUS DE AÇO OU TITÂNIO. Aumenta tua produção de Titânio em 2.*) · **Contexto:** *Correndo para os primeiros depósitos, aceitando o baixo teor.*

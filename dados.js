@@ -1080,5 +1080,10 @@ const BANNERS = {
   "X41": "imgs/banner/X41.webp",
   "X42": "imgs/banner/X42.webp",
   "X43": "imgs/banner/X43.webp",
-  "X49": "imgs/banner/X49.webp"
+  "X49": "imgs/banner/X49.webp",
+  "X54": "imgs/banner/X54.webp",
+  "X55": "imgs/banner/X55.webp",
+  "X65": "imgs/banner/X65.webp",
+  "X78": "imgs/banner/X78.webp",
+  "X80": "imgs/banner/X80.webp"
 };
