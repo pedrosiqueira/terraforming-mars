@@ -118,7 +118,7 @@ Responda apenas "Entendido" e aguarde o primeiro prompt.
 | `060` | Árvores | Base | Não | Plano médio-curto levemente contrapicado | 2 árvores frutíferas (~72% alt.) | Antigo (`060.png`) |
 | `061` | Consórcio do Grande Escarpamento | Era Corp. | Sim (2) | Plano médio-curto interno (cintura p/ cima) | Falcão e texugo (~60% alt.) + escarpa | **Pronta** (`061.webp`) |
 | `062` | Depósito de Minério | Era Corp. | Não | Close-up macro na fenda rochosa | Veios metálicos gigantes (~70% da cena) | **Pronta** (`062.webp`) |
-| `063` | Expedição de Mineração | Base | Sim (2) | Plano médio-curto (cintura p/ cima) | Urso e guaxinim (~62% alt.) + perfuratriz | **Pronta** (`063.webp`) |
+| `063` | Expedição de Mineração | Base | Não | Plano médio-aberto em mina a céu aberto | Megamáquina escavadeira de roda de caçambas (~72% larg.) | **Pronta** (`063.webp`) |
 | `064` | Área de Mineração | Era Corp. | Não | Plano médio-curto em perspectiva baixa | Torre de extração (~65% alt.) + duto | **Pronta** (`064.webp`) |
 | `065` | Indústria de Construção | Era Corp. | Sim (1) | Plano médio-curto contrapicado | Castor (~64% alt.) + viga de aço gigante | **Pronta** (`065.webp`) |
 | `066` | Reivindicação de Área | Era Corp. | Sim (1) | Plano médio-curto em contra-plongée | Texugo (~64% alt.) fincando baliza luminosa | **Pronta** (`066.webp`) |
@@ -182,7 +182,7 @@ Responda apenas "Entendido" e aguarde o primeiro prompt.
 | `124` | Assaltantes Contratados | Era Corp. | Sim (2) | Plano médio-curto externo em ação | Tigre e falcão em trajes EVA (~70%) | **Pronta** (`124.webp`) |
 | `125` | Hackers | Era Corp. | Sim (1) | Plano médio-curto com telas à frente | Guaxinim hacker e telas holográficas (~70%) | **Pronta** (`125.webp`) |
 | `126` | Fábricas de GEE | Base | Não | Contra-plongée médio-curto | Reatores de GEE (~65% alt.) + plumas âmbar | **Pronta** (`126.webp`) |
-| `127` | Reservatório Subterrâneo | Base | Não | Close-up diagonal subterrâneo | Jato d'água (~60% alt.) rompendo rocha | **Pronta** (`127.webp`) |
+| `127` | Reservatório Subterrâneo | Base | Não | Plano médio-amplo dentro de caverna marciana | Lago subterrâneo calmo e translúcido (~50% alt.) | **Pronta** (`127.webp`) |
 | `128` | Zona Ecológica | Base | Sim (1) | Plano médio-curto em estufa | Lontra (~58% alt.) + cervo e aves reais | **Pronta** (`128.webp`) |
 | `129` | Zepelins | Base | Não | Close-up aéreo em 3/4 | Zepelim prateado (~68% larg.) sobre Marte | **Pronta** (`129.webp`) |
 | `130` | Vermes | Base | Não (fauna real) | Macro em corte transversal | Vermes (~60% quad.) cavando solo escuro | **Pronta** (`130.webp`) |
@@ -229,7 +229,7 @@ Responda apenas "Entendido" e aguarde o primeiro prompt.
 | `171` | Domo de Campo Magnético | Base | Não | Plano médio-curto frontal-diagonal | Domo verde (~55% alt.) e arco magnético ciano | **Pronta** (`171.webp`) |
 | `172` | Animais de Estimação | Base | Sim (1) | Plano médio-curto interno (cintura p/ cima) | Urso tutor + gato e cão reais (~65% alt.) | **Pronta** (`172.webp`) |
 | `173` | Habitats Protegidos | Era Corp. | Sim (1) | Plano médio-curto em três-quartos | Guarda texugo (~65% alt.) + bio-domo blindado | **Pronta** (`173.webp`) |
-| `174` | Vale Protegido | Base | Não | Plano médio em ângulo alto moderado | Dique curvo + vale verde (~68% alt.) | **Pronta** (`174.webp`) |
+| `174` | Vale Protegido | Base | Não | Plano médio-elevado em cânion marciano | Dique curvo contínuo fechado + oceano à esq. + vale verde à dir. | **Pronta** (`174.webp`) |
 | `175` | Satélites | Era Corp. | Não | Close-up orbital inclinado | Satélite dourado-azul (~65% alt.) em órbita | **Pronta** (`175.webp`) |
 | `176` | Agricultura de Noctis | Base | Sim (1) | Plano médio-curto em cânion | Panda-vermelho (~62% alt.) + canteiros no cânion | **Pronta** (`176.webp`) |
 | `177` | Usina de Eletrólise de Água | Base | Não | Plano médio-curto costeiro | Reatores e tanques (~64% alt.) + arcos elétricos | **Pronta** (`177.webp`) |
@@ -240,7 +240,7 @@ Responda apenas "Entendido" e aguarde o primeiro prompt.
 | `182` | Baluartes Corporativos | Era Corp. | Não | Plano médio em contra-plongée | Torre-fortaleza corporativa (~72% alt.) | **Pronta** (`182.webp`) |
 | `183` | Queima de Biomassa | Base | Não | Close-up industrial frontal-oblíquo | Fornalha em chamas (~65% alt.) e toras | **Pronta** (`183.webp`) |
 | `184` | Gado | Base | Não (fauna real) | Plano médio-curto em campo aberto | Duas vacas reais (~60% alt.) em pasto de domo | **Pronta** (`184.webp`) |
-| `185` | Conferência do Olimpo | Era Corp. | Sim (3) | Plano médio em sala panorâmica | 3 cientistas furry (~62% alt.) e mesa oval | **Pronta** (`185.webp`) |
+| `185` | Conferência do Olimpo | Era Corp. | Não | Aéreo oblíquo alto sobre o Olympus Mons | Vulcão Olympus Mons acima das nuvens + complexo de conferências no topo | **Pronta** (`185.webp`) |
 | `186` | Trajes Antirradiação | Era Corp. | Sim (1) | Plano médio-curto (cintura p/ cima) | Gata estilosa em traje (~80% alt.) | **Pronta** (`186.webp`) |
 | `187` | Bombeio de aquífero | Base | Não | Plano médio em ângulo baixo | Estação de bombeio (~60% alt.) + jato d'água | **Pronta** (`187.webp`) |
 | `188` | Inundação | Base | Não | Close-up dinâmico diagonal | Onda gigante (~70% larg.) contra paredão | **Pronta** (`188.webp`) |
@@ -2386,32 +2386,32 @@ NÃO DESENHAR (PROIBIDO):
 ---
 
 ### `063` — Expedição de Mineração (*Mining Expedition*)
-*Furry: Sim (2) · Expansão: Base · Anexar `002.webp`: recomendado · Substitui: `063.png`*
+*Furry: Não · Expansão: Base · Anexar `002.webp`: NÃO anexar (evita adicionar personagens) · Substitui: `063.webp`*
 
 ```text
 FORMATO E ESTILO:
-Ilustração 2D horizontal 16:9, full bleed (preenchendo até as 4 bordas, sem molduras nem margens brancas). Estilo quadrinhos sci-fi modernos cel-shaded (como na referência 002.webp, se anexada): contornos de tinta marrom-escura (#1c120d) grossos e limpos, cores vibrantes chapadas com 2 a 3 degraus duros de sombra (cel-shading nítido) e brilhos especulares brancos recortados. Formas grandes e traços fortes pensados para impressão muito pequena (5 cm × 3 cm). Sem fotorrealismo, sem 3D, sem pintura borrada.
+Ilustração 2D horizontal 16:9, full bleed (preenchendo até as 4 bordas, sem molduras nem margens brancas). Estilo quadrinhos sci-fi modernos cel-shaded: contornos de tinta marrom-escura (#1c120d) grossos, firmes e limpos, cores vibrantes chapadas com 2 a 3 degraus duros de sombra (cel-shading nítido) e brilhos especulares brancos recortados nos metais. Formas mecânicas grandes e silhueta monumental pensadas para impressão pequena (5 cm × 3 cm). Sem fotorrealismo, sem renderização 3D/CGI, sem pintura borrada.
 
 ENQUADRAMENTO E CÂMERA:
-Plano médio-curto (cintura para cima): os dois mineradores ladeiam a perfuratriz central, ocupando ~62% da altura do quadro e cortados na cintura pela borda inferior. Mantenha ambos fora dos 6% extremos das laterais.
+Plano médio-aberto em leve contra-plongée (lente 35 mm) dentro de uma colossal mina a céu aberto escavada em terraços escalonados em Marte. Uma gigantesca megamáquina escavadeira de roda de caçambas (estilo Bagger 288) domina quase todo o centro e a direita (~76% da largura e ~80% da altura), mantendo sua torre e roda fora dos 6% extremos das bordas.
 
 POSIÇÃO E ELEMENTOS DA CENA:
-- PRIMEIRO PLANO ESQUERDO (x = 10% a 42%, y = 20% a 100%): um urso pardo antropomórfico robusto (pelagem marrom-castanha #7d4b32, focinho bege-claro #cfa889, orelhas curtas e redondas, olhos âmbar decididos, boca fechada) em traje espacial industrial pesado laranja-ocre (#d97324) com ombros cinza-chumbo (#3b424d), segurando as alças superiores de uma grande perfuratriz tripé. Cortado na cintura pela borda inferior.
-- PRIMEIRO PLANO DIREITO (x = 62% a 92%, y = 24% a 100%): um guaxinim antropomórfico (pelagem cinza-prata #858d99, máscara preta limpa nos olhos sérios, orelhas curtas pontudas, focinho curto, boca fechada) em traje espacial cinza-aço (#5b6775) com faixas amarelo-alerta (#eba828), inclinado para a esquerda ajustando um cilindro lateral da perfuratriz. Cortado na cintura.
-- CENTRO INFERIOR (x = 36% a 66%, y = 44% a 96%): perfuratriz industrial robusta cinza-escura (#2f3540) fincada em rocha ferrugem (#8a371d), disparando um jato fino branco-ciano (#75f2ff) no ponto de perfuração com poucas lascas nítidas.
-- FUNDO: solo árido marciano marrom-avermelhado (#9c4528) sem nenhuma planta, horizonte em y = 52% e céu poeirento laranja-suave (#d68452) para azul-cinza (#4b607d).
+- MEGAMÁQUINA PRINCIPAL (x = 14% a 92%, y = 14% a 94%): colossal escavadeira de mineração a céu aberto de roda de caçambas, vista de perfil oblíquo sobre o piso escavado. Base giratória maciça apoiada sobre esteiras pesadas de aço grafite (#262f3b) no centro-baixo (x = 34% a 62%, y = 76% a 94%); torre central treliçada muito alta em aço cinza-azulado (#4a5869) subindo até y = 14% com cabos tensos sustentando um longo contrapeso traseiro para a esquerda (x = 14% a 46%, y = 44% a 66%) e um enorme braço principal treliçado descendo em diagonal para a direita (x = 48% a 90%, y = 50% a 88%). Na ponta direita (x = 76% a 92%, y = 66% a 88%), uma imensa roda circular dentada de caçambas escava diretamente os sulcos curvos da parede da mina, levantando poucas lascas grandes de rocha e faíscas limpas. Detalhes industriais em amarelo-ocre (#e8a628) nas junções e estruturas.
+- SEGUNDA MEGAMÁQUINA DISTANTE (x = 6% a 34%, y = 10% a 38%): operando em um terraço mais alto ao fundo à esquerda, a silhueta simplificada de uma segunda escavadeira gigante reforçando a escala monumental da expedição mineradora.
+- TERRAÇOS DA MINA E ESCALA (x = 0% a 100%, y = 26% a 100%): encostas escavadas em grandes degraus horizontais e sulcos curvos de terra e rocha marciana em tons de ocre-dourado (#d18b38), ferrugem (#a84b24) e marrom-escuro (#54291b), totalmente áridos e sem vegetação. No canto inferior esquerdo (x = 10% a 17%, y = 84% a 91%), um pequeníssimo trator-cargueiro amarelo sem motorista visível, apenas para evidenciar a escala colossal da escavadeira principal.
+- TOPO E HORIZONTE (y = 0% a 22%): crista simples de montanhas áridas marcianas em terracota-ocre (#9e4a27) sob céu estreito empoeirado amarelo-pêssego (#e8b874).
 
-REGRA CRÍTICA DE CAPACETE (OBRIGATÓRIA):
-Marte não tem ar respirável. TANTO o urso QUANTO o guaxinim usam capacetes bolha esféricos de vidro transparente MUITO GRANDES (diâmetro ~40% maior que cada cabeça), 100% FECHADOS e selados por colares metálicos grossos cinza-escuro nos pescoços. As orelhas e focinhos de ambos ficam 100% DENTRO dos vidros com folga visível acima e à frente. Reflexo curvo branco-azulado nos capacetes. Ambos cortados na cintura — nenhuma cauda, perna ou pelo exposto fora dos trajes.
+REGRA DE PERSONAGENS E LIMPEZA:
+ESTRITAMENTE SEM personagens, sem furries, sem operadores visíveis, sem astronautas e sem animais. Foco absoluto nas megamáquinas industriais escavando os terraços marcianos.
 
 ILUMINAÇÃO E CORES:
-Luz intensa ciano-azulada saindo do ponto da perfuratriz no centro-baixo iluminando os trajes e visores pela frente; luz quente alaranjada do sol marciano vinda de trás pela esquerda com sombras duras marrom-roxas.
+Luz solar marciana forte vinda de cima à esquerda desenhando brilhos especulares claros nas vigas de aço e realçando os degraus ocre e ferrugem da mina; sombras cel-shaded duras em azul-grafite escuro (#1c2330) e marrom-escuro (#331812) sob a estrutura da máquina.
 
 NÃO DESENHAR (PROIBIDO):
-- Não copiar o lobo nem a nave da referência; não desenhar coelhos nem pernas/caudas.
-- Nenhuma planta, musgo ou folha (a carta remove plantas — solo 100% árido e rochoso).
-- Nenhum visor aberto nem orelha/focinho encostando ou furando o vidro do capacete.
-- ZERO texto, letras, números, códigos, logotipos, placas, HUD ou bordas.
+- Nenhum furry, humano, operador, capacete espacial ou animal.
+- Nenhuma planta, folha, grama ou musgo (solo 100% árido e rochoso).
+- Nenhuma nuvem de poeira borrada escondendo a roda-cortadora; manter traços limpos e legíveis em 5 × 3 cm.
+- ZERO texto, letras, números, códigos na máquina, placas, logotipos, HUD ou bordas.
 ```
 
 ---
@@ -4315,31 +4315,30 @@ NÃO DESENHAR (PROIBIDO):
 ---
 
 ### `127` — Reservatório Subterrâneo (*Subterranean Reservoir*)
-*Furry: Não · Expansão: Base · Anexar `002.webp`: opcional (NÃO anexe se a IA copiar o lobo) · Substitui: `127.png`*
+*Furry: Não · Expansão: Base · Anexar `002.webp`: NÃO anexar · Substitui: `127.webp`*
 
 ```text
 FORMATO E ESTILO:
-Ilustração 2D horizontal 16:9, full bleed (preenchendo até as 4 bordas, sem molduras nem margens brancas). Estilo quadrinhos sci-fi modernos cel-shaded: contornos de tinta azul-marinho escura (#0a1426) grossos e limpos, cores vibrantes chapadas com 2 a 3 degraus duros de sombra (cel-shading nítido) e brilhos especulares brancos recortados. Formas grandes e traços fortes pensados para impressão muito pequena (5 cm × 3 cm). Sem fotorrealismo, sem 3D, sem pintura borrada.
+Ilustração 2D horizontal 16:9, full bleed (preenchendo até as 4 bordas, sem molduras nem margens brancas). Estilo quadrinhos sci-fi modernos cel-shaded: contornos de tinta azul-marinho escura (#0a1426) grossos, firmes e limpos, cores vibrantes chapadas com 2 a 3 degraus duros de sombra (cel-shading nítido) e brilhos especulares brancos recortados na superfície da água. Formas amplas, serenas e legíveis pensadas para impressão pequena (5 cm × 3 cm). Sem fotorrealismo, sem renderização 3D/CGI, sem pintura borrada.
 
 ENQUADRAMENTO E CÂMERA:
-Close-up diagonal dentro de uma caverna subterrânea marciana no exato momento em que um aquífero rompe o teto de rocha. O jato de água e as fendas rochosas ocupam ~60% da altura e ~55% da largura central, com paredes da caverna enquadrando fora dos 6% extremos laterais.
+Plano médio-amplo horizontal dentro de uma grandiosa caverna subterrânea natural sob a crosta de Marte (lente 28 mm, câmera baixa próxima à lâmina d'água). Um vasto aquífero natural — um lago subterrâneo calmo, profundo e intocado — preenche toda a metade inferior do quadro, refletindo a abóbada de rocha vermelha marciana acima.
 
 POSIÇÃO E ELEMENTOS DA CENA:
-- ASSUNTO PRINCIPAL CENTRAL (x = 24% a 74%, y = 14% a 88%): jato grosso e poderoso de água cristalina irrompendo em diagonal para cima a partir de uma fenda profunda na rocha subterrânea, desenhado em faixas cel-shaded vibrantes de azul-turquesa (#14b8d4), ciano-brilhante (#6bf0ff) e cristas brancas (#ffffff) com 10 a 12 gotas grandes ovais voando ao redor.
-- MOLDURA ROCHOSA (x = 6% a 34% e x = 66% a 94%, y = 8% a 92%): paredões facetados de caverna subterrânea em basalto azul-índigo escuro (#1c253b) e marrom-ferrugem sombrio (#592d22), com blocos grandes de rocha quebrada sendo empurrados para os lados pela pressão do aquífero.
-- BASE INFERIOR (x = 8% a 92%, y = 76% a 100%): reservatório inundado formando ondas concêntricas limpas em azul-oceano (#0c6e9e) com espuma branca cel-shaded ao redor da base da erupção.
-- FUNDO DA CAVERNA: abóbada rochosa em sombra profunda (#121629) recebendo facho de luz ciano refletida pela coluna d'água.
+- METADE INFERIOR — O AQUÍFERO CALMO (x = 0% a 100%, y = 50% a 100%): imenso lençol d'água subterrâneo completamente sereno, amplo e cristalino, em degraus cel-shaded de azul-profundo (#0a567d), azul-turquesa vivo (#17a2c4) e reflexos ciano-claros (#75f0ff) desenhando ondas suaves e espelhadas. Perto da borda inferior (y = 74% a 100%), a transparência da água revela degraus submersos limpos de rocha marciana, destacando a pureza e profundidade do reservatório natural.
+- PAREDÕES E ARCOS DA CAVERNA (x = 0% a 100%, y = 0% a 74%): grande câmara subterrânea natural emoldurada por paredões angulares e pilares de rocha marciana em terracota-escuro (#783121), marrom-ferrugem (#9e462b) e basalto azul-índigo nas sombras (#1b243b), erguendo-se diretamente do lago nas laterais (x = 0% a 28% e x = 72% a 100%) e formando arcos naturais e estalactites grandes e simples no teto curvo (y = 0% a 34%) que recuam em profundidade sobre as águas ao fundo.
+- FENDA SECA DE LUZ NO TETO (x = 40% a 60%, y = 0% a 54%): uma estreita abertura rochosa natural no alto da abóbada deixa entrar apenas feixes suaves e SECOS de luz solar âmbar-clara (#ffd68a) que iluminam a superfície calma do aquífero no centro — estritamente luz pura, sem nenhuma água caindo.
 
 REGRA DE PERSONAGENS E LIMPEZA:
-ESTRITAMENTE SEM personagens, sem furries, sem animais e sem maquinário. Apenas o jato poderoso de água do aquífero subterrâneo rompendo camadas de rocha basáltica.
+ESTRITAMENTE SEM personagens, sem furries, sem animais, sem peixes e sem máquinas. Cena geológica natural pura de um reservatório subterrâneo intacto e silencioso em Marte.
 
 ILUMINAÇÃO E CORES:
-Luz ciano-branca intensa vinda do próprio jato d'água iluminando as faces internas facetadas das rochas escuras; luz secundária morna alaranjada entrando por uma pequena fenda superior no teto, criando sombras duras azul-marinho e reflexos brilhantes nítidos na água.
+Feixe seco de luz solar dourada descendo da fenda alta sobre o centro do lago, criando um espelho luminoso azul-turquesa que projeta reflexos frios ciano para cima nas rochas vermelhas e no teto escuro da caverna. Sombras cel-shaded duras em azul-marinho quase preto (#0b1224).
 
 NÃO DESENHAR (PROIBIDO):
-- Nenhum personagem, animal, furry, peixe, tubulação, broca ou máquina.
-- Nenhuma fórmula química (como "H2O") nem gotículas microscópicas borradas.
-- Nenhum céu aberto ou cidade; o cenário é uma caverna subterrânea rochosa fechada.
+- ESTRITAMENTE PROIBIDO qualquer cachoeira, queda d'água, jato de água, água escorrendo, água caindo do teto ou entrando no lago (a superfície do aquífero deve ser calma e contínua, sem respingos nem jatos).
+- Nenhum personagem, furry, animal, peixe, barco, passarela, tubulação, bomba ou máquina.
+- Nenhuma fórmula química ou detalhe minúsculo borrado.
 - ZERO texto, letras, números, códigos, logotipos, placas, HUD ou bordas.
 ```
 
@@ -5747,32 +5746,34 @@ NÃO DESENHAR (PROIBIDO):
 ---
 
 ### `174` — Vale Protegido (*Protected Valley*)
-*Furry: Não · Expansão: Base · Anexar `002.webp`: opcional (NÃO anexe se a IA copiar o lobo) · Substitui: `174.png`*
+*Furry: Não · Expansão: Base · Anexar `002.webp`: NÃO anexar · Substitui: `174.webp`*
 
 ```text
 FORMATO E ESTILO:
-Ilustração 2D horizontal 16:9, full bleed (preenchendo até as 4 bordas, sem molduras nem margens brancas). Estilo quadrinhos sci-fi modernos cel-shaded: contornos de tinta preta grossos e limpos, cores vibrantes chapadas com 2 a 3 degraus duros de sombra (cel-shading nítido) e brilhos especulares brancos recortados. Formas grandes e traços fortes pensados para impressão muito pequena (5 cm × 3 cm). Sem fotorrealismo, sem 3D, sem pintura borrada.
+Ilustração 2D horizontal 16:9, full bleed (preenchendo até as 4 bordas, sem molduras nem margens brancas). Estilo quadrinhos sci-fi modernos cel-shaded: contornos de tinta marrom-escura (#1c1412) grossos, firmes e limpos, cores vibrantes chapadas com 2 a 3 degraus duros de sombra (cel-shading nítido) e brilhos especulares brancos recortados na água e nos vidros. Formas geográficas grandes e arquitetura perfeitamente plausível pensadas para impressão pequena (5 cm × 3 cm). Sem fotorrealismo, sem renderização 3D/CGI, sem pintura borrada.
 
 ENQUADRAMENTO E CÂMERA:
-Plano médio em ângulo alto moderado olhando ao longo do vale protegido entre os dois diques. O conjunto das muralhas escalonadas e do vale arborizado ocupa ~72% da largura e ~70% da altura da imagem, mantendo a abertura principal fora dos 6% extremos laterais.
+Plano médio-elevado em ângulo três-quartos (lente 35 mm) olhando de um mirante rochoso para o interior de um profundo vale marciano protegido do oceano por uma grande barragem curva contínua. A composição divide claramente a cena: oceano represado à esquerda, dique maciço e totalmente fechado no centro-esquerdo e vale verdejante seguro à direita entre falésias altas.
 
 POSIÇÃO E ELEMENTOS DA CENA:
-- CENTRO E BASE (x = 14% a 84%, y = 40% a 100%): vale estreito e profundo preenchido por copas grandes, arredondadas e vibrantes de árvores e arbustos verdes (#248f44, #48c259 e #7de368) e um pequeno riacho límpido (#42b8d4) serpenteando no centro.
-- DIAGONAL ESQUERDA E DIREITA (x = 6% a 94%, y = 26% a 84%): duas enormes muralhas/diques curvos em degraus grossos de concreto claro (#d4d0c5) e pedra basáltica (#595c66) abraçando e protegendo o vale verde contra o nível mais alto da água externa.
-- PLANO MÉDIO SUPERIOR (x = 0% a 100%, y = 24% a 54%): mar azul-turquesa intenso (#167c9e e #26b0c7) subindo atrás da crista dos diques com cristas espumosas brancas (#ffffff) batendo contra o lado externo das muralhas.
-- TOPO (y = 0% a 28%): céu úmido limpo de Marte terraformed em azul-celeste suave (#6fb6db) com poucas nuvens brancas planas (#f2f7fa).
+- BARRAGEM / DIQUE CONTÍNUO E FECHADO (x = 12% a 74%, y = 30% a 100%): uma única muralha-dique colossal, sólida, contínua e 100% FECHADA em concreto ocre-areia claro (#dfd2b0 com face sombreada #a39577 e contrafortes robustos), varrendo em curva elegante desde a base centro-direita (x = 56% a 74%, y = 100%) em direção ao médio-esquerdo (x = 12% a 34%, y = 34% a 46%), onde se encaixa de forma totalmente vedada no paredão rochoso da montanha. No topo plano do dique há uma passarela limpa com parapeito baixo e dois pequenos pilares geométricos. A muralha é inteiriça e ininterrupta, impedindo completamente a passagem do mar.
+- OCEANO REPRESADO À ESQUERDA (x = 0% a 38%, y = 32% a 100%): estritamente do lado EXTERNO esquerdo do dique, um vasto oceano azul-turquesa profundo (#12759c e #28b3cc) com ondas baixas estilizadas e filetes finos de espuma branca encostando calmamente no lado externo da barragem — sem jamais ultrapassar o topo nem entrar no vale.
+- VALE VERDE PROTEGIDO À DIREITA (x = 34% a 90%, y = 40% a 100%): estritamente no nível mais baixo do lado INTERNO direito, abrigado atrás da barragem contínua e ladeado pelos altos penhascos, um vale fértil e exuberante coberto por uma floresta densa desenhada em grandes massas limpas de copas verde-esmeralda (#238c42, #44bd55 e #7de368), estendendo-se para o fundo do cânion.
+- FALÉSIAS DO CÂNION (x = 0% a 48% no topo-esquerdo e x = 76% a 100% à direita, y = 0% a 78%): paredões rochosos íngremes e monumentais de cânion marciano em ocre-ferrugem (#b86032), terracota (#8c3d22) e sombras marrom-arroxeadas (#4d2122) cercando e protegendo o vale nos flancos e ao fundo distante.
+- POSTO DE OBSERVAÇÃO NO CANTO DIREITO (x = 82% a 100%, y = 46% a 100%): erguido no alto do penhasco à direita em primeiro plano, o perfil limpo de uma pequena construção marciana em blocos ocre-claro com teto em cúpula verde-escura (#1c3d38) e duas janelas amplas turquesa (#4cc9bd), totalmente lisa.
+- CÉU DE FUNDO (x = 40% a 84%, y = 0% a 42%): céu marciano claro e úmido entre as paredes do cânion, em degradê suave de creme-dourado quente (#f2e2ba) perto do horizonte para azul-celeste claro (#7ab5d6) no topo.
 
-REGRA DE PERSONAGENS:
-ESTRITAMENTE SEM personagens, sem animais e sem furries. Apenas o vale verdejante com massas simples de vegetação, os grandes diques de contenção e o oceano turquesa represado ao redor.
+REGRA DE PERSONAGENS E LIMPEZA:
+ESTRITAMENTE SEM personagens, sem furries, sem animais, sem carros e sem barcos. Foco total na engenharia plausível da barragem contínua protegendo o vale arborizado contra o nível mais alto do mar.
 
 ILUMINAÇÃO E CORES:
-Luz solar clara vinda do alto à esquerda criando sombras duras azul-acinzentadas nos degraus do dique de concreto e definindo volumes em dois degraus nas copas das árvores. Brilhos especulares brancos nas cristas das ondas batendo fora da barragem.
+Luz solar quente vinda do alto à esquerda iluminando a face superior da barragem, as falésias vermelhas à direita e as copas verdes do vale, com sombras cel-shaded duras em azul-acinzentado (#2a3c4f) e marrom-escuro (#421e1b).
 
 NÃO DESENHAR (PROIBIDO):
-- Nenhum personagem, furry, animal, carro, barco ou avião.
-- Nenhuma centena de árvores minúsculas; usar massas grandes e simplificadas de folhagem.
-- Nenhuma placa de obra, sinalização ou prédio pequeno espalhado.
-- ZERO texto, letras, números, códigos, logotipos, placas, HUD ou bordas.
+- ESTRITAMENTE PROIBIDO qualquer abertura, brecha, vão ou corte no meio do dique; a barragem deve ser uma única parede contínua e vedada de ponta a ponta.
+- ESTRITAMENTE PROIBIDO ondas, água do mar ou inundação invadindo ou tocando a floresta do vale.
+- Nenhum personagem, furry, animal, veículo ou centenas de arvorezinhas miúdas.
+- ZERO texto, letras, números, códigos, placas, logotipos, HUD ou bordas.
 ```
 
 ---
@@ -6078,30 +6079,32 @@ NÃO DESENHAR (PROIBIDO):
 ---
 
 ### `185` — Conferência do Olimpo (*Olympus Conference*)
-*Furry: Sim (3) · Expansão: Era Corp. · Anexar `002.webp`: recomendado · Substitui: `185.png`*
+*Furry: Não · Expansão: Era Corp. · Anexar `002.webp`: NÃO anexar (evita adicionar personagens) · Substitui: `185.webp`*
 
 ```text
 FORMATO E ESTILO:
-Ilustração 2D horizontal 16:9, full bleed (preenchendo até as 4 bordas, sem molduras nem margens brancas). Estilo quadrinhos sci-fi modernos cel-shaded (como na referência 002.webp, se anexada): contornos de tinta azul-escura (#12182b) grossos e limpos, cores vibrantes chapadas com 2 a 3 degraus duros de sombra (cel-shading nítido) e brilhos especulares brancos recortados. Formas grandes e traços fortes pensados para impressão muito pequena (5 cm × 3 cm). Sem fotorrealismo, sem 3D, sem pintura borrada.
+Ilustração 2D horizontal 16:9, full bleed (preenchendo até as 4 bordas, sem molduras nem margens brancas). Estilo quadrinhos sci-fi modernos cel-shaded: contornos de tinta azul-marinho escura (#0f1629) grossos, firmes e limpos, cores vibrantes chapadas com 2 a 3 degraus duros de sombra (cel-shading nítido) e brilhos especulares brancos recortados nas cúpulas de vidro e no titânio. Formas arquitetônicas grandiosas e silhueta épica pensadas para impressão pequena (5 cm × 3 cm). Sem fotorrealismo, sem renderização 3D/CGI, sem pintura borrada.
 
 ENQUADRAMENTO E CÂMERA:
-Plano médio dentro de um grandioso salão de conferências panorâmico e pressurizado no cume do Olympus Mons. Os três cientistas furry e a mesa redonda com o globo holográfico ocupam ~72% da largura e ~66% da altura da imagem, todos fora dos 6% extremos das laterais.
+Plano aéreo oblíquo dramático em grande altitude sobre o Olympus Mons em Marte (lente 35 mm). O imenso vulcão ergue-se majestoso acima de um mar de nuvens douradas na base, enquanto um grandioso centro futurista de conferências em vidro e titânio branco coroa o topo escarpado no centro do quadro, fora dos 6% extremos das bordas.
 
 POSIÇÃO E ELEMENTOS DA CENA:
-- ESQUERDA, CENTRO E DIREITA (x = 14% a 86%, y = 22% a 86%): três cientistas antropomórficos em reunião calma ao redor da mesa (todos cortados na altura do peito/cintura pela borda da mesa e borda inferior): à esquerda, uma coruja de plumagem marrom-creme (#8c6c53 e #f0e4d4) em blazer bordô-escuro (#692234); ao centro, uma raposa-prateada (pelagem cinza-prata #95a2b3 e peito branco #f2f5f7) em jaleco azul-ardósia (#3d5b7d) apontando serenamente para o centro; à direita, uma lontra marrom-avelã (#7d5135) de gola alta verde-petróleo (#1f7378). Todos com expressões calmas e concentradas, bocas ou bicos fechados.
-- BASE CENTRAL (x = 24% a 76%, y = 66% a 100%): mesa de conferência oval em madeira escura polida (#382420) e aro metálico prata (#aeb9c7), sustentando ao centro uma esfera holográfica simples e translúcida de Marte em ciano-brilhante (#4cf5ff) apenas com linhas topográficas limpas (sem texto).
-- FUNDO (x = 0% a 100%, y = 0% a 74%): imensa janela panorâmica curva de salão de cúpula pressurizado no topo do Olympus Mons, revelando mar de nuvens dourado-avermelhadas (#e8834d e #ffd280) abaixo do cume vulcânico em roxo-ferrugem (#57242a) contra o céu estrelado superior (#181c3b).
+- OLYMPUS MONS — MONTE E CALDEIRA (x = 0% a 100%, y = 26% a 100%): a imponente silhueta escalonada do colossal vulcão marciano Olympus Mons dominando os dois terços inferiores da imagem, com paredões vulcânicos facetados e cristas largas em vermelho-terracota escuro (#8f3825), marrom-ferrugem (#5e221e) e sombras roxo-ardósia (#29192e). Ao redor da base e encostas inferiores (y = 64% a 100%), um vasto mar contínuo de nuvens marcianas estilizadas em dourado-pêssego (#f29b54 e #ffd98c) evidencia a altitude colossal do cume.
+- COMPLEXO DE CONFERÊNCIAS NO TOPO (x = 24% a 78%, y = 18% a 62%): construído diretamente sobre a escarpa superior do Olympus Mons, um icônico complexo futurista de conferências científicas em branco-pérola (#eef4fa) e arcos estruturais de aço azul-grafite (#2d3b52):
+  1. Ao centro (x = 40% a 62%, y = 18% a 52%): um grande pavilhão circular abobadado de vidro panorâmico iluminado por dentro em brilho acolhedor dourado-âmbar (#ffc44d) e toques ciano (#4ef0ff), projetando-se elegantemente sobre a borda da escarpa sobre pilares inclinados limpos.
+  2. Nas laterais (x = 24% a 42% e x = 60% a 78%, y = 34% a 58%): duas alas arquitetônicas simétricas baixas de linhas curvas brancas e janelas luminosas, conectadas por passarelas elevadas fechadas, com uma plataforma circular limpa de pouso à direita (x = 68% a 80%, y = 48% a 58%) marcada apenas por luzes de guia ciano (sem letras).
+- ATMOSFERA SUPERIOR E ESPAÇO (y = 0% a 42%): pela altitude extrema do Olympus Mons, o céu atrás do cume transiciona de uma faixa luminosa laranja-âmbar baixa (#eb7d42) logo atrás das montanhas para o azul-índigo escuro da borda do espaço (#101836 e #080d21) no topo, salpicado por poucas estrelas brancas pontuais e nítidas.
 
-REGRA DE PERSONAGENS:
-Salão de conferência claramente fechado e pressurizado: os três cientistas (coruja, raposa-prateada e lontra) NÃO usam capacete. Todos são cortados pela mesa/borda inferior sem mostrar pernas ou caudas. Rostos serenos e sérios, sem caretas exageradas.
+REGRA DE PERSONAGENS E LIMPEZA:
+ESTRITAMENTE SEM personagens, sem furries, sem pessoas visíveis nas janelas ou passarelas e sem animais. Foco total na grandiosidade do vulcão Olympus Mons acima das nuvens e na arquitetura monumental da construção no seu topo.
 
 ILUMINAÇÃO E CORES:
-Luz fria ciano vinda da esfera holográfica no centro da mesa iluminando de baixo os rostos e jalecos dos três cientistas. Luz quente dourado-avermelhada do pôr do sol marciano entrando pela janela panorâmica ao fundo e recortando as silhuetas com sombras duras azul-escuras.
+Luz solar rasante quente do pôr do sol marciano vinda da esquerda iluminando a crista do Olympus Mons, os volumes brancos do pavilhão e o topo das nuvens; brilho interno acolhedor âmbar-dourado e luzes ciano de sinalização emanando do centro de conferências contra o céu escuro estrelado acima. Sombras cel-shaded duras em azul-marinho escuro (#0d1429).
 
 NÃO DESENHAR (PROIBIDO):
-- Não copiar o lobo nem a nave da referência; respeitar exatamente a coruja, a raposa-prateada e a lontra.
-- Sem capacetes espaciais (ambiente interno de salão de cúpula claramente fechado e pressurizado); não desenhar pernas nem caudas.
-- Nenhum texto, gráfico com legenda, dado numérico no holograma, crachá escrito ou tela de computador com letras.
+- Nenhum furry, humano, cientista, multidão ou animal.
+- Nenhum interior de sala de reunião; a câmera é 100% externa mostrando a montanha e o edifício sobre ela.
+- Nenhuma nave grande poluindo o céu, bandeiras com símbolos ou dezenas de predinhos espalhados.
 - ZERO texto, letras, números, códigos, logotipos, placas, HUD ou bordas.
 ```
 
